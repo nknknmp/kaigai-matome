@@ -50,8 +50,9 @@ function main() {
       }
     }
   }
+  tResolved = sec();
   if (!id) {
-    showDialog('スレのIDが取れませんでした:\n' + url, '失敗');
+    showDialog('スレのIDが取れませんでした（' + sec() + '）:\n' + url, '失敗');
     return;
   }
 
@@ -69,7 +70,7 @@ function main() {
     }
   );
   if (!g.response || g.response.statusCode != 204) {
-    showDialog('GitHubに送れませんでした:\n'
+    showDialog('GitHubに送れませんでした（読み取り ' + tResolved + '・' + sec() + '）:\n'
       + (g.response ? g.response.statusCode + ' ' + str(g.response.body) : str(g.networkError)), '失敗');
     return;
   }
@@ -82,5 +83,5 @@ function main() {
 try {
   main();
 } catch (e) {
-  showDialog('エラー（' + step + '）:\n' + str(e), '失敗');
+  showDialog('エラー（' + step + '・' + sec() + '）:\n' + str(e), '失敗');
 }
