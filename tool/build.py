@@ -176,6 +176,33 @@ def export_to_site():
     for src, dst in (("phone_shortcut.js", "phone-script.txt"), ("phone_diag.js", "phone-diag.txt")):
         if (ROOT / src).exists():
             shutil.copy2(ROOT / src, SITE / dst)
+    make_phone_zip()
+
+
+def make_phone_zip():
+    """HTTP Shortcuts に「URL から読み込む」だけで入る設定ファイルを作る。
+    形式は、エミュレーターで実際に書き出したものに合わせた（変数は ID でひも付く。共有は isShareText）。
+    トークンは入れない（公開されるため）。読み込み後にスマホで github_token の値を入れる。"""
+    src = ROOT / "phone_shortcut.js"
+    if not src.exists():
+        return
+    import zipfile
+    ids = {"shared_url": "5b0c1a7e-3d52-4c1f-9a53-7e1f0c2b8a01",
+           "github_token": "5b0c1a7e-3d52-4c1f-9a53-7e1f0c2b8a02"}
+    code = src.read_text(encoding="utf-8")
+    for name, vid in ids.items():
+        code = code.replace(f"getVariable('{name}')", f'getVariable(/*[variable]*/"{vid}"/*[/variable]*/)')
+    data = {
+        "categories": [{"id": "5b0c1a7e-3d52-4c1f-9a53-7e1f0c2b8a10", "name": "My Shortcuts", "shortcuts": [{
+            "codeOnPrepare": code, "excludeFromFileSharing": True, "executionType": "scripting",
+            "iconName": "flat_color_lightbulb_5", "id": "5b0c1a7e-3d52-4c1f-9a53-7e1f0c2b8a20",
+            "name": "海外まとめ"}]}],
+        "compatibilityVersion": 90,
+        "variables": [{"id": ids["shared_url"], "isShareText": True, "key": "shared_url"},
+                      {"id": ids["github_token"], "key": "github_token", "value": ""}],
+        "version": 92}
+    with zipfile.ZipFile(SITE / "kaigai-shortcut.zip", "w", zipfile.ZIP_DEFLATED) as z:
+        z.writestr("shortcuts.json", json.dumps(data, ensure_ascii=False, indent=1))
 
 
 def main():
