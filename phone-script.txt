@@ -1,6 +1,6 @@
 // HTTP Shortcuts（Android）用スクリプト。Reddit の共有ボタンから呼ぶ。
 // 流れ: 共有された文章から URL を取り出す → 短縮リンク（/s/xxx）ならスマホから開いてスレ ID を取る
-//       → GitHub に「このスレを訳して」と送る → ページができるまで待つ → ブラウザで開く
+//       → GitHub に「このスレを訳して」と送って終わる（記事は2〜3分後。Raindrop に自動保存される）
 // 必要な変数: shared_url（共有から受け取る）、github_token（GitHub のトークン）
 // 注: アプリの JS では、変数・レスポンスの値が JS の文字列でないことがあり、.match が
 //     "not a function" になった（2026-11-28）。受け取った値はすべて String() で包む。
@@ -71,19 +71,9 @@ function main() {
     return;
   }
 
-  step = 'ページができるのを待つ';
-  showToast('記事を作っています。できたら自動で開きます');
-  const page = 'https://nknknmp.github.io/kaigai-matome/posts/' + id + '.html';
-  for (let i = 0; i < 40; i++) {  // 15秒おきに最大10分
-    wait(15000);
-    const p = sendHttpRequest(page + '?t=' + Date.now());
-    if (p.response && p.response.statusCode == 200) {
-      step = 'ページを開く';
-      openUrl(page);
-      return;
-    }
-  }
-  showDialog('まだページができていません。あとで開いてください:\n' + page, '時間切れ');
+  // ページができるまで待たずに終わる（待つと、その間 Reddit を操作できなかった）。
+  // 記事は2〜3分で公開され、Raindrop にも自動で保存される。
+  showToast('記事を作っています。2〜3分後に Raindrop かフィードで読めます');
 }
 
 try {
