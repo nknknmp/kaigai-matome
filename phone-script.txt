@@ -6,6 +6,9 @@
 //     "not a function" になった（2026-11-28）。受け取った値はすべて String() で包む。
 
 let step = '開始';
+const t0 = Date.now();
+function sec() { return ((Date.now() - t0) / 1000).toFixed(1) + '秒'; }
+let tResolved = '';
 
 function str(v) {
   return (v === null || v === undefined) ? '' : String(v);
@@ -73,7 +76,7 @@ function main() {
 
   // ページができるまで待たずに終わる（待つと、その間 Reddit を操作できなかった）。
   // 記事は2〜3分で公開され、Raindrop にも自動で保存される。
-  showToast('記事を作っています。2〜3分後に Raindrop かフィードで読めます');
+  showToast('記事を作っています。2〜3分後に Raindrop かフィードで読めます（読み取り ' + tResolved + '・送信まで ' + sec() + '）');
 }
 
 try {
