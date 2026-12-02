@@ -1,0 +1,50 @@
+{
+ "id": "1yaq520",
+ "subreddit": "StableDiffusion",
+ "title": "Local AI News You Missed - November 2026",
+ "selftext": "Here's what you probably missed in November 2026:\n\n**🧠 LLMs**\n\n1. [**Ternary-Bonsai-2.5-27B-Uncensored-GGUF**](https://huggingface.co/AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF) - An uncensored language model that refuses less.\n2. [**GigaChat4-708B-A41B**](https://huggingface.co/ai-sage/GigaChat4-708B-A41B) - A large model that handles both quick answers and reasoning.\n3. [**Inkling-2-Mini-GSQ-RCO-GGUF**](https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF) - A compressed 26B model that fits in 12 GB.\n4. [**Memorilla-Gemma4**](https://github.com/DataBassGit/Memorilla-Gemma4-StrixHalo) - Adds memory to a frozen Gemma 4 model.\n5. [**Raon-1-mini**](https://huggingface.co/KRAFTON/Raon-1-mini) - A Korean agentic model trained from scratch.\n6. [**LuceLoop-26B-Fast-GGUF**](https://huggingface.co/Lucebox/LuceLoop-26B-Fast-GGUF) - Speeds up the Inkling 2 Mini model by 2x.\n7. [**MemT-1.0-Pro**](https://huggingface.co/MemTensor/MemT-1.0-Pro) - Gives AI agents a fixed-size memory.\n8. [**ERNIE-5.5-Flash-Preview**](https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview) - Turns a 280B model into a coder.\n9. [**Kolibri-1.1**](https://huggingface.co/Aleph-Alpha/Kolibri-1.1) - Cuts serving costs for German and English AI.\n10. [**LingSante-3.1-flash**](https://huggingface.co/inclusionAI/LingSante-3.1-flash) - Adds medical reasoning to a 560B model.\n11. [**OCRia-nano-1**](https://huggingface.co/llamaindex/OCRia-nano-1) - Parses documents on CPU with only 8.1M parameters.\n12. [**Ternary-Bonsai-2.5-27B-GGUF**](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) - Packs agent tool calls into 5.93 GB.\n13. [**NVIDIA-Nemotron-3.5-Bolt-E4B-4GB**](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB) - Fits an assistant in four gigabytes.\n14. [**Sage-S2.1-Flash**](https://huggingface.co/internlm/Sage-S2.1-Flash) - Turns scientific data into multi-step research.\n15. [**Qwen-concept-27b**](https://huggingface.co/ConceptCountry/qwen-concept-27b) - Rewrites weights to think less and score higher.\n16. [**Qwen3.8-40B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-GGUF**](https://huggingface.co/DavidAU/Qwen3.8-40B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-GGUF) - An uncensored model that trims thinking.\n17. [**Qwen3.6-35B-A3B-MACaQ-R**](https://github.com/huawei-csl/MACaQ) - Refines a GGUF for local inference.\n18. [**Nace KQuant Pack**](https://github.com/nace-ai/kapitsa) - Brings Qwen3.8-27B-MLX to Apple Silicon Macs.\n19. [**GLM-5.3-SLIM-GGUF**](https://huggingface.co/Scantist/GLM-5.3-SLIM-GGUF) - Squeezes a 192-expert model onto one B200.\n20. [**Qwen3.8-27B-DSpine-B16**](https://huggingface.co/tencent/Qwen3.8-27B-DSpine-b16) - Seeds faster speculative decoding.\n21. [**Gemma-4-31B-it-ARA-heretic-GGUF**](https://huggingface.co/mradermacher/gemma-4-31B-it-ARA-heretic-GGUF) - Ships eleven local quants.\n22. [**Dale**](https://github.com/manuelgscom/dale) - Turns plain English into safe Linux commands offline.\n23. [**ERNIE-5",
+ "author": "vramkickedin",
+ "score": 53,
+ "num_comments": 2,
+ "created_utc": 1796188887,
+ "image": "",
+ "over_18": false,
+ "video": false,
+ "link": "",
+ "permalink": "https://www.reddit.com/r/StableDiffusion/comments/1yaq520/",
+ "comments": [
+  {
+   "id": "19ti4fi2slghw",
+   "author": "InkGhost",
+   "score": 1,
+   "is_op": false,
+   "body": "\\> 1.\t⁠Nemotron-Labs-Image-30B-A3B - Generates pictures from text\n\nWow, finally I can generate images from text. What a value anemic slop post. ",
+   "replies": []
+  }
+ ],
+ "ja": {
+  "title": "見逃したかもしれないローカルAIニュース・2026年11月まとめ",
+  "context": "「ローカルAI」とは、ChatGPTのようにクラウドのAPIを使うのではなく、自分のPCやMac上で動かすオープンウェイトの言語モデルのことです。ここで出てくる「GGUF」は、そうしたモデルを低スペックな環境でも動かせるように圧縮(量子化)したファイル形式。投稿先のr/StableDiffusionは本来画像生成系のサブですが、ローカルAI全般のニュースをまとめる月例の人気スレになっています。",
+  "tags": [
+   "テック",
+   "ニュース"
+  ],
+  "body": "2026年11月に見逃していたかもしれないニュースはこちら:\n\n**🧠 LLM**\n\n1. [**Ternary-Bonsai-2.5-27B-Uncensored-GGUF**](https://huggingface.co/AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF) - 拒否応答が少ない無検閲(アンセンサード)言語モデル。\n2. [**GigaChat4-708B-A41B**](https://huggingface.co/ai-sage/GigaChat4-708B-A41B) - 即答モードとじっくり推論モードの両方をこなす大型モデル。\n3. [**Inkling-2-Mini-GSQ-RCO-GGUF**](https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF) - 12GBに収まる圧縮版26Bモデル。\n4. [**Memorilla-Gemma4**](https://github.com/DataBassGit/Memorilla-Gemma4-StrixHalo) - 固定済み(フリーズ)のGemma 4モデルに記憶機能を追加。\n5. [**Raon-1-mini**](https://huggingface.co/KRAFTON/Raon-1-mini) - ゼロから学習された韓国製のエージェント型モデル。\n6. [**LuceLoop-26B-Fast-GGUF**](https://huggingface.co/Lucebox/LuceLoop-26B-Fast-GGUF) - Inkling 2 Miniを2倍速くする版。\n7. [**MemT-1.0-Pro**](https://huggingface.co/MemTensor/MemT-1.0-Pro) - AIエージェントに固定サイズのメモリを持たせる仕組み。\n8. [**ERNIE-5.5-Flash-Preview**](https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview) - 280Bモデルをコーディング特化に変換。\n9. [**Kolibri-1.1**](https://huggingface.co/Aleph-Alpha/Kolibri-1.1) - ドイツ語・英語AIの運用コストを削減。\n10. [**LingSante-3.1-flash**](https://huggingface.co/inclusionAI/LingSante-3.1-flash) - 560Bモデルに医療系の推論能力を追加。\n11. [**OCRia-nano-1**](https://huggingface.co/llamaindex/OCRia-nano-1) - わずか810万パラメータでCPUだけで文書を解析。\n12. [**Ternary-Bonsai-2.5-27B-GGUF**](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) - エージェントのツール呼び出し機能を5.93GBに圧縮。\n13. [**NVIDIA-Nemotron-3.5-Bolt-E4B-4GB**](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB) - アシスタントをたった4GBに収める。\n14. [**Sage-S2.1-Flash**](https://huggingface.co/internlm/Sage-S2.1-Flash) - 科学データを多段階のリサーチに変換。\n15. [**Qwen-concept-27b**](https://huggingface.co/ConceptCountry/qwen-concept-27b) - 重みを書き換えて「考える量」を減らしつつスコアを上げる。\n16. [**Qwen3.8-40B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-GGUF**](https://huggingface.co/DavidAU/Qwen3.8-40B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-GGUF) - 推論過程を短縮した無検閲モデル。\n17. [**Qwen3.6-35B-A3B-MACaQ-R**](https://github.com/huawei-csl/MACaQ) - GGUFをローカル推論向けに磨き込む。\n18. [**Nace KQuant Pack**](https://github.com/nace-ai/kapitsa) - Qwen3.8-27B-MLXをApple Silicon Mac向けに提供。\n19. [**GLM-5.3-SLIM-GGUF**](https://huggingface.co/Scantist/GLM-5.3-SLIM-GGUF) - 192エキスパートのモデルを1枚のB200 GPUに押し込む。\n20. [**Qwen3.8-27B-DSpine-B16**](https://huggingface.co/tencent/Qwen3.8-27B-DSpine-b16) - より速い投機的デコーディングの種になる。\n21. [**Gemma-4-31B-it-ARA-heretic-GGUF**](https://huggingface.co/mradermacher/gemma-4-31B-it-ARA-heretic-GGUF) - ローカル向け量子化版を11種類も用意。\n22. [**Dale**](https://github.com/manuelgscom/dale) - オフラインで平易な英語を安全なLinuxコマンドに変換。\n23. ERNIE-5(ここで本文が途切れています)",
+  "comments": {
+   "19ti4fi2slghw": "「> 1. Nemotron-Labs-Image-30B-A3B - テキストから画像を生成」\n\nへえ、ついにテキストから画像を生成できるようになったわけか。なんて内容の薄い、量産型の記事なんだ。"
+  },
+  "notes": {
+   "title": [
+    "GGUF … ローカル環境でLLMを動かすための軽量な量子化(圧縮)ファイル形式",
+    "Uncensored / Heretic … 開発者が検閲フィルターを取り除いた「無検閲」モデルを指すスラング。名前にユーモラスに付けられることが多い",
+    "投機的デコーディング(speculative decoding) … 小さいモデルで下書きを作り、大きいモデルがそれを検証することで生成を高速化する手法",
+    "B200 … NVIDIAの最新データセンター向けGPU"
+   ],
+   "19ti4fi2slghw": [
+    "slop … 「AIスロップ」のこと。中身が薄く量産されたAI生成コンテンツを指すネットスラング。この書き手は、投稿そのものを「どれも同じような説明しか書いていない量産記事」だと皮肉っている",
+    "value anemic … 直訳すると「価値が貧血気味」。「中身が空っぽ」を少し気取って言う皮肉な表現"
+   ]
+  }
+ },
+ "published": "2026-12-02T08:52:04+00:00"
+}
