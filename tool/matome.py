@@ -190,6 +190,12 @@ PROMPT = """あなたは、日本の「海外の反応」系まとめブログ�
 === c:<次のコメントid>
 （訳）
 
+長い書き込みの区切り方: JSON で text の代わりに parts（長い書き込みを区切った原文の配列）が付いているものは、まとめて1つに訳さず、
+部分ごとに見出しを分けて訳す。部分の数と順番は parts と同じにする（原文の直後に訳を置いて読むため）。
+  例: parts が3つのコメント → === c:<id>#1 / === c:<id>#2 / === c:<id>#3
+  スレ主の本文に body_parts があるとき → === 本文#1 / === 本文#2 …（=== 本文 は書かない）
+解説（=== n:<id>）は区切らず、書き込みごとに1つにまとめる。
+
 スレ:
 """
 
@@ -220,10 +226,19 @@ def parse_sections(text):
     if "除外" in sec:
         return {"skip": True}
     none =lambda v: "" if v in ("なし", "（なし）") else v
+    # 長い書き込みは「c:<id>#1」「本文#1」のように部分ごとに訳されてくる
+    parts = {}
+    for k, v in sec.items():
+        m = re.match(r"^(?:c:\s*(\S+?)|本文)\s*#\s*(\d+)$", k)
+        if m:
+            parts.setdefault(m.group(1) or "body", {})[int(m.group(2))] = none(v)
+    joined = {id_: "\n\n".join(p[i] for i in sorted(p)) for id_, p in parts.items()}
+    comments = {k[2:].strip(): v for k, v in sec.items() if k.startswith("c:") and "#" not in k}
+    comments.update({k: v for k, v in joined.items() if k != "body"})
     return {"title": sec.get("タイトル", ""), "context": none(sec.get("背景", "")),
             "tags": [t.strip() for t in re.split(r"[、,，]", sec.get("タグ", "")) if t.strip()],
-            "body": none(sec.get("本文", "")),
-            "comments": {k[2:].strip(): v for k, v in sec.items() if k.startswith("c:")},
+            "body": none(sec.get("本文", "")) or joined.get("body", ""),
+            "comments": comments, "_parts": parts,
             "notes": {k[2:].strip(): [x.strip().lstrip("-・* ").strip() for x in v.splitlines()
                                       if x.strip() and none(x.strip())]
                       for k, v in sec.items() if k.startswith("n:")}}
@@ -238,11 +253,61 @@ def ask_claude(thread, model, force=False):
         return _ask_claude(thread, model, force)
 
 
+PART_SIZE = 350  # 長い書き込みを、だいたいこの文字数ごとに区切って訳す（原文と訳文を近くに並べるため）
+
+
+def split_parts(text, size=PART_SIZE):
+    """長い原文を段落（長すぎる段落は文）ごとに区切る。短ければ1つのまま返す。"""
+    text = (text or "").strip()
+    if len(text) <= size * 1.3:
+        return [text]
+    pieces = []  # (区切りの前に入れる文字, 文)
+    for para in [p.strip() for p in re.split(r"\n\s*\n", text) if p.strip()]:
+        sents = [para] if len(para) <= size else re.split(r"(?<=[.!?])\s+", para)
+        for i, s in enumerate(sents):
+            pieces.append(("\n\n" if i == 0 else " ", s))
+    parts = []
+    for sep, s in pieces:
+        if parts and len(parts[-1]) + len(s) <= size:
+            parts[-1] += sep + s
+        else:
+            parts.append(s)
+    return parts
+
+
 def thread_src(thread):
-    return json.dumps({"subreddit": thread["subreddit"], "title": thread["title"], "body": thread["selftext"],
-                       "comments": [{"id": c["id"], "text": c["body"],
-                                     "replies": [{"id": r["id"], "text": r["body"]} for r in c["replies"]]}
-                                    for c in thread["comments"]]}, ensure_ascii=False)
+    def item(id_, text):
+        parts = split_parts(text)
+        d = {"id": id_, **({"parts": parts} if len(parts) > 1 else {"text": text})}
+        return d
+
+    body = split_parts(thread["selftext"])
+    src = {"subreddit": thread["subreddit"], "title": thread["title"],
+           **({"body_parts": body} if len(body) > 1 else {"body": thread["selftext"]}),
+           "comments": [{**item(c["id"], c["body"]),
+                         "replies": [item(r["id"], r["body"]) for r in c["replies"]]}
+                        for c in thread["comments"]]}
+    return json.dumps(src, ensure_ascii=False)
+
+
+def attach_parts(ja, thread):
+    """区切って訳した部分を、原文の部分と組にして ja["parts"] に入れる。数が合わない書き込みは組にしない（まとめて表示）。"""
+    raw = ja.pop("_parts", {})
+    texts = {"body": thread["selftext"]}
+    for c in thread["comments"]:
+        texts[c["id"]] = c["body"]
+        for r in c["replies"]:
+            texts[r["id"]] = r["body"]
+    out = {}
+    for id_, got in raw.items():
+        en = split_parts(texts.get(id_, ""))
+        tr = [got.get(i + 1, "") for i in range(len(en))]
+        if len(en) > 1 and len(got) == len(en) and all(tr):
+            out[id_] = [{"en": e, "ja": t} for e, t in zip(en, tr)]
+        else:
+            log(f"  {id_}: 区切った訳の数が合わない（原文 {len(en)} / 訳 {len(got)}）→ まとめて表示")
+    ja["parts"] = out
+    return ja
 
 
 def run_claude(prompt, model):
@@ -264,6 +329,7 @@ def _ask_claude(thread, model, force=False):
     ja = parse_sections(run_claude(prompt + thread_src(thread), model))
     if ja.get("skip"):
         return ja
+    attach_parts(ja, thread)
     if not ja["title"]:
         raise ValueError("返答の形が違う（タイトルが無い）")
     ids = {c["id"] for c in thread["comments"]} | {x["id"] for c in thread["comments"] for x in c["replies"]}

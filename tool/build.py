@@ -48,6 +48,8 @@ article h1{font-size:1.3rem;line-height:1.5;margin:4px 0 8px}
 .reply{margin-left:1.6em;border-left:2px solid var(--line);padding-left:10px}
 img.post{max-width:100%;border-radius:6px;margin:8px 0}
 .src{margin-top:24px;font-size:.85rem}
+.srctop{margin:6px 0 10px;font-size:.9rem}
+.res .en+.body{margin-top:10px}
 .pager{text-align:center;color:var(--sub);font-size:.85rem}
 """
 
@@ -65,11 +67,40 @@ def text_html(s):
     return s.replace("\n", "<br>")
 
 
+SPLIT_OVER = 450  # これより長い書き込みは、原文と訳を段落ごとに交互に並べる
+
+
+def pairs_of(ja_text, en_text, parts=None, prefix=""):
+    """1書き込みを (訳, 原文) の組の列にする。区切って訳した記事は parts を使う。
+    古い記事は、訳と原文の段落の数が同じときだけ段落で組にする（合わなければ1組のまま）。"""
+    if parts:
+        pairs = [(p["ja"], p["en"]) for p in parts]
+    else:
+        pairs = [(ja_text, en_text)]
+        if len(en_text or "") > SPLIT_OVER:
+            jp = [p for p in re.split(r"\n\s*\n", ja_text or "") if p.strip()]
+            ep = [p for p in re.split(r"\n\s*\n", en_text) if p.strip()]
+            if len(jp) == len(ep) > 1:
+                pairs = []
+                for j, e in zip(jp, ep):  # 短い段落は前とまとめる
+                    if pairs and len(pairs[-1][1]) + len(e) <= 350:
+                        pairs[-1] = (pairs[-1][0] + "\n\n" + j, pairs[-1][1] + "\n\n" + e)
+                    else:
+                        pairs.append((j, e))
+    if prefix:
+        pairs[0] = (pairs[0][0], prefix + (("\n\n" + pairs[0][1]) if pairs[0][1] else ""))
+    return pairs
+
+
 def article_body(a, inline=False):
     """記事本文（ページとフィードで共通）。inline=True はフィード用に装飾を style 属性で入れる。"""
     ja = a["ja"]
     tr = ja.get("comments", {})
     out = []
+    # 元スレへのリンクは上にも置く（画像や動画を見ないと分からない投稿があるため）
+    st_top = ' style="font-size:0.9em"' if inline else ''
+    out.append(f'<p class="srctop"{st_top}>🔗 元スレ: <a href="{html.escape(a["permalink"])}" rel="noopener">'
+               f'r/{html.escape(a["subreddit"])} で開く</a></p>')
     if ja.get("context"):
         st = ' style="background:#f0eee8;padding:8px 12px"' if inline else ''
         out.append(f'<p class="context"{st}>💡 {text_html(ja["context"])}</p>')
@@ -82,15 +113,16 @@ def article_body(a, inline=False):
 
     notes = ja.get("notes", {})
 
-    def res(head, ja_text, en_text, note_lines, cls=""):
-        """1書き込み分: 訳 → 原文 → 解説。フィードは CSS が効かないことが多いので inline で色を付ける。"""
+    def res(head, pairs, note_lines, cls=""):
+        """1書き込み分: (訳 → 原文) を組の数だけ → 解説。フィードは CSS が効かないことが多いので inline で色を付ける。"""
         st_res = ' style="margin-left:1.5em;border-left:2px solid #ddd;padding-left:10px"' if (inline and cls == "reply") else ''
         st_en = ' style="color:#777;font-size:0.9em;border-left:3px solid #ddd;padding-left:8px"' if inline else ''
         st_nt = ' style="background:#f0eee8;font-size:0.9em"' if inline else ''
-        h = [f'<div class="res {cls}"{st_res}><div class="head">{head}</div>',
-             f'<div class="body">{text_html(ja_text)}</div>']
-        if en_text and en_text.strip() != (ja_text or "").strip():
-            h.append(f'<div class="en" lang="en"{st_en}>{text_html(en_text)}</div>')
+        h = [f'<div class="res {cls}"{st_res}><div class="head">{head}</div>']
+        for ja_text, en_text in pairs:
+            h.append(f'<div class="body">{text_html(ja_text)}</div>')
+            if en_text and en_text.strip() != (ja_text or "").strip():
+                h.append(f'<div class="en" lang="en"{st_en}>{text_html(en_text)}</div>')
         if note_lines:
             h.append(f'<ul class="notes"{st_nt}>' + "".join(
                 f"<li>{'📘 ' if inline else ''}{text_html(x)}</li>" for x in note_lines) + "</ul>")
@@ -106,16 +138,21 @@ def article_body(a, inline=False):
         pts = f' ・ ⬆{score:,}' if score is not None else ''
         return f'<b{st_nm}>u/{html.escape(author or "[deleted]")}</b>{badge}{pts}'
 
+    parts = ja.get("parts", {})
     body1 = ja.get("body") or ""
-    en1 = a["title"] + (("\n\n" + a["selftext"]) if a.get("selftext") else "")
-    out.append(res(name(a.get("author"), True, a["score"]), body1 or ja.get("title", ""),
-                   en1, notes.get("title", []), "post"))
+    if body1:
+        post_pairs = pairs_of(body1, a.get("selftext") or "", parts.get("body"), prefix=a["title"])
+    else:
+        post_pairs = [(ja.get("title", ""), a["title"] + (("\n\n" + a["selftext"]) if a.get("selftext") else ""))]
+    out.append(res(name(a.get("author"), True, a["score"]), post_pairs, notes.get("title", []), "post"))
     for c in a["comments"]:
-        out.append(res(name(c["author"], c["is_op"], c["score"]), tr.get(c["id"], c["body"]),
-                       c["body"], notes.get(c["id"], [])))
+        out.append(res(name(c["author"], c["is_op"], c["score"]),
+                       pairs_of(tr.get(c["id"], c["body"]), c["body"], parts.get(c["id"])),
+                       notes.get(c["id"], [])))
         for r in c["replies"]:
-            out.append(res(name(r["author"], r["is_op"], r["score"]), tr.get(r["id"], r["body"]),
-                           r["body"], notes.get(r["id"], []), "reply"))
+            out.append(res(name(r["author"], r["is_op"], r["score"]),
+                           pairs_of(tr.get(r["id"], r["body"]), r["body"], parts.get(r["id"])),
+                           notes.get(r["id"], []), "reply"))
     out.append(f'<p class="src">元スレ: <a href="{html.escape(a["permalink"])}" rel="noopener">r/{html.escape(a["subreddit"])}'
                f'</a>（⬆{a["score"]:,} ・ 💬{a["num_comments"]:,}）</p>')
     return "\n".join(out)
