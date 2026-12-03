@@ -68,7 +68,7 @@ jobs:
 
       # URL を渡したときだけ、できたページを Raindrop.io に保存する（失敗しても記事は公開済みなので止めない）
       - name: Raindrop に保存する
-        if: inputs.url != '' && steps.make.outputs.post_id != ''
+        if: inputs.url != '' && steps.make.outputs.post_id != '' && steps.make.outputs.rerun != 'true'
         continue-on-error: true
         env:
           RAINDROP_TOKEN: ${{ secrets.RAINDROP_TOKEN }}

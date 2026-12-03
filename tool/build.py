@@ -54,7 +54,23 @@ img.post{max-width:100%;border-radius:6px;margin:8px 0}
 """
 
 
+def published_of(f):
+    return json.loads(f.read_text(encoding="utf-8")).get("published", "")
+
+
+def dedupe(folder):
+    """同じスレのファイルが2つあれば（訳し直しで日付が変わったとき）、新しい方だけ残す。"""
+    by_id = {}
+    for f in folder.glob("*.json"):
+        by_id.setdefault(f.stem.split("-", 1)[-1], []).append(f)
+    for fs in by_id.values():
+        fs.sort(key=published_of, reverse=True)
+        for f in fs[1:]:
+            f.unlink()
+
+
 def load():
+    dedupe(ARTICLES)
     arts = [json.loads(f.read_text(encoding="utf-8")) for f in ARTICLES.glob("*.json")]
     arts.sort(key=lambda a: a["published"], reverse=True)
     return arts
@@ -186,8 +202,11 @@ def import_from_site():
     """GitHub Actions が作った記事（site/data/）を、この PC の data/articles/ に取り込む。"""
     ARTICLES.mkdir(parents=True, exist_ok=True)
     for f in (SITE / "data").glob("*.json"):
-        if not (ARTICLES / f.name).exists():
-            shutil.copy2(f, ARTICLES / f.name)
+        dst = ARTICLES / f.name
+        # GitHub で訳し直した記事は同じファイル名のこともあるので、新しければ上書きする
+        if not dst.exists() or published_of(f) > published_of(dst):
+            shutil.copy2(f, dst)
+    dedupe(ARTICLES)
     if (SITE / "skipped.json").exists() and (ARTICLES.parent / "skipped.json").exists():
         both = set(json.loads((SITE / "skipped.json").read_text(encoding="utf-8")))
         both |= set(json.loads((ARTICLES.parent / "skipped.json").read_text(encoding="utf-8")))
@@ -202,6 +221,11 @@ def export_to_site():
     (SITE / "data").mkdir(exist_ok=True)
     for f in ARTICLES.glob("*.json"):
         shutil.copy2(f, SITE / "data" / f.name)
+    # 訳し直しで消えた古いファイルを公開側からも消す（取り込みは先に済んでいるので、ここに無いものは不要）
+    keep = {f.name for f in ARTICLES.glob("*.json")}
+    for f in (SITE / "data").glob("*.json"):
+        if f.name not in keep:
+            f.unlink()
     if (ARTICLES.parent / "skipped.json").exists():
         shutil.copy2(ARTICLES.parent / "skipped.json", SITE / "skipped.json")
     (SITE / "tool").mkdir(exist_ok=True)

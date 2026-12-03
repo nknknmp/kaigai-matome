@@ -582,9 +582,14 @@ def make_from_url(url, cfg):
     if os.environ.get("GITHUB_OUTPUT"):  # 後の工程（Raindrop への保存）に ID を渡す
         with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as g:
             g.write(f"post_id={pid}\n")
-    if any(ARTICLES.glob(f"*-{pid}.json")):
-        log(f"もう記事になっている: {pid}")
-        return
+    # 同じスレをもう一度共有したら訳し直す（アプリを直したあとに訳し直したいため）。
+    # 古いファイルは新しい記事ができてから消す。Raindrop には二重に保存しない
+    old = list(ARTICLES.glob(f"*-{pid}.json"))
+    if old:
+        log(f"もう記事になっているので訳し直す: {pid}")
+        if os.environ.get("GITHUB_OUTPUT"):
+            with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as g:
+                g.write("rerun=true\n")
     posts = api_get("/posts/ids", ids=pid)["data"]
     if not posts:
         raise SystemExit(f"Arctic Shift にまだ無い（立って数分〜数時間はかかる）: {pid}")
@@ -593,7 +598,11 @@ def make_from_url(url, cfg):
     ja = make_article(p, cfg, force=True)
     if ja is None:
         raise SystemExit("コメントがまだ取れない。少し待ってからもう一度")
-    log(f"完了: {ja.get('title', '')[:50]}")
+    new = f"{datetime.now().strftime('%Y%m%d')}-{pid}.json"
+    for f in old:
+        if f.name != new:
+            f.unlink()
+    log(f"完了{'（訳し直し）' if old else ''}: {ja.get('title', '')[:50]}")
 
 
 if __name__ == "__main__":
