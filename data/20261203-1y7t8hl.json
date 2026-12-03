@@ -1,0 +1,298 @@
+{
+ "id": "1y7t8hl",
+ "subreddit": "aigamedev",
+ "title": "What I've learned making games with AI coding agents (a long, practical guide from a game dev since 2004)",
+ "selftext": "Some background first, so you know where this is coming from. I've been making games since 2004, with my own small studio, Ramza Engine ([https://ramzaengine.com](https://ramzaengine.com/)): online games, engines, events for devs, the usual long road. I still make games both ways, with AI and without it.\n\nFor the last many months I've also been building games part time with AI coding agents, on top of my regular work. Several projects, different genres. On those I design, play and decide, and I don't read the code. The AI writes all of it: gameplay, UI, shaders, build scripts, tests, and the tools that test the tests.\n\nI think the twenty years without AI are a big part of why this works for me at all. I already knew what a design doc, a milestone and a playtest are for. The AI changed who types the code. It didn't change what a game needs. Honestly, most of this guide is old studio habits, adapted for a team member who forgets everything overnight.\n\nPeople always ask what else the AI made, so here it is, no hiding:\n\n* The 3D models are built in code by the AI, from shapes and noise, with open CC0 base meshes where it needs one.\n* Textures and effects are painted by shaders and scripts it wrote.\n* Animations are partly procedural and partly from a licensed motion library.\n* Sound effects come from licensed packs. A script the AI wrote cuts and levels them.\n* A few placeholders were made with AI image, voice or music tools. They're disclosed where the store asks, and I'm replacing them.\n\nI'm not here to sell anyone on AI. It costs real money, it eats a lot of my time in review, and it's confidently wrong often enough that half of this post is about catching it. But it does work, if you treat it like a studio and not like a vending machine.\n\n# The short version\n\n1. You're the director. You decide the design and the taste, it does the engineering, and you judge by playing and looking, never by its report.\n2. Write everything down in files it reads every session. It forgets everything between sessions; the files are its memory.\n3. Keep a list of the ideas you rejected, with the reason. Otherwise you'll be rejecting the same ones forever.\n4. Never accept \"done\". Ask for proof.\n5. Measure performance. Don't guess, and don't let it guess.\n6. Make the game deterministic from day one.\n7. Every change gets a version, a changelog line and a commit. It commits; it never pushes.\n8. One job per session, and keep sessions short.\n9. Every mistake becomes a written rule, so you only pay for it once.\n\n# 1. Your job and its job\n\nThe big surprise for me was that I don't need to understand the code to direct it well. What I do need is to be very clear about what I want, and very hard to convince that something works.\n\nWhat stays with me: the design (what goes in, what doesn't), the taste (how it looks and feels), the difficulty philosophy, the story and the tone, picking between the options it shows me, and playing. Playing finds things no test ever will.\n\nWhat I hand",
+ "author": "Sirramza",
+ "score": 366,
+ "num_comments": 45,
+ "created_utc": 1795891369,
+ "image": "",
+ "over_18": false,
+ "video": false,
+ "link": "",
+ "permalink": "https://www.reddit.com/r/aigamedev/comments/1y7t8hl/",
+ "comments": [
+  {
+   "id": "19tbxl5xrhxc4",
+   "author": "Turbulent_Mud3184",
+   "score": 28,
+   "is_op": false,
+   "body": "I think this is one of the best how tos for AI game dev Ive read on Reddit. So many of your insights Ive learned the hardway. Others are ones that I luckily avoided and some are ones that are probably looming in my future. Thank you for sharing. ",
+   "replies": [
+    {
+     "id": "19tbxtxcux4as",
+     "author": "Sirramza",
+     "score": 12,
+     "is_op": true,
+     "body": "happy to help :)"
+    }
+   ]
+  },
+  {
+   "id": "19tc0d7rknpq9",
+   "author": "Bavariasnaps",
+   "score": 25,
+   "is_op": false,
+   "body": "Claude follow strictly this helpful guide, make no mistakes.",
+   "replies": [
+    {
+     "id": "19tc13qv7qf43",
+     "author": "Sirramza",
+     "score": 6,
+     "is_op": true,
+     "body": "yeah, you could do that, without the no mistakes lol"
+    }
+   ]
+  },
+  {
+   "id": "19tc2xv32tlvo",
+   "author": "eating_your_syrup",
+   "score": 22,
+   "is_op": false,
+   "body": "From my last 3 months of experience with AI I'd add one more thing:\n\nGate hard for wall clock on automated tests. GPU testing becomes wall clock expensive fast and the agents do not have any concept of the wall clock creep their \"testing just to be safe\" causes. Suddenly it's spending 45 minutes on a test set because some grpahical feature needs to be tested in very excessive ways when it can be actually proven in seconds. \n\nThe only way I've been able to keep the costs at bay is by locking measurements and tests behind a MCP server that will spit out slow tests and force them to be rewritten. For example it accounts for cold and warm starts and forces to minimize cold ones opting for dense testing scenarios in warms instead of repeated cold starts.",
+   "replies": []
+  },
+  {
+   "id": "19tc9wccg5ji8",
+   "author": "There_Are_No_Gods",
+   "score": 9,
+   "is_op": false,
+   "body": "This is an excellent and thorough write up that closely aligns with my personal experience, as a programmer that's worked on games for decades (mainly game engines, scripting systems, and other tools), and recently I've been experimenting with side projects (only one tiny game \"finished\" so far).\n\nThere are two things I'd add:\n\n1) \"rules\" in markdown files, such as [CLAUDE.md](http://CLAUDE.md) or [MEMORY.md](http://MEMORY.md) are just nudges really, and often ignored and not followed.  For any real \"rules\" you want to ensure are enforced, you really need to use hooks, such as pre-tool-use command hooks, which deterministically scan for banned commands, etc.  I've had a lot less hair pulling out catastrophes since I started converting every important \"rule\" to some kind of hook.  I even added a hook to look for Claude attempting to add \"rules\", providing me with options to \"keep as a guideline\", \"show enforcement options\", \"drop it\", or \"other\".  \n2) I set up a short defined tiering of \"delegation levels\", increasing from: Builder > Engineer > Architect > Director.  Director level decisions are always reserved for me.  Builder level only delegation of decisions to Claude is the def",
+   "replies": []
+  },
+  {
+   "id": "19tc6hza1xo8y",
+   "author": "TheDreamingDragon1",
+   "score": 8,
+   "is_op": false,
+   "body": "Hey, if you made these into YouTube videos I think they would do pretty well",
+   "replies": [
+    {
+     "id": "19tc88e77c744",
+     "author": "Sirramza",
+     "score": 6,
+     "is_op": true,
+     "body": "english its not my native language and my accent its not great :P "
+    }
+   ]
+  },
+  {
+   "id": "19tc17domary9",
+   "author": "t1mebomb",
+   "score": 7,
+   "is_op": false,
+   "body": "Now this is a gold post. Thank you. Will apply some principles in my current game.",
+   "replies": []
+  },
+  {
+   "id": "19tch9o3lkgld",
+   "author": "caesium23",
+   "score": 4,
+   "is_op": false,
+   "body": "A lot of this is similar to my workflow, and I think I can suggest a couple improvements.\n\nYou're putting way too much into the startup file. The agent working on your character controller doesn't need to know about 40 different decisions you made about icons. More than that, knowing about those things will dilute its attention and could actively degrade its output. (It's also a massive waste of tokens.)\n\nDecisions: We use an ADRs folder with an index, one short sentence per decision, and a separate file with the details on each decision. Agents can grep the folder or check the index, and read only about decisions that affect what they're working on. When an old decision gets overturned, the files updated with a pointer to the decision that replaced it.\n\n> When fixing one copy of a behaviour, look for the others. \n\nIf there's more than one copy of a behavior, your agent already fucked up. Head that off as much as possible. Have your agent keep a map of the project:\n\n> Navigation only: Where each kind of thing lives, enough to decide *extend this or add a new one* or *is this the kind I want* and no more; everything else lives in the code, while a copy here would rot. Each folder ge",
+   "replies": []
+  },
+  {
+   "id": "19tckhktosh6t",
+   "author": "eljimbobo",
+   "score": 4,
+   "is_op": false,
+   "body": "This is golden, you could probably charge for this if you wanted to. Really useful insights, thanks for sharing",
+   "replies": []
+  },
+  {
+   "id": "19tcz75g2rx1g",
+   "author": "MishanekGames",
+   "score": 4,
+   "is_op": false,
+   "body": "This is probably one of the most useful posts I’ve read about AI-assisted game development.  \nComing from a software development background myself, I can relate to a lot of this. I’m currently developing a 2D zombie survival game called The Last Port, combining settlement building, turn-based combat and four-player local co-op.  \nWhat really resonates with me is that AI doesn’t remove the need for software engineering discipline. If anything, it makes architecture, documentation, testing and clear design decisions even more important.  \nI’ve experienced many of the same issues: regressions, agents forgetting previous decisions, unnecessary changes to working systems, and confidently reporting that something is fixed when it isn’t.  \nYour approach to automated gameplay testing, decision logs and handover files is particularly interesting. These are things I want to improve in my own development workflow.  \nThanks for taking the time to share your actual experience rather than just arguing about whether AI should or shouldn’t be used.",
+   "replies": []
+  },
+  {
+   "id": "19tc23750bbb7",
+   "author": "cyberneticoctopus",
+   "score": 3,
+   "is_op": false,
+   "body": "For consideration - having the primary agent spawn  anew git worktree per issue per agent gets around the editing multiple files problem. You still need the agent orchestrating (or an integrator specific role) handle the conflicting changes but you can also be more intentional around which tasks you parallelize. You will also need guidance on cleaning up those work trees when a feature worktree is done. Additionally, if you can instruct it to launch new test instances in ways that don't claim the same resources (eg ports) you can do many more changes at once and thread them back together via the integrator/orchestrator. Combined with your testing guidance you can maintain pretty good quality and consistency whole improving throughput (if you care, that is).",
+   "replies": []
+  }
+ ],
+ "ja": {
+  "title": "AIコーディングエージェントでゲームを作って学んだこと（2004年からのゲーム開発者による、長文の実践ガイド）",
+  "context": "投稿者はClaude CodeのようなAIコーディングエージェントにゲーム開発の大部分を任せている開発者です。文中に出てくるCLAUDE.mdやMEMORY.mdは、こうしたAIエージェントがセッションごとに読み込む「指示・記憶用」のテキストファイルのことです。",
+  "tags": [
+   "ゲーム",
+   "テック"
+  ],
+  "body": "まず背景から説明しておくよ、この話がどこから来ているのか分かるように。僕は2004年からゲームを作っていて、自分の小さなスタジオ「Ramza Engine」(https://ramzaengine.com/) を持っている。オンラインゲーム、エンジン、開発者向けイベントなど、よくある長い道のりを歩んできた。今でもAIを使う場合と使わない場合、両方の方法でゲームを作っているよ。\n\nここ数ヶ月は、普段の仕事に加えて、AIコーディングエージェントを使ってパートタイムでゲームも作っている。複数のプロジェクト、違うジャンルでね。そっちでは僕はデザインして、プレイして、判断するだけで、コードは読まない。AIが全部書くんだ。ゲームプレイ、UI、シェーダー、ビルドスクリプト、テスト、そしてテストをテストするツールまで。\n\nAIなしで過ごした20年が、この方法が僕にとってうまく機能している大きな理由だと思う。デザイン文書やマイルストーン、プレイテストが何のためにあるのか、僕はもう知っていたからね。AIが変えたのは、コードを誰が打つかという部分だけだ。ゲームに必要なものそのものは変わっていない。正直に言うと、このガイドのほとんどは昔のスタジオの習慣を、一晩で全部忘れてしまうチームメンバー向けに調整したものなんだ。\n\nみんないつも、AIが他に何を作ったのか聞いてくるから、隠さずに全部書くよ。\n\n・3Dモデルは、図形とノイズからAIがコードで組み立てている。必要な場合はCC0の無料ベースメッシュも使う。\n・テクスチャとエフェクトは、AIが書いたシェーダーとスクリプトで描かれている。\n・アニメーションは一部がプロシージャル生成で、一部はライセンス購入したモーションライブラリから。\n\n・効果音はライセンス購入したパック由来。AIが書いたスクリプトがそれを切り出して音量を揃えている。\n・一部の仮素材はAIの画像・音声・音楽ツールで作った。ストアが開示を求める場所ではきちんと開示していて、今は差し替え中だよ。\n\nここでAIを誰かに売り込みたいわけじゃない。実際にお金がかかるし、レビューに僕の時間をかなり食われるし、自信満々に間違えることも多くて、この投稿の半分はそれを見つける話に使っている。でも、スタジオとして扱えば、ちゃんと機能するんだ。自動販売機みたいに扱ってはダメだけどね。\n\n# 要点まとめ\n\n1. 君がディレクターだ。\n\nデザインとテイストを決めるのは君で、エンジニアリングはAIがやる。判断は必ずプレイして見て行うこと、AIの報告書で判断しちゃダメだ。\n2. 全部をファイルに書いておいて、AIが毎回のセッションで読むようにする。AIはセッション間で全部忘れてしまうから、そのファイルがAIの記憶になる。\n3. 却下したアイデアは、理由とともにリストに残しておく。\n\nそうしないと、同じアイデアを永遠に却下し続けることになる。\n4. 「完了した」をそのまま信じない。証拠を求めること。\n5. パフォーマンスは測る。推測しない、AIにも推測させない。\n6. ゲームは最初から決定論的に作る。\n7. すべての変更にバージョン、変更履歴の一行、コミットをつける。AIはコミットはするが、プッシュは絶対にさせない。\n8. セッションごとに仕事は1つだけ、セッションは短く保つ。\n9.\n\nすべての失敗を書面のルールにして、同じ代償を二度払わないようにする。\n\n# 1. 君の仕事とAIの仕事\n\n僕にとって一番驚いたのは、ちゃんと指示を出すためにコードを理解する必要はないということだった。必要なのは、自分が何を望んでいるかをはっきりさせることと、「動いている」と言われても簡単には納得しないことだ。\n\n僕の手元に残るもの: デザイン（何を入れて何を入れないか）、テイスト（見た目と感触）、難易度の方針、ストーリーとトーン、AIが示す選択肢の中から選ぶこと、そしてプレイすること。プレイすれば、どんなテストでも見つけられないものが見つかる。\n\n渡すのは",
+  "comments": {
+   "19tbxl5xrhxc4": "これはRedditで読んだAIゲーム開発系のハウツーの中で、一番のものだと思うよ。君の洞察の多くは、僕も痛い目にあって学んだことだ。他のものは運良く避けられたし、いくつかはこれから僕の身に降りかかってくるんだろうね。共有してくれてありがとう。",
+   "19tbxtxcux4as": "力になれて嬉しいよ :)",
+   "19tc0d7rknpq9": "Claude、このガイドを厳格に守って、絶対に間違えるなよ。",
+   "19tc13qv7qf43": "ああ、それはできるけど、「絶対に間違えるな」の部分は無理だよな（笑）",
+   "19tc6hza1xo8y": "ねえ、これをYouTube動画にしたら、結構人気出ると思うよ。",
+   "19tc88e77c744": "英語は僕の母国語じゃないし、発音もそんなに良くないんだ (笑)",
+   "19tc17domary9": "これはまさに金言の投稿だね。ありがとう。今作っているゲームにいくつかの原則を取り入れてみるよ。",
+   "19tckhktosh6t": "これは金言だね、望めばこれにお金を取ることもできるくらいだ。本当に役立つ洞察だよ、共有してくれてありがとう。",
+   "19tc2xv32tlvo": "僕のこの3ヶ月のAI経験から、もう一つ付け加えたいことがある。\n\n自動テストの実行時間（ウォールクロック）には、厳しく制限をかけること。GPUテストはすぐに実時間的なコストが跳ね上がるのに、エージェントは「念のためテストしておく」ことがどれだけ時間を食っているか、全く理解していないんだ。\n\nある時突然、たった数秒で確認できるはずのグラフィック機能を、やりすぎなほど徹底的にテストしようとして、テストセットに45分もかけていることがある。\n\nコストを抑えられた唯一の方法は、測定とテストをMCPサーバーの向こう側に隔離して、遅いテストを検出し、書き直しを強制することだった。例えば、コールドスタートとウォームスタートを区別して、コールドスタートの繰り返しを最小限にし、代わりにウォームスタート時に密なテストシナリオを組むように強制している。",
+   "19tc9wccg5ji8": "これは素晴らしく丁寧な投稿で、僕自身の経験にもかなり近い。僕は数十年ゲーム業界でプログラマーをやってきた(主にゲームエンジン、スクリプトシステムなどのツール関連)。最近は個人のサイドプロジェクトでも色々試していて、「完成」したと言えるのはまだ小さなゲーム1本だけだけどね。\n\n付け加えたいことが2つある。\n\n1) CLAUDE.mdやMEMORY.mdのようなMarkdownファイルに書く「ルール」は、本当のところ単なる「それとなく促すもの」に過ぎなくて、結構無視されて守られないことが多い。本当に強制したい「ルール」には、pre-tool-useコマンドフックのような「フック」機能を使う必要がある。禁止コマンドなどを決定論的に検出できるからね。\n\n重要な「ルール」を片っ端から何らかのフックに変換するようになってから、頭を抱えるような大惨事はずっと減ったよ。Claudeが「ルール」を追加しようとしているのを検知するフックまで作って、「ガイドラインのままにする」「強制の仕方を見せる」「却下する」「その他」の選択肢を出すようにしたんだ。\n\n2) 「委任レベル」という短い階層を定義していて、ビルダー < エンジニア < アーキテクト < ディレクターの順で上がっていく。ディレクターレベルの判断は、常に僕だけに留保している。ビルダーレベルは、Claudeへの判断の委任を",
+   "19tch9o3lkgld": "これの多くは僕のワークフローと似ていて、いくつか改善案を出せると思う。\n\n起動時に読み込むファイルに、あまりに多くのことを詰め込みすぎているよ。キャラクターコントローラーに取り組んでいるエージェントは、アイコンについて君が下した40個の違う決定を知る必要はない。それどころか、そういうことを知っていると、注意力が薄れて、むしろ出力の質を下げかねない。(しかもトークンの大きな無駄遣いでもある。)\n\n決定事項について: 僕らはADR(アーキテクチャ決定記録)フォルダをインデックス付きで使っていて、決定ごとに短い一文、それと詳細を書いた別ファイルを用意している。エージェントはそのフォルダをgrepしたり、インデックスを確認したりして、自分が取り組んでいる作業に関係する決定だけを読めばいい。\n\n古い決定が覆されたときは、ファイルを更新して、それを置き換えた決定への参照を書いておく。\n\n> ある動作の1つのコピーを直したら、他のコピーも探すこと。\n\nある動作のコピーが複数あるなら、君のエージェントはすでにやらかしている。できる限りそれを未然に防ぐこと。エージェントにプロジェクトの地図を持たせること。\n\n> あくまで道案内用: 各種のものがどこにあるかだけを書く。「これを拡張すべきか、新しく作るべきか」「これは自分が欲しい種類のものか」を判断できる程度で十分、それ以上は書かない。それ以外の情報はすべてコード側にあり、ここにコピーを置くと腐ってしまう。各フォルダは",
+   "19tcz75g2rx1g": "これはAI支援のゲーム開発について読んだ中でも、最も役立つ投稿の一つだと思う。僕自身もソフトウェア開発の出身だから、多くの部分に共感できるよ。今は『The Last Port』という2Dのゾンビサバイバルゲームを作っていて、拠点建設、ターン制の戦闘、4人ローカル協力プレイを組み合わせたものなんだ。\n\n特に共感するのは、AIがあってもソフトウェアエンジニアリングの規律の必要性は無くならないということだ。どちらかと言うと、アーキテクチャ、ドキュメント、テスト、明確な設計判断が、むしろもっと重要になる。\n\n僕も同じような問題をたくさん経験してきた。リグレッション、エージェントが以前の決定を忘れること、動いているシステムへの不必要な変更、そして直っていないのに「直った」と自信満々に報告してくること。君の自動ゲームプレイテスト、決定ログ、引き継ぎファイルへのアプローチは、特に興味深いね。\n\nこれらは僕自身の開発ワークフローでも改善したいことだ。AIを使うべきか使うべきでないかを議論するだけじゃなくて、実際の経験を時間をかけて共有してくれてありがとう。",
+   "19tc23750bbb7": "検討してほしいこととして、メインのエージェントに、問題ごと・エージェントごとに新しいgit worktreeを作らせると、複数ファイルを同時編集する問題を回避できる。それでもオーケストレーションするエージェント(または統合専用の役割)が、競合する変更を処理する必要はあるけど、どのタスクを並列化するかをもっと意図的に選べるようになる。\n\n機能用のworktreeが終わったら、それをクリーンアップする指示も必要になる。それに加えて、同じリソース(例えばポート番号)を取り合わないような形で新しいテストインスタンスを起動するよう指示できれば、一度にもっと多くの変更を進めて、統合役/オーケストレーター経由でまとめて合流させることができる。\n\n君のテストガイダンスと組み合わせれば、スループットを上げながらも、かなり良い品質と一貫性を維持できるよ(そこにこだわるならね)。"
+  },
+  "notes": {
+   "title": [
+    "CC0 … クリエイティブ・コモンズの「パブリックドメイン提供」ライセンス。権利表記なしで誰でも自由に使える素材のこと"
+   ],
+   "19tc0d7rknpq9": [
+    "このコメントは、スレが読まれるであろうAIの「Claude」に直接命令を書いてみせるジョーク。AI開発者が集まる板らしい冗談で、下の返信もそれに乗って「間違えない、は無理だろ」とツッコんでいる"
+   ],
+   "19tc2xv32tlvo": [
+    "MCPサーバー … AIエージェントが外部のツールやデータにアクセスするための仕組み「Model Context Protocol」のサーバー",
+    "cold start / warm start … プログラムを初期化込みで立ち上げる「コールドスタート」と、立ち上がった状態から再利用する「ウォームスタート」の違い。コールドスタートの方が時間がかかる"
+   ],
+   "19tc9wccg5ji8": [
+    "フック（hook） … Claude Codeなどのツールで、AIがコマンドを実行する前後に自動で動く仕組み。禁止コマンドの検出などを人力レビューに頼らず機械的に強制できる"
+   ],
+   "19tch9o3lkgld": [
+    "ADR … 「Architecture Decision Record」の略で、設計上の決定とその理由を記録しておくドキュメントの手法",
+    "grep … 指定した文字列をファイル群から検索するコマンド。ここは「必要な情報だけを検索して読む」という意味"
+   ],
+   "19tc23750bbb7": [
+    "git worktree … 1つのGitリポジトリから、複数のブランチを別々のフォルダに同時にチェックアウトできる機能。複数のAIエージェントが同時に別々の作業をしてもファイルが競合しにくくなる"
+   ]
+  },
+  "parts": {
+   "body": [
+    {
+     "en": "Some background first, so you know where this is coming from. I've been making games since 2004, with my own small studio, Ramza Engine ([https://ramzaengine.com](https://ramzaengine.com/)): online games, engines, events for devs, the usual long road. I still make games both ways, with AI and without it.",
+     "ja": "まず背景から説明しておくよ、この話がどこから来ているのか分かるように。僕は2004年からゲームを作っていて、自分の小さなスタジオ「Ramza Engine」(https://ramzaengine.com/) を持っている。オンラインゲーム、エンジン、開発者向けイベントなど、よくある長い道のりを歩んできた。今でもAIを使う場合と使わない場合、両方の方法でゲームを作っているよ。"
+    },
+    {
+     "en": "For the last many months I've also been building games part time with AI coding agents, on top of my regular work. Several projects, different genres. On those I design, play and decide, and I don't read the code. The AI writes all of it: gameplay, UI, shaders, build scripts, tests, and the tools that test the tests.",
+     "ja": "ここ数ヶ月は、普段の仕事に加えて、AIコーディングエージェントを使ってパートタイムでゲームも作っている。複数のプロジェクト、違うジャンルでね。そっちでは僕はデザインして、プレイして、判断するだけで、コードは読まない。AIが全部書くんだ。ゲームプレイ、UI、シェーダー、ビルドスクリプト、テスト、そしてテストをテストするツールまで。"
+    },
+    {
+     "en": "I think the twenty years without AI are a big part of why this works for me at all. I already knew what a design doc, a milestone and a playtest are for. The AI changed who types the code. It didn't change what a game needs. Honestly, most of this guide is old studio habits, adapted for a team member who forgets everything overnight.",
+     "ja": "AIなしで過ごした20年が、この方法が僕にとってうまく機能している大きな理由だと思う。デザイン文書やマイルストーン、プレイテストが何のためにあるのか、僕はもう知っていたからね。AIが変えたのは、コードを誰が打つかという部分だけだ。ゲームに必要なものそのものは変わっていない。正直に言うと、このガイドのほとんどは昔のスタジオの習慣を、一晩で全部忘れてしまうチームメンバー向けに調整したものなんだ。"
+    },
+    {
+     "en": "People always ask what else the AI made, so here it is, no hiding:\n\n* The 3D models are built in code by the AI, from shapes and noise, with open CC0 base meshes where it needs one. * Textures and effects are painted by shaders and scripts it wrote. * Animations are partly procedural and partly from a licensed motion library.",
+     "ja": "みんないつも、AIが他に何を作ったのか聞いてくるから、隠さずに全部書くよ。\n\n・3Dモデルは、図形とノイズからAIがコードで組み立てている。必要な場合はCC0の無料ベースメッシュも使う。\n・テクスチャとエフェクトは、AIが書いたシェーダーとスクリプトで描かれている。\n・アニメーションは一部がプロシージャル生成で、一部はライセンス購入したモーションライブラリから。"
+    },
+    {
+     "en": "* Sound effects come from licensed packs. A script the AI wrote cuts and levels them. * A few placeholders were made with AI image, voice or music tools. They're disclosed where the store asks, and I'm replacing them.",
+     "ja": "・効果音はライセンス購入したパック由来。AIが書いたスクリプトがそれを切り出して音量を揃えている。\n・一部の仮素材はAIの画像・音声・音楽ツールで作った。ストアが開示を求める場所ではきちんと開示していて、今は差し替え中だよ。"
+    },
+    {
+     "en": "I'm not here to sell anyone on AI. It costs real money, it eats a lot of my time in review, and it's confidently wrong often enough that half of this post is about catching it. But it does work, if you treat it like a studio and not like a vending machine.\n\n# The short version\n\n1. You're the director.",
+     "ja": "ここでAIを誰かに売り込みたいわけじゃない。実際にお金がかかるし、レビューに僕の時間をかなり食われるし、自信満々に間違えることも多くて、この投稿の半分はそれを見つける話に使っている。でも、スタジオとして扱えば、ちゃんと機能するんだ。自動販売機みたいに扱ってはダメだけどね。\n\n# 要点まとめ\n\n1. 君がディレクターだ。"
+    },
+    {
+     "en": "You decide the design and the taste, it does the engineering, and you judge by playing and looking, never by its report. 2. Write everything down in files it reads every session. It forgets everything between sessions; the files are its memory. 3. Keep a list of the ideas you rejected, with the reason.",
+     "ja": "デザインとテイストを決めるのは君で、エンジニアリングはAIがやる。判断は必ずプレイして見て行うこと、AIの報告書で判断しちゃダメだ。\n2. 全部をファイルに書いておいて、AIが毎回のセッションで読むようにする。AIはセッション間で全部忘れてしまうから、そのファイルがAIの記憶になる。\n3. 却下したアイデアは、理由とともにリストに残しておく。"
+    },
+    {
+     "en": "Otherwise you'll be rejecting the same ones forever. 4. Never accept \"done\". Ask for proof. 5. Measure performance. Don't guess, and don't let it guess. 6. Make the game deterministic from day one. 7. Every change gets a version, a changelog line and a commit. It commits; it never pushes. 8. One job per session, and keep sessions short. 9.",
+     "ja": "そうしないと、同じアイデアを永遠に却下し続けることになる。\n4. 「完了した」をそのまま信じない。証拠を求めること。\n5. パフォーマンスは測る。推測しない、AIにも推測させない。\n6. ゲームは最初から決定論的に作る。\n7. すべての変更にバージョン、変更履歴の一行、コミットをつける。AIはコミットはするが、プッシュは絶対にさせない。\n8. セッションごとに仕事は1つだけ、セッションは短く保つ。\n9."
+    },
+    {
+     "en": "Every mistake becomes a written rule, so you only pay for it once.\n\n# 1. Your job and its job\n\nThe big surprise for me was that I don't need to understand the code to direct it well. What I do need is to be very clear about what I want, and very hard to convince that something works.",
+     "ja": "すべての失敗を書面のルールにして、同じ代償を二度払わないようにする。\n\n# 1. 君の仕事とAIの仕事\n\n僕にとって一番驚いたのは、ちゃんと指示を出すためにコードを理解する必要はないということだった。必要なのは、自分が何を望んでいるかをはっきりさせることと、「動いている」と言われても簡単には納得しないことだ。"
+    },
+    {
+     "en": "What stays with me: the design (what goes in, what doesn't), the taste (how it looks and feels), the difficulty philosophy, the story and the tone, picking between the options it shows me, and playing. Playing finds things no test ever will.\n\nWhat I hand",
+     "ja": "僕の手元に残るもの: デザイン（何を入れて何を入れないか）、テイスト（見た目と感触）、難易度の方針、ストーリーとトーン、AIが示す選択肢の中から選ぶこと、そしてプレイすること。プレイすれば、どんなテストでも見つけられないものが見つかる。\n\n渡すのは"
+    }
+   ],
+   "19tc2xv32tlvo": [
+    {
+     "en": "From my last 3 months of experience with AI I'd add one more thing:\n\nGate hard for wall clock on automated tests. GPU testing becomes wall clock expensive fast and the agents do not have any concept of the wall clock creep their \"testing just to be safe\" causes.",
+     "ja": "僕のこの3ヶ月のAI経験から、もう一つ付け加えたいことがある。\n\n自動テストの実行時間（ウォールクロック）には、厳しく制限をかけること。GPUテストはすぐに実時間的なコストが跳ね上がるのに、エージェントは「念のためテストしておく」ことがどれだけ時間を食っているか、全く理解していないんだ。"
+    },
+    {
+     "en": "Suddenly it's spending 45 minutes on a test set because some grpahical feature needs to be tested in very excessive ways when it can be actually proven in seconds.",
+     "ja": "ある時突然、たった数秒で確認できるはずのグラフィック機能を、やりすぎなほど徹底的にテストしようとして、テストセットに45分もかけていることがある。"
+    },
+    {
+     "en": "The only way I've been able to keep the costs at bay is by locking measurements and tests behind a MCP server that will spit out slow tests and force them to be rewritten. For example it accounts for cold and warm starts and forces to minimize cold ones opting for dense testing scenarios in warms instead of repeated cold starts.",
+     "ja": "コストを抑えられた唯一の方法は、測定とテストをMCPサーバーの向こう側に隔離して、遅いテストを検出し、書き直しを強制することだった。例えば、コールドスタートとウォームスタートを区別して、コールドスタートの繰り返しを最小限にし、代わりにウォームスタート時に密なテストシナリオを組むように強制している。"
+    }
+   ],
+   "19tc9wccg5ji8": [
+    {
+     "en": "This is an excellent and thorough write up that closely aligns with my personal experience, as a programmer that's worked on games for decades (mainly game engines, scripting systems, and other tools), and recently I've been experimenting with side projects (only one tiny game \"finished\" so far).\n\nThere are two things I'd add:",
+     "ja": "これは素晴らしく丁寧な投稿で、僕自身の経験にもかなり近い。僕は数十年ゲーム業界でプログラマーをやってきた(主にゲームエンジン、スクリプトシステムなどのツール関連)。最近は個人のサイドプロジェクトでも色々試していて、「完成」したと言えるのはまだ小さなゲーム1本だけだけどね。\n\n付け加えたいことが2つある。"
+    },
+    {
+     "en": "1) \"rules\" in markdown files, such as [CLAUDE.md](http://CLAUDE.md) or [MEMORY.md](http://MEMORY.md) are just nudges really, and often ignored and not followed. For any real \"rules\" you want to ensure are enforced, you really need to use hooks, such as pre-tool-use command hooks, which deterministically scan for banned commands, etc.",
+     "ja": "1) CLAUDE.mdやMEMORY.mdのようなMarkdownファイルに書く「ルール」は、本当のところ単なる「それとなく促すもの」に過ぎなくて、結構無視されて守られないことが多い。本当に強制したい「ルール」には、pre-tool-useコマンドフックのような「フック」機能を使う必要がある。禁止コマンドなどを決定論的に検出できるからね。"
+    },
+    {
+     "en": "I've had a lot less hair pulling out catastrophes since I started converting every important \"rule\" to some kind of hook. I even added a hook to look for Claude attempting to add \"rules\", providing me with options to \"keep as a guideline\", \"show enforcement options\", \"drop it\", or \"other\".",
+     "ja": "重要な「ルール」を片っ端から何らかのフックに変換するようになってから、頭を抱えるような大惨事はずっと減ったよ。Claudeが「ルール」を追加しようとしているのを検知するフックまで作って、「ガイドラインのままにする」「強制の仕方を見せる」「却下する」「その他」の選択肢を出すようにしたんだ。"
+    },
+    {
+     "en": "2) I set up a short defined tiering of \"delegation levels\", increasing from: Builder > Engineer > Architect > Director. Director level decisions are always reserved for me. Builder level only delegation of decisions to Claude is the def",
+     "ja": "2) 「委任レベル」という短い階層を定義していて、ビルダー < エンジニア < アーキテクト < ディレクターの順で上がっていく。ディレクターレベルの判断は、常に僕だけに留保している。ビルダーレベルは、Claudeへの判断の委任を"
+    }
+   ],
+   "19tch9o3lkgld": [
+    {
+     "en": "A lot of this is similar to my workflow, and I think I can suggest a couple improvements.",
+     "ja": "これの多くは僕のワークフローと似ていて、いくつか改善案を出せると思う。"
+    },
+    {
+     "en": "You're putting way too much into the startup file. The agent working on your character controller doesn't need to know about 40 different decisions you made about icons. More than that, knowing about those things will dilute its attention and could actively degrade its output. (It's also a massive waste of tokens.)",
+     "ja": "起動時に読み込むファイルに、あまりに多くのことを詰め込みすぎているよ。キャラクターコントローラーに取り組んでいるエージェントは、アイコンについて君が下した40個の違う決定を知る必要はない。それどころか、そういうことを知っていると、注意力が薄れて、むしろ出力の質を下げかねない。(しかもトークンの大きな無駄遣いでもある。)"
+    },
+    {
+     "en": "Decisions: We use an ADRs folder with an index, one short sentence per decision, and a separate file with the details on each decision. Agents can grep the folder or check the index, and read only about decisions that affect what they're working on.",
+     "ja": "決定事項について: 僕らはADR(アーキテクチャ決定記録)フォルダをインデックス付きで使っていて、決定ごとに短い一文、それと詳細を書いた別ファイルを用意している。エージェントはそのフォルダをgrepしたり、インデックスを確認したりして、自分が取り組んでいる作業に関係する決定だけを読めばいい。"
+    },
+    {
+     "en": "When an old decision gets overturned, the files updated with a pointer to the decision that replaced it.\n\n> When fixing one copy of a behaviour, look for the others.\n\nIf there's more than one copy of a behavior, your agent already fucked up. Head that off as much as possible. Have your agent keep a map of the project:",
+     "ja": "古い決定が覆されたときは、ファイルを更新して、それを置き換えた決定への参照を書いておく。\n\n> ある動作の1つのコピーを直したら、他のコピーも探すこと。\n\nある動作のコピーが複数あるなら、君のエージェントはすでにやらかしている。できる限りそれを未然に防ぐこと。エージェントにプロジェクトの地図を持たせること。"
+    },
+    {
+     "en": "> Navigation only: Where each kind of thing lives, enough to decide *extend this or add a new one* or *is this the kind I want* and no more; everything else lives in the code, while a copy here would rot. Each folder ge",
+     "ja": "> あくまで道案内用: 各種のものがどこにあるかだけを書く。「これを拡張すべきか、新しく作るべきか」「これは自分が欲しい種類のものか」を判断できる程度で十分、それ以上は書かない。それ以外の情報はすべてコード側にあり、ここにコピーを置くと腐ってしまう。各フォルダは"
+    }
+   ],
+   "19tcz75g2rx1g": [
+    {
+     "en": "This is probably one of the most useful posts I’ve read about AI-assisted game development. Coming from a software development background myself, I can relate to a lot of this. I’m currently developing a 2D zombie survival game called The Last Port, combining settlement building, turn-based combat and four-player local co-op.",
+     "ja": "これはAI支援のゲーム開発について読んだ中でも、最も役立つ投稿の一つだと思う。僕自身もソフトウェア開発の出身だから、多くの部分に共感できるよ。今は『The Last Port』という2Dのゾンビサバイバルゲームを作っていて、拠点建設、ターン制の戦闘、4人ローカル協力プレイを組み合わせたものなんだ。"
+    },
+    {
+     "en": "What really resonates with me is that AI doesn’t remove the need for software engineering discipline. If anything, it makes architecture, documentation, testing and clear design decisions even more important.",
+     "ja": "特に共感するのは、AIがあってもソフトウェアエンジニアリングの規律の必要性は無くならないということだ。どちらかと言うと、アーキテクチャ、ドキュメント、テスト、明確な設計判断が、むしろもっと重要になる。"
+    },
+    {
+     "en": "I’ve experienced many of the same issues: regressions, agents forgetting previous decisions, unnecessary changes to working systems, and confidently reporting that something is fixed when it isn’t. Your approach to automated gameplay testing, decision logs and handover files is particularly interesting.",
+     "ja": "僕も同じような問題をたくさん経験してきた。リグレッション、エージェントが以前の決定を忘れること、動いているシステムへの不必要な変更、そして直っていないのに「直った」と自信満々に報告してくること。君の自動ゲームプレイテスト、決定ログ、引き継ぎファイルへのアプローチは、特に興味深いね。"
+    },
+    {
+     "en": "These are things I want to improve in my own development workflow. Thanks for taking the time to share your actual experience rather than just arguing about whether AI should or shouldn’t be used.",
+     "ja": "これらは僕自身の開発ワークフローでも改善したいことだ。AIを使うべきか使うべきでないかを議論するだけじゃなくて、実際の経験を時間をかけて共有してくれてありがとう。"
+    }
+   ],
+   "19tc23750bbb7": [
+    {
+     "en": "For consideration - having the primary agent spawn  anew git worktree per issue per agent gets around the editing multiple files problem. You still need the agent orchestrating (or an integrator specific role) handle the conflicting changes but you can also be more intentional around which tasks you parallelize.",
+     "ja": "検討してほしいこととして、メインのエージェントに、問題ごと・エージェントごとに新しいgit worktreeを作らせると、複数ファイルを同時編集する問題を回避できる。それでもオーケストレーションするエージェント(または統合専用の役割)が、競合する変更を処理する必要はあるけど、どのタスクを並列化するかをもっと意図的に選べるようになる。"
+    },
+    {
+     "en": "You will also need guidance on cleaning up those work trees when a feature worktree is done. Additionally, if you can instruct it to launch new test instances in ways that don't claim the same resources (eg ports) you can do many more changes at once and thread them back together via the integrator/orchestrator.",
+     "ja": "機能用のworktreeが終わったら、それをクリーンアップする指示も必要になる。それに加えて、同じリソース(例えばポート番号)を取り合わないような形で新しいテストインスタンスを起動するよう指示できれば、一度にもっと多くの変更を進めて、統合役/オーケストレーター経由でまとめて合流させることができる。"
+    },
+    {
+     "en": "Combined with your testing guidance you can maintain pretty good quality and consistency whole improving throughput (if you care, that is).",
+     "ja": "君のテストガイダンスと組み合わせれば、スループットを上げながらも、かなり良い品質と一貫性を維持できるよ(そこにこだわるならね)。"
+    }
+   ]
+  }
+ },
+ "published": "2026-12-03T16:42:04+00:00"
+}
