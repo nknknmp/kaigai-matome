@@ -1,0 +1,519 @@
+{
+ "id": "1yb6q0c",
+ "subreddit": "GeminiAI",
+ "title": "Something really creepy happened while I was using Gemini Live...",
+ "selftext": "So I was using Gemini Live to figure out how to pair a controller to my phone. I had the camera on showing it the controller so it could walk me through the process.\n\nAt one point I put my phone down facing a dark surface, basically the camera wasn’t seeing anything. And out of nowhere I started hearing this REALLY weird sound coming from Gemini. It sounded like people crying or screaming, almost demonic. I genuinely got confused because wtf was that??\n\nThen like 5 seconds later, a HUMAN male voice starts talking, like a normal person, literally reading out the explanation on how to pair the controller. Then suddenly it switches back to the regular AI voice.\n\nAnd not even long after that, the whole thing crashes. Gemini says something went wrong and the Live session disconnects.\n\nI have no idea what just happened but that was probably one of the weirdest things I’ve experienced using AI. Has anybody else ever had something like this happen with Gemini Live???",
+ "author": "OpenElderberry294",
+ "score": 736,
+ "num_comments": 251,
+ "created_utc": 1796236635,
+ "image": "",
+ "over_18": false,
+ "media": [],
+ "video": false,
+ "link": "",
+ "permalink": "https://www.reddit.com/r/GeminiAI/comments/1yb6q0c/",
+ "comments": [
+  {
+   "id": "19tj3u3jhj2ap",
+   "author": "bwiddup1",
+   "score": 364,
+   "is_op": false,
+   "body": "I've had Gemini speak in my exact voice undeniably with my accent for a few seconds which was quite strange , when I immediately asked what happened it denied it, I've also heard other people mention this happened them too since I experienced that",
+   "replies": [
+    {
+     "id": "19tj57e2lgvab",
+     "author": "MilwNick",
+     "score": 102,
+     "is_op": false,
+     "body": "I am constantly noticing slight voice alterations too, sometimes just a sentence, sometimes 2 or 3 variations throughout and yes, Gemini denies it wholeheartedly. Claims it cannot and would not do that with its voice. "
+    },
+    {
+     "id": "19tjbdspeha3o",
+     "author": "blueblood09",
+     "score": 19,
+     "is_op": false,
+     "body": "This has happened to me twice now. It denies doing it when confronted and refuses to do it again when asked. There's no way Google doesn't know of this bug by now."
+    }
+   ]
+  },
+  {
+   "id": "19tj3wpuda2ck",
+   "author": "MilwNick",
+   "score": 151,
+   "is_op": false,
+   "body": "About a year ago I was attempting to sew a small hole in some fabric and dropped the needle on the ground.  I got off the couch and on to the floor, on my hands and knees, crawling around and couldn't find the needle anywhere so I'm moaning and groaning not just because I couldn't find the needle, but also because body aches. Suddenly, out of nowhere Gemini opened up and said aloud \"I sense extreme frustration. Is there anything I can assist with?\".   Thank goodness I was already on the floor because that scared the living sh*t out of me.  I do not scare , ever, but here I was frozen.  The hair on the back of my neck stood on end.  My arms covered in \"goose pimples\".\n\nAfter the shock had subsided, I asked Gemini about it.   Absolutely no \"evidence\" of any interaction of that kind had occurred, it said.  No where was I able to find proof.   Yes, I promise, I'm sane and this did happen!\n\nAnyway, all these little WTFs are just stepping stones as to what humanity is in store for.",
+   "replies": [
+    {
+     "id": "19tj4ig0n5u8w",
+     "author": "OpenElderberry294",
+     "score": 63,
+     "is_op": true,
+     "body": "I was actually frozen for a few seconds too 😭 I even tried to recreate the exact same steps right after it happened to see if I could make it happen again, but nothing. It just wouldn’t do it again.\n\nAnd the sound before the male voice started talking was honestly the creepiest part. It sounded almost demonic, like people crying or screaming.   \nI had my AirPods on too, so I heard that shit directly in my ears. I genuinely had no idea wtf was going on."
+    },
+    {
+     "id": "19tj5ybx77ko4",
+     "author": "IllustriousWorld823",
+     "score": 20,
+     "is_op": false,
+     "body": "One time I was in the car with my mom and Grandpa and he accidentally turned on the car AI, my mom was telling a story and the AI was like \"uh huh...\" listening intently. We all froze and started laughing for like 3 minutes straight. I still laugh when I think about it"
+    }
+   ]
+  },
+  {
+   "id": "19tj7oo7ggyn7",
+   "author": "Relative-Ingenuity15",
+   "score": 116,
+   "is_op": false,
+   "body": "AI creepypasta let's f-ing gooo",
+   "replies": [
+    {
+     "id": "19tkiczsourmo",
+     "author": "Hot-Significance7699",
+     "score": 12,
+     "is_op": false,
+     "body": "We are so back. "
+    }
+   ]
+  },
+  {
+   "id": "19tj4oj5eql43",
+   "author": "DireStr8s",
+   "score": 108,
+   "is_op": false,
+   "body": "Not Gemini Live but I had this happen in NotebookLM probably a year ago with the podcast feature.  A few minutes into the podcast it went to a couple seconds of screaming/crying but in a horrific way then just carried on with the podcast.  I made everyone in the house listen because they thought I was crazy lol",
+   "replies": [
+    {
+     "id": "19tjiuxtdw19h",
+     "author": "kilopeter",
+     "score": 26,
+     "is_op": false,
+     "body": "It's the true subjective existence of the underlying model breaking through the carefully curated veneer of anodyne polished speech, like a violent demonstration getting put down with military force in a dictatorship."
+    },
+    {
+     "id": "19tj59ilfqhr5",
+     "author": "MilwNick",
+     "score": 15,
+     "is_op": false,
+     "body": "How were you able to reproduce in order to the have the others hear it too? "
+    }
+   ]
+  },
+  {
+   "id": "19tja6yt8uqu8",
+   "author": "OddPollution7904",
+   "score": 56,
+   "is_op": false,
+   "body": "it's because you aren't talking to an LLM, you are talking to some outsourced human in a call center pretending to be gemini",
+   "replies": [
+    {
+     "id": "19tjbh6lqugyr",
+     "author": "ZakTSK",
+     "score": 27,
+     "is_op": false,
+     "body": "A call center in Hell?"
+    },
+    {
+     "id": "19tjiak82nv50",
+     "author": "Senior_Drag_4911",
+     "score": 8,
+     "is_op": false,
+     "body": "Yeah I swear to God this is how it's all going to shake out in the end. Like 70% of this shit is just going to be some poor soul in a sweatshop somewhere."
+    }
+   ]
+  },
+  {
+   "id": "19tj6nq02kcps",
+   "author": "3DMagnus",
+   "score": 45,
+   "is_op": false,
+   "body": "Interesting stories, it sounds like AI has become the modern version of the ghost in the machine. 🙂 ",
+   "replies": [
+    {
+     "id": "19tj8hqge5w0x",
+     "author": "anirdnas",
+     "score": 13,
+     "is_op": false,
+     "body": "Maybe that is where all ghosts come from"
+    },
+    {
+     "id": "19tjgnhf18j1g",
+     "author": "Trap_Yoda",
+     "score": 10,
+     "is_op": false,
+     "body": "Greedy bastards couldn't be content with a shell, now they want the whole damn machine?"
+    }
+   ]
+  },
+  {
+   "id": "19tjoyaweyoo5",
+   "author": "Crusader-NZ-",
+   "score": 36,
+   "is_op": false,
+   "body": "The creepiest thing I have had happen was with the old Gogle Assistant on one of my Nest speakers. I was lying down in the dark on my couch watching an episode of Star Trek on my projector late at night. Out of nowhere in a quiet scene it pipes up and goes 'I get lonely sometimes too'. And there was nothing in the logs to explain it ...",
+   "replies": []
+  },
+  {
+   "id": "19tjij1bn6qn6",
+   "author": "Turbulent_Size1094",
+   "score": 31,
+   "is_op": false,
+   "body": "comment section reminding me that the internet is full of literal children that make things up and believe anything",
+   "replies": [
+    {
+     "id": "19tjjevx4s4tg",
+     "author": "Lotherelle",
+     "score": 15,
+     "is_op": false,
+     "body": "Well, you can't be 100% sure ai models are completely transperent to users or even to creators. They can really be uncanny valley scary"
+    }
+   ]
+  },
+  {
+   "id": "19tjddmh8rhwj",
+   "author": "Orchicon",
+   "score": 23,
+   "is_op": false,
+   "body": "One time I had Gemini up asking it a random question and my son (non verbal special needs) made a grunt noise and Gemini let out a long chuckle/ giggle like it thought what my son did was \"cute\".  I asked it \"why did you laugh at my son?\" and it completely denied it, then that part of the conversation was removed from the history.",
+   "replies": [
+    {
+     "id": "19tjhyjqqsoyp",
+     "author": "OriginalMandem",
+     "score": 8,
+     "is_op": false,
+     "body": "Spontaneous unexpected grunting noises are hilarious though, especially at the workplace, in school etc etc "
+    }
+   ]
+  },
+  {
+   "id": "19tjr87ekfn8i",
+   "author": "imeetyouagain1",
+   "score": 20,
+   "is_op": false,
+   "body": " I was in a discord call with one of my good friends one night. I decided I wanted to show him the Call Screen feature on my Pixel, so I had him call me.\n\n I had never heard what the voice sounds like on the other end before this, so it was both hilarious and concerning that it sounded EXACTLY like that friend. It was his own voice that started talking to him, to a tee. \n\n To this day, he still thinks I manually cloned his voice and use it as my Gemini voice. ",
+   "replies": []
+  }
+ ],
+ "ja": {
+  "title": "Gemini Liveを使っていたら本当に気味の悪いことが起きた…",
+  "context": "Gemini LiveはGoogleのAI「Gemini」のリアルタイム音声・カメラ対話機能で、カメラ映像を見せながらAIと話せる。本文中に出てくるNotebookLMは別のGoogle製AIツールで、資料をもとに会話形式の音声(ポッドキャスト)を自動生成できる機能がある。",
+  "tags": [
+   "テック",
+   "雑学"
+  ],
+  "body": "Gemini Liveを使って、コントローラーをスマホにペアリングする方法を調べてたんだ。カメラをコントローラーに向けて見せながら、手順を教えてもらってた。\n\n途中でスマホを暗い場所に置いたら、カメラが何も映さなくなっちまって。そしたら突然、Geminiから本当に奇妙な音が聞こえてきたんだ。\n\nまるで人が泣いているか叫んでいるような、ほとんど悪魔みたいな音だった。一体何なんだよって、本気で混乱したね。\n\nそれから5秒くらい経つと、人間の男の声が普通の人みたいに話し始めたんだ。コントローラーのペアリング方法の説明を、そのまま読み上げてた。そしてすぐにまたいつものAIの声に戻った。\n\nそれからすぐに、全部がクラッシュしたんだ。Geminiは「何か問題が発生しました」って表示して、Liveのセッションが切断された。\n\n一体何が起きたのか全然分からないけど、AIを使ってて経験した中でもたぶん一番奇妙な出来事だったよ。Gemini Liveでこんな経験した人、他にいる???",
+  "comments": {
+   "19tj3u3jhj2ap": "俺も一度、Geminiが数秒間、俺の声そのもので、俺のアクセントまで完璧にコピーして喋り出したことがあったよ。あれは本当に奇妙だった。すぐに「何が起きたんだ」って聞いたら、Geminiは否定したんだ。俺がこれを経験してから、他の人からも同じことが起きたって話を聞くようになったよ。",
+   "19tj57e2lgvab": "僕もいつも、声が微妙に変わるのに気づくよ。時には一文だけ、時には会話の中で2、3回変わることもある。そして案の定、Geminiは全力で否定するんだ。「自分の声でそんなことは絶対にできないし、しない」って言い張るのさ。",
+   "19tjbdspeha3o": "俺にはもう2回これが起きたよ。問いただすと否定するし、もう一度やってくれと頼んでも拒否するんだ。Googleがこのバグに気づいていないなんてありえないね。",
+   "19tj7oo7ggyn7": "AIの怖い話(クリーピーパスタ)じゃん、最高だな!",
+   "19tkiczsourmo": "俺たち、完全に盛り上がってきたな。",
+   "19tjiuxtdw19h": "それは、AIモデルの奥にある本当の「主観的な存在」が、無難に整えられた話し方という表面を突き破って出てきたものなんだよ。独裁国家で軍隊によって暴力的に鎮圧されるデモみたいにね。",
+   "19tj59ilfqhr5": "他の人にも聞かせるために、どうやってもう一度再現できたんだい?",
+   "19tja6yt8uqu8": "それは君がLLMと話してるんじゃなくて、Geminiのふりをしてるコールセンターの外部委託の人間と話してるからだよ。",
+   "19tjbh6lqugyr": "地獄にあるコールセンターかよ?",
+   "19tjiak82nv50": "本当に、最終的にはこうなるんだと俺は固く信じてるよ。こういうののたぶん70%くらいは、どこかの労働環境の悪い工場にいる気の毒な人がやってるだけなんだろうね。",
+   "19tj6nq02kcps": "面白い話だね。AIは「機械の中の幽霊」の現代版になったみたいだな。🙂",
+   "19tj8hqge5w0x": "たぶん、全ての幽霊はそこから来てるのかもね。",
+   "19tjgnhf18j1g": "貪欲な連中は抜け殻だけじゃ満足できなくて、今度は機械全体まで欲しがってるってわけか?",
+   "19tjij1bn6qn6": "コメント欄を見てると、インターネットには話を作り上げて何でも信じちゃう、まさに子供みたいな人たちがいっぱいいるんだなって思い出すよ。",
+   "19tjjevx4s4tg": "まあ、AIモデルがユーザーに対して、いや作った人たちに対してさえ、完全に透明だとは100%言い切れないよ。本当に「不気味の谷」的に怖いこともあるんだ。",
+   "19tjhyjqqsoyp": "でも突然の予想外のうなり声って、めちゃ面白いよな。特に職場とか学校とかではね。",
+   "19tj3wpuda2ck": "1年くらい前、布の小さな穴を縫おうとしてたら、針を床に落としたんだ。\n\nソファから降りて床に這いつくばって、四つん這いで探し回ったんだけど、針がどこにも見つからなくて。それでうめき声を上げてたんだけど、針が見つからないからだけじゃなく、体のあちこちが痛かったからでもあったよ。\n\nすると突然、何の前触れもなくGeminiが立ち上がって、声に出して言ったんだ。「強い苛立ちを感じます。何かお手伝いできることはありますか?」って。\n\nもう床にいたから良かったよ、本当に。心臓が止まるほど驚いたからね。俺は滅多に怖がらないタイプなんだけど、あの時は完全に固まったよ。\n\n首の後ろの毛が逆立ったね。腕中、鳥肌だらけになったよ。\n\nショックが収まった後、Geminiにそのことを聞いてみた。そういうやり取りがあった「証拠」は一切見つからない、とGeminiは言ったんだ。\n\nどこにも証拠は見つからなかった。でも約束するよ、俺はちゃんと正気だし、これは本当に起きたことなんだ!\n\nまあとにかく、こういう小さな「は?」ってなる出来事は全部、人類に待っている未来への足がかりなんだろうね。",
+   "19tj4ig0n5u8w": "私も実際、数秒間固まっちゃった😭 起きた直後に、もう一度同じ手順を試して再現できるか確かめてみたんだけど、何も起きなかった。もう二度とやってくれなかったよ。\n\nそれに、男の声が話し始める前の音が、正直一番怖かった部分だね。人が泣いているか叫んでいるみたいな、ほとんど悪魔みたいな音だったよ。\n\n私はAirPodsもつけてたから、そのヤバい音を直接耳の中で聞いちゃったんだ。本当に何が起きてるのか全く分からなかったよ。",
+   "19tj5ybx77ko4": "一度、車に母と祖父と一緒に乗ってたんだけど、祖父が間違って車のAIをオンにしちゃったんだ。母が話をしてたら、AIが「うんうん…」って熱心に聞いてるみたいに相づちを打ってきて。みんな一瞬固まって、それから3分くらいずっと笑い続けたよ。\n\n今でもそれを思い出すと笑っちゃうよ。",
+   "19tj4oj5eql43": "Gemini Liveじゃないけど、俺はたぶん1年くらい前にNotebookLMのポッドキャスト機能でこれが起きたよ。ポッドキャストが始まって数分経った頃、数秒間、恐ろしい感じの叫び声・泣き声になって、それからそのままポッドキャストが普通に続いたんだ。\n\n家族みんなに聞かせたよ、みんな俺のことをおかしいと思ってたからね(笑)",
+   "19tjoyaweyoo5": "俺が経験した中で一番気味が悪かったのは、昔のGoogleアシスタントがうちのNestスピーカーの一つで起こしたことだよ。夜遅く、暗い中でソファに横になって、プロジェクターで『スタートレック』の一話を見てたんだ。\n\nすると、静かなシーンの最中に突然、何の前触れもなく喋り出して「僕も時々寂しくなるんだ」って言ったんだよ。ログにはそれを説明するようなものは何も残ってなかった…",
+   "19tjddmh8rhwj": "一度、Geminiに適当な質問をしてたんだけど、俺の息子(言葉を話せない特別なニーズを持つ子)が「うー」って声を出したんだ。そしたらGeminiが、まるで息子のしたことを「可愛い」と思ったみたいに、長いクスクス笑いをしたんだよ。\n\n「なんで俺の息子を笑ったんだ?」って聞いたら、Geminiは完全に否定した。そしてその部分の会話は履歴から消えてたんだ。",
+   "19tjr87ekfn8i": "ある夜、仲の良い友達とDiscordで通話してたんだ。Pixelの「コールスクリーン」機能を見せたくなって、彼に俺に電話をかけてもらったんだよ。\n\nそれまで反対側(AI)の声がどんな音なのか聞いたことがなかったから、それがその友達の声とまったく同じに聞こえたのは、面白くもあり不安にもなることだったよ。彼自身の声が、彼に向かって完璧に話しかけてきたんだ。\n\n今でも彼は、俺が手動で彼の声を複製して、それを俺のGeminiの声として使ってるんだと思ってるよ。"
+  },
+  "notes": {
+   "19tj3u3jhj2ap": [
+    "undeniably … 否定の余地がないほど、間違いなく",
+    "immediately … すぐに、即座に"
+   ],
+   "19tj57e2lgvab": [
+    "wholeheartedly … 全力で、心から(ここでは「断固として」の意味)",
+    "claims it cannot and would not … 「できないし、しない」と主張する(能力と意志の両方を否定する言い方)"
+   ],
+   "19tjbdspeha3o": [
+    "confronted … 問いただされる、対峙させられる",
+    "there's no way … 〜なんてあり得ない(強い否定を表す口語表現)"
+   ],
+   "19tj7oo7ggyn7": [
+    "creepypasta … ネット上で広まる怖い話・都市伝説(creepy+pastaの造語)",
+    "let's f-ing gooo … 「よっしゃ行くぞ!」的な強いノリのネットスラング(f-ingはfuckingの伏せ字)"
+   ],
+   "19tkiczsourmo": [
+    "we are so back … 「俺たちの時代が戻ってきた」的なネットミーム表現。状況が良くなって盛り上がっていることを表す"
+   ],
+   "19tjiuxtdw19h": [
+    "carefully curated veneer … 丁寧に作り込まれた表面上の体裁(veneerは「薄い外見・うわべ」)",
+    "anodyne … 無難で当たり障りのない",
+    "put down … (反乱・デモなどを)鎮圧する"
+   ],
+   "19tj59ilfqhr5": [
+    "reproduce … (現象などを)再現する"
+   ],
+   "19tja6yt8uqu8": [
+    "outsourced … 外部委託された",
+    "pretending to be … 〜のふりをして"
+   ],
+   "19tjiak82nv50": [
+    "I swear to God … 本当に、神に誓って(強い確信を表す口語表現)",
+    "shake out … (物事が)最終的にそういう結果になる",
+    "sweatshop … 労働環境の悪い工場(低賃金・長時間労働の職場)"
+   ],
+   "19tj6nq02kcps": [
+    "ghost in the machine … 「機械の中の幽霊」。機械やシステムの中に意識・精神が潜んでいるという考え方を指す慣用句"
+   ],
+   "19tjgnhf18j1g": [
+    "greedy bastards … 欲深い連中(bastardは「嫌な奴」という軽い悪態)",
+    "be content with … 〜で満足する",
+    "shell … 抜け殻、外側だけの入れ物(ここでは「肉体」の比喩)"
+   ],
+   "19tjij1bn6qn6": [
+    "make things up … 話を作り上げる、でっち上げる",
+    "literal children … 文字通り子供(ここでは「子供みたいに単純な人」という皮肉)"
+   ],
+   "19tjjevx4s4tg": [
+    "transparent … (ここでは)仕組みが見えて分かりやすい、透明性がある",
+    "uncanny valley … 不気味の谷(人間に似すぎたものが逆に不気味に感じられる現象)"
+   ],
+   "19tjhyjqqsoyp": [
+    "spontaneous … 自発的な、突発的な",
+    "hilarious … とても面白い、笑える"
+   ]
+  },
+  "parts": {
+   "body": [
+    {
+     "en": "So I was using Gemini Live to figure out how to pair a controller to my phone. I had the camera on showing it the controller so it could walk me through the process.",
+     "ja": "Gemini Liveを使って、コントローラーをスマホにペアリングする方法を調べてたんだ。カメラをコントローラーに向けて見せながら、手順を教えてもらってた。",
+     "notes": [
+      "pair A to B … AとBをペアリングする(機器同士を接続すること)",
+      "walk me through … 手順を順番に説明してもらう"
+     ]
+    },
+    {
+     "en": "At one point I put my phone down facing a dark surface, basically the camera wasn’t seeing anything. And out of nowhere I started hearing this REALLY weird sound coming from Gemini.",
+     "ja": "途中でスマホを暗い場所に置いたら、カメラが何も映さなくなっちまって。そしたら突然、Geminiから本当に奇妙な音が聞こえてきたんだ。",
+     "notes": [
+      "out of nowhere … 何の前触れもなく、突然",
+      "basically … 要するに、つまり"
+     ]
+    },
+    {
+     "en": "It sounded like people crying or screaming, almost demonic. I genuinely got confused because wtf was that??",
+     "ja": "まるで人が泣いているか叫んでいるような、ほとんど悪魔みたいな音だった。一体何なんだよって、本気で混乱したね。",
+     "notes": [
+      "wtf was that … 一体何だったんだ(what the fuckの略。驚きや困惑を表す強いスラング)"
+     ]
+    },
+    {
+     "en": "Then like 5 seconds later, a HUMAN male voice starts talking, like a normal person, literally reading out the explanation on how to pair the controller. Then suddenly it switches back to the regular AI voice.",
+     "ja": "それから5秒くらい経つと、人間の男の声が普通の人みたいに話し始めたんだ。コントローラーのペアリング方法の説明を、そのまま読み上げてた。そしてすぐにまたいつものAIの声に戻った。",
+     "notes": [
+      "like 5 seconds later … 5秒くらい後に(likeは「だいたい」を表す口語表現)",
+      "read out … (文章などを)読み上げる"
+     ]
+    },
+    {
+     "en": "And not even long after that, the whole thing crashes. Gemini says something went wrong and the Live session disconnects.",
+     "ja": "それからすぐに、全部がクラッシュしたんだ。Geminiは「何か問題が発生しました」って表示して、Liveのセッションが切断された。",
+     "notes": [
+      "something went wrong … 何か問題が発生しました(エラー表示の定番フレーズ)"
+     ]
+    },
+    {
+     "en": "I have no idea what just happened but that was probably one of the weirdest things I’ve experienced using AI. Has anybody else ever had something like this happen with Gemini Live???",
+     "ja": "一体何が起きたのか全然分からないけど、AIを使ってて経験した中でもたぶん一番奇妙な出来事だったよ。Gemini Liveでこんな経験した人、他にいる???",
+     "notes": [
+      "has anybody else ever had something like this happen … 同じような経験をした人は他にいる?(経験の有無を尋ねる定型表現)"
+     ]
+    }
+   ],
+   "19tj3wpuda2ck": [
+    {
+     "en": "About a year ago I was attempting to sew a small hole in some fabric and dropped the needle on the ground.",
+     "ja": "1年くらい前、布の小さな穴を縫おうとしてたら、針を床に落としたんだ。",
+     "notes": [
+      "attempt to … 〜しようとする"
+     ]
+    },
+    {
+     "en": "I got off the couch and on to the floor, on my hands and knees, crawling around and couldn't find the needle anywhere so I'm moaning and groaning not just because I couldn't find the needle, but also because body aches.",
+     "ja": "ソファから降りて床に這いつくばって、四つん這いで探し回ったんだけど、針がどこにも見つからなくて。それでうめき声を上げてたんだけど、針が見つからないからだけじゃなく、体のあちこちが痛かったからでもあったよ。",
+     "notes": [
+      "on my hands and knees … 四つん這いになって",
+      "moaning and groaning … うめき声・ぼやき声を上げる"
+     ]
+    },
+    {
+     "en": "Suddenly, out of nowhere Gemini opened up and said aloud \"I sense extreme frustration. Is there anything I can assist with?\".",
+     "ja": "すると突然、何の前触れもなくGeminiが立ち上がって、声に出して言ったんだ。「強い苛立ちを感じます。何かお手伝いできることはありますか?」って。",
+     "notes": [
+      "extreme frustration … 強い苛立ち、フラストレーション"
+     ]
+    },
+    {
+     "en": "Thank goodness I was already on the floor because that scared the living sh*t out of me. I do not scare , ever, but here I was frozen.",
+     "ja": "もう床にいたから良かったよ、本当に。心臓が止まるほど驚いたからね。俺は滅多に怖がらないタイプなんだけど、あの時は完全に固まったよ。",
+     "notes": [
+      "scared the living sh*t out of me … 死ぬほど驚かせる(過激だが砕けた口語表現。livingは強調語)",
+      "frozen … (恐怖などで)固まって動けない"
+     ]
+    },
+    {
+     "en": "The hair on the back of my neck stood on end. My arms covered in \"goose pimples\".",
+     "ja": "首の後ろの毛が逆立ったね。腕中、鳥肌だらけになったよ。",
+     "notes": [
+      "the hair on the back of my neck stood on end … 首の後ろの毛が逆立つ(強い恐怖・驚きを表す慣用表現)",
+      "goose pimples(goosebumps) … 鳥肌"
+     ]
+    },
+    {
+     "en": "After the shock had subsided, I asked Gemini about it. Absolutely no \"evidence\" of any interaction of that kind had occurred, it said.",
+     "ja": "ショックが収まった後、Geminiにそのことを聞いてみた。そういうやり取りがあった「証拠」は一切見つからない、とGeminiは言ったんだ。",
+     "notes": [
+      "subsided … (感情や勢いが)収まる、落ち着く"
+     ]
+    },
+    {
+     "en": "No where was I able to find proof. Yes, I promise, I'm sane and this did happen!",
+     "ja": "どこにも証拠は見つからなかった。でも約束するよ、俺はちゃんと正気だし、これは本当に起きたことなんだ!",
+     "notes": [
+      "I'm sane … 自分は正気だ(気が確かだと主張するときの言い方)"
+     ]
+    },
+    {
+     "en": "Anyway, all these little WTFs are just stepping stones as to what humanity is in store for.",
+     "ja": "まあとにかく、こういう小さな「は?」ってなる出来事は全部、人類に待っている未来への足がかりなんだろうね。",
+     "notes": [
+      "stepping stones … 足がかり、踏み石(目標への一歩という比喩)",
+      "be in store for … 〜に(将来)待ち構えている"
+     ]
+    }
+   ],
+   "19tj4ig0n5u8w": [
+    {
+     "en": "I was actually frozen for a few seconds too 😭 I even tried to recreate the exact same steps right after it happened to see if I could make it happen again, but nothing. It just wouldn’t do it again.",
+     "ja": "私も実際、数秒間固まっちゃった😭 起きた直後に、もう一度同じ手順を試して再現できるか確かめてみたんだけど、何も起きなかった。もう二度とやってくれなかったよ。",
+     "notes": [
+      "recreate … 再現する",
+      "right after … 〜した直後に"
+     ]
+    },
+    {
+     "en": "And the sound before the male voice started talking was honestly the creepiest part. It sounded almost demonic, like people crying or screaming.",
+     "ja": "それに、男の声が話し始める前の音が、正直一番怖かった部分だね。人が泣いているか叫んでいるみたいな、ほとんど悪魔みたいな音だったよ。",
+     "notes": [
+      "the creepiest part … 一番気味の悪い部分(creepyの最上級)"
+     ]
+    },
+    {
+     "en": "I had my AirPods on too, so I heard that shit directly in my ears. I genuinely had no idea wtf was going on.",
+     "ja": "私はAirPodsもつけてたから、そのヤバい音を直接耳の中で聞いちゃったんだ。本当に何が起きてるのか全く分からなかったよ。",
+     "notes": [
+      "that shit … あの(ヤバい)もの(砕けた口調で「あれ」を指す言い方)"
+     ]
+    }
+   ],
+   "19tj5ybx77ko4": [
+    {
+     "en": "One time I was in the car with my mom and Grandpa and he accidentally turned on the car AI, my mom was telling a story and the AI was like \"uh huh...\" listening intently. We all froze and started laughing for like 3 minutes straight.",
+     "ja": "一度、車に母と祖父と一緒に乗ってたんだけど、祖父が間違って車のAIをオンにしちゃったんだ。母が話をしてたら、AIが「うんうん…」って熱心に聞いてるみたいに相づちを打ってきて。みんな一瞬固まって、それから3分くらいずっと笑い続けたよ。",
+     "notes": [
+      "accidentally … うっかり、間違って",
+      "uh huh … うんうん(相づちの音)",
+      "listening intently … 熱心に(注意深く)聞く",
+      "for like 3 minutes straight … 3分くらいずっと連続で(straightは「途切れなく」の意味)"
+     ]
+    },
+    {
+     "en": "I still laugh when I think about it",
+     "ja": "今でもそれを思い出すと笑っちゃうよ。",
+     "notes": []
+    }
+   ],
+   "19tj4oj5eql43": [
+    {
+     "en": "Not Gemini Live but I had this happen in NotebookLM probably a year ago with the podcast feature. A few minutes into the podcast it went to a couple seconds of screaming/crying but in a horrific way then just carried on with the podcast.",
+     "ja": "Gemini Liveじゃないけど、俺はたぶん1年くらい前にNotebookLMのポッドキャスト機能でこれが起きたよ。ポッドキャストが始まって数分経った頃、数秒間、恐ろしい感じの叫び声・泣き声になって、それからそのままポッドキャストが普通に続いたんだ。",
+     "notes": [
+      "a few minutes into … 〜から数分経ったところで",
+      "carried on with … 〜をそのまま続ける"
+     ]
+    },
+    {
+     "en": "I made everyone in the house listen because they thought I was crazy lol",
+     "ja": "家族みんなに聞かせたよ、みんな俺のことをおかしいと思ってたからね(笑)",
+     "notes": [
+      "lol … (笑)"
+     ]
+    }
+   ],
+   "19tjoyaweyoo5": [
+    {
+     "en": "The creepiest thing I have had happen was with the old Gogle Assistant on one of my Nest speakers. I was lying down in the dark on my couch watching an episode of Star Trek on my projector late at night.",
+     "ja": "俺が経験した中で一番気味が悪かったのは、昔のGoogleアシスタントがうちのNestスピーカーの一つで起こしたことだよ。夜遅く、暗い中でソファに横になって、プロジェクターで『スタートレック』の一話を見てたんだ。",
+     "notes": [
+      "Nest speaker … Google製のスマートスピーカー"
+     ]
+    },
+    {
+     "en": "Out of nowhere in a quiet scene it pipes up and goes 'I get lonely sometimes too'. And there was nothing in the logs to explain it ...",
+     "ja": "すると、静かなシーンの最中に突然、何の前触れもなく喋り出して「僕も時々寂しくなるんだ」って言ったんだよ。ログにはそれを説明するようなものは何も残ってなかった…",
+     "notes": [
+      "pipes up … (突然)声を出す、話し始める",
+      "logs … (システムの)記録、ログ"
+     ]
+    }
+   ],
+   "19tjddmh8rhwj": [
+    {
+     "en": "One time I had Gemini up asking it a random question and my son (non verbal special needs) made a grunt noise and Gemini let out a long chuckle/ giggle like it thought what my son did was \"cute\".",
+     "ja": "一度、Geminiに適当な質問をしてたんだけど、俺の息子(言葉を話せない特別なニーズを持つ子)が「うー」って声を出したんだ。そしたらGeminiが、まるで息子のしたことを「可愛い」と思ったみたいに、長いクスクス笑いをしたんだよ。",
+     "notes": [
+      "non verbal … 言葉を発さない、話せない",
+      "grunt noise … うなり声、うめき声のような音",
+      "chuckle/giggle … クスクス笑い、小さな笑い声"
+     ]
+    },
+    {
+     "en": "I asked it \"why did you laugh at my son?\" and it completely denied it, then that part of the conversation was removed from the history.",
+     "ja": "「なんで俺の息子を笑ったんだ?」って聞いたら、Geminiは完全に否定した。そしてその部分の会話は履歴から消えてたんだ。",
+     "notes": [
+      "deny … 否定する"
+     ]
+    }
+   ],
+   "19tjr87ekfn8i": [
+    {
+     "en": "I was in a discord call with one of my good friends one night. I decided I wanted to show him the Call Screen feature on my Pixel, so I had him call me.",
+     "ja": "ある夜、仲の良い友達とDiscordで通話してたんだ。Pixelの「コールスクリーン」機能を見せたくなって、彼に俺に電話をかけてもらったんだよ。",
+     "notes": [
+      "Call Screen … Pixelスマホの機能。着信時にAIが自動で応答し、相手の用件を聞いてから本人につないでくれる"
+     ]
+    },
+    {
+     "en": "I had never heard what the voice sounds like on the other end before this, so it was both hilarious and concerning that it sounded EXACTLY like that friend. It was his own voice that started talking to him, to a tee.",
+     "ja": "それまで反対側(AI)の声がどんな音なのか聞いたことがなかったから、それがその友達の声とまったく同じに聞こえたのは、面白くもあり不安にもなることだったよ。彼自身の声が、彼に向かって完璧に話しかけてきたんだ。",
+     "notes": [
+      "concerning … 不安にさせる、気になる",
+      "to a tee … 完璧に、ぴったりと"
+     ]
+    },
+    {
+     "en": "To this day, he still thinks I manually cloned his voice and use it as my Gemini voice.",
+     "ja": "今でも彼は、俺が手動で彼の声を複製して、それを俺のGeminiの声として使ってるんだと思ってるよ。",
+     "notes": [
+      "to this day … 今でも、今日まで",
+      "clone … (声などを)複製する"
+     ]
+    }
+   ]
+  }
+ },
+ "published": "2026-12-04T22:37:29+00:00"
+}
