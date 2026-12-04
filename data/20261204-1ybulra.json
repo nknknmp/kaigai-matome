@@ -1,0 +1,198 @@
+{
+ "id": "1ybulra",
+ "subreddit": "ClaudeAI",
+ "title": "Has Claude become significantly more restrictive recently? Seriously considering canceling my $200 Max subscription!",
+ "selftext": "Over the past week or so, Claude has started refusing a lot of requests that it previously had absolutely no problem completing.\n\nDoes anyone know if Anthropic has recently changed its safety policies or increased the model's refusal rate?\n\nHere are a couple of examples:\n\n• I asked Claude to integrate another AI model through its API and store the API key locally on my computer. Previously, it would handle everything without hesitation. Now, it insists that I do it manually.\n\n• I asked Claude to create a script that automatically logs into a website using my own credentials. Again, something it previously had no problem doing. Now it outright refuses.\n\nThese are legitimate development tasks on my own machine, using my own accounts and credentials.\n\nSeriously, what's going on? Why am I paying $200 a month for a Max subscription if I constantly have to argue with the model to get basic development tasks done?\n\nI'm increasingly considering switching to other AI models that are willing to perform these tasks without unnecessary restrictions. However, I need something that integrates well with VS Code and provides a similar agentic coding experience to Claude Code.\n\nHas anyone else noticed this change recently?\n\nHas anyone found a solid alternative or a reliable solution? I'd love to hear what others are using.",
+ "author": "Beneficial-Ring-8965",
+ "score": 16,
+ "num_comments": 38,
+ "created_utc": 1796305935,
+ "image": "",
+ "over_18": false,
+ "video": false,
+ "link": "",
+ "permalink": "https://www.reddit.com/r/ClaudeAI/comments/1ybulra/",
+ "comments": [
+  {
+   "id": "19tkgq4nb8elc",
+   "author": "jma24",
+   "score": 7,
+   "is_op": false,
+   "body": "Yeah, Claude has been working on their prompt classifier to make it safer. As a result, it needs specific instructions for certain sorts of things.\n\nI find Claude's classifier to. be much better than ChatGPT's, which I haven't been able to control as well.\n\nOpen up your [CLAUDE.md](http://CLAUDE.md) and add specific instructions on what it can do. That should fix it.",
+   "replies": []
+  },
+  {
+   "id": "19tkgsqmaptcw",
+   "author": "JacketOk7241",
+   "score": 4,
+   "is_op": false,
+   "body": "it has they recently published a paper where they also have made it more restrictive in a way like if you think its a grey area then don't and not to mention for a company that trained all its ai on scraped and stolen documents will give you morality lecture.  its still probably the best if you don't do much of anything but basic coding I started using gpt it integrates well with VS Code if you ware strict coding try openrouter keys with diff model such as deepseek I like it also people might dish on it but github copilot is decent as well.\n\nEDIT: this might be diff for you just based on the type of projects you work with. baisc coding is a understatement but very specific things like web dev and just development  for fun. but i believe the team plans have less safe guards and so does the API",
+   "replies": []
+  },
+  {
+   "id": "19tkp5mq5qmsh",
+   "author": "Cactus_Thorn_Pub",
+   "score": 3,
+   "is_op": false,
+   "body": "ChatGPT will do that which Claude suddenly (past ten days or so) ceased doing. My girl friend (that is: a girl who is my friend) sings at a professional entertainer's level. Claude used to let me examine her performances regarding breathing, note attack and release, timing sync with instrumentation, and other metrics. Sound engineers can hear these, but I cannot and my friend cannot. Studio time is expensive as fuck, and improving performance outside the studio has saved many tens of thousands of dollars. Claude no longer helps, so we went to ChatGPT.",
+   "replies": []
+  },
+  {
+   "id": "19tkgwgbok0de",
+   "author": "Intrepid-Life-5083",
+   "score": 2,
+   "is_op": false,
+   "body": "Never pasting the secret into the chat helps lol, I drop it in a .env file myself and tell it to write code that reads from there, it'll build the whole thing no problem since it never has to touch the value lol, same with sign in scripts, have it pull the username and password from env vars instead of handing them over",
+   "replies": []
+  },
+  {
+   "id": "19tkh6dy4ysx1",
+   "author": "kaisershinn",
+   "score": 2,
+   "is_op": false,
+   "body": "Yes, and it’s very rude at refusing requests.",
+   "replies": []
+  },
+  {
+   "id": "19tkhcd0d8zj6",
+   "author": "magaisacrimefamily76",
+   "score": 2,
+   "is_op": false,
+   "body": "Same issues here it seems it has to rework nearly every task it easily did days ago.  ",
+   "replies": []
+  },
+  {
+   "id": "19tkhu1jj9exu",
+   "author": "HighSeasArchivist",
+   "score": 2,
+   "is_op": false,
+   "body": "Mine complimented me this morning about my Plex server library it migrated from Windows to Linux for me. ",
+   "replies": []
+  },
+  {
+   "id": "19tkje44bbgf5",
+   "author": "nytel",
+   "score": 2,
+   "is_op": false,
+   "body": "I have a problem where Claude wants do less than the bare minimum, or introduce a third change that wasn't discussed and I'm having to tell it to make additional unasked for changes.",
+   "replies": []
+  },
+  {
+   "id": "19tkggo29dyw2",
+   "author": "ClaudeAI-mod-bot",
+   "score": 1,
+   "is_op": false,
+   "body": "We are allowing this through to the feed for those who are not yet familiar with the Megathread. To see the latest discussions about this topic, please visit the relevant Megathread here: https://www.reddit.com/r/ClaudeAI/comments/1vt5drr/list_of_latest_discussion_hubs_on_rclaudeai/",
+   "replies": []
+  },
+  {
+   "id": "19tkktqlze410",
+   "author": "perseidsx",
+   "score": 1,
+   "is_op": false,
+   "body": "I switched my 4 months workflow/project to Antigravity + Neon within 2 hrs. It's much better at $100. I previously have to go Claude $200 but fed up with their bs, and eventually switched.",
+   "replies": []
+  }
+ ],
+ "ja": {
+  "title": "最近Claudeが急に制限厳しくなってない？200ドルのMaxプラン解約を本気で考えてる",
+  "context": "Claude Maxは月額200ドルのAnthropicの上位サブスクプラン。CLAUDE.mdはClaude Codeの挙動を調整するための設定ファイル。",
+  "tags": [
+   "テック",
+   "ニュース"
+  ],
+  "body": "ここ1週間ぐらいで、Claudeが以前は何の問題もなくやってくれていたリクエストを、やたらと拒否するようになった。\n\nAnthropicが最近セーフティポリシーを変更したか、モデルの拒否率を上げたのか、知っている人はいる？\n\nいくつか例を挙げるとこんな感じ：\n\n・別のAIモデルをAPI経由で統合して、APIキーを自分のパソコンにローカル保存するようClaudeに頼んだ。以前は何の抵抗もなくやってくれていたのに、今は「自分の手でやれ」と言ってくる。\n\n・自分のアカウントとパスワードを使って、あるサイトに自動ログインするスクリプトを作ってほしいと頼んだ。これも以前は問題なくやってくれていたのに、今は完全に拒否される。\n\nこれは全部、自分のマシンで、自分のアカウントや認証情報を使った、正当な開発作業だ。\n\n本当に、一体何が起きてるんだ？基本的な開発作業をやらせるのにいちいちモデルと議論しなきゃいけないなら、何のために月200ドルも払ってMaxプランに入ってるんだ？\n\nこんな余計な制限なしにこれらの作業をやってくれる他のAIモデルに乗り換えることを、どんどん本気で考えてる。でも、VS Codeとうまく統合できて、Claude Codeと似たようなエージェント型コーディング体験ができるものが必要なんだ。\n\n他にも最近この変化に気づいた人はいる？\n\nちゃんとした代替手段や、信頼できる解決策を見つけた人はいる？みんなが何を使ってるのか聞きたいな。",
+  "comments": {
+   "19tkgq4nb8elc": "ああ、Claudeは最近プロンプトの分類器をもっと安全な方向に調整してるんだよ。そのせいで、特定の作業には具体的な指示が必要になったのさ。\n\nでも僕に言わせれば、Claudeの分類器はChatGPTのやつよりずっと優秀だね。ChatGPTの方は全然コントロールできなかったよ。\n\nCLAUDE.mdを開いて、Claudeに何をしてもいいか具体的に書いておくといい。それで直るはずだよ。",
+   "19tkgwgbok0de": "秘密の値をチャットに直接貼らないようにするのがコツだよ（笑）。僕は自分で.envファイルに書いておいて、そこから読み込むコードを書いてって頼むんだ。Claudeは値そのものに触れる必要がないから、何の問題もなく全部作ってくれるよ（笑）。ログインスクリプトも同じで、ユーザー名とパスワードを直接渡すんじゃなくて、環境変数から取得させればいいのさ。",
+   "19tkh6dy4ysx1": "そうなんだよ、それに拒否する時の態度もすごく失礼なんだよね。",
+   "19tkhcd0d8zj6": "僕のところも同じ問題だよ。数日前まで簡単にやってくれてたタスクも、ほとんどやり直しになってる感じだね。",
+   "19tkhu1jj9exu": "僕のClaudeは今朝、WindowsからLinuxに移行してくれたPlexサーバーのライブラリについて褒めてくれたよ。",
+   "19tkje44bbgf5": "僕の場合は、Claudeが必要最低限よりも少ないことしかやらなかったり、話してもいない3つ目の変更を勝手に入れてきたりする問題があって、頼んでもいない余計な変更をいちいち指摘しなきゃいけなくなってるんだ。",
+   "19tkggo29dyw2": "このメガスレッドをまだ知らない方のために、今回はフィードに通すことにしました。このトピックについての最新の議論は、こちらの該当メガスレッドをご覧ください：https://www.reddit.com/r/ClaudeAI/comments/1vt5drr/list_of_latest_discussion_hubs_on_rclaudeai/",
+   "19tkktqlze410": "僕は4ヶ月分のワークフロー・プロジェクトを、たった2時間でAntigravity + Neonに移行したよ。100ドルでこっちの方がずっといいね。前はClaudeの200ドルプランを使うしかなかったけど、もうあの対応にうんざりして、結局乗り換えたんだ。",
+   "19tkgsqmaptcw": "ああ、本当だよ。最近Anthropicが論文を出してて、その中でも「グレーゾーンだと思ったらやらない」みたいな方向でさらに制限を強めてるんだ。しかも、スクレイピングした盗んだ文書でAIを学習させた会社が、道徳の説教をしてくるなんてね。\n\nそれでも、基本的なコーディングしかしないなら、たぶんまだ一番いいと思うよ。僕はGPTを使い始めたんだけど、VS Codeとの統合はいい感じだね。もしガチガチにコーディングに縛られてるなら、OpenRouterのAPIキーでDeepSeekみたいな別のモデルを試してみるといい。僕は気に入ってるよ。みんなに叩かれがちだけど、GitHub Copilotも悪くないよ。\n\n追記：これは君が取り組んでるプロジェクトの種類によって変わってくるかもしれない。「基本的なコーディング」って言い方は控えめすぎて、実際はWeb開発とか趣味の開発みたいなすごく具体的な作業の話だよ。でも、チームプランならガードレールが少ないと思うし、APIも同じだと思うね。",
+   "19tkp5mq5qmsh": "ChatGPTはそれをやってくれるよ。Claudeがここ10日くらいで急にやらなくなったことをね。僕の「ガールフレンド」（彼女じゃなくて、女友達って意味だよ）はプロ級の歌手なんだ。Claudeは以前、彼女のパフォーマンスについて、呼吸、音の出し方と切り方、伴奏とのタイミングの同期、その他いろんな指標を分析させてくれてたんだ。\n\n音響エンジニアならこういうのを聞き分けられるけど、僕も友人も無理なんだ。スタジオの時間はクソ高いし、スタジオの外で演奏を改善できたおかげで、何万ドルも節約できてたんだよ。でもClaudeはもう手伝ってくれないから、ChatGPTに乗り換えたのさ。"
+  },
+  "notes": {
+   "title": [
+    "Max ($200) … Anthropicの最上位サブスクプランで月額200ドル。Claude Codeなどの利用上限が大幅に増える",
+    "agentic coding experience … AIエージェントが自律的にタスクを進めていくコーディング体験のこと"
+   ],
+   "19tkgq4nb8elc": [
+    "CLAUDE.md … Claude Codeに読み込ませる設定ファイル。ここに許可する作業を書いておくと挙動が変わる"
+   ],
+   "19tkgsqmaptcw": [
+    "OpenRouter … 複数のAIモデルを1つのAPIキーでまとめて呼び出せる中継サービス",
+    "DeepSeek … 中国発の高性能なオープンソースAIモデル",
+    "guard rails(ガードレール) … AIの行動や出力を制限する安全対策のこと"
+   ],
+   "19tkgwgbok0de": [
+    ".envファイル … APIキーなどの秘密情報をソースコードとは別に保存しておく設定ファイル"
+   ],
+   "19tkhu1jj9exu": [
+    "Plexサーバー … 自宅の動画や音楽ファイルをNetflixのように配信できる自前のメディアサーバーソフト"
+   ],
+   "19tkggo29dyw2": [
+    "Megathread … 同じ話題の投稿が乱立しないよう、議論を1つのスレッドにまとめる運営側の仕組み"
+   ],
+   "19tkktqlze410": [
+    "Antigravity … Googleが提供するAIエージェント型の開発環境(IDE)",
+    "Neon … サーバーレス型のPostgreSQLデータベースサービス"
+   ]
+  },
+  "parts": {
+   "body": [
+    {
+     "en": "Over the past week or so, Claude has started refusing a lot of requests that it previously had absolutely no problem completing.\n\nDoes anyone know if Anthropic has recently changed its safety policies or increased the model's refusal rate?\n\nHere are a couple of examples:",
+     "ja": "ここ1週間ぐらいで、Claudeが以前は何の問題もなくやってくれていたリクエストを、やたらと拒否するようになった。\n\nAnthropicが最近セーフティポリシーを変更したか、モデルの拒否率を上げたのか、知っている人はいる？\n\nいくつか例を挙げるとこんな感じ："
+    },
+    {
+     "en": "• I asked Claude to integrate another AI model through its API and store the API key locally on my computer. Previously, it would handle everything without hesitation. Now, it insists that I do it manually.",
+     "ja": "・別のAIモデルをAPI経由で統合して、APIキーを自分のパソコンにローカル保存するようClaudeに頼んだ。以前は何の抵抗もなくやってくれていたのに、今は「自分の手でやれ」と言ってくる。"
+    },
+    {
+     "en": "• I asked Claude to create a script that automatically logs into a website using my own credentials. Again, something it previously had no problem doing. Now it outright refuses.\n\nThese are legitimate development tasks on my own machine, using my own accounts and credentials.",
+     "ja": "・自分のアカウントとパスワードを使って、あるサイトに自動ログインするスクリプトを作ってほしいと頼んだ。これも以前は問題なくやってくれていたのに、今は完全に拒否される。\n\nこれは全部、自分のマシンで、自分のアカウントや認証情報を使った、正当な開発作業だ。"
+    },
+    {
+     "en": "Seriously, what's going on? Why am I paying $200 a month for a Max subscription if I constantly have to argue with the model to get basic development tasks done?",
+     "ja": "本当に、一体何が起きてるんだ？基本的な開発作業をやらせるのにいちいちモデルと議論しなきゃいけないなら、何のために月200ドルも払ってMaxプランに入ってるんだ？"
+    },
+    {
+     "en": "I'm increasingly considering switching to other AI models that are willing to perform these tasks without unnecessary restrictions. However, I need something that integrates well with VS Code and provides a similar agentic coding experience to Claude Code.\n\nHas anyone else noticed this change recently?",
+     "ja": "こんな余計な制限なしにこれらの作業をやってくれる他のAIモデルに乗り換えることを、どんどん本気で考えてる。でも、VS Codeとうまく統合できて、Claude Codeと似たようなエージェント型コーディング体験ができるものが必要なんだ。\n\n他にも最近この変化に気づいた人はいる？"
+    },
+    {
+     "en": "Has anyone found a solid alternative or a reliable solution? I'd love to hear what others are using.",
+     "ja": "ちゃんとした代替手段や、信頼できる解決策を見つけた人はいる？みんなが何を使ってるのか聞きたいな。"
+    }
+   ],
+   "19tkgsqmaptcw": [
+    {
+     "en": "it has they recently published a paper where they also have made it more restrictive in a way like if you think its a grey area then don't and not to mention for a company that trained all its ai on scraped and stolen documents will give you morality lecture.",
+     "ja": "ああ、本当だよ。最近Anthropicが論文を出してて、その中でも「グレーゾーンだと思ったらやらない」みたいな方向でさらに制限を強めてるんだ。しかも、スクレイピングした盗んだ文書でAIを学習させた会社が、道徳の説教をしてくるなんてね。"
+    },
+    {
+     "en": "its still probably the best if you don't do much of anything but basic coding I started using gpt it integrates well with VS Code if you ware strict coding try openrouter keys with diff model such as deepseek I like it also people might dish on it but github copilot is decent as well.",
+     "ja": "それでも、基本的なコーディングしかしないなら、たぶんまだ一番いいと思うよ。僕はGPTを使い始めたんだけど、VS Codeとの統合はいい感じだね。もしガチガチにコーディングに縛られてるなら、OpenRouterのAPIキーでDeepSeekみたいな別のモデルを試してみるといい。僕は気に入ってるよ。みんなに叩かれがちだけど、GitHub Copilotも悪くないよ。"
+    },
+    {
+     "en": "EDIT: this might be diff for you just based on the type of projects you work with. baisc coding is a understatement but very specific things like web dev and just development  for fun. but i believe the team plans have less safe guards and so does the API",
+     "ja": "追記：これは君が取り組んでるプロジェクトの種類によって変わってくるかもしれない。「基本的なコーディング」って言い方は控えめすぎて、実際はWeb開発とか趣味の開発みたいなすごく具体的な作業の話だよ。でも、チームプランならガードレールが少ないと思うし、APIも同じだと思うね。"
+    }
+   ],
+   "19tkp5mq5qmsh": [
+    {
+     "en": "ChatGPT will do that which Claude suddenly (past ten days or so) ceased doing. My girl friend (that is: a girl who is my friend) sings at a professional entertainer's level. Claude used to let me examine her performances regarding breathing, note attack and release, timing sync with instrumentation, and other metrics.",
+     "ja": "ChatGPTはそれをやってくれるよ。Claudeがここ10日くらいで急にやらなくなったことをね。僕の「ガールフレンド」（彼女じゃなくて、女友達って意味だよ）はプロ級の歌手なんだ。Claudeは以前、彼女のパフォーマンスについて、呼吸、音の出し方と切り方、伴奏とのタイミングの同期、その他いろんな指標を分析させてくれてたんだ。"
+    },
+    {
+     "en": "Sound engineers can hear these, but I cannot and my friend cannot. Studio time is expensive as fuck, and improving performance outside the studio has saved many tens of thousands of dollars. Claude no longer helps, so we went to ChatGPT.",
+     "ja": "音響エンジニアならこういうのを聞き分けられるけど、僕も友人も無理なんだ。スタジオの時間はクソ高いし、スタジオの外で演奏を改善できたおかげで、何万ドルも節約できてたんだよ。でもClaudeはもう手伝ってくれないから、ChatGPTに乗り換えたのさ。"
+    }
+   ]
+  }
+ },
+ "published": "2026-12-04T15:22:39+00:00"
+}
