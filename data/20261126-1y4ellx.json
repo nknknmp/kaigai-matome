@@ -258,5 +258,27 @@
    ]
   }
  },
- "published": "2026-11-26T04:32:33+00:00"
+ "published": "2026-11-26T04:32:33+00:00",
+ "media": [
+  {
+   "type": "image",
+   "url": "https://i.redd.it/205q6bjmlk3i1.jpeg",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "url": "https://i.redd.it/nirnhajmlk3i1.jpeg",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "url": "https://i.redd.it/y31smajmlk3i1.jpeg",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "url": "https://i.redd.it/712xptkmlk3i1.jpeg",
+   "caption": ""
+  }
+ ]
 }

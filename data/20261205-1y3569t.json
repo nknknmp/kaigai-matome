@@ -1160,5 +1160,47 @@
    ]
   }
  },
- "published": "2026-12-04T20:33:00+00:00"
+ "published": "2026-12-04T20:33:00+00:00",
+ "media": [
+  {
+   "type": "image",
+   "url": "https://i.redd.it/aq76d9x7i93i1.jpeg",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "url": "https://i.redd.it/rr2p19x7i93i1.jpeg",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "url": "https://i.redd.it/ibgv9bx7i93i1.jpeg",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "url": "https://i.redd.it/tty5sbx7i93i1.jpeg",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "url": "https://i.redd.it/jygr29x7i93i1.jpeg",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "url": "https://i.redd.it/ij9j39x7i93i1.jpeg",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "url": "https://i.redd.it/pk0ysbx7i93i1.jpeg",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "url": "https://i.redd.it/d4h0qbx7i93i1.jpeg",
+   "caption": ""
+  }
+ ]
 }

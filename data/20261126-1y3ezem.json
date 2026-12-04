@@ -93,5 +93,14 @@
    ]
   }
  },
- "published": "2026-11-26T04:26:51+00:00"
+ "published": "2026-11-26T04:26:51+00:00",
+ "media": [
+  {
+   "type": "embed",
+   "src": "https://www.youtube-nocookie.com/embed/oszzSPgGWy8?start=891",
+   "url": "https://www.youtube.com/watch?v=oszzSPgGWy8&t=891s",
+   "poster": "https://external-preview.redd.it/6xqV5WlzbnzDCSZPWDBUWG1rIcb2zYg1rHkWWArp9k0.jpeg?format=pjpg&auto=webp&s=20fb62723a46e41b35a1d2130c83a78990ca5be2",
+   "short": false
+  }
+ ]
 }

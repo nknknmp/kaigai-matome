@@ -296,5 +296,16 @@
    ]
   }
  },
- "published": "2026-11-25T12:35:54+00:00"
+ "published": "2026-11-25T12:35:54+00:00",
+ "media": [
+  {
+   "type": "reddit_video",
+   "hls": "https://v.redd.it/jkdbm990m93i1/HLSPlaylist.m3u8",
+   "mp4": "https://v.redd.it/jkdbm990m93i1/CMAF_720.mp4?source=fallback",
+   "poster": "https://external-preview.redd.it/Mmd1Y2RjNjBtOTNpMXjb3C4KLYGNH3Qq-OA8pcvniDXq6pnmVmmg-7yvW1Z7.jpeg?auto=webp&s=3d27a17d41476fc90b5cf217d993d1f9cc4fbc2e",
+   "gif": false,
+   "w": 1236,
+   "h": 720
+  }
+ ]
 }

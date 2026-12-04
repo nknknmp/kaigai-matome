@@ -3,6 +3,7 @@
 出力: data/articles/<日付>-<投稿ID>.json （1記事1ファイル。原文と訳文の両方を持つ）
 ページとフィードは build.py が作る。
 """
+import html
 import json
 import os
 import re
@@ -459,6 +460,76 @@ def image_of(p):
     return ""
 
 
+def media_of(p):
+    """スレに付いている画像・動画を、ページに埋め込める形の一覧にする（2026-12-05〜）。
+    種類: image（画像。ギャラリーは複数）/ reddit_video（v.redd.it。音つきは HLS）/ embed（YouTube・Streamable）/ thumb（リンク先のサムネイル）
+    閲覧注意（NSFW）のスレは出さない。グロテスクな写真をフィードに流さないため。"""
+    if p.get("over_18"):
+        return []
+    un = lambda u: html.unescape(u or "")
+    url = p.get("url") or ""
+    pv = ((p.get("preview") or {}).get("images") or [{}])[0].get("source", {}).get("url")
+    poster = un(pv)
+    out = []
+    # ギャラリー（複数画像）。並び順は gallery_data にある
+    meta = p.get("media_metadata") or {}
+    if p.get("is_gallery") and meta:
+        order = [x["media_id"] for x in (p.get("gallery_data") or {}).get("items", [])] or list(meta)
+        caps = {x["media_id"]: x.get("caption", "") for x in (p.get("gallery_data") or {}).get("items", [])}
+        for mid in order:
+            m = meta.get(mid) or {}
+            s = m.get("s") or {}
+            if m.get("e") == "AnimatedImage" and s.get("mp4"):
+                out.append({"type": "gif", "mp4": un(s["mp4"]), "caption": caps.get(mid, "")})
+            elif s.get("u") or s.get("gif"):
+                # Reddit が書いている URL をそのまま使う（.jpeg を .jpg にすると 404 になる。2026-12-05 確認）
+                ext = (m.get("m") or "image/jpeg").split("/")[-1]
+                out.append({"type": "image", "url": un(s.get("u") or s.get("gif")) or f"https://i.redd.it/{mid}.{ext}",
+                            "caption": caps.get(mid, "")})
+        return out
+    rv = ((p.get("secure_media") or p.get("media") or {}).get("reddit_video")
+          or ((p.get("preview") or {}).get("reddit_video_preview")))
+    vid = re.search(r"v\.redd\.it/(\w+)", url)
+    if rv and vid:
+        # 署名つきの hls_url は期限が切れることがあるので、署名なしの URL を使う（2026-12-05 に再生できることを確認）
+        return [{"type": "reddit_video", "hls": f"https://v.redd.it/{vid.group(1)}/HLSPlaylist.m3u8",
+                 "mp4": rv.get("fallback_url", ""), "poster": poster, "gif": bool(rv.get("is_gif")),
+                 "w": rv.get("width"), "h": rv.get("height")}]
+    yt = re.search(r"(?:youtube\.com/(?:watch\?(?:.*&)?v=|shorts/|embed/)|youtu\.be/)([\w-]{11})", url)
+    if yt:
+        t = re.search(r"[?&](?:t|start)=(\d+)", url)
+        return [{"type": "embed", "src": f"https://www.youtube-nocookie.com/embed/{yt.group(1)}"
+                 + (f"?start={t.group(1)}" if t else ""), "url": url,
+                 "poster": poster or f"https://i.ytimg.com/vi/{yt.group(1)}/hqdefault.jpg",
+                 "short": "/shorts/" in url}]
+    st = re.search(r"streamable\.com/(?:e/|o/)?(\w+)", url)
+    if st:
+        return [{"type": "embed", "src": f"https://streamable.com/e/{st.group(1)}", "url": url, "poster": poster}]
+    img = image_of(p)
+    if img and "reddit.com/gallery" not in img:
+        if re.search(r"\.gifv$", img, re.I):  # imgur の gifv は mp4 で流す
+            return [{"type": "gif", "mp4": re.sub(r"\.gifv$", ".mp4", img, flags=re.I)}]
+        return [{"type": "image", "url": img}]
+    if poster and not re.search(r"reddit\.com|redd\.it", url):
+        return [{"type": "thumb", "url": poster, "link": url}]
+    return []
+
+
+def refresh_media():
+    """今ある記事の画像・動画を Arctic Shift から取り直す（Claude は使わない）。python matome.py --media"""
+    files = {f.stem.split("-", 1)[1]: f for f in ARTICLES.glob("*.json")}
+    ids = sorted(files)
+    for i in range(0, len(ids), 50):
+        for p in api_get("/posts/ids", ids=",".join(ids[i:i + 50]))["data"]:
+            f = files.get(p["id"])
+            if not f:
+                continue
+            a = json.loads(f.read_text(encoding="utf-8"))
+            a["media"] = media_of(p)
+            f.write_text(json.dumps(a, ensure_ascii=False, indent=1), encoding="utf-8")
+            log(f"  {p['id']}: {', '.join(m['type'] for m in a['media']) or 'なし'}")
+
+
 def add_notes(cfg):
     """解説（英語の勉強用）が無い記事に、解説だけを後から付ける。python matome.py --notes"""
     for f in sorted(ARTICLES.glob("*.json")):
@@ -475,6 +546,9 @@ def add_notes(cfg):
 
 def main():
     cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
+    if sys.argv[1:] == ["--media"]:  # 今ある記事の画像・動画を取り直す（Claude は使わない）
+        refresh_media()
+        return
     if sys.argv[1:] == ["--notes"]:
         add_notes(cfg)
         return
@@ -594,6 +668,7 @@ def make_article(p, cfg, force=False):
               "created_utc": int(p["created_utc"]),
               # 閲覧注意のスレ（事件系）は画像を出さない。グロテスクな写真をフィードに流さないため
               "image": "" if p.get("over_18") else image_of(p), "over_18": bool(p.get("over_18")),
+              "media": media_of(p),  # 埋め込む画像・動画（ギャラリー・動画・YouTube など）
               "video": "video" in (p.get("post_hint") or "") or "v.redd.it" in (p.get("url") or ""),
               "link": "" if image_of(p) or re.search(r"reddit\.com|redd\.it", p.get("url") or "") else p.get("url", ""),
               "permalink": f"https://www.reddit.com/r/{p['subreddit']}/comments/{p['id']}/"}

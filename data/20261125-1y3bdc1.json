@@ -334,5 +334,17 @@
    ]
   }
  },
- "published": "2026-11-25T12:30:52+00:00"
+ "published": "2026-11-25T12:30:52+00:00",
+ "media": [
+  {
+   "type": "image",
+   "url": "https://i.redd.it/0zbww3cr5b3i1.jpeg",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "url": "https://i.redd.it/ly9x99kr5b3i1.jpeg",
+   "caption": ""
+  }
+ ]
 }

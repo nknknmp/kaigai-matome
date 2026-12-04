@@ -47,6 +47,14 @@ article h1{font-size:1.3rem;line-height:1.5;margin:4px 0 8px}
 .res ul.notes li::marker{content:"📘 "}
 .reply{margin-left:1.6em;border-left:2px solid var(--line);padding-left:10px}
 img.post{max-width:100%;border-radius:6px;margin:8px 0}
+figure.media{margin:10px 0}
+figure.media img.post,figure.media video.post{display:block;max-width:100%;max-height:80vh;margin:0 auto;border-radius:6px;background:#000}
+figure.media img.post{background:none}
+iframe.embed{display:block;width:100%;max-height:80vh;border:0;border-radius:6px;background:#000}
+.cap{font-size:.8rem;color:var(--sub);margin-top:4px}
+.res .cimg{margin:6px 0 0 1em}
+.res .cimg img{max-width:100%;max-height:320px;border-radius:6px}
+img.thumb{max-width:100%;max-height:240px;border-radius:6px;border:1px solid var(--line)}
 .src{margin-top:24px;font-size:.85rem}
 .srctop{margin:6px 0 10px;font-size:.9rem}
 .res .en+.body,.res ul.notes+.body{margin-top:12px}
@@ -109,6 +117,84 @@ def pairs_of(ja_text, en_text, parts=None, prefix=""):
     return pairs
 
 
+COMMENT_IMG = re.compile(r"!\[gif\]\(giphy\|([\w-]+)[^)]*\)"
+                         r"|(https?://(?:i\.redd\.it|i\.imgur\.com|preview\.redd\.it)/[^\s)\]]+?\.(?:jpe?g|png|gif|webp)(?:\?[^\s)\]]*)?)(?=[\s)\]]|$)",
+                         re.I)
+
+
+def comment_images(text, inline):
+    """コメントに貼られた画像（Reddit の画像リンク・GIPHY の GIF）を、そのコメントの下に表示する。"""
+    urls = []
+    for m in COMMENT_IMG.finditer(text or ""):
+        u = f"https://i.giphy.com/{m.group(1)}.webp" if m.group(1) else html.unescape(m.group(2))
+        if u not in urls:
+            urls.append(u)
+    st = ' style="max-width:100%;max-height:320px"' if inline else ''
+    return "".join(f'<div class="cimg"><a href="{html.escape(u)}" rel="noopener">'
+                   f'<img src="{html.escape(u)}" alt="" loading="lazy"{st}></a></div>' for u in urls)
+
+
+def media_html(a, inline):
+    """スレの画像・動画を埋め込む。
+    ページ: Reddit の動画は <video>（音つきの HLS をスクリプトで流す）、YouTube・Streamable は iframe。
+    フィード（inline=True）: フィードリーダーは iframe やスクリプトを消すことが多いので、サムネイルに「▶ 再生」のリンクを付ける。"""
+    e = html.escape
+    h = []
+    play_link = a["permalink"]
+    for m in a.get("media") or []:
+        t = m["type"]
+        cap = f'<div class="cap">{e(m["caption"])}</div>' if m.get("caption") else ""
+        if t == "image":
+            h.append(f'<figure class="media"><a href="{e(m["url"])}" rel="noopener">'
+                     f'<img class="post" src="{e(m["url"])}" alt="" loading="lazy"></a>{cap}</figure>')
+        elif t == "gif":
+            h.append(f'<figure class="media"><video class="post" src="{e(m["mp4"])}" autoplay muted loop playsinline controls></video>{cap}</figure>'
+                     if not inline else f'<p>🎞 <a href="{e(play_link)}" rel="noopener">動く画像（元スレで見る）</a></p>')
+        elif t == "reddit_video":
+            if inline:
+                thumb = f'<img src="{e(m["poster"])}" alt="" style="max-width:100%"><br>' if m.get("poster") else ""
+                h.append(f'<p><a href="{e(play_link)}" rel="noopener">{thumb}▶ 動画を再生（元スレ）</a></p>')
+            elif m.get("gif"):  # 音の無い短い動画（GIF 扱い）
+                h.append(f'<figure class="media"><video class="post" src="{e(m["mp4"])}" autoplay muted loop playsinline controls></video></figure>')
+            else:
+                poster = f' poster="{e(m["poster"])}"' if m.get("poster") else ""
+                h.append(f'<figure class="media"><video class="post" controls playsinline preload="none"{poster} '
+                         f'src="{e(m["mp4"])}" data-hls="{e(m["hls"])}"></video></figure>')
+        elif t == "embed":
+            if inline:
+                thumb = f'<img src="{e(m["poster"])}" alt="" style="max-width:100%"><br>' if m.get("poster") else ""
+                h.append(f'<p><a href="{e(m["url"])}" rel="noopener">{thumb}▶ 動画を再生</a></p>')
+            else:
+                ratio = "9/16" if m.get("short") else "16/9"
+                h.append(f'<figure class="media"><iframe class="embed" style="aspect-ratio:{ratio}" src="{e(m["src"])}" loading="lazy" '
+                         'allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen '
+                         f'referrerpolicy="strict-origin-when-cross-origin"></iframe>'
+                         f'<div class="cap"><a href="{e(m["url"])}" rel="noopener">元の動画を開く</a></div></figure>')
+        elif t == "thumb":
+            st = ' style="max-width:100%"' if inline else ''
+            h.append(f'<p><a href="{e(m["link"])}" rel="noopener"><img class="thumb" src="{e(m["url"])}" alt="" loading="lazy"{st}></a></p>')
+    return "\n".join(h)
+
+
+# 音つきの Reddit 動画（HLS）を流すスクリプト。Safari などは <video> がそのまま HLS を再生できるので hls.js は使わない。
+# どちらも無理なブラウザでは、src の mp4（音なし）がそのまま再生される
+HLS_SCRIPT = """<script src="https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.13/hls.min.js"></script>
+<script>
+document.querySelectorAll('video[data-hls]').forEach(function (v) {
+  var src = v.getAttribute('data-hls'), mp4 = v.getAttribute('src');
+  // hls.js を先に使う（Edge は「HLS をそのまま再生できるかも」と答えるのに実際は再生できなかった。2026-12-05 確認）
+  if (window.Hls && Hls.isSupported()) {
+    var hls = new Hls();
+    hls.on(Hls.Events.ERROR, function (e, d) { if (d.fatal) { hls.destroy(); v.src = mp4; } });
+    hls.loadSource(src); hls.attachMedia(v);
+  } else if (v.canPlayType('application/vnd.apple.mpegurl')) {
+    v.src = src;
+    v.addEventListener('error', function () { if (v.src !== mp4) v.src = mp4; }, { once: true });
+  }
+});
+</script>"""
+
+
 def article_body(a, inline=False):
     """記事本文（ページとフィードで共通）。inline=True はフィード用に装飾を style 属性で入れる。"""
     ja = a["ja"]
@@ -121,11 +207,14 @@ def article_body(a, inline=False):
     if ja.get("context"):
         st = ' style="background:#f0eee8;padding:8px 12px"' if inline else ''
         out.append(f'<p class="context"{st}>💡 {text_html(ja["context"])}</p>')
-    if a.get("image"):
-        out.append(f'<p><img class="post" src="{html.escape(a["image"])}" alt=""></p>')
-    if a.get("video"):
-        out.append(f'<p>🎥 <a href="{html.escape(a["permalink"])}" rel="noopener">動画は元スレで見られます</a></p>')
-    if a.get("link"):
+    if "media" in a:  # 2026-12-05 以降に作った（または --media で取り直した）記事
+        out.append(media_html(a, inline))
+    else:
+        if a.get("image"):
+            out.append(f'<p><img class="post" src="{html.escape(a["image"])}" alt=""></p>')
+        if a.get("video"):
+            out.append(f'<p>🎥 <a href="{html.escape(a["permalink"])}" rel="noopener">動画は元スレで見られます</a></p>')
+    if a.get("link") and not any(m["type"] == "embed" for m in a.get("media") or []):  # 埋め込んだ動画は下に元のリンクがある
         out.append(f'<p>🔗 <a href="{html.escape(a["link"])}" rel="noopener">{html.escape(a["link"][:80])}</a></p>')
 
     notes = ja.get("notes", {})
@@ -147,6 +236,8 @@ def article_body(a, inline=False):
             h.append(f'<div class="body">{text_html(ja_text)}</div>')
             if en_text and en_text.strip() != (ja_text or "").strip():
                 h.append(f'<div class="en" lang="en"{st_en}>{text_html(en_text)}</div>')
+            if not a.get("over_18"):  # 閲覧注意のスレはコメントの画像も出さない
+                h.append(comment_images(en_text, inline))
             h.append(note_html((note_lines if first_notes and i == 0 else []) + list(part_notes)))
         if not first_notes:
             h.append(note_html(note_lines))
@@ -196,7 +287,7 @@ def page(title, body, cfg, depth=0):
 <link rel="alternate" type="application/atom+xml" title="{html.escape(cfg['site_title'])}" href="{up}feed.xml">
 <style>{CSS}</style></head><body>
 <header class="site"><a href="{up}index.html">{html.escape(cfg['site_title'])}</a><p>{html.escape(cfg['site_description'])}</p></header>
-<main>{body}</main></body></html>"""
+<main>{body}</main>{HLS_SCRIPT if 'data-hls=' in body else ''}</body></html>"""
 
 
 def meta_line(a):
