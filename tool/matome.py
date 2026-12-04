@@ -102,7 +102,7 @@ def fetch_thread(post, cfg):
 
     def pack(c, op_author):
         return {"id": c["id"], "author": c["author"], "score": c["score"],
-                "is_op": c["author"] == op_author, "body": c["body"][:1200]}
+                "is_op": c["author"] == op_author, "body": c["body"][:10000]}  # 前は 1200 字で切っていた
 
     tops = sorted([n for n in tree if usable(n)], key=lambda n: n["data"]["score"], reverse=True)
     fresh = bool(tops) and tops[0]["data"]["score"] <= 1
@@ -121,14 +121,18 @@ def fetch_thread(post, cfg):
 
 # ---------- Claude ----------
 
-NOTE_RULE = """- 解説: 英語の勉強に使う読者のためであり、日本語に訳しただけでは意味が通じない所を補うためのもの。1つの書き込みにつき0〜4個。
-  1行に1つ「表現 … 意味（ひとこと説明）」の形で書く。次のものを拾う:
-  ・スラング・熟語・ネット略語・面白い言い回し（例: 「It's giving ... … 〜っぽい雰囲気（Z世代のスラング）」）
+NOTE_RULE = """- 解説: 英語の勉強に使う読者のための語句・イディオムの解説。読者は原文と訳と解説を並べて読み、英語の言い回しを覚えたい。
+  解説は多めに付ける。目安は、短い書き込み1つにつき2〜5個、区切った部分（#1, #2 …）1つにつき1〜3個。
+  1行に1つ「表現 … 意味（ひとこと説明）」の形で書く。表現は原文に出てくる形のまま書く。次のものを拾う:
+  ・イディオム・熟語・句動詞（例: 「call it a day … 今日はここまでにする」「end up 〜ing … 結局〜することになる」）
+  ・決まった言い回し・よく使う組み合わせ・自然な口語表現（例: 「I'm not gonna lie … 正直に言うと（gonna = going to）」）
+  ・スラング・ネット略語・面白い言い回し（例: 「It's giving ... … 〜っぽい雰囲気（Z世代のスラング）」）
   ・ジョーク・ダジャレ・皮肉・ネットミーム・引用元（例: 「This is the way … ドラマ『マンダロリアン』の決めゼリフ。「それが道だ」と同意するときに使う」）
   ・日本人が知らないと話が分からない人名・作品名・地名・制度・略語
-  特に、訳文を読んでも「何を言っているのか」「何が面白いのか」が分からない書き込みには、必ず解説を付ける。解説なしで終わらせない。
+  ・中級者が意味を取り違えやすい単語（その文での意味を書く）
+  訳文を読んでも「何を言っているのか」「何が面白いのか」が分からない所には、必ず解説を付ける。
   ジョークは、元の言い回しと、何がオチなのかを1〜2文で説明する。
-  中学英語で分かる普通の単語や、訳文だけで十分に通じることは取り上げない。
+  中学英語で分かる基本の単語（big, happy, go など）だけは取り上げない。
 """
 
 PROMPT = """あなたは、日本の「海外の反応」系まとめブログの管理人です。
@@ -190,11 +194,13 @@ PROMPT = """あなたは、日本の「海外の反応」系まとめブログ�
 === c:<次のコメントid>
 （訳）
 
-長い書き込みの区切り方: JSON で text の代わりに parts（長い書き込みを区切った原文の配列）が付いているものは、まとめて1つに訳さず、
-部分ごとに見出しを分けて訳す。部分の数と順番は parts と同じにする（原文の直後に訳を置いて読むため）。
-  例: parts が3つのコメント → === c:<id>#1 / === c:<id>#2 / === c:<id>#3
-  スレ主の本文に body_parts があるとき → === 本文#1 / === 本文#2 …（=== 本文 は書かない）
-解説（=== n:<id>）は区切らず、書き込みごとに1つにまとめる。
+長い書き込みの区切り方: JSON で text の代わりに parts（長い書き込みを1〜2文ずつ区切った原文の配列）が付いているものは、
+まとめて1つに訳さず、部分ごとに見出しを分けて訳し、その部分の解説をすぐ後に付ける（読者は 訳 → 原文 → 解説 の順に部分ごとに読む）。
+部分の数と順番は parts と同じにする。1つも飛ばさず、最後の部分まで必ず訳す。途中で要約したり省略したりしない。
+  例: parts が3つのコメント → === c:<id>#1 / === n:<id>#1 / === c:<id>#2 / === n:<id>#2 / === c:<id>#3 / === n:<id>#3
+  スレ主の本文に body_parts があるとき → === 本文#1 / === n:本文#1 / === 本文#2 / === n:本文#2 …（=== 本文 は書かない）
+  スレのタイトルの解説は === n:title に書く。
+区切っていない書き込みの解説は、これまでどおり === n:<id> に1つにまとめる。
 
 スレ:
 """
@@ -226,22 +232,27 @@ def parse_sections(text):
     if "除外" in sec:
         return {"skip": True}
     none =lambda v: "" if v in ("なし", "（なし）") else v
-    # 長い書き込みは「c:<id>#1」「本文#1」のように部分ごとに訳されてくる
-    parts = {}
+    note_lines = lambda v: [x.strip().lstrip("-・* ").strip() for x in v.splitlines() if x.strip() and none(x.strip())]
+    # 長い書き込みは「c:<id>#1」「本文#1」のように部分ごとに訳され、解説も「n:<id>#1」「n:本文#1」で部分ごとに来る
+    parts, pnotes, notes = {}, {}, {}
     for k, v in sec.items():
         m = re.match(r"^(?:c:\s*(\S+?)|本文)\s*#\s*(\d+)$", k)
         if m:
             parts.setdefault(m.group(1) or "body", {})[int(m.group(2))] = none(v)
+            continue
+        m = re.match(r"^n:\s*(\S+?)\s*#\s*(\d+)$", k)
+        if m:
+            id_ = "body" if m.group(1) == "本文" else m.group(1)
+            pnotes.setdefault(id_, {})[int(m.group(2))] = note_lines(v)
+        elif k.startswith("n:"):
+            notes[k[2:].strip()] = note_lines(v)
     joined = {id_: "\n\n".join(p[i] for i in sorted(p)) for id_, p in parts.items()}
     comments = {k[2:].strip(): v for k, v in sec.items() if k.startswith("c:") and "#" not in k}
     comments.update({k: v for k, v in joined.items() if k != "body"})
     return {"title": sec.get("タイトル", ""), "context": none(sec.get("背景", "")),
             "tags": [t.strip() for t in re.split(r"[、,，]", sec.get("タグ", "")) if t.strip()],
             "body": none(sec.get("本文", "")) or joined.get("body", ""),
-            "comments": comments, "_parts": parts,
-            "notes": {k[2:].strip(): [x.strip().lstrip("-・* ").strip() for x in v.splitlines()
-                                      if x.strip() and none(x.strip())]
-                      for k, v in sec.items() if k.startswith("n:")}}
+            "comments": comments, "_parts": parts, "_pnotes": pnotes, "notes": notes}
 
 
 def ask_claude(thread, model, force=False):
@@ -253,25 +264,49 @@ def ask_claude(thread, model, force=False):
         return _ask_claude(thread, model, force)
 
 
-PART_SIZE = 350  # 長い書き込みを、だいたいこの文字数ごとに区切って訳す（原文と訳文を近くに並べるため）
+SPLIT_OVER = 250  # これより長い書き込みは、1〜2文ずつに区切って「訳 → 原文 → 解説」を交互に並べる
+PART_SIZE = 260   # 1つの部分の目安の上限（文字数）。2文でもこれを超えるなら1文ずつ
+PART_MIN = 60     # これより短い部分（「Lol.」など）は、次の文とまとめる
+ABBR = re.compile(r"\b(?:Mr|Mrs|Ms|Dr|St|Jr|Sr|vs|etc|e\.g|i\.e|U\.S|approx|No)\.$", re.I)
 
 
-def split_parts(text, size=PART_SIZE):
-    """長い原文を段落（長すぎる段落は文）ごとに区切る。短ければ1つのまま返す。"""
+def sentences(para):
+    """段落を文に分ける。改行（箇条書きなど）も区切りにする。Mr. や e.g. では切らない。"""
+    out = []
+    for line in [x.strip() for x in para.split("\n") if x.strip()]:
+        sents, start = [], 0
+        for m in re.finditer(r"[.!?…]+[\"'”’)\]]*(?=\s+[\"'“‘(\[*]?[A-Z0-9])", line):
+            sents.append(line[start:m.end()].strip())
+            start = m.end()
+        sents.append(line[start:].strip())
+        for s in filter(None, sents):
+            if out and out[-1][1] == "same" and ABBR.search(out[-1][0]):
+                out[-1] = (out[-1][0] + " " + s, "same")
+            else:
+                out.append((s, "same"))
+        out[-1] = (out[-1][0], "line")  # 行の終わり
+    return [(s, "\n" if kind == "line" else " ") for s, kind in out]
+
+
+def split_parts(text):
+    """長い原文を1〜2文ずつに区切る（段落はまたがない）。短ければ1つのまま返す。"""
     text = (text or "").strip()
-    if len(text) <= size * 1.3:
+    if len(text) <= SPLIT_OVER:
         return [text]
-    pieces = []  # (区切りの前に入れる文字, 文)
-    for para in [p.strip() for p in re.split(r"\n\s*\n", text) if p.strip()]:
-        sents = [para] if len(para) <= size else re.split(r"(?<=[.!?])\s+", para)
-        for i, s in enumerate(sents):
-            pieces.append(("\n\n" if i == 0 else " ", s))
     parts = []
-    for sep, s in pieces:
-        if parts and len(parts[-1]) + len(s) <= size:
-            parts[-1] += sep + s
-        else:
-            parts.append(s)
+    for para in [p.strip() for p in re.split(r"\n\s*\n", text) if p.strip()]:
+        cur, n, sep_prev = "", 0, " "
+        for s, sep in sentences(para):
+            if cur and (len(cur) < PART_MIN or (n < 2 and len(cur) + len(s) <= PART_SIZE)):
+                cur += sep_prev + s
+                n += 1
+            else:
+                if cur:
+                    parts.append(cur)
+                cur, n = s, 1
+            sep_prev = sep
+        if cur:
+            parts.append(cur)
     return parts
 
 
@@ -290,22 +325,62 @@ def thread_src(thread):
     return json.dumps(src, ensure_ascii=False)
 
 
-def attach_parts(ja, thread):
-    """区切って訳した部分を、原文の部分と組にして ja["parts"] に入れる。数が合わない書き込みは組にしない（まとめて表示）。"""
-    raw = ja.pop("_parts", {})
+def all_texts(thread):
     texts = {"body": thread["selftext"]}
     for c in thread["comments"]:
         texts[c["id"]] = c["body"]
         for r in c["replies"]:
             texts[r["id"]] = r["body"]
+    return texts
+
+
+def missing_items(ja, thread):
+    """返答から抜けている部分を (見出し, 原文) の列で返す。長いと返答が途中で切れることがあるため。"""
+    miss = []
+    for id_, text in all_texts(thread).items():
+        en = split_parts(text)
+        if len(en) > 1:
+            got = ja["_parts"].get(id_, {})
+            key = "本文" if id_ == "body" else f"c:{id_}"
+            miss += [(f"{key}#{i + 1}", e) for i, e in enumerate(en) if not got.get(i + 1)]
+        elif id_ != "body" and not ja["comments"].get(id_):
+            miss.append((f"c:{id_}", text))
+    return miss
+
+
+FILL_PROMPT = """前に頼んだ Reddit のスレの翻訳で、訳が抜けていた部分があります。下の JSON の各部分を、前と同じルールで訳してください。
+""" + NOTE_RULE + """
+- 訳は海外の反応ブログ定番の「吹き替え調」（例:「これは最高だよ！」「彼は天才さ」「冗談だろ？」）。です・ます調や 5ch 語は使わない。意味は変えない。
+- スレのタイトル（参考）: {title}
+
+次の形のテキストだけを出力してください（前後に説明を付けない）。JSON の key をそのまま見出しにし、訳のすぐ後にその部分の解説を書く:
+=== <key>
+（訳）
+=== n:<key から "c:" を除いたもの>
+（解説。無ければこの見出しごと省く）
+  例: key が c:abc#3 → === c:abc#3 / === n:abc#3、key が 本文#2 → === 本文#2 / === n:本文#2、key が c:xyz → === c:xyz / === n:xyz
+
+部分:
+"""
+FILL_BATCH = 30  # 1回の頼み直しで送る部分の数（多すぎると、また途中で切れる）
+
+
+def attach_parts(ja, thread):
+    """区切って訳した部分を、原文の部分・解説と組にして ja["parts"] に入れる。数が合わない書き込みは組にしない（まとめて表示）。"""
+    raw = ja.pop("_parts", {})
+    pnotes = ja.pop("_pnotes", {})
+    texts = all_texts(thread)
     out = {}
     for id_, got in raw.items():
         en = split_parts(texts.get(id_, ""))
         tr = [got.get(i + 1, "") for i in range(len(en))]
+        nt = pnotes.get(id_, {})
         if len(en) > 1 and len(got) == len(en) and all(tr):
-            out[id_] = [{"en": e, "ja": t} for e, t in zip(en, tr)]
+            out[id_] = [{"en": e, "ja": t, "notes": nt.get(i + 1, [])} for i, (e, t) in enumerate(zip(en, tr))]
         else:
             log(f"  {id_}: 区切った訳の数が合わない（原文 {len(en)} / 訳 {len(got)}）→ まとめて表示")
+            key = "title" if id_ == "body" else id_  # 部分ごとの解説は、書き込み全体の解説に回す
+            ja["notes"].setdefault(key, []).extend(x for i in sorted(nt) for x in nt[i])
     ja["parts"] = out
     return ja
 
@@ -315,7 +390,7 @@ def run_claude(prompt, model):
     with tempfile.TemporaryDirectory() as tmp:
         r = subprocess.run(["claude", "-p", "--model", model, "--output-format", "text"],
                            input=prompt, capture_output=True, text=True, encoding="utf-8",
-                           cwd=tmp, timeout=600, shell=sys.platform == "win32")
+                           cwd=tmp, timeout=1200, shell=sys.platform == "win32")
     if r.returncode != 0:
         raise RuntimeError(f"claude -p failed: {r.stderr[:300] or r.stdout[:300]}")
     return r.stdout
@@ -326,9 +401,26 @@ def _ask_claude(thread, model, force=False):
     if force:  # 自分で選んだスレなので「いい話は除外」の判定は外す
         prompt = re.sub(r"先に判定:.*?(?=除外しない場合は、)", "", PROMPT, flags=re.S)
         prompt = prompt.replace("除外しない場合は、次の形", "次の形")
-    ja = parse_sections(run_claude(prompt + thread_src(thread), model))
+    raw = run_claude(prompt + thread_src(thread), model)
+    ja = parse_sections(raw)
     if ja.get("skip"):
         return ja
+    # 長い記事は返答が途中で切れて、後半が訳されないことがある。抜けた部分だけ頼み直して最後まで埋める
+    for _ in range(6):
+        miss = missing_items(ja, thread)
+        if not miss or not ja["title"]:
+            break
+        # 途中で切れた返答は最後の見出しが書きかけのことがあるので、最後の見出しは捨てて頼み直しに含める
+        cut = raw.rfind("\n===")
+        if cut > 0:
+            raw = raw[:cut]
+            ja = parse_sections(raw)
+            miss = missing_items(ja, thread)
+        log(f"  訳が抜けている部分 {len(miss)} 個を頼み直す")
+        batch = {k: v for k, v in miss[:FILL_BATCH]}
+        raw += "\n" + run_claude(FILL_PROMPT.replace("{title}", thread["title"])
+                                 + json.dumps(batch, ensure_ascii=False), model)
+        ja = parse_sections(raw)
     attach_parts(ja, thread)
     if not ja["title"]:
         raise ValueError("返答の形が違う（タイトルが無い）")
@@ -496,7 +588,8 @@ def make_article(p, cfg, force=False):
     """スレ1本を訳して data/articles/ に保存する。force=True なら「いい話は除外」の判定をしない。
     コメントが取れなければ None、除外されたら {"skip": True}、作れたら訳（ja）を返す。"""
     thread = {"id": p["id"], "subreddit": p["subreddit"], "title": p["title"],
-              "selftext": (p.get("selftext") or "")[:3000], "author": p["author"],
+              # 本文は切らない（前は 3000 字で切っていて、長い記事の後半が訳されなかった）
+              "selftext": (p.get("selftext") or "")[:40000], "author": p["author"],
               "score": p["score"], "num_comments": p["num_comments"],
               "created_utc": int(p["created_utc"]),
               # 閲覧注意のスレ（事件系）は画像を出さない。グロテスクな写真をフィードに流さないため
