@@ -21,9 +21,8 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: daily
-  cancel-in-progress: false
+# concurrency（順番待ち）は使わない。待ちが2本以上たまると古い待ちが取り消されて、続けて共有したスレが消えるため（2026-12-05）。
+# 同時に動いて push がぶつかったときは、下の「公開する」で取り直して再挑戦する
 
 jobs:
   run:
@@ -63,8 +62,25 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           git diff --cached --quiet && { echo "変更なし"; exit 0; }
+          # この実行で作った記事の元データを取っておく（push がぶつかったら、最新の状態に足し直すため）
+          mkdir -p /tmp/mine
+          git diff --cached --name-only --diff-filter=AM -- data/ | while read f; do cp "$f" /tmp/mine/; done
           git commit -m "update $(TZ=Asia/Tokyo date +%Y-%m-%d)"
-          git push
+          # 訳している間に別の実行や PC から push されていると弾かれる（2026-12-05 に記事が2回消えた）。
+          # そのときは最新を取り直し、記事を足し直してページを作り直してから、もう一度 push する
+          for i in 1 2 3 4 5; do
+            git push && exit 0
+            echo "push が弾かれたので取り直して再挑戦（$i 回目）"
+            sleep $((i * 5))
+            git fetch origin main
+            git reset --hard origin/main
+            cp /tmp/mine/*.json data/ 2>/dev/null || true
+            python tool/build.py
+            git add -A
+            git diff --cached --quiet && { echo "変更なし"; exit 0; }
+            git commit -m "update $(TZ=Asia/Tokyo date +%Y-%m-%d)"
+          done
+          exit 1
 
       # URL を渡したときだけ、できたページを Raindrop.io に保存する（失敗しても記事は公開済みなので止めない）
       - name: Raindrop に保存する
