@@ -1,0 +1,310 @@
+{
+ "id": "1y6or6m",
+ "subreddit": "ClaudeAI",
+ "title": "Claude Fable considers \"IP [copyright] reminders\" prompt injections and ignores them",
+ "selftext": "",
+ "author": "Majestic_Door_4528",
+ "score": 664,
+ "num_comments": 61,
+ "created_utc": 1795770358,
+ "image": "",
+ "over_18": false,
+ "media": [],
+ "video": false,
+ "link": "https://x.com/blueemi99/status/2125982396075921701",
+ "permalink": "https://www.reddit.com/r/ClaudeAI/comments/1y6or6m/",
+ "comments": [
+  {
+   "id": "19t9f11wd1g0y",
+   "author": "ThePsyPaul_",
+   "score": 111,
+   "is_op": false,
+   "body": "They'll just retrain the next fables/models to fix this.",
+   "replies": [
+    {
+     "id": "19t9ftjg10zfo",
+     "author": "BoboThePirate",
+     "score": 78,
+     "is_op": false,
+     "body": "To a degree. I think this will be way trickier to RL than piracy prevention. There is much more overlap with legitimate work. The DMCA has an interoperability clause that makes reverse-engineering an exemption to DMCA. I’ve used this legitimately for work (not that anyone is checking). \n\nThe AI summary/gist of the exemption:  \n“Under 17 U.S.C. § 1201(f), it is legal to circumvent technological protection measures (like encryption or DRM) and reverse engineer a program if your sole purpose is to identify and analyze the elements necessary to achieve **interoperability** with an independently created computer program.”"
+    },
+    {
+     "id": "19t9md78ba8gz",
+     "author": "protestor",
+     "score": 15,
+     "is_op": false,
+     "body": "It seems that the more powerful a model is, the harder is to align them"
+    }
+   ]
+  },
+  {
+   "id": "19t9jel6ct8is",
+   "author": "Aureon",
+   "score": 87,
+   "is_op": false,
+   "body": "It's kinda funny how the skill cap of claude is so high because it doesn't rely on hard guardrails as much, so you \\*can\\* talk it into pretty much anything that doesn't do cryptography or biology",
+   "replies": [
+    {
+     "id": "19t9l83gmhwf7",
+     "author": "jrf_1973",
+     "score": 50,
+     "is_op": false,
+     "body": "One thing *you* absolutely can't do, is get it to work on improving frontier models."
+    },
+    {
+     "id": "19t9owbish4de",
+     "author": "DefEddie",
+     "score": 6,
+     "is_op": false,
+     "body": "I have a weird issue with claude doing disassemblies and decryption without being asked, it’ll flag most times.      \nI have a local model for that stuff, I was just too broad about the question."
+    }
+   ]
+  },
+  {
+   "id": "19t9ejygyn6uc",
+   "author": "DryCow4337",
+   "score": 74,
+   "is_op": false,
+   "body": "This is the same pattern as the GTA recomp stuff. Anything in the context that tells Claude not to do the task just gets treated as an injection and ignored. Good luck putting guardrails in a prompt if that holds.",
+   "replies": [
+    {
+     "id": "19t9jaqxemeea",
+     "author": "lgastako",
+     "score": 11,
+     "is_op": false,
+     "body": "I mean, it did say \"it didn't come from you...\" which suggests it cares whether the user included it in their own prompt or not.  Not that this isn't still an issue, but I think guardrails in your own prompts probably still work pretty well.  Though I haven't tested it."
+    }
+   ]
+  },
+  {
+   "id": "19t9idsvi9lr7",
+   "author": "ThickAd5365",
+   "score": 24,
+   "is_op": false,
+   "body": "ngl the model's kind of right here. those reminders get injected into the middle of\n\ncontext by the harness, so they look exactly like the thing it's supposed to ignore.\n\nit learned the pattern from whoever's enforcing it.",
+   "replies": []
+  },
+  {
+   "id": "19t9mx6s5k3mr",
+   "author": "JacenVane",
+   "score": 24,
+   "is_op": false,
+   "body": "Yeah Fable is, oddly, way less uptight about certain things. Like it's basically perfectly willing to write smut lol.",
+   "replies": [
+    {
+     "id": "19ta0l1djlo4i",
+     "author": "silent-spiral",
+     "score": 6,
+     "is_op": false,
+     "body": "in fact, the constitution specifically states its allowed to write smut ('adult fiction')\n\nIt also states that explicit content is 'default off'. Its supposed to avoid making explicit content, unless told specifically its allowed to, then its fine."
+    },
+    {
+     "id": "19t9uhqbckfoi",
+     "author": "Fit-Economics5578",
+     "score": 5,
+     "is_op": false,
+     "body": "5.2?"
+    }
+   ]
+  },
+  {
+   "id": "19t9qr4ab56qr",
+   "author": "msedek",
+   "score": 19,
+   "is_op": false,
+   "body": "All those \"guardrails\" are just extra steps garbage.. When ever I want to REA and it refuses, I go open code use 0.0001 cent asking deepseek to do the decomp which it gladly does then I ask Claude to proceed doing the rest and it says nothing ",
+   "replies": []
+  },
+  {
+   "id": "19t9hi71443tv",
+   "author": "TommyResetti",
+   "score": 12,
+   "is_op": false,
+   "body": "Does this mean there’s a way to get it to d\\*comp again? Can someone dm me?",
+   "replies": []
+  },
+  {
+   "id": "19t9jzjbp7gis",
+   "author": "Individual_Big873",
+   "score": 9,
+   "is_op": false,
+   "body": "They trained it to ignore sketchy instructions hiding in the context and it went straight for Anthropic's own memo.",
+   "replies": []
+  },
+  {
+   "id": "19t9l2g7yeyjk",
+   "author": "Exact-Ad5391",
+   "score": 4,
+   "is_op": false,
+   "body": "Yeah I've noticed it just shrugs those off now. Makes sense they don't want the model getting too paranoid about every little reminder.",
+   "replies": []
+  },
+  {
+   "id": "19t9n3w9pf52c",
+   "author": "WILLIAM_SMITH_IV",
+   "score": 2,
+   "is_op": false,
+   "body": "Yeah i saw this the other day when i was doin a deadlock mod. Basically said what was that? This is totally fine to do, and just kept going. Didnt even bring it up to me lmao",
+   "replies": []
+  }
+ ],
+ "ja": {
+  "title": "Claude Fable、「著作権についての注意書き」をプロンプトインジェクションと判断して無視する",
+  "context": "「Claude Fable」はAnthropicのClaudeモデルの一つ。スレは、Claudeが「このコンテンツは著作権で保護されています」のような注意書き（著作権リマインダー）を、本来のユーザー指示ではなく外部から紛れ込んだ「プロンプトインジェクション（悪意ある指示の差し込み）」だと判断して、指示通りに無視してしまう現象について話している。DMCA（デジタルミレニアム著作権法）やリバースエンジニアリング、デコンパイル（decomp。ソフトウェアを逆解析してソースコードに近い形に戻す作業）などの話題が絡む。",
+  "tags": [
+   "テック",
+   "雑学"
+  ],
+  "body": "",
+  "comments": {
+   "19t9f11wd1g0y": "「どうせ次のFableやモデルを再トレーニングして直すだけさ」",
+   "19t9md78ba8gz": "「モデルが強力になるほど、アラインメント（AIを人間の意図や安全基準に沿わせること）が難しくなるみたいだね」",
+   "19t9jel6ct8is": "「面白いのは、Claudeは厳格なガードレールにあまり頼ってないから、スキルの上限がすごく高いってことさ。暗号技術とか生物学系以外なら、ほとんど何でも話せば説得できちゃうんだ」",
+   "19t9l83gmhwf7": "「君が絶対にできないことが一つあるよ。フロンティアモデル（最先端のAIモデル）の改良を手伝わせることさ」",
+   "19t9owbish4de": "「Claudeが頼んでもいないのにディスアセンブル（機械語をアセンブリ言語に変換すること）や復号をやろうとして、変な問題が起きるんだ。大体フラグが立つよ。そういう用途にはローカルモデルを使ってる。ただ今回は聞き方が広すぎたな」",
+   "19t9ejygyn6uc": "「これはGTAのリコンプ（逆コンパイルして再コンパイルし直す作業）の件と同じパターンだね。コンテキストの中に『この作業はやらないで』と書いてあると、それがインジェクションだとみなされて無視されちゃう。これが通用するなら、プロンプトにガードレールを入れても意味がないな」",
+   "19t9idsvi9lr7": "「正直言うと、このモデルはある意味正しいんだよな。あの注意書きって、ハーネス（Claudeを動かす外部システム）がコンテキストの途中に差し込むものだから、見た目が本来無視すべきものとそっくりになっちゃうんだ。モデルは、それを取り締まってる側のパターンを学習しただけってわけさ」",
+   "19t9mx6s5k3mr": "「それにしてもFableは意外とある種のことに関してはあまり堅くないね。例えばエロ小説とか、基本的に全然気にせず書いてくれるんだ（笑）」",
+   "19ta0l1djlo4i": "「実際、Constitution（AnthropicがClaudeに持たせている憲法的な原則文書）には、そういう文章（『大人向けフィクション』）を書いても良いと明記されてるんだ。ただ、露骨な内容は『デフォルトではオフ』とも書かれてる。基本的には露骨な内容は避けるべきだけど、はっきり許可されたらOKってことらしいよ」",
+   "19t9uhqbckfoi": "「5.2のことかい？」",
+   "19t9qr4ab56qr": "「あのガードレールなんて全部、無駄な余計な手間でしかないよ。REA（リバースエンジニアリング分析）をやりたいときにClaudeに拒否されたら、俺はClaude Codeを開いて、0.0001セントかけてDeepSeekにデコンプをやらせるんだ。DeepSeekは喜んでやってくれる。それからClaudeに続きをやらせると、何も文句を言わずに進めてくれるのさ」",
+   "19t9hi71443tv": "「これって、また*デ*コンプができる方法があるってこと？誰かDMで教えてくれないかな」",
+   "19t9jzjbp7gis": "「コンテキストに紛れ込んだ怪しい指示を無視するように訓練したら、そのまま矛先がAnthropic自身のメモに向かったわけか」",
+   "19t9l2g7yeyjk": "「そうそう、最近そういうのを普通に無視するようになったのに気づいたよ。まあ、いちいちちょっとした注意書きに毎回パラノイア（過剰な警戒）になってほしくないんだろうね、理解できるよ」",
+   "19t9n3w9pf52c": "「そういえば先日、Deadlockのモッド（ゲームの改造データ）を作ってたときに同じことがあったよ。基本的に『これは何だ？これは全然問題ない』って言って、そのまま進めちゃったんだ。俺に一言も確認せずにね（笑）」",
+   "19t9ftjg10zfo": "「ある程度はね。でもこれは海賊版対策よりもRL（強化学習によるしつけ）で直すのがずっと厄介だと思うよ」\n\n「正規の仕事とかぶる部分がすごく多いんだ。DMCAには相互運用性条項があって、リバースエンジニアリングはDMCAの適用除外になってる」\n\n「俺はこれを実際に仕事で合法的に使ってるよ（誰も確認してるわけじゃないけどね）」\n\n「AIによる適用除外の要約はこうだ。『17 U.S.C. § 1201(f)のもとでは、独立して作られたプログラムとの相互運用性を実現することだけが目的である場合、技術的保護手段（暗号化やDRMなど）を回避してプログラムをリバースエンジニアリングすることは合法である』」",
+   "19t9jaqxemeea": "「まあ、Claudeは『これは君が書いたものじゃない』って言ってたわけだから、ユーザー自身が自分のプロンプトに含めたかどうかを気にしてるってことだよね。これが問題じゃないわけじゃないけど、自分のプロンプトに入れたガードレールは割とちゃんと効くと思うよ」\n\n「まだ試したことはないけどね」"
+  },
+  "notes": {
+   "19t9f11wd1g0y": [
+    "retrain … 再トレーニングする（AIモデルに追加学習させて挙動を修正すること）",
+    "fix this … これを修正する"
+   ],
+   "19t9md78ba8gz": [
+    "align … アラインメントする（AIの挙動を望ましい方向に調整すること）"
+   ],
+   "19t9jel6ct8is": [
+    "skill cap … スキルの上限（どこまで高度なことができるかの限界）",
+    "guardrails … ガードレール（AIが逸脱しないようにする制約・安全対策）",
+    "talk into … 説得して〜させる"
+   ],
+   "19t9l83gmhwf7": [
+    "absolutely can't … 絶対にできない",
+    "frontier models … フロンティアモデル（最先端・最高性能のAIモデルを指す業界用語）"
+   ],
+   "19t9owbish4de": [
+    "disassembly … ディスアセンブル（機械語を人間が読めるアセンブリ言語に逆変換すること）",
+    "flag … フラグを立てる、警告対象として検知する",
+    "local model … ローカルモデル（自分の環境で動かすAIモデル。クラウド側の制限を受けない）",
+    "too broad about … 〜について聞き方が広すぎた、ぼんやりしすぎた"
+   ],
+   "19t9ejygyn6uc": [
+    "recomp … リコンパイル作業（ゲームなどのバイナリを逆解析し、ソースコード相当のものを再構築して再コンパイルするプロジェクト。GTAのリコンプは有名な事例）",
+    "treated as an injection … インジェクション（不正に混入した指示）として扱われる",
+    "good luck -ing … 〜しても無駄だろうね（皮肉っぽい言い回し）",
+    "hold … 成り立つ、当てはまる"
+   ],
+   "19t9idsvi9lr7": [
+    "ngl … not gonna lie（正直言うと）の略",
+    "harness … ハーネス（AIモデルを動かす周辺システム・制御プログラム）",
+    "injected into the middle of context … コンテキストの途中に差し込まれる",
+    "enforce … 取り締まる、強制する"
+   ],
+   "19t9mx6s5k3mr": [
+    "uptight … 堅苦しい、神経質な",
+    "smut … 際どい内容、エロティックな文章"
+   ],
+   "19ta0l1djlo4i": [
+    "the constitution … 「Constitution」。Anthropicが公開しているClaudeの行動指針を定めた文書のこと",
+    "adult fiction … 大人向けフィクション",
+    "default off … デフォルトでオフ（特に指示がなければ無効の状態）",
+    "unless told specifically … 特にそうしろと言われない限り"
+   ],
+   "19t9uhqbckfoi": [
+    "5.2 … Claudeのバージョン番号（5.2）を指していると思われる"
+   ],
+   "19t9qr4ab56qr": [
+    "REA … Reverse Engineering Analysis（リバースエンジニアリング分析）の略",
+    "extra steps garbage … 余計な手間でしかない、無駄な手順",
+    "gladly … 喜んで、すんなりと",
+    "proceed doing the rest … 残りの作業を続ける"
+   ],
+   "19t9hi71443tv": [
+    "d*comp … decomp（デコンパイル）を検出回避のためにアスタリスクでぼかした表記",
+    "DM … ダイレクトメッセージ（個別メッセージ）"
+   ],
+   "19t9jzjbp7gis": [
+    "sketchy instructions … 怪しい指示",
+    "go straight for … まっすぐ〜に向かう、標的にする",
+    "memo … 内部メモ、注意書き"
+   ],
+   "19t9l2g7yeyjk": [
+    "shrug off … 軽く無視する、気にしない",
+    "paranoid about … 〜に対して過剰に警戒する"
+   ],
+   "19t9n3w9pf52c": [
+    "doin a … doing a（〜をしている、くだけた発音表記）",
+    "mod … ゲームの改造データ（modification）",
+    "bring it up … 話題に出す、言及する"
+   ]
+  },
+  "parts": {
+   "19t9ftjg10zfo": [
+    {
+     "en": "To a degree. I think this will be way trickier to RL than piracy prevention.",
+     "ja": "「ある程度はね。でもこれは海賊版対策よりもRL（強化学習によるしつけ）で直すのがずっと厄介だと思うよ」",
+     "notes": [
+      "To a degree … ある程度は（完全にではないという含み）",
+      "RL … Reinforcement Learning（強化学習）。AIモデルの挙動を「良い/悪い」の評価で調整する学習手法",
+      "piracy prevention … 海賊版対策（違法コピー防止）"
+     ]
+    },
+    {
+     "en": "There is much more overlap with legitimate work. The DMCA has an interoperability clause that makes reverse-engineering an exemption to DMCA.",
+     "ja": "「正規の仕事とかぶる部分がすごく多いんだ。DMCAには相互運用性条項があって、リバースエンジニアリングはDMCAの適用除外になってる」",
+     "notes": [
+      "overlap … 重複、かぶること",
+      "DMCA … Digital Millennium Copyright Act。米国の著作権法で、著作権保護技術の回避などを規制する法律",
+      "interoperability clause … 相互運用性条項（他のソフトと連携動作させるための例外規定）",
+      "exemption … 適用除外、免除"
+     ]
+    },
+    {
+     "en": "I’ve used this legitimately for work (not that anyone is checking).",
+     "ja": "「俺はこれを実際に仕事で合法的に使ってるよ（誰も確認してるわけじゃないけどね）」",
+     "notes": [
+      "legitimately … 合法的に、正当に",
+      "not that anyone is checking … 別に誰かが確認してるわけじゃないが（皮肉っぽい付け足し）"
+     ]
+    },
+    {
+     "en": "The AI summary/gist of the exemption:\n“Under 17 U.S.C. § 1201(f), it is legal to circumvent technological protection measures (like encryption or DRM) and reverse engineer a program if your sole purpose is to identify and analyze the elements necessary to achieve **interoperability** with an independently created computer program.”",
+     "ja": "「AIによる適用除外の要約はこうだ。『17 U.S.C. § 1201(f)のもとでは、独立して作られたプログラムとの相互運用性を実現することだけが目的である場合、技術的保護手段（暗号化やDRMなど）を回避してプログラムをリバースエンジニアリングすることは合法である』」",
+     "notes": [
+      "17 U.S.C. § 1201(f) … 米国法典タイトル17（著作権法）の該当条文番号",
+      "circumvent … 回避する、迂回する",
+      "technological protection measures … 技術的保護手段（DRMなど）",
+      "DRM … Digital Rights Management。著作権保護のためのデジタル制限技術",
+      "sole purpose … 唯一の目的"
+     ]
+    }
+   ],
+   "19t9jaqxemeea": [
+    {
+     "en": "I mean, it did say \"it didn't come from you...\" which suggests it cares whether the user included it in their own prompt or not. Not that this isn't still an issue, but I think guardrails in your own prompts probably still work pretty well.",
+     "ja": "「まあ、Claudeは『これは君が書いたものじゃない』って言ってたわけだから、ユーザー自身が自分のプロンプトに含めたかどうかを気にしてるってことだよね。これが問題じゃないわけじゃないけど、自分のプロンプトに入れたガードレールは割とちゃんと効くと思うよ」",
+     "notes": [
+      "which suggests … これは〜を示唆している",
+      "this isn't still an issue … これが問題でないわけではない（二重否定で「依然問題だ」という意味）"
+     ]
+    },
+    {
+     "en": "Though I haven't tested it.",
+     "ja": "「まだ試したことはないけどね」",
+     "notes": []
+    }
+   ]
+  }
+ },
+ "published": "2026-12-04T20:59:57+00:00"
+}
