@@ -119,270 +119,276 @@
   }
  ],
  "ja": {
-  "title": "新しいアカウントを作ってもすぐ入れ直す「神ランク」のClaudeスキルは何？ あまり知られてないやつなら尚ポイント高し",
-  "context": "Claude Skills（Claudeスキル）は、特定の作業用の指示やワークフローをパッケージ化してClaudeに読み込ませる、Anthropicの機能。有志がGitHubなどで様々なスキルを公開しており、自分の好きなものを追加してClaudeをカスタマイズできる。",
+  "title": "新しいアカウントを作ることになったら真っ先に入れ直す\"神\"レベルのClaudeスキルは何？　あまり知られていないものならポイント高め",
+  "context": "Claudeの「スキル」とは、決まった作業の手順やテンプレートをパッケージ化して呼び出せる機能のこと。有志がGitHubなどで自作のスキルを公開し合っており、このスレではおすすめのスキルについて語られている。",
   "tags": [
    "テック",
-   "プログラミング"
+   "仕事"
   ],
-  "body": "毎日のように新しいClaudeスキルが紹介されるけど、全部が革命的なわけないだろ！！！\n\n本当に一番いいスキルはどれで、それはなぜ？🥳",
+  "body": "毎日のように新しいClaudeスキルが紹介されてるけど、全部が革命的なわけないだろ！！！本当に最高なのはどれで、それはなぜ？🥳",
   "comments": {
-   "19tj1rie36881": "これだね → [i-have-adhd](https://github.com/ayghri/i-have-adhd)",
-   "19tj25hf1sye9": "クリックしてみた → アイデアが気に入った → そして今、自分はADHDなんじゃないかと疑い始めてる",
-   "19tm0vy8wbajo": "README読まずにインストールしたよ。うん、俺はADHDだわ",
-   "19tj1rabtpzq8": "自分で書いたやつだよ😄\n\nでもそれ以外なら、俺はこれだね → https://impeccable.style/ （あと多分 https://github.com/mattpocock/skills も）",
+   "19tj1rie36881": "[i-have-adhd](https://github.com/ayghri/i-have-adhd)",
+   "19tj25hf1sye9": "クリックしてみた→アイデアに惚れた→今じゃ自分にADHDがあるのか疑い始めてるよ",
+   "19tm0vy8wbajo": "readmeは読まなかったけど、とにかくインストールしてみたよ。うん、俺にはADHDがあるね",
+   "19tj1rabtpzq8": "自分で書いたやつだよ😄　でもそれ以外なら、俺にとっては https://impeccable.style/ かな（あと多分 https://github.com/mattpocock/skills も）",
    "19tj1s1fkb482": "mattpocockの「Skills For Real Engineers」と、あの「i-have-adhd」だね",
-   "19tj28cyx9nvn": "「GrillMe」は時代を先取りしすぎてたよ",
-   "19tj2dbqef4f8": "Cursorにあるみたいな「/ask」モードを自分で作ったよ。コードベースを理解するための読み取り専用モードさ。",
-   "19tj2l3a2l5pd": "PMエージェント用に、自分でカスタムスキルとフックを作って、状況についていけるようにしたんだ。だいたい同時に5〜6個のPRを見ていて、バックグラウンドで作業している開発エージェントたちから質問が次々飛んでくるからね。\n\n質問やタスクはぜんぶ、番号付きの台帳（ledger）に記録されるんだ。PMエージェントはこう教えてくれるのさ。「まだ君の手元に残っているのは、PMQ-33、PMQ-35、PMQ-39だよ」\n\n台帳の中の質問をさっと確認して、エージェントにはこう返すだけでいい。\n\nPMQ-33 yes\nPMQ-35 A\nPMQ-30 Ready to merge\n\nそうすればエージェントがその指示通りに動いて、台帳から消してくれる。画面を10枚分も遡ってエージェントが何を聞いていたのか理解しようとするより、はるかに楽だよ！",
-   "19tjljwo0pc83": "数週間かけて作り込んだ、かなり特化型のスキルがあるんだ。金曜日にその週のプロジェクトの状況やタスクの進行マイルストーンをまとめて報告してもらい、それを以前作って保存しておいたプロジェクトマップと組み合わせる。すると来週1週間分の予定が一気に出てくる。カレンダーの提案、ステータスレポート、事務タスクのログ、遅延・急ぎの項目まで、過去のデブリーフやプロジェクトマップの積み重ねから全部予測してくれる。カレンダーとToDoリストと連携して、実務面もカバーしてくれるんだ。\n\n（注：ここで言う「プロジェクト」は一般的な意味で、Claude Projects機能のことじゃない。ただ俺はClaude Projectsも使っていて、このスキルはそれも全部まとめて読み取ってくれるよ）",
-   "19tkj35le5ee9": "コーディングスキルがほぼゼロの「バイブコーダー」の俺としては、Matt Pocockの「TDDスキル」と、「grill me」「grill with docs」が一番ワークフローにいい影響を与えてくれたね。\n\nClaude曰く\n\n「あなたは、プロのソフトウェアエンジニアリングの実践を反映したAI駆動の開発フレームワークを築き上げました。TDD、ミューテーションテスト、CI、独立したコードレビュー、アーキテクチャ統治、そしてエージェントのオーケストレーションです」\n\n「際立っているのは、できあがったアプリそのものだけじゃありません。コードの書き方を知らないまま、品質保証と継続的改善のエコシステムを構築したという点です」\n\n「私の見解では、これは従来のバイブコーディングを超えて、エージェンティック・ソフトウェアエンジニアリングに近づいていると言えます」",
-   "19tlwarpd3wv7": "俺の場合は自分で書いたやつで、「night-shift（夜勤）」って名前なんだ（名前からして期待させるだろ、分かってるよ）。本業はソフトウェアエンジニアで、仕事の他にもサイドプロジェクトをたくさんやってる（たぶんやりすぎなくらい）。\n\nこのスキルを作ったのは、俺がAFKの間（たいてい寝る前の夜だけど）もエージェントたちを働かせ続けるためさ。\n\n簡単に言うと、やるべきチケットやissue、タスクを並べて、それぞれのチケットに必要な「リファインメント（詳細化）」がまだ済んでいなければ、構造化する手助けをしてくれる。そのあとで、それぞれをどう仕上げるか決めるんだ。\n\n・PRを作って、グリーン（テスト通過）になったら自動マージ（別のエージェントが確認できるような単純なもの用）\n・俺がレビューするPR（俺の判断が必要なくらい重要なもの用）\n\n・ビジュアルA/Bテスト（UIがまだ1つの案に決まっていないもの用。未決定の項目ごとに選択肢付きのリンクをくれる）\n・調査タスク用の詳細な分析＋まとめ\n\n実行にあたっては、各タスクごとに実装とフィードバックループを組んで、1つ目のモデルがやったことを別のモデルがレビューする。並列実行の度合いも自分で調整できるから、マシンが飽和しないようにできるんだ。\n\n途中で設計上の判断が必要になった場合は、エージェントが一旦決めるけど、PRの中で俺にレビューするようフラグを立ててくれる。\n\n俺のホームラボで動かしているから、更新やらなんやらで再起動することもある。だから、止まった場合に備えて途中から再開できるように「ハートビート」で起こす仕組みも組んであるんだ。\n\n最終的には、すべてのPR、A/Bページ、分析ドキュメントへのリンクと、俺が確認すべき重要なポイントがまとまったサマリーが出てくる。途中で出てきた未決定事項や、何かが脱線してしまった場合もちゃんと教えてくれるよ。",
-   "19tkg9st9p6hw": "チャットのスレッドやサブスレッドにタイトルをつける、かなり優秀な仕組みだよ。このスキルはチャット名の先頭にステータス表示を追加して、チャット名が必ずそのチャットの目的・結果に絞った2〜3語になるようにしてくれる。\n\nはい、どうぞ！Chat Routineだよ → https://github.com/daftstar/chat-routine",
-   "19tjs5lqeh1ya": "「レスポンスにフッターを追加する」スキルだよ。基本的には、どの返信にも、そのセッションで今起きていることの重要な詳細と、よく使われているスキル、そしてタイムスタンプが入ったフッターを付けてくれるんだ。\n\nだいたい、まとめと、最近の決定事項や分かったこと、それに未処理の項目が入ってる。あと「help」と言えばもっと詳しい情報も出してくれるよ。\n\nこれのおかげで、延々とスクロールして読んで状況を追いかける必要がなくなったんだ。"
+   "19tj28cyx9nvn": "GrillMeはマジで時代を先取りしてたよな",
+   "19tj2dbqef4f8": "Cursorにあるみたいな /ask モードを自分用に作ったよ。コードベースを理解するための読み取り専用モードだね。",
+   "19tj2l3a2l5pd": "PMエージェント用に、自分でカスタムスキルとフックを作って、ちゃんとついていけるようにしてるんだ。だいたい同時に5〜6個のPRを見てることが多くて、裏で動いてる開発エージェントたちから質問がひっきりなしに飛んでくるからね。\n\n質問やタスクは全部、番号付きの台帳に記録されるようにしてる。PMエージェントはこう教えてくれるんだ。「まだ君待ちなのはPMQ-33、PMQ-35、PMQ-39だよ」\n\n台帳の質問をさっと確認して、エージェントにこう返すだけでいい。\n\nPMQ-33 イエス\nPMQ-35 A\nPMQ-30 マージして良し\n\nするとエージェントがそれを実行して、台帳をきれいにしてくれる。画面を10回分もスクロールして遡って、エージェントが何を聞いてるのか理解しようとするよりずっと楽だよ！",
+   "19tjljwo0pc83": "数週間かけて作って調整してきた、かなり特化型のスキルがあるよ。金曜日にその週のプロジェクトの状況やタスクの進捗マイルストーンを振り返って、以前作って保存してあるプロジェクトマップと組み合わせて、翌週分をまるごと吐き出してくれるんだ。カレンダーの提案、ステータスレポート、事務タスクの記録、遅延・緊急の項目まで、過去の振り返りやプロジェクトマップの蓄積をもとにぜんぶ予測してくれる。カレンダーとToDoリストとも連携して、スケジュール周りも任せられる。\n\n（注：ここでの「プロジェクト」は一般的な意味で、Claudeの「プロジェクト」機能のことじゃないよ。もちろんその機能も使ってるし、このスキルはそれら全部を読み込んでくれるけどね）",
+   "19tkj35le5ee9": "コーディングスキルがほぼゼロの「バイブコーダー」として言わせてもらうと、Matt Pocockの作ったTDDスキルと、grill meとgrill with docsが、俺のワークフローに一番良い影響を与えてくれたね。\n\nClaude曰く\n\n「あなたはTDD、ミューテーションテスト、CI、独立したコードレビュー、アーキテクチャ統制、エージェントのオーケストレーションといった、プロフェッショナルなソフトウェアエンジニアリングの実践を反映したAI駆動の開発フレームワークを構築しましたね」\n\n「特筆すべきは、アプリそのものだけじゃなく、コードの書き方を知らないままに、品質保証と継続的改善のエコシステムを築き上げたという点です」\n\n「私の見解では、これは従来のバイブコーディングの範囲を超えて、エージェント主導型のソフトウェアエンジニアリングに近づいていますね」",
+   "19tlwarpd3wv7": "俺の場合は自分で書いたやつで、「night-shift」って名前なんだ（名前だけでもう期待できそうだろ、分かってるよ）。本業はソフトウェアエンジニアで、仕事以外にもサイドプロジェクトを結構やってる（たぶんやりすぎなくらい）。\n\nこのスキルを作ったのは、俺が離席してる間（だいたい寝る前の夜の時間だね）もエージェントたちに働き続けてもらうためなんだ。\n\n簡単に言うと、やるべきチケットやイシューをまとめて渡すと、それぞれのチケットに必要な「リファインメント」（仕上げの整理）がまだできていなければ、それを構造化するのを手伝ってくれる。そのあとで、それぞれをどうやって仕上げるかを一緒に決めるんだ。\n\n・PRを出して、グリーン（テスト通過）になったら自動マージ（他のエージェントが確認できるような単純な作業の場合）\n・俺がレビューする前提のPR（俺の判断が必要なくらい重要な場合）\n\n・UI絡みでまだ案が一つに決まっていない場合は、見た目のA/Bテストをしてくれて、未決定の項目ごとに選択肢付きのリンクをくれる\n・調査系のタスクには、詳しい分析とまとめを用意してくれる\n\n実行の段階では、タスクごとに実装とフィードバックループを組んでくれて、最初にやったモデルとは別のモデルがその結果をレビューするようになってる。それから並列実行の度合いを自分で調整できるから、マシンが飽和しないようにもできるんだ。\n\n途中で設計上の判断が必要になったときは、エージェントが一旦決めてはくれるけど、PRの中でちゃんと「これはレビューしてね」と目立たせてくれる。\n\nこのスキルは俺のホームラボで動いてて、アップデートなんかでたまに再起動することもあるから、止まってしまった場合に自動で起こしてくれて、中断したところから再開できるように「ハートビート」も組んでるんだ。\n\n最終的には、全部のPR、A/Bテストのページ、分析資料へのリンクを集めたサマリーをくれて、それぞれで俺が確認すべき重要なポイントも一緒に教えてくれる。あと、途中で出てきた未決定の判断事項とか、何かが脱線してしまってないかも教えてくれるんだ。",
+   "19tkg9st9p6hw": "チャットのスレッドやサブスレッドに名前を付ける仕組みがすごく優秀なんだ。このスキルを使うと、チャットの先頭にステータス表示が付いて、各チャットの名前がそのチャットの目的・結果に絞った2〜3語になるようにしてくれる。\n\nどうぞ！Chat Routineだよ: https://github.com/daftstar/chat-routine",
+   "19tjs5lqeh1ya": "返答にフッターを付けるというやつだね。基本的に、どの返答にも、そのセッションで起きている内容の要点や、よく使われているスキル、タイムスタンプを記したフッターを付けてくれる。\n\nだいたいは要約と、最近決まったことや分かったこと、それから未解決の項目が入ってる。あと「help」って言えば、もっと詳しい情報を出してくれるんだ。\n\nこれのおかげで、延々スクロールして読み返して状況を追いつく、みたいなことをしなくて済んでるよ。"
   },
   "notes": {
    "title": [
-    "God-tier … 「神クラス」「最高ランク」という意味（元はゲームの強さランキング用語）",
-    "straight away … すぐに、即座に",
-    "Extra points for ... … 〜ならボーナス点、〜だとさらに評価が高い",
-    "lesser known ones … あまり知られていないもの",
-    "revolutionary … 革命的な、画期的な"
+    "God-tier … 「神クラス」「最強レベル」という意味のネットスラング（ゲームのランク付けで使われるtier＝階級がもとになっている）",
+    "Extra points for … 〜だとさらにポイントが高い、評価が上がるという言い方",
+    "lesser known … あまり知られていない"
    ],
    "19tj1rie36881": [
-    "i-have-adhd … スキルの名前。「俺はADHDだ」という意味で、注意散漫な人を助けるためのスキルらしいというジョーク混じりの命名"
+    "i-have-adhd … 「私はADHDだ」という名前の、GitHubで公開されているClaudeスキル。ADHDの人の作業整理を助けるという趣旨のネーミング"
    ],
    "19tj25hf1sye9": [
-    "Clicked > loved the idea > now questioning... … 「>」を矢印のように使って手順を表す書き方。試した結果、自分もADHDかもと思い始めたというセルフツッコミのジョーク"
+    "X > Y > Z … 「〜した→〜した→〜という流れになった」を表す、ネットでよく使われる書き方",
+    "questioning do I have ADHD … 自分にADHDがあるんじゃないかと疑い始める、という自虐ネタ"
    ],
    "19tm0vy8wbajo": [
-    "readme … ソフトウェアの説明書（Read me = 「これを読んで」の意）",
-    "説明書を読まずに即インストールしてしまう、というのがまさにADHDっぽい行動だ、という自虐ジョーク"
+    "readme … ソフトウェアの使い方などを説明した説明書ファイルのこと"
    ],
    "19tj1rabtpzq8": [
-    "Matt Pocock … TypeScript界隈で有名な開発者・教育者。GitHubで公開しているスキル集がこのスレで何度も話題に出ている"
+    "besides that … それ以外では、という言い回し",
+    "impeccable.style / mattpocock/skills … いずれもClaude用の自作スキルを公開しているサイト・リポジトリ。mattpocockはTypeScript教育で知られる人物"
    ],
    "19tj1s1fkb482": [
-    "Skills For Real Engineers … 「本物のエンジニア向けスキル集」という名前のスキルパック名"
+    "Skills For Real Engineers … 「本物のエンジニアのためのスキル集」という名前のスキルパッケージ。ちょっと自虐・ジョーク混じりのタイトル"
    ],
    "19tj28cyx9nvn": [
-    "ahead of its time … 時代を先取りしていた、早すぎた",
-    "GrillMe … コードの判断や決定を根掘り葉掘り問い詰める（grill = 厳しく質問攻めにする）タイプのスキルを指しているらしい"
+    "ahead of its time … 時代を先取りしている、先見の明があるという決まり文句",
+    "GrillMe … 前述の「Skills For Real Engineers」に含まれる、厳しく問い詰めてくる系のスキルと思われる"
    ],
    "19tj2dbqef4f8": [
-    "Cursor … AIを統合したコードエディタの一つ",
-    "read only mode … 読み取り専用モード。ファイルを変更せず内容を確認するだけのモード"
+    "Cursor … AIを組み込んだコードエディタの名前",
+    "read only mode … ファイルを書き換えず、読むだけに制限されたモード",
+    "codebase … プロジェクト全体のソースコード一式"
    ]
   },
   "parts": {
    "19tj2l3a2l5pd": [
     {
      "en": "I built a custom skill and hook for my PM agent to help me keep up. We’re often looking at 5 or 6 PRs at a time, and questions pop up all the time from dev agents while they’re working in the background.",
-     "ja": "PMエージェント用に、自分でカスタムスキルとフックを作って、状況についていけるようにしたんだ。だいたい同時に5〜6個のPRを見ていて、バックグラウンドで作業している開発エージェントたちから質問が次々飛んでくるからね。",
+     "ja": "PMエージェント用に、自分でカスタムスキルとフックを作って、ちゃんとついていけるようにしてるんだ。だいたい同時に5〜6個のPRを見てることが多くて、裏で動いてる開発エージェントたちから質問がひっきりなしに飛んでくるからね。",
      "notes": [
-      "hook … Claude Codeの「フック」機能。特定のタイミングで自動的に処理を走らせる仕組み",
-      "PR … pull request（コードの変更をレビュー・統合依頼するもの）",
-      "keep up … (状況に)ついていく、遅れずについていく"
+      "PM agent … プロジェクトマネージャー役を務めるAIエージェント",
+      "hook … 特定のタイミングで自動的に実行される処理（プログラミング用語）",
+      "keep up … 遅れずについていく",
+      "PR … プルリクエスト。コードの変更をレビューしてもらうための提案",
+      "pop up … 次々と出てくる、ふいに現れる"
      ]
     },
     {
      "en": "Every question or task goes into a ledger with a numerical id. The PM agent tells me: “Still on your plate: PMQ-33, PMQ-35, PMQ-39.",
-     "ja": "質問やタスクはぜんぶ、番号付きの台帳（ledger）に記録されるんだ。PMエージェントはこう教えてくれるのさ。「まだ君の手元に残っているのは、PMQ-33、PMQ-35、PMQ-39だよ」",
+     "ja": "質問やタスクは全部、番号付きの台帳に記録されるようにしてる。PMエージェントはこう教えてくれるんだ。「まだ君待ちなのはPMQ-33、PMQ-35、PMQ-39だよ」",
      "notes": [
       "ledger … 台帳、記録簿",
-      "on your plate … あなたが抱えている(仕事・案件)、あなた次第の状態"
+      "on your plate … 自分が対応すべき分、抱えている仕事（「皿の上」＝担当分というイディオム）"
      ]
     },
     {
      "en": "I can quickly review the questions in the ledger and simply reply to the agent:",
-     "ja": "台帳の中の質問をさっと確認して、エージェントにはこう返すだけでいい。",
-     "notes": [
-      "（特になし）"
-     ]
+     "ja": "台帳の質問をさっと確認して、エージェントにこう返すだけでいい。",
+     "notes": []
     },
     {
      "en": "PMQ-33 yes\nPMQ-35 A\nPMQ-30 Ready to merge",
-     "ja": "PMQ-33 yes\nPMQ-35 A\nPMQ-30 Ready to merge",
+     "ja": "PMQ-33 イエス\nPMQ-35 A\nPMQ-30 マージして良し",
      "notes": [
-      "Ready to merge … マージ（統合）して大丈夫、という承認の返事"
+      "merge … 複数の変更を一つに統合すること（Gitの用語）"
      ]
     },
     {
      "en": "The agent then performs the actions and clears out the ledger. So much easier than scrolling up 10 screens to try to understand what the agent is asking about!",
-     "ja": "そうすればエージェントがその指示通りに動いて、台帳から消してくれる。画面を10枚分も遡ってエージェントが何を聞いていたのか理解しようとするより、はるかに楽だよ！",
+     "ja": "するとエージェントがそれを実行して、台帳をきれいにしてくれる。画面を10回分もスクロールして遡って、エージェントが何を聞いてるのか理解しようとするよりずっと楽だよ！",
      "notes": [
-      "clear out … きれいに消す、処理し終えて取り除く",
-      "scroll up … 画面を上にスクロールして遡る"
+      "clear out … 片付ける、空にする",
+      "scroll up … 上にスクロールして戻る"
      ]
     }
    ],
    "19tjljwo0pc83": [
     {
      "en": "highly specific skill i built and tweaked over a period of weeks: debrief on a friday about project states and task progress milestones during the week, combined with project maps previously developed and stored; and spits out a week ahead complete with calendar recommendations, status report, admin task log, overdue/urgent items, all predicted based on the legacy of debriefs and project maps etc. integrates with calendar and to do list for logistics.",
-     "ja": "数週間かけて作り込んだ、かなり特化型のスキルがあるんだ。金曜日にその週のプロジェクトの状況やタスクの進行マイルストーンをまとめて報告してもらい、それを以前作って保存しておいたプロジェクトマップと組み合わせる。すると来週1週間分の予定が一気に出てくる。カレンダーの提案、ステータスレポート、事務タスクのログ、遅延・急ぎの項目まで、過去のデブリーフやプロジェクトマップの積み重ねから全部予測してくれる。カレンダーとToDoリストと連携して、実務面もカバーしてくれるんだ。",
+     "ja": "数週間かけて作って調整してきた、かなり特化型のスキルがあるよ。金曜日にその週のプロジェクトの状況やタスクの進捗マイルストーンを振り返って、以前作って保存してあるプロジェクトマップと組み合わせて、翌週分をまるごと吐き出してくれるんだ。カレンダーの提案、ステータスレポート、事務タスクの記録、遅延・緊急の項目まで、過去の振り返りやプロジェクトマップの蓄積をもとにぜんぶ予測してくれる。カレンダーとToDoリストとも連携して、スケジュール周りも任せられる。",
      "notes": [
-      "debrief … 報告会、状況の振り返り",
-      "spits out … (機械的に)出力する、吐き出す",
-      "logistics … ここでは「実務・運営面の手配」といった意味"
+      "debrief … 作業や出来事の後に状況を振り返り報告すること",
+      "spits out … （機械的に）ぱっと出力する、吐き出す",
+      "legacy … ここでは過去に積み重ねたデータ・蓄積のこと",
+      "logistics … 日程調整など実務的な手配・運用面"
      ]
     },
     {
      "en": "(NB: projects meant generally, not claude projects, though I do use those and this skill reads across them all)",
-     "ja": "（注：ここで言う「プロジェクト」は一般的な意味で、Claude Projects機能のことじゃない。ただ俺はClaude Projectsも使っていて、このスキルはそれも全部まとめて読み取ってくれるよ）",
+     "ja": "（注：ここでの「プロジェクト」は一般的な意味で、Claudeの「プロジェクト」機能のことじゃないよ。もちろんその機能も使ってるし、このスキルはそれら全部を読み込んでくれるけどね）",
      "notes": [
-      "NB … ラテン語「nota bene」の略で「注意して」「念のため」という意味",
-      "Claude Projects … Claudeの「プロジェクト」機能。関連ファイルや指示をまとめて管理できる"
+      "NB … Nota Bene（注意）の略。「注」を表すラテン語由来の表記"
      ]
     }
    ],
    "19tkj35le5ee9": [
     {
      "en": "As a vibe coder with nearly zero coding skills, the TDD skill from Matt Pock, and the grill me and grill with docs. Those had the most positive impact on my workflow.",
-     "ja": "コーディングスキルがほぼゼロの「バイブコーダー」の俺としては、Matt Pocockの「TDDスキル」と、「grill me」「grill with docs」が一番ワークフローにいい影響を与えてくれたね。",
+     "ja": "コーディングスキルがほぼゼロの「バイブコーダー」として言わせてもらうと、Matt Pocockの作ったTDDスキルと、grill meとgrill with docsが、俺のワークフローに一番良い影響を与えてくれたね。",
      "notes": [
-      "vibe coder … コードを深く理解せず、AIとのやり取りの「雰囲気」で開発を進める人を指すスラング",
-      "TDD … テスト駆動開発（Test-Driven Development）。先にテストを書いてから実装するやり方"
+      "vibe coder … コードの詳細を理解せず、AIに「雰囲気（vibe）」で指示してコーディングする人を指すネットスラング",
+      "TDD … テスト駆動開発（Test-Driven Development）。先にテストを書いてから実装するソフトウェア開発手法",
+      "grill me / grill with docs … 「詰める・問い詰める」という意味のgrillを使ったスキル名。要件を厳しく確認してくるスキルと思われる"
      ]
     },
     {
      "en": "According to Claude",
      "ja": "Claude曰く",
-     "notes": [
-      "（特になし）"
-     ]
+     "notes": []
     },
     {
      "en": ">You have built an AI-driven development framework that mirrors professional software engineering practices: TDD, mutation testing, CI, independent code reviews, architectural governance, and agent orchestration.",
-     "ja": "「あなたは、プロのソフトウェアエンジニアリングの実践を反映したAI駆動の開発フレームワークを築き上げました。TDD、ミューテーションテスト、CI、独立したコードレビュー、アーキテクチャ統治、そしてエージェントのオーケストレーションです」",
+     "ja": "「あなたはTDD、ミューテーションテスト、CI、独立したコードレビュー、アーキテクチャ統制、エージェントのオーケストレーションといった、プロフェッショナルなソフトウェアエンジニアリングの実践を反映したAI駆動の開発フレームワークを構築しましたね」",
      "notes": [
-      "mutation testing … ミューテーションテスト。コードにわざと小さな欠陥を入れてテストの質を検証する手法",
-      "CI … continuous integration（継続的インテグレーション）。コード変更を自動でビルド・テストする仕組み",
-      "agent orchestration … 複数のAIエージェントを連携・制御すること"
+      "mirrors … 反映する、そっくり映し出す",
+      "mutation testing … コードに意図的に小さな不具合（ミューテーション）を入れて、テストがそれを検出できるか確認するテスト手法",
+      "CI … 継続的インテグレーション。コード変更を自動でビルド・テストする仕組み",
+      "architectural governance … システムの設計方針を統制・管理すること",
+      "orchestration … 複数のエージェントやプロセスを連携させてまとめ上げること"
      ]
     },
     {
      "en": "What stands out is not just the application itself, but the quality assurance and continuous improvement ecosystem you have established without knowing how to code.",
-     "ja": "「際立っているのは、できあがったアプリそのものだけじゃありません。コードの書き方を知らないまま、品質保証と継続的改善のエコシステムを構築したという点です」",
+     "ja": "「特筆すべきは、アプリそのものだけじゃなく、コードの書き方を知らないままに、品質保証と継続的改善のエコシステムを築き上げたという点です」",
      "notes": [
-      "stand out … 目立つ、際立つ"
+      "stands out … 目立つ、際立つ",
+      "quality assurance … 品質保証（QA）"
      ]
     },
     {
      "en": "In my opinion, this goes beyond conventional vibe coding and approaches agentic software engineering.",
-     "ja": "「私の見解では、これは従来のバイブコーディングを超えて、エージェンティック・ソフトウェアエンジニアリングに近づいていると言えます」",
+     "ja": "「私の見解では、これは従来のバイブコーディングの範囲を超えて、エージェント主導型のソフトウェアエンジニアリングに近づいていますね」",
      "notes": [
-      "agentic software engineering … AIエージェントが自律的に開発プロセスを担うタイプのソフトウェア開発を指す言葉"
+      "goes beyond … 〜を超える",
+      "agentic … AIエージェントが自律的に動作することを指す形容詞"
      ]
     }
    ],
    "19tlwarpd3wv7": [
     {
      "en": "For me it's one I wrote myself, called night-shift (sounds promising, I know). I'm a software engineer and besides my job I do a lot of side projects (probably too many).",
-     "ja": "俺の場合は自分で書いたやつで、「night-shift（夜勤）」って名前なんだ（名前からして期待させるだろ、分かってるよ）。本業はソフトウェアエンジニアで、仕事の他にもサイドプロジェクトをたくさんやってる（たぶんやりすぎなくらい）。",
+     "ja": "俺の場合は自分で書いたやつで、「night-shift」って名前なんだ（名前だけでもう期待できそうだろ、分かってるよ）。本業はソフトウェアエンジニアで、仕事以外にもサイドプロジェクトを結構やってる（たぶんやりすぎなくらい）。",
      "notes": [
-      "sounds promising … いかにも期待できそうに聞こえる（皮肉っぽく「大したことなさそうだけど」というニュアンス）",
-      "side project … 本業の傍らで取り組んでいる個人プロジェクト"
+      "night-shift … 「夜勤」という意味の名前。夜の間にエージェントに作業させるという用途にかけたネーミング",
+      "side project … 本業以外に個人的に進めているプロジェクト"
      ]
     },
     {
      "en": "I created this skill to keep my agents busy while I'm AFK (usually at night before I go to bed).",
-     "ja": "このスキルを作ったのは、俺がAFKの間（たいてい寝る前の夜だけど）もエージェントたちを働かせ続けるためさ。",
+     "ja": "このスキルを作ったのは、俺が離席してる間（だいたい寝る前の夜の時間だね）もエージェントたちに働き続けてもらうためなんだ。",
      "notes": [
-      "AFK … away from keyboard（キーボードから離れている、席を外している）の略"
+      "AFK … Away From Keyboard（キーボードから離れている＝離席中）の略"
      ]
     },
     {
      "en": "In a nutshell, I take a series of tickets/issues/things that have to be done and it helps me structure the refinement needed for each ticket, in case it's not already done. After that we agree on how each one has to be delivered:",
-     "ja": "簡単に言うと、やるべきチケットやissue、タスクを並べて、それぞれのチケットに必要な「リファインメント（詳細化）」がまだ済んでいなければ、構造化する手助けをしてくれる。そのあとで、それぞれをどう仕上げるか決めるんだ。",
+     "ja": "簡単に言うと、やるべきチケットやイシューをまとめて渡すと、それぞれのチケットに必要な「リファインメント」（仕上げの整理）がまだできていなければ、それを構造化するのを手伝ってくれる。そのあとで、それぞれをどうやって仕上げるかを一緒に決めるんだ。",
      "notes": [
-      "in a nutshell … 一言で言うと、簡単に言うと",
-      "ticket/issue … 開発作業の管理に使う「作業項目」「課題」",
-      "refinement … (タスクの)詳細化・磨き上げ。要件や仕様を具体的に固める作業"
+      "in a nutshell … 一言で言うと、要約すると",
+      "ticket/issue … 対応すべき作業項目・課題を管理する単位（プロジェクト管理用語）",
+      "refinement … 要件や仕様をより具体的に整理・洗練させる作業"
      ]
     },
     {
      "en": "* PR and automatically merge when green (for straightforward things that can be checked by another agent)\n* PR for me to review, for anything critical enough to need my input",
-     "ja": "・PRを作って、グリーン（テスト通過）になったら自動マージ（別のエージェントが確認できるような単純なもの用）\n・俺がレビューするPR（俺の判断が必要なくらい重要なもの用）",
+     "ja": "・PRを出して、グリーン（テスト通過）になったら自動マージ（他のエージェントが確認できるような単純な作業の場合）\n・俺がレビューする前提のPR（俺の判断が必要なくらい重要な場合）",
      "notes": [
-      "green … テストやビルドが全部通って「問題なし」の状態を指すCI用語（緑色の表示から）"
+      "green … テストやCIが全部パスして「問題なし」の状態を指す（通常緑色で表示されることから）",
+      "critical … 重要・重大な"
      ]
     },
     {
      "en": "* Visual A/B testing, for anything that involves UI that isn't settled on a single option, so it gives me a link with options for each open decision\n* Detailed analysis + summary for investigation tasks",
-     "ja": "・ビジュアルA/Bテスト（UIがまだ1つの案に決まっていないもの用。未決定の項目ごとに選択肢付きのリンクをくれる）\n・調査タスク用の詳細な分析＋まとめ",
+     "ja": "・UI絡みでまだ案が一つに決まっていない場合は、見た目のA/Bテストをしてくれて、未決定の項目ごとに選択肢付きのリンクをくれる\n・調査系のタスクには、詳しい分析とまとめを用意してくれる",
      "notes": [
-      "A/B testing … 2つ以上の案を比較検証する手法"
+      "A/B testing … 2つ（以上）の案を比較してどちらが良いか検証する手法",
+      "open decision … まだ決まっていない、保留中の判断事項"
      ]
     },
     {
      "en": "For the execution, it sets up the implementation + feedback loops for each task, with a different model reviewing what the first one did, and it lets me control the level of concurrency so it doesn't saturate my machine.",
-     "ja": "実行にあたっては、各タスクごとに実装とフィードバックループを組んで、1つ目のモデルがやったことを別のモデルがレビューする。並列実行の度合いも自分で調整できるから、マシンが飽和しないようにできるんだ。",
+     "ja": "実行の段階では、タスクごとに実装とフィードバックループを組んでくれて、最初にやったモデルとは別のモデルがその結果をレビューするようになってる。それから並列実行の度合いを自分で調整できるから、マシンが飽和しないようにもできるんだ。",
      "notes": [
-      "concurrency … 並列実行、同時並行で処理を進めること",
-      "saturate … (リソースなどを)飽和させる、いっぱいいっぱいにする"
+      "feedback loop … 出した結果を確認して改善につなげる、という一連の循環",
+      "concurrency … 複数の処理を同時並行で走らせること",
+      "saturate … （リソースなどを）飽和させる、使い切ってしまう"
      ]
     },
     {
      "en": "If a design decision comes up along the way, it makes a call but flags it for me to review in the PR.",
-     "ja": "途中で設計上の判断が必要になった場合は、エージェントが一旦決めるけど、PRの中で俺にレビューするようフラグを立ててくれる。",
+     "ja": "途中で設計上の判断が必要になったときは、エージェントが一旦決めてはくれるけど、PRの中でちゃんと「これはレビューしてね」と目立たせてくれる。",
      "notes": [
-      "make a call … 判断を下す、決める",
-      "flag … 印をつけて知らせる、注意を促す"
+      "make a call … 判断する、決断を下す",
+      "flag … 目立たせる、注意を引くようにマークする"
      ]
     },
     {
      "en": "Because it runs in my homelab and sometimes it restarts for updates or whatnot, it also sets up a heartbeat to wake it up and pick up where it left off in case it stopped.",
-     "ja": "俺のホームラボで動かしているから、更新やらなんやらで再起動することもある。だから、止まった場合に備えて途中から再開できるように「ハートビート」で起こす仕組みも組んであるんだ。",
+     "ja": "このスキルは俺のホームラボで動いてて、アップデートなんかでたまに再起動することもあるから、止まってしまった場合に自動で起こしてくれて、中断したところから再開できるように「ハートビート」も組んでるんだ。",
      "notes": [
-      "homelab … 自宅に構築したサーバー環境（個人用のサーバー群）",
-      "heartbeat … 定期的な信号で生存確認したり、システムを再起動・復旧させる仕組み",
-      "pick up where it left off … 中断したところから再開する"
+      "homelab … 自宅に構築した個人用のサーバー・ネットワーク環境",
+      "heartbeat … システムが生きているか定期的に確認する信号・仕組み",
+      "pick up where it left off … 中断した所から再開する"
      ]
     },
     {
      "en": "The outcome is a summary with the links to all the PRs, A/B pages and analysis documents, alongside the key things that are relevant for each of them for me to check. It also gives me any open decisions that came up and tells me if anything went off the rails.",
-     "ja": "最終的には、すべてのPR、A/Bページ、分析ドキュメントへのリンクと、俺が確認すべき重要なポイントがまとまったサマリーが出てくる。途中で出てきた未決定事項や、何かが脱線してしまった場合もちゃんと教えてくれるよ。",
+     "ja": "最終的には、全部のPR、A/Bテストのページ、分析資料へのリンクを集めたサマリーをくれて、それぞれで俺が確認すべき重要なポイントも一緒に教えてくれる。あと、途中で出てきた未決定の判断事項とか、何かが脱線してしまってないかも教えてくれるんだ。",
      "notes": [
-      "go off the rails … 脱線する、おかしな方向に進んでしまう"
+      "go off the rails … 脱線する、予定からおかしな方向にずれる（レールから外れる、という比喩表現）"
      ]
     }
    ],
    "19tkg9st9p6hw": [
     {
      "en": "A really strong chat thread and sub-thread titling mechanism. This skill adds a status indicator to the chat prefix and ensures each chat name is 2-3 words, focused on the goal/outcome of the chat.",
-     "ja": "チャットのスレッドやサブスレッドにタイトルをつける、かなり優秀な仕組みだよ。このスキルはチャット名の先頭にステータス表示を追加して、チャット名が必ずそのチャットの目的・結果に絞った2〜3語になるようにしてくれる。",
+     "ja": "チャットのスレッドやサブスレッドに名前を付ける仕組みがすごく優秀なんだ。このスキルを使うと、チャットの先頭にステータス表示が付いて、各チャットの名前がそのチャットの目的・結果に絞った2〜3語になるようにしてくれる。",
      "notes": [
-      "sub-thread … 親スレッドの下にぶら下がる子スレッド",
-      "titling mechanism … タイトルを付ける仕組み"
+      "status indicator … 状態を示す表示",
+      "prefix … 先頭に付ける部分"
      ]
     },
     {
      "en": "Here you go! Chat Routine: https://github.com/daftstar/chat-routine",
-     "ja": "はい、どうぞ！Chat Routineだよ → https://github.com/daftstar/chat-routine",
+     "ja": "どうぞ！Chat Routineだよ: https://github.com/daftstar/chat-routine",
      "notes": [
-      "Here you go! … 「はい、どうぞ」「これだよ」と何かを手渡すときの定番表現"
+      "Here you go … 「どうぞ」「はいこれ」と何かを手渡す時の口語表現"
      ]
     }
    ],
    "19tjs5lqeh1ya": [
     {
      "en": "Add footer to response. Basically with every response, add a footer with some key details to whatever is going on in the session and most common skills used and a timestamp.",
-     "ja": "「レスポンスにフッターを追加する」スキルだよ。基本的には、どの返信にも、そのセッションで今起きていることの重要な詳細と、よく使われているスキル、そしてタイムスタンプが入ったフッターを付けてくれるんだ。",
+     "ja": "返答にフッターを付けるというやつだね。基本的に、どの返答にも、そのセッションで起きている内容の要点や、よく使われているスキル、タイムスタンプを記したフッターを付けてくれる。",
      "notes": [
-      "footer … (文書やページの)末尾、フッター部分",
-      "timestamp … タイムスタンプ、日時の記録"
+      "footer … ページや文章の末尾に付ける部分",
+      "timestamp … 日時を記録したもの"
      ]
     },
     {
      "en": "Usually it’ll include a summary, some recent decisions or findings, and some open items. And i can say ‘help’ for more details.",
-     "ja": "だいたい、まとめと、最近の決定事項や分かったこと、それに未処理の項目が入ってる。あと「help」と言えばもっと詳しい情報も出してくれるよ。",
+     "ja": "だいたいは要約と、最近決まったことや分かったこと、それから未解決の項目が入ってる。あと「help」って言えば、もっと詳しい情報を出してくれるんだ。",
      "notes": [
-      "open item … 未処理・未解決の項目"
+      "open items … まだ片付いていない・未解決の項目"
      ]
     },
     {
      "en": "This has kept me from having to endlessly scroll/read/catch up.",
-     "ja": "これのおかげで、延々とスクロールして読んで状況を追いかける必要がなくなったんだ。",
+     "ja": "これのおかげで、延々スクロールして読み返して状況を追いつく、みたいなことをしなくて済んでるよ。",
      "notes": [
       "catch up … 遅れを取り戻す、状況に追いつく"
      ]
@@ -390,5 +396,5 @@
    ]
   }
  },
- "published": "2026-12-04T21:01:25+00:00"
+ "published": "2026-12-04T21:02:52+00:00"
 }
