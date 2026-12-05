@@ -1,0 +1,433 @@
+{
+ "id": "1ybd8tb",
+ "subreddit": "ClaudeGameDev",
+ "title": "Best Pixel Sites, Assets or anything I can buy for Claude to use it?",
+ "selftext": "Hey everyone!\n\nI've been experimenting with using Claude to develop games, and I'm particularly interested in two styles:\n\n* **Pixel Art Tower Defense RPGs** (think Anime Adventures, Anime Vanguards, etc.)\n* **Game Boy / GBA-style games** (top-down RPGs, Pokémon-inspired games, exploration, combat, etc.)\n\nSo far, I've been using **Retro Diffusion and PixelLab** for pixel art, but I'm looking to take things much further.\n\nI'm trying to figure out which websites, software, asset packs, plugins, tools or other resources I should give Claude access to, or potentially purchase, to help it create genuinely high-quality games.\n\nI really want to avoid the typical AI-generated look: flat environments, inconsistent art styles, cheap-looking animations, repetitive assets and gameplay that feels lifeless.\n\n**A few areas where I'd particularly appreciate recommendations:**\n\n**1. Pixel Art & Environments**\n\n* Best pixel art generators besides Retro Diffusion and PixelLab?\n* Asset marketplaces, tilesets, spritesheets, environmental assets, etc.\n* Tools for creating cohesive worlds with proper lighting, shadows, depth and atmosphere.\n* Any paid asset packs that are genuinely worth investing in?\n\n**2. Character Animations & Combat**  \nThis is probably one of my biggest concerns.\n\n* Best tools for creating character animations, sprite sheets and frame-by-frame animations?\n* How do you create fluid idle, walking, attacking, hit, death and special ability animations?\n* Tools for generating combat animations without everything looking stiff?\n* How do you approach VFX, particles, projectiles, explosions and ultimate abilities?\n\nI want characters to actually feel like they're fighting, not just standing still while numbers appear above enemies.\n\n**3. Claude & Development Workflow**\n\n* What programs, MCP servers, plugins or integrations should I connect to Claude?\n* Are there specific tools that significantly improve Claude's ability to work with pixel art and game development?\n* How do you structure your projects so Claude doesn't constantly break existing systems?\n* What is the best way to provide Claude with visual references, documentation and asset libraries?\n\n**4. Getting the Most Out of Claude Without Burning Through Limits**  \nI'd also love some advice here.\n\nI don't want Claude wasting tokens and credits on things it could handle much more efficiently.\n\n* How do you structure prompts and development tasks?\n* Is it better to separate art creation, coding, animation and game design into different workflows?\n* Are there tools that can handle certain tasks better than Claude?\n* How do you avoid repeatedly explaining the same things or having Claude rewrite perfectly functional code?\n\n**5. Other Essential Resources**  \nAnything else you'd consider essential for someone trying to create a polished 2D pixel game with AI assistance?\n\nI'm willing to invest in good software, subscriptions and asset packs if they genuinely improve the final result.\n\nMy goal isn't to generate an entire game with one prompt. I want to use Claude as a development assistant while combining it with proper tools, assets and workflows to create something that actually feels professionally made.\n\nWould really appreciate recommendations, personal experiences and workflows from people who have experimented with this!\n\nThanks!",
+ "author": "ContributionOk7131",
+ "score": 12,
+ "num_comments": 8,
+ "created_utc": 1796251704,
+ "image": "",
+ "over_18": false,
+ "media": [],
+ "video": false,
+ "link": "",
+ "permalink": "https://www.reddit.com/r/ClaudeGameDev/comments/1ybd8tb/",
+ "comments": [
+  {
+   "id": "19tjgpm4lqd2a",
+   "author": "Cuddles_theBear",
+   "score": 4,
+   "is_op": false,
+   "body": "Specifically speaking to point 2, with pixellab there's an MCP tool to generate an animation based on a skeleton. Use that tool a lot. I had Claude put together a browser-based tool where I could load in an existing sprite, size the skeleton to it by hand, and then do all my keyframes and even load multiple animations one after the other to see what it looks like when you jump+air dodge, for example. I then have Claude package those skeleton animations up and use them as the basis for the pixellab generations. It's night and day compared to their standard janky-ass animations.\n\nOh, and make sure you always include facial expressions in character animation. Even if they are just idling, a character idling with a \"determined expression\" or a \"whimsical expression\" will look much better than one that has a neutral or unspecified facial emotion.",
+   "replies": []
+  },
+  {
+   "id": "19tjnlhd1nq91",
+   "author": "Forker1942",
+   "score": 4,
+   "is_op": false,
+   "body": "Using the blender mcp to make animated 3d models works so much better than 2d sprites. Maybe do what dead cell did . But that’s just my limited amateur experience ",
+   "replies": []
+  },
+  {
+   "id": "19tkecqhmds4g",
+   "author": "HugoDzz",
+   "score": 2,
+   "is_op": false,
+   "body": "For style consistency, I've worked on Sprite Fusion pixel art model:\n\nhttps://reddit.com/link/1ybd8tb/video/oo8j7qkhfc5i1/player\n\n",
+   "replies": []
+  },
+  {
+   "id": "19tjr8apkck9v",
+   "author": "pocketrob",
+   "score": 1,
+   "is_op": false,
+   "body": "I'm still learning Sorceress, but I like it so far. ",
+   "replies": []
+  },
+  {
+   "id": "19tk30uotug0x",
+   "author": "Philipp",
+   "score": 1,
+   "is_op": false,
+   "body": "Consider having Claude prompt Seedance greenscreen video animations to then rotoscope. [It's what I did here](https://www.reddit.com/r/ClaudeGameDev/comments/1xpi5m0/experimenting_with_creating_a_pixel_game_with/). (Backgrounds done with Claude using GPT-Image API/ my MCP to it, all post-overlaid with pixel effect.) Also note Claude can draw pixel art itself too, see [the games here](https://graphicadventure.io/) for instance (not the posters, but the in-game art).",
+   "replies": []
+  },
+  {
+   "id": "19tkqynj4zvdw",
+   "author": "mike402",
+   "score": 1,
+   "is_op": false,
+   "body": "The typical AI look you're describing usually comes from mixing sources more than from any single generator, so the cheapest fix is a set of rules every asset has to obey. Pick one tile size (16x16 gives you the GB/GBA feel), one palette from Lospec, and one light direction. Then buy a single good tileset pack on itch.io as your anchor and recolour everything else, generated or bought, to that palette. Depth mostly comes from small things: a darker ground band under props, soft drop shadows on their own layer, and a slightly desaturated background layer.\n\nFor combat, Cuddles_theBear's skeleton approach is the strongest answer here, because stiffness is a timing problem and that setup puts the timing in your hands. Fights feel real when an attack has an anticipation frame, a fast smear on the swing, and the impact pose held for a few frames, plus hitstop, a small screen shake, a white flash on the target and some knockback. Make VFX as separate short sprite sheets layered over the character so one explosion or projectile set serves the whole roster. Forker1942's Dead Cells route and Philipp's rotoscoping are both ways to get the motion right first and pixelate after.\n\nFor the Claude side, keep a style file in the repo (CLAUDE.md works) listing palette hex codes, tile size, naming and folder layout, plus an asset manifest, so Claude points at files instead of re-describing art. One system per file and one change per task stops most of the breakage. On the MCP question, I work on Ludo.ai, so this is the inside view: Claude can connect to its MCP server, or run the open-source command line @ludoai/cli with its Claude Code skill, and generate sprites, animations, sound effects and music itself, saving the files straight into your project. The sheets come out as a transparent PNG with a JSON atlas, which Claude can read directly when it wires up animation states.\n\nTo save limits, keep art sessions and code sessions separate, have Claude write a small script to slice and import sheets rather than looking at images over and over, and start a fresh chat per feature with a short summary of where things stand.",
+   "replies": []
+  },
+  {
+   "id": "19tl5sb7cagf4",
+   "author": "TalesofEternitydev",
+   "score": 0,
+   "is_op": false,
+   "body": "i actually just released my pipeline for pixel art and posted about it not that long ago.  you dont need to buy it but even the listing page has a ton of info about how i set mine up you may find it useful\n\n[https://im-eternal.itch.io/eternal-sprite-forge](https://im-eternal.itch.io/eternal-sprite-forge)",
+   "replies": []
+  }
+ ],
+ "ja": {
+  "title": "Claudeに使わせるための、おすすめピクセルアートサイトやアセットって何かある？",
+  "context": "ClaudeはAnthropic社が開発したAIアシスタントで、コーディング支援にも使われる。Retro DiffusionとPixelLabはピクセルアートを自動生成できるAIツール、MCP（Model Context Protocol）はAIが外部のソフトやサービスと連携するための仕組み。",
+  "tags": [
+   "テック",
+   "ゲーム"
+  ],
+  "body": "やあ、みんな！\n\nClaudeを使ってゲーム開発を試しているんだけど、特に次の2つのスタイルに興味があるんだ。\n\n・ピクセルアートのタワーディフェンスRPG（『Anime Adventures』や『Anime Vanguards』みたいな感じ）\n・ゲームボーイ／GBA風のゲーム（トップビューのRPG、ポケモン風、探索、戦闘など）\n\n今のところピクセルアートには『Retro Diffusion』と『PixelLab』を使っているけど、もっと先に進みたいんだ。\n\n本当に質の高いゲームを作れるように、Claudeに使わせるべきサイトやソフト、アセットパック、プラグイン、ツールなどを探しているんだ。購入も検討してる。\n\nよくあるAI生成っぽい見た目はできるだけ避けたい。平坦な背景、統一感のない画風、安っぽいアニメーション、繰り返しばかりのアセット、生命感のないゲームプレイとかね。\n\n特にアドバイスが欲しい分野はこんな感じ。\n\n① ピクセルアートと環境\n\n・Retro DiffusionとPixelLab以外で、おすすめのピクセルアート生成ツールは？\n・アセットのマーケットプレイス、タイルセット、スプライトシート、環境アセットなど\n\n・ライティングや影、奥行き、雰囲気がしっかりした、まとまりのある世界を作るためのツールは？\n・本当に投資する価値がある有料アセットパックはある？\n\n② キャラクターアニメーションと戦闘\nこれはおそらく一番気になっているところ。\n\n・キャラクターアニメーション、スプライトシート、1コマずつのアニメーションを作るのに一番いいツールは？\n・待機、歩行、攻撃、被弾、死亡、必殺技のアニメーションを滑らかに作る方法は？\n\n・全部がカクカクに見えないように戦闘アニメーションを作るツールは？\n・VFXやパーティクル、飛び道具、爆発、必殺技のエフェクトはどう作ってる？\n\nただ突っ立ったまま敵の上に数字が出るだけじゃなく、キャラクターが本当に戦っているように感じさせたいんだ。\n\n③ Claudeと開発のワークフロー\n\n・Claudeに連携させるべきプログラム、MCPサーバー、プラグイン、インテグレーションは？\n・ピクセルアートやゲーム開発でのClaudeの働きを大きく改善してくれる特定のツールはある？\n\n・Claudeが既存のシステムを何度も壊さないように、プロジェクトをどう構成してる？\n・ビジュアルの参考資料やドキュメント、アセットライブラリをClaudeに渡す一番いい方法は？\n\n④ 使用上限を無駄に消費せず、Claudeを最大限に活用する方法\n\nここについてもアドバイスをもらえるとうれしい。\n\nもっと効率的にできることでClaudeがトークンやクレジットを無駄にするのは避けたいんだ。\n\n・プロンプトや開発タスクはどう組み立てている？\n・アート制作、コーディング、アニメーション、ゲームデザインは別々のワークフローに分けた方がいい？\n\n・特定の作業はClaudeよりも他のツールの方が得意、ということはある？\n・同じことを何度も説明したり、問題なく動いているコードをClaudeに書き直させたりするのを避けるにはどうすればいい？\n\n⑤ その他の必須リソース\nAIの助けを借りて完成度の高い2Dピクセルゲームを作ろうとしている人にとって、他に必須だと思うものはある？\n\n最終的な出来栄えが本当に良くなるなら、良いソフトやサブスク、アセットパックにお金をかけるのも全然構わない。\n\n目標は1つのプロンプトでゲーム全体を生成することじゃない。Claudeを開発アシスタントとして使いつつ、ちゃんとしたツールやアセット、ワークフローと組み合わせて、プロ並みに感じられるものを作りたいんだ。\n\nこれを試したことがある人からの、おすすめや個人的な経験、ワークフローの話を本当に聞きたい！\n\nよろしく！",
+  "comments": {
+   "19tjnlhd1nq91": "Blenderと連携するMCPを使って3Dモデルをアニメーション化する方が、2Dスプライトよりずっとうまくいくよ。『デッドセルズ』がやってるみたいな手法を試してみるのもいいかもね。でも、これはあくまで僕の限られたアマチュアの経験から言ってるだけだけど。",
+   "19tkecqhmds4g": "画風の一貫性については、Sprite Fusionというピクセルアートモデルの制作にかかわってきたよ。\n\nhttps://reddit.com/link/1ybd8tb/video/oo8j7qkhfc5i1/player",
+   "19tjr8apkck9v": "まだSorceressを勉強中だけど、今のところ気に入ってるよ。",
+   "19tjgpm4lqd2a": "2番目のポイントについて具体的に言うと、pixellabにはスケルトンをもとにアニメーションを生成してくれるMCPツールがあるんだ。それをすごくよく使っているよ。\n\nClaudeに、既存のスプライトを読み込んで手作業でスケルトンのサイズを合わせ、キーフレームを全部作って、さらに複数のアニメーションを連続で読み込んでジャンプ＋空中回避みたいな動きがどう見えるか確認できる、ブラウザ上で動くツールを作らせたんだ。\n\nそれから、そのスケルトンアニメーションをClaudeにまとめさせて、それをベースにpixellabで生成させているんだ。いつもの手抜きっぽいアニメーションとは全然違うよ。\n\nああ、それと、キャラクターアニメーションには必ず表情も入れるようにしたほうがいいよ。\n\nただ待機しているだけでも、「決意に満ちた表情」や「気まぐれな表情」をしているキャラクターのほうが、無表情だったり感情がはっきりしないキャラクターよりずっと良く見えるんだ。",
+   "19tk30uotug0x": "Claudeに指示してSeedanceでグリーンバック動画のアニメーションを作らせて、それをロトスコープするのも考えてみるといいよ。[実際に僕はこうやったんだ](https://www.reddit.com/r/ClaudeGameDev/comments/1xpi5m0/experimenting_with_creating_a_pixel_game_with/)。\n\n（背景はClaudeとGPT-Image APIを使って、僕が作ったMCP経由で生成していて、全部後からピクセル風のエフェクトを重ねているよ。）それと、Claude自身もピクセルアートを描けるということも覚えておいて。例えば[こういうゲーム](https://graphicadventure.io/)を見てみて（ポスターじゃなくて、ゲーム内のアートのほうね）。",
+   "19tkqynj4zvdw": "君が言っているよくあるAI生成っぽい見た目は、1つの生成ツールのせいというより、複数のソースを混ぜることで生まれることが多いんだ。だから一番手軽な直し方は、すべてのアセットが従うべき一連のルールを決めることだよ。\n\nタイルサイズを1つに決めて（16x16ならゲームボーイ／GBAっぽい雰囲気になる）、パレットはLospecから1つ選んで、光源の方向も1つに統一するんだ。それから、itch.ioでちゃんとしたタイルセットパックを1つ買って基準にして、他のアセット（生成でも購入でも）をそのパレットに合わせて色を変えるといいよ。\n\n奥行きは、ちょっとしたことの積み重ねで出るものなんだ。小物の下に少し暗めの地面のラインを入れたり、ドロップシャドウを専用のレイヤーで柔らかくかけたり、背景レイヤーの彩度を少し落としたりすることだよ。\n\n戦闘については、Cuddles_theBearが言っているスケルトン方式が一番強い答えだよ。動きの硬さってタイミングの問題で、あのやり方ならタイミングを自分の手でコントロールできるからね。\n\n戦闘が本物っぽく感じられるのは、攻撃に予備動作のフレームがあって、振りの部分にスピード感のあるブラー（スミア）が入っていて、ヒットの瞬間のポーズが数フレーム保持されていて、さらにヒットストップや小さな画面振動、相手への白フラッシュ、ノックバックが加わっているときなんだ。\n\nVFXはキャラクターの上に重ねる、短い別のスプライトシートとして作るといいよ。そうすれば1つの爆発や飛び道具のセットをキャラクター全員で使い回せるから。Forker1942がやってる『デッドセルズ』方式や、Philippのロトスコープも、どちらも先に動きを正しく作ってから後でピクセル化するという方法なんだ。\n\nClaudeに関しては、リポジトリの中にスタイルファイルを置いておくといいよ（CLAUDE.mdで十分）。パレットの16進カラーコード、タイルサイズ、命名規則、フォルダ構成、それにアセットの一覧（マニフェスト）を書いておくんだ。そうすればClaudeはアートを毎回説明し直すんじゃなくて、ファイルを参照するようになるから。\n\n1つのファイルに1つのシステム、1つのタスクに1つの変更、というルールにしておけば、たいていの不具合は防げるよ。\n\nMCPについての質問だけど、僕はLudo.aiで働いているから、ここは内部の視点として話すね。ClaudeはLudo.aiのMCPサーバーに接続することもできるし、オープンソースのコマンドラインツール『@ludoai/cli』をClaude Codeのskill機能で動かすこともできて、スプライトやアニメーション、効果音、音楽まで自分で生成して、そのままプロジェクトにファイルを保存できるんだ。\n\n生成されたシートは、透過PNGとJSONのアトラス（座標情報）として出力されるから、Claudeがアニメーションの状態を組み込むときにそのまま直接読み込めるんだ。\n\n使用上限を節約するには、アート作業とコード作業のセッションを分けて、画像を何度も見返すんじゃなくてシートを切り出してインポートする小さなスクリプトをClaudeに書かせて、機能ごとに新しいチャットを始めて、今の状況を短くまとめておくといいよ。",
+   "19tl5sb7cagf4": "実は、僕のピクセルアート用パイプラインをちょうどリリースしたところで、そんなに前じゃないけどそれについての投稿もしたんだ。買う必要はないけど、商品ページ自体に僕がどうやって環境を構築したかの情報がたくさん載っているから、参考になるかもしれないよ。\n\nhttps://im-eternal.itch.io/eternal-sprite-forge"
+  },
+  "notes": {
+   "19tjnlhd1nq91": [
+    "Blender mcp … 3DモデリングソフトBlenderをAIと連携させるためのMCPツール",
+    "Dead Cells … 見た目は2D風だが実は3Dモデルを使って作られているインディーゲーム",
+    "limited amateur experience … 限られた、アマチュアとしての経験（控えめな言い方）"
+   ],
+   "19tkecqhmds4g": [
+    "style consistency … 画風の一貫性、統一感",
+    "Sprite Fusion … ピクセルアート生成に使われるツール・モデルの名前"
+   ],
+   "19tjr8apkck9v": [
+    "Sorceress … 文脈から、ピクセルアート生成ツールやAIモデルの名前と思われる",
+    "so far … 今のところ"
+   ]
+  },
+  "parts": {
+   "body": [
+    {
+     "en": "Hey everyone!",
+     "ja": "やあ、みんな！",
+     "notes": []
+    },
+    {
+     "en": "I've been experimenting with using Claude to develop games, and I'm particularly interested in two styles:",
+     "ja": "Claudeを使ってゲーム開発を試しているんだけど、特に次の2つのスタイルに興味があるんだ。",
+     "notes": []
+    },
+    {
+     "en": "* **Pixel Art Tower Defense RPGs** (think Anime Adventures, Anime Vanguards, etc.)\n* **Game Boy / GBA-style games** (top-down RPGs, Pokémon-inspired games, exploration, combat, etc.)",
+     "ja": "・ピクセルアートのタワーディフェンスRPG（『Anime Adventures』や『Anime Vanguards』みたいな感じ）\n・ゲームボーイ／GBA風のゲーム（トップビューのRPG、ポケモン風、探索、戦闘など）",
+     "notes": [
+      "Anime Adventures … Robloxで人気のタワーディフェンス系ゲーム",
+      "Anime Vanguards … 同じく人気のRobloxタワーディフェンスゲーム",
+      "think of … 〜を思い浮かべてみて（例を挙げるときの言い方）"
+     ]
+    },
+    {
+     "en": "So far, I've been using **Retro Diffusion and PixelLab** for pixel art, but I'm looking to take things much further.",
+     "ja": "今のところピクセルアートには『Retro Diffusion』と『PixelLab』を使っているけど、もっと先に進みたいんだ。",
+     "notes": [
+      "Retro Diffusion … ピクセルアートを生成するAIツール",
+      "PixelLab … ピクセルアート専用のAI生成ツール",
+      "take things much further … もっと先までやりたい、発展させたいという言い方"
+     ]
+    },
+    {
+     "en": "I'm trying to figure out which websites, software, asset packs, plugins, tools or other resources I should give Claude access to, or potentially purchase, to help it create genuinely high-quality games.",
+     "ja": "本当に質の高いゲームを作れるように、Claudeに使わせるべきサイトやソフト、アセットパック、プラグイン、ツールなどを探しているんだ。購入も検討してる。",
+     "notes": []
+    },
+    {
+     "en": "I really want to avoid the typical AI-generated look: flat environments, inconsistent art styles, cheap-looking animations, repetitive assets and gameplay that feels lifeless.",
+     "ja": "よくあるAI生成っぽい見た目はできるだけ避けたい。平坦な背景、統一感のない画風、安っぽいアニメーション、繰り返しばかりのアセット、生命感のないゲームプレイとかね。",
+     "notes": []
+    },
+    {
+     "en": "**A few areas where I'd particularly appreciate recommendations:**",
+     "ja": "特にアドバイスが欲しい分野はこんな感じ。",
+     "notes": []
+    },
+    {
+     "en": "**1. Pixel Art & Environments**",
+     "ja": "① ピクセルアートと環境",
+     "notes": []
+    },
+    {
+     "en": "* Best pixel art generators besides Retro Diffusion and PixelLab?\n* Asset marketplaces, tilesets, spritesheets, environmental assets, etc.",
+     "ja": "・Retro DiffusionとPixelLab以外で、おすすめのピクセルアート生成ツールは？\n・アセットのマーケットプレイス、タイルセット、スプライトシート、環境アセットなど",
+     "notes": []
+    },
+    {
+     "en": "* Tools for creating cohesive worlds with proper lighting, shadows, depth and atmosphere.\n* Any paid asset packs that are genuinely worth investing in?",
+     "ja": "・ライティングや影、奥行き、雰囲気がしっかりした、まとまりのある世界を作るためのツールは？\n・本当に投資する価値がある有料アセットパックはある？",
+     "notes": []
+    },
+    {
+     "en": "**2. Character Animations & Combat**\nThis is probably one of my biggest concerns.",
+     "ja": "② キャラクターアニメーションと戦闘\nこれはおそらく一番気になっているところ。",
+     "notes": []
+    },
+    {
+     "en": "* Best tools for creating character animations, sprite sheets and frame-by-frame animations?\n* How do you create fluid idle, walking, attacking, hit, death and special ability animations?",
+     "ja": "・キャラクターアニメーション、スプライトシート、1コマずつのアニメーションを作るのに一番いいツールは？\n・待機、歩行、攻撃、被弾、死亡、必殺技のアニメーションを滑らかに作る方法は？",
+     "notes": []
+    },
+    {
+     "en": "* Tools for generating combat animations without everything looking stiff?\n* How do you approach VFX, particles, projectiles, explosions and ultimate abilities?",
+     "ja": "・全部がカクカクに見えないように戦闘アニメーションを作るツールは？\n・VFXやパーティクル、飛び道具、爆発、必殺技のエフェクトはどう作ってる？",
+     "notes": []
+    },
+    {
+     "en": "I want characters to actually feel like they're fighting, not just standing still while numbers appear above enemies.",
+     "ja": "ただ突っ立ったまま敵の上に数字が出るだけじゃなく、キャラクターが本当に戦っているように感じさせたいんだ。",
+     "notes": []
+    },
+    {
+     "en": "**3. Claude & Development Workflow**",
+     "ja": "③ Claudeと開発のワークフロー",
+     "notes": []
+    },
+    {
+     "en": "* What programs, MCP servers, plugins or integrations should I connect to Claude?\n* Are there specific tools that significantly improve Claude's ability to work with pixel art and game development?",
+     "ja": "・Claudeに連携させるべきプログラム、MCPサーバー、プラグイン、インテグレーションは？\n・ピクセルアートやゲーム開発でのClaudeの働きを大きく改善してくれる特定のツールはある？",
+     "notes": [
+      "MCP servers … Model Context Protocol対応のサーバー。AIが外部ツールと連携するための仕組み"
+     ]
+    },
+    {
+     "en": "* How do you structure your projects so Claude doesn't constantly break existing systems?\n* What is the best way to provide Claude with visual references, documentation and asset libraries?",
+     "ja": "・Claudeが既存のシステムを何度も壊さないように、プロジェクトをどう構成してる？\n・ビジュアルの参考資料やドキュメント、アセットライブラリをClaudeに渡す一番いい方法は？",
+     "notes": []
+    },
+    {
+     "en": "**4. Getting the Most Out of Claude Without Burning Through Limits**",
+     "ja": "④ 使用上限を無駄に消費せず、Claudeを最大限に活用する方法",
+     "notes": [
+      "burning through limits … 使用上限を一気に消費してしまうこと（burn through = 使い尽くす）"
+     ]
+    },
+    {
+     "en": "I'd also love some advice here.",
+     "ja": "ここについてもアドバイスをもらえるとうれしい。",
+     "notes": []
+    },
+    {
+     "en": "I don't want Claude wasting tokens and credits on things it could handle much more efficiently.",
+     "ja": "もっと効率的にできることでClaudeがトークンやクレジットを無駄にするのは避けたいんだ。",
+     "notes": []
+    },
+    {
+     "en": "* How do you structure prompts and development tasks?\n* Is it better to separate art creation, coding, animation and game design into different workflows?",
+     "ja": "・プロンプトや開発タスクはどう組み立てている？\n・アート制作、コーディング、アニメーション、ゲームデザインは別々のワークフローに分けた方がいい？",
+     "notes": []
+    },
+    {
+     "en": "* Are there tools that can handle certain tasks better than Claude?\n* How do you avoid repeatedly explaining the same things or having Claude rewrite perfectly functional code?",
+     "ja": "・特定の作業はClaudeよりも他のツールの方が得意、ということはある？\n・同じことを何度も説明したり、問題なく動いているコードをClaudeに書き直させたりするのを避けるにはどうすればいい？",
+     "notes": []
+    },
+    {
+     "en": "**5. Other Essential Resources**\nAnything else you'd consider essential for someone trying to create a polished 2D pixel game with AI assistance?",
+     "ja": "⑤ その他の必須リソース\nAIの助けを借りて完成度の高い2Dピクセルゲームを作ろうとしている人にとって、他に必須だと思うものはある？",
+     "notes": []
+    },
+    {
+     "en": "I'm willing to invest in good software, subscriptions and asset packs if they genuinely improve the final result.",
+     "ja": "最終的な出来栄えが本当に良くなるなら、良いソフトやサブスク、アセットパックにお金をかけるのも全然構わない。",
+     "notes": []
+    },
+    {
+     "en": "My goal isn't to generate an entire game with one prompt. I want to use Claude as a development assistant while combining it with proper tools, assets and workflows to create something that actually feels professionally made.",
+     "ja": "目標は1つのプロンプトでゲーム全体を生成することじゃない。Claudeを開発アシスタントとして使いつつ、ちゃんとしたツールやアセット、ワークフローと組み合わせて、プロ並みに感じられるものを作りたいんだ。",
+     "notes": []
+    },
+    {
+     "en": "Would really appreciate recommendations, personal experiences and workflows from people who have experimented with this!",
+     "ja": "これを試したことがある人からの、おすすめや個人的な経験、ワークフローの話を本当に聞きたい！",
+     "notes": []
+    },
+    {
+     "en": "Thanks!",
+     "ja": "よろしく！",
+     "notes": []
+    }
+   ],
+   "19tjgpm4lqd2a": [
+    {
+     "en": "Specifically speaking to point 2, with pixellab there's an MCP tool to generate an animation based on a skeleton. Use that tool a lot.",
+     "ja": "2番目のポイントについて具体的に言うと、pixellabにはスケルトンをもとにアニメーションを生成してくれるMCPツールがあるんだ。それをすごくよく使っているよ。",
+     "notes": [
+      "MCP tool … Model Context Protocol対応のツール。AIがソフトと連携して操作できるようにする仕組み",
+      "skeleton … アニメーション用の骨格構造（ボーン）"
+     ]
+    },
+    {
+     "en": "I had Claude put together a browser-based tool where I could load in an existing sprite, size the skeleton to it by hand, and then do all my keyframes and even load multiple animations one after the other to see what it looks like when you jump+air dodge, for example.",
+     "ja": "Claudeに、既存のスプライトを読み込んで手作業でスケルトンのサイズを合わせ、キーフレームを全部作って、さらに複数のアニメーションを連続で読み込んでジャンプ＋空中回避みたいな動きがどう見えるか確認できる、ブラウザ上で動くツールを作らせたんだ。",
+     "notes": [
+      "put together … 組み立てる、作り上げる",
+      "keyframes … アニメーションの要となる姿勢（キーフレーム）",
+      "air dodge … 空中で回避する動作（主にアクションゲーム用語）",
+      "one after the other … 次々に、連続して"
+     ]
+    },
+    {
+     "en": "I then have Claude package those skeleton animations up and use them as the basis for the pixellab generations. It's night and day compared to their standard janky-ass animations.",
+     "ja": "それから、そのスケルトンアニメーションをClaudeにまとめさせて、それをベースにpixellabで生成させているんだ。いつもの手抜きっぽいアニメーションとは全然違うよ。",
+     "notes": [
+      "package up … まとめる、一つにする",
+      "night and day … 天と地ほどの差、全然違う（比較の慣用句）",
+      "janky-ass … 動きがガタガタで安っぽい（janky=ぎこちない、-assは強調のスラング）"
+     ]
+    },
+    {
+     "en": "Oh, and make sure you always include facial expressions in character animation.",
+     "ja": "ああ、それと、キャラクターアニメーションには必ず表情も入れるようにしたほうがいいよ。",
+     "notes": []
+    },
+    {
+     "en": "Even if they are just idling, a character idling with a \"determined expression\" or a \"whimsical expression\" will look much better than one that has a neutral or unspecified facial emotion.",
+     "ja": "ただ待機しているだけでも、「決意に満ちた表情」や「気まぐれな表情」をしているキャラクターのほうが、無表情だったり感情がはっきりしないキャラクターよりずっと良く見えるんだ。",
+     "notes": [
+      "idling … 何もせず待機状態でいること（ゲームのアイドルモーション）",
+      "whimsical … 気まぐれな、ふわっとした"
+     ]
+    }
+   ],
+   "19tk30uotug0x": [
+    {
+     "en": "Consider having Claude prompt Seedance greenscreen video animations to then rotoscope. [It's what I did here](https://www.reddit.com/r/ClaudeGameDev/comments/1xpi5m0/experimenting_with_creating_a_pixel_game_with/).",
+     "ja": "Claudeに指示してSeedanceでグリーンバック動画のアニメーションを作らせて、それをロトスコープするのも考えてみるといいよ。[実際に僕はこうやったんだ](https://www.reddit.com/r/ClaudeGameDev/comments/1xpi5m0/experimenting_with_creating_a_pixel_game_with/)。",
+     "notes": [
+      "Seedance … AI動画生成ツールの名前",
+      "greenscreen … グリーンバック（合成用に背景を抜きやすくする緑色の背景）",
+      "rotoscope … 実写やCG動画をなぞって描く、ロトスコープというアニメーション技法"
+     ]
+    },
+    {
+     "en": "(Backgrounds done with Claude using GPT-Image API/ my MCP to it, all post-overlaid with pixel effect.) Also note Claude can draw pixel art itself too, see [the games here](https://graphicadventure.io/) for instance (not the posters, but the in-game art).",
+     "ja": "（背景はClaudeとGPT-Image APIを使って、僕が作ったMCP経由で生成していて、全部後からピクセル風のエフェクトを重ねているよ。）それと、Claude自身もピクセルアートを描けるということも覚えておいて。例えば[こういうゲーム](https://graphicadventure.io/)を見てみて（ポスターじゃなくて、ゲーム内のアートのほうね）。",
+     "notes": [
+      "GPT-Image API … OpenAIの画像生成AIのAPI",
+      "post-overlaid … 後から重ねて加工すること",
+      "not the posters, but … 〜じゃなくてこっちのほう、という強調の言い方"
+     ]
+    }
+   ],
+   "19tkqynj4zvdw": [
+    {
+     "en": "The typical AI look you're describing usually comes from mixing sources more than from any single generator, so the cheapest fix is a set of rules every asset has to obey.",
+     "ja": "君が言っているよくあるAI生成っぽい見た目は、1つの生成ツールのせいというより、複数のソースを混ぜることで生まれることが多いんだ。だから一番手軽な直し方は、すべてのアセットが従うべき一連のルールを決めることだよ。",
+     "notes": [
+      "mixing sources … 複数の制作元・出所の素材を混ぜて使うこと",
+      "obey … （ルールに）従う"
+     ]
+    },
+    {
+     "en": "Pick one tile size (16x16 gives you the GB/GBA feel), one palette from Lospec, and one light direction. Then buy a single good tileset pack on itch.io as your anchor and recolour everything else, generated or bought, to that palette.",
+     "ja": "タイルサイズを1つに決めて（16x16ならゲームボーイ／GBAっぽい雰囲気になる）、パレットはLospecから1つ選んで、光源の方向も1つに統一するんだ。それから、itch.ioでちゃんとしたタイルセットパックを1つ買って基準にして、他のアセット（生成でも購入でも）をそのパレットに合わせて色を変えるといいよ。",
+     "notes": [
+      "Lospec … ドット絵向けの配色パレットを集めたサイト",
+      "itch.io … インディーゲームやゲーム用アセットを販売・配布しているサイト",
+      "anchor … 基準、拠り所",
+      "recolour … 色を変える、色調を合わせる"
+     ]
+    },
+    {
+     "en": "Depth mostly comes from small things: a darker ground band under props, soft drop shadows on their own layer, and a slightly desaturated background layer.",
+     "ja": "奥行きは、ちょっとしたことの積み重ねで出るものなんだ。小物の下に少し暗めの地面のラインを入れたり、ドロップシャドウを専用のレイヤーで柔らかくかけたり、背景レイヤーの彩度を少し落としたりすることだよ。",
+     "notes": [
+      "drop shadow … 落ち影（オブジェクトの下に落ちる影の表現）",
+      "desaturated … 彩度を落とした"
+     ]
+    },
+    {
+     "en": "For combat, Cuddles_theBear's skeleton approach is the strongest answer here, because stiffness is a timing problem and that setup puts the timing in your hands.",
+     "ja": "戦闘については、Cuddles_theBearが言っているスケルトン方式が一番強い答えだよ。動きの硬さってタイミングの問題で、あのやり方ならタイミングを自分の手でコントロールできるからね。",
+     "notes": [
+      "stiffness … （動きの）硬さ、ぎこちなさ",
+      "puts the timing in your hands … タイミングを自分の手に委ねる、自分で調整できるようにする"
+     ]
+    },
+    {
+     "en": "Fights feel real when an attack has an anticipation frame, a fast smear on the swing, and the impact pose held for a few frames, plus hitstop, a small screen shake, a white flash on the target and some knockback.",
+     "ja": "戦闘が本物っぽく感じられるのは、攻撃に予備動作のフレームがあって、振りの部分にスピード感のあるブラー（スミア）が入っていて、ヒットの瞬間のポーズが数フレーム保持されていて、さらにヒットストップや小さな画面振動、相手への白フラッシュ、ノックバックが加わっているときなんだ。",
+     "notes": [
+      "anticipation frame … 動作の前に入れる予備動作のコマ（アニメーションの基本技法）",
+      "smear … 高速な動きを表現するためのブレた描写（スミア表現）",
+      "hitstop … 攻撃が当たった瞬間に一瞬動きを止める演出（打撃感を強調する技法）",
+      "knockback … 攻撃を受けて後ろに弾かれること"
+     ]
+    },
+    {
+     "en": "Make VFX as separate short sprite sheets layered over the character so one explosion or projectile set serves the whole roster. Forker1942's Dead Cells route and Philipp's rotoscoping are both ways to get the motion right first and pixelate after.",
+     "ja": "VFXはキャラクターの上に重ねる、短い別のスプライトシートとして作るといいよ。そうすれば1つの爆発や飛び道具のセットをキャラクター全員で使い回せるから。Forker1942がやってる『デッドセルズ』方式や、Philippのロトスコープも、どちらも先に動きを正しく作ってから後でピクセル化するという方法なんだ。",
+     "notes": [
+      "roster … ゲームに登場するキャラクター全体、名簿",
+      "get the motion right first and pixelate after … 先に動きを正しく作って、後でピクセル風に加工するという順序"
+     ]
+    },
+    {
+     "en": "For the Claude side, keep a style file in the repo (CLAUDE.md works) listing palette hex codes, tile size, naming and folder layout, plus an asset manifest, so Claude points at files instead of re-describing art.",
+     "ja": "Claudeに関しては、リポジトリの中にスタイルファイルを置いておくといいよ（CLAUDE.mdで十分）。パレットの16進カラーコード、タイルサイズ、命名規則、フォルダ構成、それにアセットの一覧（マニフェスト）を書いておくんだ。そうすればClaudeはアートを毎回説明し直すんじゃなくて、ファイルを参照するようになるから。",
+     "notes": [
+      "CLAUDE.md … Claude Codeがプロジェクトの設定・ルールを読み込むためのファイル",
+      "hex codes … 16進数で表したカラーコード",
+      "asset manifest … アセットの一覧をまとめたファイル（マニフェスト）"
+     ]
+    },
+    {
+     "en": "One system per file and one change per task stops most of the breakage.",
+     "ja": "1つのファイルに1つのシステム、1つのタスクに1つの変更、というルールにしておけば、たいていの不具合は防げるよ。",
+     "notes": []
+    },
+    {
+     "en": "On the MCP question, I work on Ludo.ai, so this is the inside view: Claude can connect to its MCP server, or run the open-source command line @ludoai/cli with its Claude Code skill, and generate sprites, animations, sound effects and music itself, saving the files straight into your project.",
+     "ja": "MCPについての質問だけど、僕はLudo.aiで働いているから、ここは内部の視点として話すね。ClaudeはLudo.aiのMCPサーバーに接続することもできるし、オープンソースのコマンドラインツール『@ludoai/cli』をClaude Codeのskill機能で動かすこともできて、スプライトやアニメーション、効果音、音楽まで自分で生成して、そのままプロジェクトにファイルを保存できるんだ。",
+     "notes": [
+      "inside view … 内部の視点、業界の内側からの見方",
+      "open-source command line … オープンソースのコマンドラインツール",
+      "Claude Code skill … Claude Codeの「skill」機能。特定の作業手順をClaudeに実行させる仕組み"
+     ]
+    },
+    {
+     "en": "The sheets come out as a transparent PNG with a JSON atlas, which Claude can read directly when it wires up animation states.",
+     "ja": "生成されたシートは、透過PNGとJSONのアトラス（座標情報）として出力されるから、Claudeがアニメーションの状態を組み込むときにそのまま直接読み込めるんだ。",
+     "notes": [
+      "transparent PNG … 背景が透明なPNG画像",
+      "JSON atlas … スプライトの位置情報をまとめたJSON形式のデータ（スプライトアトラス）",
+      "wire up … 組み込む、接続してつなぎ込む"
+     ]
+    },
+    {
+     "en": "To save limits, keep art sessions and code sessions separate, have Claude write a small script to slice and import sheets rather than looking at images over and over, and start a fresh chat per feature with a short summary of where things stand.",
+     "ja": "使用上限を節約するには、アート作業とコード作業のセッションを分けて、画像を何度も見返すんじゃなくてシートを切り出してインポートする小さなスクリプトをClaudeに書かせて、機能ごとに新しいチャットを始めて、今の状況を短くまとめておくといいよ。",
+     "notes": [
+      "save limits … 使用上限を節約する",
+      "slice and import … （画像を）切り出して読み込む",
+      "over and over … 何度も繰り返して",
+      "where things stand … 今の状況、現状"
+     ]
+    }
+   ],
+   "19tl5sb7cagf4": [
+    {
+     "en": "i actually just released my pipeline for pixel art and posted about it not that long ago.  you dont need to buy it but even the listing page has a ton of info about how i set mine up you may find it useful",
+     "ja": "実は、僕のピクセルアート用パイプラインをちょうどリリースしたところで、そんなに前じゃないけどそれについての投稿もしたんだ。買う必要はないけど、商品ページ自体に僕がどうやって環境を構築したかの情報がたくさん載っているから、参考になるかもしれないよ。",
+     "notes": [
+      "pipeline … 制作工程、一連の作業の流れ",
+      "not that long ago … そんなに前じゃない、最近",
+      "a ton of … たくさんの"
+     ]
+    },
+    {
+     "en": "[https://im-eternal.itch.io/eternal-sprite-forge](https://im-eternal.itch.io/eternal-sprite-forge)",
+     "ja": "https://im-eternal.itch.io/eternal-sprite-forge",
+     "notes": []
+    }
+   ]
+  }
+ },
+ "published": "2026-12-05T11:42:06+00:00"
+}
