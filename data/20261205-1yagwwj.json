@@ -96,185 +96,181 @@
   }
  ],
  "ja": {
-  "title": "何度も使い続けているClaude Codeのスキルとリポジトリ10選",
-  "context": "Claude Codeは、Anthropicが提供するAIコーディングエージェントのCLIツール。「Skills」はMarkdownで手順やルールを定義し、設計・テスト・デザインなど特定の作業パターンをClaudeに覚え込ませる仕組み。GitHubには有志が公開したスキル集が多数あり、ユーザーは好きなものを自分の環境に追加して使う。",
+  "title": "何度も使っているClaude Codeのスキルとリポジトリ10個",
+  "context": "Claude CodeはAnthropic社のAIコーディングツールで、「スキル」はGitHub上で有志が公開している追加機能パッケージ（特定の作業手順をClaudeに教え込むもの）。スレ主は、これまで試した中でずっと手放さずに使っているスキルや公開リポジトリを10個紹介している。",
   "tags": [
    "テック",
-   "ツール"
+   "仕事"
   ],
-  "body": "Claude Code用にいろんなスキルやリポジトリを試してきたんだけど、実際にずっと入れたままになっているのがこれらだよ。\n\n【計画とワークフロー】\n\n1. Grill Me（mattpocock/skillsに収録）。Claudeがコードを書く前に、アイデアについてたくさん質問してくる。これでいつも計画の穴を見つけられるんだ。\n\nまだ考えがぼんやりしている時に、一番最初に手を伸ばすのはこれだよ。\n\n2. Superpowers（obra/superpowers）。まずブレインストーミング、それから計画、そして構築という流れで、TDD（テスト駆動開発）やデバッグの習慣が組み込まれているんだ。\n\nちょっとした修正にはやりすぎな感じだけど、1行の変更より大きい作業のときはまだ使っているよ。\n\n3. Planning with Files（OthmanAdi/planning-with-files）。計画やメモ、進捗をMarkdownファイルに残しておくから、長時間の作業やコンテキストのリセットがあっても消えずに残るんだ。\n\n【Anthropic公式のスキル（anthropics/skills）】\n\n4. オフィスファイル系のスキル（docx, xlsx, pptx, pdf）。ただのMarkdownの塊じゃなくて、ちゃんとしたWord、Excel、PowerPoint、PDFの形式で出力してくれるんだ。\n\n5. Frontend Design。これも手放せないスキルの一つだね。Claudeが作る画面が、ありがちでテンプレっぽいUIになるのを防いでくれるんだ。\n\n6. Webapp Testing。UIが動くだろうと決めつけるんじゃなくて、Claudeが実際のブラウザでアプリを一つ一つクリックして確認してくれるんだ。\n\n7. Doc Co-authoring。文章の塊を貼り付けて「うまくいきますように」と祈るんじゃなく、もっとちゃんとした手順でClaudeと一緒にドキュメントを書けるんだ。\n\n8. Skill Creator。自分でスキルを作ってテストしたい時に便利だよ。\n\n【公開と発見】\n\n9. Deploy to Vercel（vercel-labs/agent-skillsに収録）。Claudeからそのままプロジェクトを本番公開できるんだ。\n\n10. Awesome Claude Skills（ComposioHQ/awesome-claude-skills）。\n\nコミュニティが作ったスキルを集めた大きなリストで、まだ持っていない何かを探している時に便利なんだ。\n\n3つしか残せないとしたら、Grill MeとSuperpowers、それからFrontend Designを選ぶかな。\n\n君たちは今も何をインストールしたままにしているんだい？この中でやめた方がいいものはある？それとも僕が入れ忘れたものはあるかな？",
+  "body": "Claude Code用にいろんなスキルやリポジトリを試してきたんだけど、結局ずっと入れたままになっているのはこいつらだ。\n\n計画とワークフロー\n\n1. Grill Me（mattpocock/skillsに収録）。これを使うとClaudeはコードを書く前にアイデアについてたくさん質問してくる。大抵これで計画の穴に気づくんだ。\n\nまだ考えがぼんやりしている時は、まずこれに頼ることにしている。\n\n2. Superpowers（obra/superpowers）。ブレインストーミングをしてから計画を立て、そして実装する。TDD（テスト駆動開発）やデバッグの習慣も組み込まれている。\n\nちょっとした修正にはちょっと重すぎるけど、1行書き換える程度を超える作業の時はまだ使っているよ。\n\n3. Planning with Files（OthmanAdi/planning-with-files）。計画やメモ、進捗をマークダウンで保存しておくので、長いセッションやコンテキストのリセットがあっても消えずに残る。\n\nanthropics/skillsの公式スキル\n\n4. オフィスファイル系スキル（docx, xlsx, pptx, pdf）。マークダウンの文字列をずらずら出力するだけじゃなく、ちゃんとしたWord、Excel、PowerPoint、PDFの形式で出力してくれる。\n\n5. Frontend Design。これも手放せないスキルのひとつだ。Claudeがありきたりでテンプレっぽい見た目のUIを作るのを防いでくれる。\n\n6. Webapp Testing。UIが動くはずだと決めつけるんじゃなく、Claudeが実際のブラウザでアプリをクリックして回って確認してくれる。\n\n7. Doc Co-authoring。文章をどさっと貼り付けてうまくいくことを祈るんじゃなく、Claudeと一緒にもっと体系的にドキュメントを書く方法だ。\n\n8. Skill Creator。自分だけのスキルを作ってテストしたい時に便利だ。\n\nデプロイと発掘\n\n9. Deploy to Vercel（vercel-labs/agent-skillsに収録）。Claudeから直接プロジェクトを本番公開できるようになる。\n\n10. Awesome Claude Skills（ComposioHQ/awesome-claude-skills）。\n\nコミュニティが作ったスキルを厳選してまとめた大きなリストで、まだ持っていない機能を探している時に便利だ。\n\n3つしか残せないとしたら、Grill MeとSuperpowers、そしてFrontend Designを選ぶね。\n\n君たちは今も何を入れてる？この中で手放すべきもの、あるいは入れておくべきだったものはあるかい？",
   "comments": {
-   "19thjqra5ya3n": "最近Superpowersを使うのをやめたんだけど、正直すごく快適になったよ。Opus 4.6の頃は良かったけど、今はもうあまり意味がないと思うんだ。",
-   "19thw1i6dt57o": "フロントエンドに関しては、純正のFront-end designerプラグインはやめて、代わりにImpeccableを使うのがいいと思う。これは本当に革命的だよ。",
-   "19thizlnru0f7": "純粋なOpusにビジュアル参考資料を渡した場合と、frontendスキルを使った場合でA/Bテストはしてみたかい？僕の印象では、純粋なOpusの方がより独創的で、ありがちなデザインになりにくい気がするんだ。\n\nあと、Googleも期待できそうな新しいデザインスキルを出しているよ。",
-   "19tih01iysbs4": "とにかくこれを試してみてよ。https://github.com/uttam-gelot/payo 後で僕に感謝することになるから。",
-   "19tjuda7x1g2r": "「サーモニュークリア・コードレビュー」「ポニーテール」「ケイブマン」",
-   "19tkouibqo1pc": "他の人のスキルを使うか、自分のアプリに機能を組み込むか、そのバランスを取ろうといつも試行錯誤しているよ。",
-   "19ti0wscq4plv": "僕もSuperpowersは残しておきたいかな、特に大きなタスクのときはね。でもリストにもう一つ加えたいものがある。検証に特化したスキルだよ。\n\n計画を立てたりコードを書いたりするのも役に立つけど、僕が気づいたのは、Claude自身に前提を確認させたり、テストを実行させたり、実際の出力を検証させたりすることも同じくらい大事だということなんだ。",
-   "19tiar5kwh21v": "この件については結構たくさん横並びで比較してみたんだけど、二人とも正しいと思うよ。どんな種類のスキルかによって変わってくるんだ。\n\n一般的な「センスの良さ」を目指すデザインスキルは、だいたい「ダメなパターンを禁止する」という仕組みで動いているんだ。それで最悪の結果は避けられるけど、目指すべき方向が無いから、モデルは毎回同じ「無難で高級っぽい」見た目に流れていく。だからありがちに感じるんだよ。\n\n純粋なOpusに強力なビジュアル参考資料を組み合わせた方が独創的になるのは、その参考資料自体が目標になっているからなんだ。\n\n僕にとって両方を上回ったのは、一つの具体的なスタイルを落とし込んだスキルだった。実際のトークン（タイプスケール、余白、色、角丸の値）、やって良いこと・ダメなことのリスト、そして完成例のページを一つ用意するんだ。そうすればセンスを推測する必要が無くなって、仕様に合わせるだけになる。\n\nA/Bテストをするなら、同じプロンプトで各3回実行して、サムネイルじゃなく実際のサイズのページ全体で判断すること。1回だけの実行だとノイズが多すぎて何も分からないよ。",
-   "19tj0cjh0cqe8": "Superpowersはスラッシュコマンドの裏に置いておきたいスキルだね。機能を作るときの計画やテスト設計には意味があるけど、タイプミスを直すだけなのにあの一連の流れ全部は要らないんだ。\n\n自分でスキルを管理しているなら、`SKILL.md`の中で`disable-model-invocation: true`を設定すれば、自分で呼び出す形にできるよ。",
-   "19ti00gprh28z": "これのほとんどは、エージェント型コーディングを取り巻く煽りと、ただの儀式みたいなものだよ。\n\n努力の10%で、結果の99%を得られるのにね。\n\nhttps://github.com/Druthulu/ProjectArchitect\n\n僕のワークフローは、mod/pluginシステムを通じてベストプラクティスを全部強制してくれるけど、余計な儀式は一切ない。働き方を変える必要もないし、覚えておかなきゃいけない特別なスラッシュコマンドも何も無い。ただ普通に作業するだけで、裏でちゃんと機能してくれるんだ。"
+   "19thjqra5ya3n": "最近Superpowersを手放したんだけど、正直最高の気分だよ。Opus 4.6の時はすごく良かったけど、今はもうあんまり意味がないんだ。",
+   "19thw1i6dt57o": "フロントエンドに関しては、純正のFront-end Designerプラグインはやめて、代わりにImpeccableを使うべきだね。これはゲームチェンジャーだよ。",
+   "19thizlnru0f7": "純粋なOpusに画像の実例や参考資料を渡した場合と、frontendスキルを使った場合で、A/Bテストはしたことある？僕の感じでは、純粋なOpusの方がfrontendスキルを使うよりも、もっと独創的でありきたりじゃないデザインになるんだよね。\n\nあと、Googleが新しく出した良さげなデザインスキルも期待できそうだよ。",
+   "19tih01iysbs4": "とにかくhttps://github.com/uttam-gelot/payoを試してみなよ、あとで感謝してくれればいい",
+   "19tjuda7x1g2r": "Thermo nuclear Code Review、Ponytail、Caveman",
+   "19tkouibqo1pc": "他人のスキルを使うのと、自分のアプリに機能を組み込むのとで、いつもバランスを探っているよ。",
+   "19ti0wscq4plv": "Superpowersは僕も残す側だと思うね、特に大きなタスクの時は。だけどリストにもう1つ加えたいな。検証に特化したスキルだ。\n\n計画を立てたりコードを書いたりするのは有用だけど、僕が気づいたのは、Claudeに自分の前提を確認させたり、テストを走らせたり、実際の出力を検証させることも同じくらい重要だってことなんだ。",
+   "19tiar5kwh21v": "この件については結構な数の比較を自分でやってきたんだけど、2人とも正しいと思うね。どういう種類のスキルかによるんだ。\n\n一般的な「良いセンス」を目指すデザインスキルの多くは、ダメなパターン（スロップ）を禁止することで機能している。それで最悪の結果は防げるんだけど、目指すべき具体的な目標がないから、モデルは毎回同じ「安全で高級っぽい」見た目に流れていってしまう。それがありきたりに感じる理由さ。\n\n純粋なOpusに強力な視覚的な参考資料を組み合わせた方が、もっと独創的になる。参考資料そのものが目標になるからね。\n\n僕にとってその両方を上回ったのは、1つの具体的なスタイルを組み込んだスキルだった。実際のトークン（文字サイズの段階、余白、色、角の丸み）、やって良いこと・ダメなことのリスト、そして完成した例のページを1つ。そうすればセンスを当てずっぽうで探る必要はまったくなくて、仕様に合わせるだけになるんだ。\n\nA/Bテストをやるなら、同じプロンプトで、それぞれ3回ずつ実行して、サムネイルじゃなく実際のサイズのページ全体で判断すること。1回だけの実行だとブレが大きすぎて何も分からないよ。",
+   "19tj0cjh0cqe8": "Superpowersはスラッシュコマンドの裏に隠しておきたいスキルだね。機能を作る時には計画やテスト設計は理にかなっているけど、タイプミスを直すだけなのにあの一連の流れ全部は要らないんだ。\n\n自分でそのスキルを管理しているなら、SKILL.mdに`disable-model-invocation: true`と書いておけば、自分で呼び出した時だけ使われるようになるよ。",
+   "19ti00gprh28z": "この話の大半は、エージェント型コーディングを取り巻く、ただの誇大宣伝と形式的な儀式にすぎないよ。\n\n労力の10%で、結果の99%は手に入るんだ。\n\nhttps://github.com/Druthulu/ProjectArchitect\n\n僕のワークフローは、modやプラグインの仕組みを通じて、余計な形式なしにベストプラクティスを全部強制してくれる。働き方を変える必要はないし、覚えておくべき特別なスラッシュコマンドなんかも無い。ただ普通に作業するだけで、裏で勝手に機能してくれるんだ。"
   },
   "notes": {
    "19thjqra5ya3n": [
-    "couldn't be happier … これ以上ないくらい満足している、という強調表現",
-    "frankly … 正直に言うと",
-    "Opus 4.6 … AnthropicのClaudeモデルのバージョン名"
+    "couldn't be happier … これ以上幸せになれないほど満足している",
+    "make sense … 意味をなす、理にかなっている"
    ],
    "19thw1i6dt57o": [
-    "native … (ここでは)純正の、標準搭載の",
+    "native … 標準搭載の、純正の",
     "Game changer … 状況を一変させるもの、革命的なもの"
    ],
    "19thizlnru0f7": [
-    "A/B testing … 2つのパターンを比較して効果を検証するテスト手法",
-    "generic … 無難でありきたりな",
+    "A/B testing … 2つのパターンを比較検証するテスト手法",
+    "generic … 個性のない、ありきたりな",
     "promising … 有望な、期待できそうな"
    ],
    "19tih01iysbs4": [
-    "thank me later … 「後で感謝してくれ」という、ネットでよく使われる自信満々な決め台詞"
+    "thank me later … あとで感謝してくれ（自分のおすすめに自信がある時の決まり文句）"
    ],
    "19tjuda7x1g2r": [
-    "この3つは、コメント主が使っている個別のスキルのニックネーム（名前）を列挙しているだけで、具体的な内容までは説明されていない"
+    "この3つは文脈からおそらく別の自作スキルやプラグインの名前（「熱核級のコードレビュー」「馬の尻尾」「原始人」という意味だが、スレには詳細な説明がなく元ネタは不明）"
    ],
    "19tkouibqo1pc": [
-    "find a balance between A and B … AとBの間でうまくバランスを取る"
+    "find a balance between A and B … AとBの間でバランスを取る"
    ]
   },
   "parts": {
    "body": [
     {
      "en": "I've been trying a bunch of skills and repos for Claude Code, and these are the ones that actually stayed installed.",
-     "ja": "Claude Code用にいろんなスキルやリポジトリを試してきたんだけど、実際にずっと入れたままになっているのがこれらだよ。",
+     "ja": "Claude Code用にいろんなスキルやリポジトリを試してきたんだけど、結局ずっと入れたままになっているのはこいつらだ。",
      "notes": [
-      "a bunch of … たくさんの",
-      "stayed installed … 削除せずに入れたままになっている"
+      "stayed installed … 削除せずに入れたままになっている（結局使い続けている、という意味合い）"
      ]
     },
     {
      "en": "Planning and workflow",
-     "ja": "【計画とワークフロー】",
+     "ja": "計画とワークフロー",
      "notes": []
     },
     {
      "en": "1. Grill Me, in mattpocock/skills. Claude asks a lot of questions about your idea before writing any code, which is how I usually catch holes in a plan.",
-     "ja": "1. Grill Me（mattpocock/skillsに収録）。Claudeがコードを書く前に、アイデアについてたくさん質問してくる。これでいつも計画の穴を見つけられるんだ。",
+     "ja": "1. Grill Me（mattpocock/skillsに収録）。これを使うとClaudeはコードを書く前にアイデアについてたくさん質問してくる。大抵これで計画の穴に気づくんだ。",
      "notes": [
-      "Grill Me … 直訳すると「僕を詰問せよ」。根掘り葉掘り質問させるスキルの名前",
-      "catch holes in a plan … 計画の穴（欠陥）を見つける"
+      "Grill me … 直訳は「私を焼いて」だが、grillには「厳しく質問攻めにする」という意味もあり、スキル名はそこから来ている",
+      "catch holes in a plan … 計画の穴（欠陥）に気づく"
      ]
     },
     {
      "en": "This is the one I reach for first when something is still fuzzy.",
-     "ja": "まだ考えがぼんやりしている時に、一番最初に手を伸ばすのはこれだよ。",
+     "ja": "まだ考えがぼんやりしている時は、まずこれに頼ることにしている。",
      "notes": [
-      "reach for … 手を伸ばして取る、頼る",
-      "fuzzy … (考えなどが)はっきりしない、ぼんやりした"
+      "reach for … 真っ先に手に取る、頼る",
+      "fuzzy … はっきりしない、ぼんやりした（考えなどが）"
      ]
     },
     {
      "en": "2. Superpowers (obra/superpowers). Brainstorm, then plan, then build, with TDD and debugging habits built in.",
-     "ja": "2. Superpowers（obra/superpowers）。まずブレインストーミング、それから計画、そして構築という流れで、TDD（テスト駆動開発）やデバッグの習慣が組み込まれているんだ。",
+     "ja": "2. Superpowers（obra/superpowers）。ブレインストーミングをしてから計画を立て、そして実装する。TDD（テスト駆動開発）やデバッグの習慣も組み込まれている。",
      "notes": [
-      "TDD … テスト駆動開発(Test-Driven Development)。先にテストを書いてから実装する開発手法",
-      "built in … 組み込まれている"
+      "TDD … テスト駆動開発（Test-Driven Development）。先にテストを書いてから実装するやり方",
+      "built in … 組み込まれている、標準装備されている"
      ]
     },
     {
      "en": "A bit heavy for a tiny fix, but I still use it when the work is bigger than a one-line change.",
-     "ja": "ちょっとした修正にはやりすぎな感じだけど、1行の変更より大きい作業のときはまだ使っているよ。",
+     "ja": "ちょっとした修正にはちょっと重すぎるけど、1行書き換える程度を超える作業の時はまだ使っているよ。",
      "notes": [
-      "a bit heavy for … 〜にはちょっと大げさ、やりすぎ"
+      "a bit heavy for … 〜にはちょっと大げさすぎる、仕掛けが大きすぎる",
+      "one-line change … 1行だけの変更"
      ]
     },
     {
      "en": "3. Planning with Files (OthmanAdi/planning-with-files). Keeps the plan, notes and progress in markdown, so they survive a long session or a context reset.",
-     "ja": "3. Planning with Files（OthmanAdi/planning-with-files）。計画やメモ、進捗をMarkdownファイルに残しておくから、長時間の作業やコンテキストのリセットがあっても消えずに残るんだ。",
+     "ja": "3. Planning with Files（OthmanAdi/planning-with-files）。計画やメモ、進捗をマークダウンで保存しておくので、長いセッションやコンテキストのリセットがあっても消えずに残る。",
      "notes": [
-      "context reset … AIが会話の履歴（コンテキスト）を忘れること・リセットされること",
-      "survive … (消えずに)生き残る、持続する"
+      "context reset … AIとの会話の文脈（コンテキスト）がリセットされること",
+      "survive … （困難な状況でも）生き残る、消えずに済む"
      ]
     },
     {
      "en": "Official ones from anthropics/skills",
-     "ja": "【Anthropic公式のスキル（anthropics/skills）】",
+     "ja": "anthropics/skillsの公式スキル",
      "notes": []
     },
     {
      "en": "4. The office file skills (docx, xlsx, pptx, pdf). Proper Word, Excel, PowerPoint and PDF output, not just a wall of markdown.",
-     "ja": "4. オフィスファイル系のスキル（docx, xlsx, pptx, pdf）。ただのMarkdownの塊じゃなくて、ちゃんとしたWord、Excel、PowerPoint、PDFの形式で出力してくれるんだ。",
+     "ja": "4. オフィスファイル系スキル（docx, xlsx, pptx, pdf）。マークダウンの文字列をずらずら出力するだけじゃなく、ちゃんとしたWord、Excel、PowerPoint、PDFの形式で出力してくれる。",
      "notes": [
-      "a wall of markdown … Markdownがずらっと並んだだけのもの、という比喩表現"
+      "a wall of markdown … マークダウンがびっしり並んだだけの味気ない出力（wallは「壁」のようにぎっしり詰まったものを指す）"
      ]
     },
     {
      "en": "5. Frontend Design. This is the other one I wouldn't drop. It pushes Claude away from those generic, templated-looking UIs.",
-     "ja": "5. Frontend Design。これも手放せないスキルの一つだね。Claudeが作る画面が、ありがちでテンプレっぽいUIになるのを防いでくれるんだ。",
+     "ja": "5. Frontend Design。これも手放せないスキルのひとつだ。Claudeがありきたりでテンプレっぽい見た目のUIを作るのを防いでくれる。",
      "notes": [
-      "wouldn't drop … 手放さない、やめない",
-      "templated-looking … テンプレートで作ったような、ありきたりな見た目"
+      "wouldn't drop … 手放すつもりはない（dropは「やめる、捨てる」）",
+      "push away from … 〜から遠ざける",
+      "templated-looking … テンプレートで作ったような、ありきたりな見た目の"
      ]
     },
     {
      "en": "6. Webapp Testing. Claude clicks through the app in a real browser instead of assuming the UI works.",
-     "ja": "6. Webapp Testing。UIが動くだろうと決めつけるんじゃなくて、Claudeが実際のブラウザでアプリを一つ一つクリックして確認してくれるんだ。",
+     "ja": "6. Webapp Testing。UIが動くはずだと決めつけるんじゃなく、Claudeが実際のブラウザでアプリをクリックして回って確認してくれる。",
      "notes": [
-      "click through … 次々とクリックして進んでいく",
-      "assume … (確認せずに)決めつける、思い込む"
+      "click through … 画面を次々クリックして進んでいく",
+      "assume … 確認せずに決めつける、思い込む"
      ]
     },
     {
      "en": "7. Doc Co-authoring. A more structured way to write docs with Claude, instead of pasting a blob and hoping.",
-     "ja": "7. Doc Co-authoring。文章の塊を貼り付けて「うまくいきますように」と祈るんじゃなく、もっとちゃんとした手順でClaudeと一緒にドキュメントを書けるんだ。",
+     "ja": "7. Doc Co-authoring。文章をどさっと貼り付けてうまくいくことを祈るんじゃなく、Claudeと一緒にもっと体系的にドキュメントを書く方法だ。",
      "notes": [
-      "co-authoring … 共同執筆",
-      "a blob … (テキストなどの)塊",
-      "pasting and hoping … 貼り付けてうまくいくことを祈るだけ、という皮肉っぽい言い方"
+      "paste a blob and hope … 文章の塊をそのまま貼り付けて、あとはうまくいくことを祈るだけ（blobは「不定形の塊」）",
+      "structured … 体系的な、きちんと手順が整理された"
      ]
     },
     {
      "en": "8. Skill Creator. Handy when you want to build and test your own skills.",
-     "ja": "8. Skill Creator。自分でスキルを作ってテストしたい時に便利だよ。",
+     "ja": "8. Skill Creator。自分だけのスキルを作ってテストしたい時に便利だ。",
      "notes": [
       "handy … 便利な、役に立つ"
      ]
     },
     {
      "en": "Shipping and discovery",
-     "ja": "【公開と発見】",
-     "notes": [
-      "shipping … (ここでは)サービスやプロダクトを実際に公開・リリースすること"
-     ]
+     "ja": "デプロイと発掘",
+     "notes": []
     },
     {
      "en": "9. Deploy to Vercel, in vercel-labs/agent-skills. Lets you push a project live from Claude.",
-     "ja": "9. Deploy to Vercel（vercel-labs/agent-skillsに収録）。Claudeからそのままプロジェクトを本番公開できるんだ。",
+     "ja": "9. Deploy to Vercel（vercel-labs/agent-skillsに収録）。Claudeから直接プロジェクトを本番公開できるようになる。",
      "notes": [
-      "Vercel … Webアプリを簡単に公開できるホスティングサービス",
-      "push … live … 本番環境に公開する"
+      "push a project live … プロジェクトを本番環境に公開する（pushは「送り出す」、liveは「本番稼働中」の意味）"
      ]
     },
     {
      "en": "10. Awesome Claude Skills (ComposioHQ/awesome-claude-skills).",
      "ja": "10. Awesome Claude Skills（ComposioHQ/awesome-claude-skills）。",
      "notes": [
-      "Awesome … GitHubで「Awesome ◯◯」は、ある分野のリンク集をまとめたリストによく使われる名前"
+      "Awesome list … GitHubでよく見る、あるテーマのツールやリソースを厳選してまとめたリスト（リポジトリ名によく「awesome-」と付く）"
      ]
     },
     {
      "en": "A big curated list of community skills, useful when I'm looking for something I don't already have.",
-     "ja": "コミュニティが作ったスキルを集めた大きなリストで、まだ持っていない何かを探している時に便利なんだ。",
+     "ja": "コミュニティが作ったスキルを厳選してまとめた大きなリストで、まだ持っていない機能を探している時に便利だ。",
      "notes": [
-      "curated list … 選別・整理されたリスト"
+      "curated list … 誰かが選んでまとめたリスト"
      ]
     },
     {
      "en": "If I could only keep three, it'd be Grill Me, Superpowers and Frontend Design.",
-     "ja": "3つしか残せないとしたら、Grill MeとSuperpowers、それからFrontend Designを選ぶかな。",
+     "ja": "3つしか残せないとしたら、Grill MeとSuperpowers、そしてFrontend Designを選ぶね。",
      "notes": []
     },
     {
      "en": "What's still on your install list these days? Anything here you'd drop, or something I should have included?",
-     "ja": "君たちは今も何をインストールしたままにしているんだい？この中でやめた方がいいものはある？それとも僕が入れ忘れたものはあるかな？",
+     "ja": "君たちは今も何を入れてる？この中で手放すべきもの、あるいは入れておくべきだったものはあるかい？",
      "notes": [
       "install list … インストールしているものの一覧"
      ]
@@ -283,16 +279,16 @@
    "19ti0wscq4plv": [
     {
      "en": "Superpowers is probably the one I'd keep too, especially for larger tasks. But I'd add one more to the list: a verification-focused skill.",
-     "ja": "僕もSuperpowersは残しておきたいかな、特に大きなタスクのときはね。でもリストにもう一つ加えたいものがある。検証に特化したスキルだよ。",
+     "ja": "Superpowersは僕も残す側だと思うね、特に大きなタスクの時は。だけどリストにもう1つ加えたいな。検証に特化したスキルだ。",
      "notes": [
-      "verification-focused … 検証に重点を置いた"
+      "verification-focused … 検証（確認作業）に重点を置いた"
      ]
     },
     {
      "en": "Planning and writing code are useful, but I've found that getting Claude to check its own assumptions, run tests, and verify the actual output is just as important.",
-     "ja": "計画を立てたりコードを書いたりするのも役に立つけど、僕が気づいたのは、Claude自身に前提を確認させたり、テストを実行させたり、実際の出力を検証させたりすることも同じくらい大事だということなんだ。",
+     "ja": "計画を立てたりコードを書いたりするのは有用だけど、僕が気づいたのは、Claudeに自分の前提を確認させたり、テストを走らせたり、実際の出力を検証させることも同じくらい重要だってことなんだ。",
      "notes": [
-      "check its own assumptions … 自分自身の前提・思い込みを確認する",
+      "assumptions … 前提、思い込み",
       "just as important … 同じくらい重要"
      ]
     }
@@ -300,76 +296,82 @@
    "19tiar5kwh21v": [
     {
      "en": "I've done a fair amount of side by side on this and I think you're both right, it depends on what kind of skill it is.",
-     "ja": "この件については結構たくさん横並びで比較してみたんだけど、二人とも正しいと思うよ。どんな種類のスキルかによって変わってくるんだ。",
+     "ja": "この件については結構な数の比較を自分でやってきたんだけど、2人とも正しいと思うね。どういう種類のスキルかによるんだ。",
      "notes": [
       "side by side … 並べて比較すること"
      ]
     },
     {
      "en": "General \"good taste\" design skills mostly work by banning slop patterns. That stops the worst stuff, but with no positive target the model drifts to the same safe premium look every time, which is why it feels generic.",
-     "ja": "一般的な「センスの良さ」を目指すデザインスキルは、だいたい「ダメなパターンを禁止する」という仕組みで動いているんだ。それで最悪の結果は避けられるけど、目指すべき方向が無いから、モデルは毎回同じ「無難で高級っぽい」見た目に流れていく。だからありがちに感じるんだよ。",
+     "ja": "一般的な「良いセンス」を目指すデザインスキルの多くは、ダメなパターン（スロップ）を禁止することで機能している。それで最悪の結果は防げるんだけど、目指すべき具体的な目標がないから、モデルは毎回同じ「安全で高級っぽい」見た目に流れていってしまう。それがありきたりに感じる理由さ。",
      "notes": [
-      "slop patterns … 雑でありがちなパターン",
-      "drifts to … (自然に)〜へ流れていってしまう"
+      "slop … 質の低い、量産された出来の悪いもの（AI生成コンテンツを指すネットスラング）",
+      "drift to … 〜に流れていく、次第に向かっていく",
+      "positive target … （何を避けるかではなく）目指すべき積極的な目標"
      ]
     },
     {
      "en": "Pure Opus + a strong visual reference is more original because the reference IS the target.",
-     "ja": "純粋なOpusに強力なビジュアル参考資料を組み合わせた方が独創的になるのは、その参考資料自体が目標になっているからなんだ。",
+     "ja": "純粋なOpusに強力な視覚的な参考資料を組み合わせた方が、もっと独創的になる。参考資料そのものが目標になるからね。",
      "notes": [
-      "the reference IS the target … 参考資料そのものが目標そのものになっている、という強調表現"
+      "visual reference … 視覚的な参考資料、お手本となる画像"
      ]
     },
     {
      "en": "What beat both for me was a skill that encodes one specific style: the actual tokens (type scale, spacing, colors, radius), a do/don't list, and one finished example page. Then it's not guessing taste at all, it's matching a spec.",
-     "ja": "僕にとって両方を上回ったのは、一つの具体的なスタイルを落とし込んだスキルだった。実際のトークン（タイプスケール、余白、色、角丸の値）、やって良いこと・ダメなことのリスト、そして完成例のページを一つ用意するんだ。そうすればセンスを推測する必要が無くなって、仕様に合わせるだけになる。",
+     "ja": "僕にとってその両方を上回ったのは、1つの具体的なスタイルを組み込んだスキルだった。実際のトークン（文字サイズの段階、余白、色、角の丸み）、やって良いこと・ダメなことのリスト、そして完成した例のページを1つ。そうすればセンスを当てずっぽうで探る必要はまったくなくて、仕様に合わせるだけになるんだ。",
      "notes": [
-      "tokens … デザインの基本単位（色・サイズなどの値、いわゆるデザイントークン）",
+      "encode … 組み込む、埋め込む",
+      "tokens … デザインシステムで使う基本の値（色・サイズなど）のこと（デザイントークン）",
+      "type scale … 文字サイズの段階的な設定",
+      "radius … ボタンなどの角の丸みの半径",
       "do/don't list … やるべきこと・やってはいけないことのリスト",
-      "matching a spec … 仕様に合わせること"
+      "spec … 仕様（specificationの略）"
      ]
     },
     {
      "en": "If you do the A/B: same prompt, 3 runs each, and judge on the full page at real size, not thumbnails. Single runs are way too noisy to tell anything.",
-     "ja": "A/Bテストをするなら、同じプロンプトで各3回実行して、サムネイルじゃなく実際のサイズのページ全体で判断すること。1回だけの実行だとノイズが多すぎて何も分からないよ。",
+     "ja": "A/Bテストをやるなら、同じプロンプトで、それぞれ3回ずつ実行して、サムネイルじゃなく実際のサイズのページ全体で判断すること。1回だけの実行だとブレが大きすぎて何も分からないよ。",
      "notes": [
-      "way too noisy … ノイズ（ばらつき）が多すぎる"
+      "noisy … データのブレが大きく、ばらつきが多くて判断しづらい",
+      "way too … はるかに〜すぎる"
      ]
     }
    ],
    "19tj0cjh0cqe8": [
     {
      "en": "Superpowers is the one I’d put behind a slash command. Planning and test design make sense for a feature, but I don’t need that whole loop to fix a typo.",
-     "ja": "Superpowersはスラッシュコマンドの裏に置いておきたいスキルだね。機能を作るときの計画やテスト設計には意味があるけど、タイプミスを直すだけなのにあの一連の流れ全部は要らないんだ。",
+     "ja": "Superpowersはスラッシュコマンドの裏に隠しておきたいスキルだね。機能を作る時には計画やテスト設計は理にかなっているけど、タイプミスを直すだけなのにあの一連の流れ全部は要らないんだ。",
      "notes": [
-      "slash command … Claude Codeで「/」から始めて呼び出すコマンド",
-      "the whole loop … 一連の流れ全体"
+      "slash command … Claude Codeで「/」から始めるコマンド",
+      "put behind … 〜の裏に置く、〜を通さないと動かないようにする",
+      "whole loop … （計画→実装→検証といった）一連の流れ全体",
+      "typo … 誤字、タイプミス"
      ]
     },
     {
      "en": "If you control the skill, `disable-model-invocation: true` in `SKILL.` md  lets you call it yourself.",
-     "ja": "自分でスキルを管理しているなら、`SKILL.md`の中で`disable-model-invocation: true`を設定すれば、自分で呼び出す形にできるよ。",
+     "ja": "自分でそのスキルを管理しているなら、SKILL.mdに`disable-model-invocation: true`と書いておけば、自分で呼び出した時だけ使われるようになるよ。",
      "notes": [
-      "disable-model-invocation … モデルが自動でそのスキルを呼び出すのを無効にする設定項目",
-      "call it yourself … (モデルに任せず)自分自身で呼び出す"
+      "disable-model-invocation … モデル（Claude）が自動でスキルを呼び出すのを無効にする設定",
+      "SKILL.md … スキルの定義ファイルの名前"
      ]
     }
    ],
    "19ti00gprh28z": [
     {
      "en": "most of this is hype and just ceremony around agentic coding.",
-     "ja": "これのほとんどは、エージェント型コーディングを取り巻く煽りと、ただの儀式みたいなものだよ。",
+     "ja": "この話の大半は、エージェント型コーディングを取り巻く、ただの誇大宣伝と形式的な儀式にすぎないよ。",
      "notes": [
-      "hype … 過剰な煽り、話題性だけの誇張",
-      "ceremony … (ここでは)形式ばった手間、儀式のような手続き"
+      "hype … 誇大な宣伝、過剰な話題性",
+      "ceremony … 実質的な意味のない形式的な手順、儀式的なもの",
+      "agentic coding … AIエージェントにコーディングを任せる手法"
      ]
     },
     {
      "en": "you can get 99% of the result for 10% of the effort.",
-     "ja": "努力の10%で、結果の99%を得られるのにね。",
-     "notes": [
-      "effort … 労力"
-     ]
+     "ja": "労力の10%で、結果の99%は手に入るんだ。",
+     "notes": []
     },
     {
      "en": "[https://github.com/Druthulu/ProjectArchitect](https://github.com/Druthulu/ProjectArchitect)",
@@ -378,14 +380,14 @@
     },
     {
      "en": "My workflow inforces all best practices though the mod/plugin system with no ceremony. you dont change how you work, no special slash commands to remember to use or anyhting. you just work and it works for you.",
-     "ja": "僕のワークフローは、mod/pluginシステムを通じてベストプラクティスを全部強制してくれるけど、余計な儀式は一切ない。働き方を変える必要もないし、覚えておかなきゃいけない特別なスラッシュコマンドも何も無い。ただ普通に作業するだけで、裏でちゃんと機能してくれるんだ。",
+     "ja": "僕のワークフローは、modやプラグインの仕組みを通じて、余計な形式なしにベストプラクティスを全部強制してくれる。働き方を変える必要はないし、覚えておくべき特別なスラッシュコマンドなんかも無い。ただ普通に作業するだけで、裏で勝手に機能してくれるんだ。",
      "notes": [
-      "inforces … enforces（強制する）のタイプミス",
-      "no ceremony … 無駄な手間が一切ない"
+      "enforce … 強制する、徹底させる（原文のinforcesはenforceの誤字と思われる）",
+      "best practices … 最善とされる手法、ベストプラクティス"
      ]
     }
    ]
   }
  },
- "published": "2026-12-05T11:35:48+00:00"
+ "published": "2026-12-05T11:37:32+00:00"
 }
