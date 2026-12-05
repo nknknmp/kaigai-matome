@@ -1,0 +1,147 @@
+{
+ "id": "1ychhou",
+ "subreddit": "aigamedev",
+ "title": "I made a tiny tool (<1mb) so AI agents can draw real pixel art (.aseprite files, not pixel-style images)",
+ "selftext": "\n\nI made pxl: a single \\~1 MB binary that works as an MCP server and a CLI. The agent draws in batches and reads each result back as a text grid, so it can check and fix its own work.\n\nRepo: [https://github.com/dunkbing/pxl](https://github.com/dunkbing/pxl)\n\nGeneral image models make pictures that **look** like pixel art, but usually need cleanup before they work in a game: pixels off the grid, hundreds of colors, one flat image. I wanted agents to produce an editable source file instead: an .aseprite file with a real palette, layers and frames, which the agent can check and fix, and which you can keep editing in Aseprite.\n\n* 4 tools, \\~1,500 tokens (an Aseprite MCP server I compared loads 123 tools, \\~26,000 tokens)\n* a whole animated sprite per call, in milliseconds\n* every reply flags stray pixels, too many colours, flicker between frames\n* ships with a pixel-art skill so agents avoid the usual AI-art mistakes\n\nI gave the same brief (a 32x32 skeleton walk) to Claude Code, Codex and Antigravity\n\nhttps://i.redd.it/klc19qwdoh5i1.png\n\nhttps://i.redd.it/vp0ks4peoh5i1.png\n\nhttps://i.redd.it/w5795fbfoh5i1.png\n\n",
+ "author": "dunkbing",
+ "score": 34,
+ "num_comments": 4,
+ "created_utc": 1796366866,
+ "image": "",
+ "over_18": false,
+ "media": [],
+ "video": false,
+ "link": "",
+ "permalink": "https://www.reddit.com/r/aigamedev/comments/1ychhou/",
+ "comments": [
+  {
+   "id": "19tls103ksz28",
+   "author": "Deep_instruction4256",
+   "score": 3,
+   "is_op": false,
+   "body": "Nice",
+   "replies": []
+  },
+  {
+   "id": "19tm23cgnpif4",
+   "author": "TheMolluskPod",
+   "score": 2,
+   "is_op": false,
+   "body": "The codex one (assuming the middle) looks best but I like that gemini gave you a sword",
+   "replies": []
+  },
+  {
+   "id": "19tmedcj9kfid",
+   "author": "Yeetli",
+   "score": 1,
+   "is_op": false,
+   "body": "Do you think this would be able to do isometric characters at 128x128 or is that asking too much?",
+   "replies": []
+  }
+ ],
+ "ja": {
+  "title": "AIエージェントが本物のピクセルアートを描けるようにする、1MB以下の小さなツールを作った（ピクセル風画像じゃなく.asepriteファイル）",
+  "context": "Asepriteはドット絵（ピクセルアート）制作で定番の有料ソフトで、.asepriteはそのネイティブファイル形式（パレットやレイヤー、アニメーションフレームの情報を保持する）。MCP（Model Context Protocol）は、ChatGPTやClaudeのようなAIエージェントが外部ツールを呼び出すための標準的な仕組み。",
+  "tags": [
+   "テック",
+   "ゲーム"
+  ],
+  "body": "pxlというツールを作った。MCPサーバーとしても、CLIとしても動く、たった約1MBの単体バイナリだ。エージェントはまとめて描画し、その結果をテキストのグリッド（格子状のデータ）として読み返せるから、自分の作業を自分でチェックして直せるんだ。\n\nリポジトリ: https://github.com/dunkbing/pxl\n\n普通の画像生成AIは、見た目はピクセルアートっぽい画像を作れる。でも実際にゲームで使うには、たいてい手直しが必要なんだ。グリッドからずれたピクセル、何百もの色、そして1枚のベタ画像、という具合に。\n\n僕がやりたかったのは、エージェントに編集可能な元データを作らせることだった。ちゃんとしたパレット、レイヤー、フレームを持つ.asepriteファイルなら、エージェント自身がチェックして直せるし、人間もAsepriteでそのまま編集を続けられる。\n\n・ツールはたった4つで、トークン数は約1,500（比較してみた別のAseprite用MCPサーバーは123個のツールを読み込んでいて、約26,000トークンも使っていた）\n・1回の呼び出しで、アニメーション付きのスプライト一式をミリ秒単位で生成できる\n\n・返ってくる結果はすべて、はみ出したピクセルや色の多さ、フレーム間のちらつきを自動でチェックして知らせてくれる\n・AIがよくやるピクセルアートの失敗を避けられるよう、専用の「スキル」も同梱されている\n\n同じ指示（32x32サイズのスケルトンの歩行アニメーション）を、Claude Code、Codex、Antigravityの3つに出してみた。\n\nhttps://i.redd.it/klc19qwdoh5i1.png\n\nhttps://i.redd.it/vp0ks4peoh5i1.png\n\nhttps://i.redd.it/w5795fbfoh5i1.png",
+  "comments": {
+   "19tls103ksz28": "いいね",
+   "19tm23cgnpif4": "Codexのやつ（たぶん真ん中のだよね）が一番良く見えるな。でもGeminiが剣を持たせてくれたのも気に入ってるよ。",
+   "19tmedcj9kfid": "これって128x128サイズのアイソメトリック（見下ろし視点の）キャラクターも描けると思う？それとも、それはちょっと欲張りすぎな要求かな？"
+  },
+  "notes": {
+   "19tm23cgnpif4": [
+    "assuming … 〜だと思うけど、たぶん",
+    "Antigravityの出力を指して「gemini」と呼んでいる … AntigravityはGoogleのAIモデルGeminiを使ったツールなので、そちらの結果を指している"
+   ],
+   "19tmedcj9kfid": [
+    "isometric … アイソメトリック図法。斜め上から見下ろしたような視点で描く手法（ゲームでよく使われる）",
+    "asking too much … 要求が高すぎる、無理を言っている"
+   ]
+  },
+  "parts": {
+   "body": [
+    {
+     "en": "I made pxl: a single \\~1 MB binary that works as an MCP server and a CLI. The agent draws in batches and reads each result back as a text grid, so it can check and fix its own work.",
+     "ja": "pxlというツールを作った。MCPサーバーとしても、CLIとしても動く、たった約1MBの単体バイナリだ。エージェントはまとめて描画し、その結果をテキストのグリッド（格子状のデータ）として読み返せるから、自分の作業を自分でチェックして直せるんだ。",
+     "notes": [
+      "MCP server … Model Context Protocol サーバー。AIエージェントが外部ツールを呼び出すための仕組み",
+      "CLI … コマンドラインインターフェース。コマンド入力で操作するタイプのツール",
+      "in batches … まとめて、一括で",
+      "text grid … テキストの格子状データ（ピクセルの色情報を文字で表現したもの）"
+     ]
+    },
+    {
+     "en": "Repo: [https://github.com/dunkbing/pxl](https://github.com/dunkbing/pxl)",
+     "ja": "リポジトリ: https://github.com/dunkbing/pxl",
+     "notes": []
+    },
+    {
+     "en": "General image models make pictures that **look** like pixel art, but usually need cleanup before they work in a game: pixels off the grid, hundreds of colors, one flat image.",
+     "ja": "普通の画像生成AIは、見た目はピクセルアートっぽい画像を作れる。でも実際にゲームで使うには、たいてい手直しが必要なんだ。グリッドからずれたピクセル、何百もの色、そして1枚のベタ画像、という具合に。",
+     "notes": [
+      "look like … 〜のように見える",
+      "off the grid … 格子（グリッド）からずれている",
+      "flat image … レイヤー分けされていない、1枚絵のベタ画像"
+     ]
+    },
+    {
+     "en": "I wanted agents to produce an editable source file instead: an .aseprite file with a real palette, layers and frames, which the agent can check and fix, and which you can keep editing in Aseprite.",
+     "ja": "僕がやりたかったのは、エージェントに編集可能な元データを作らせることだった。ちゃんとしたパレット、レイヤー、フレームを持つ.asepriteファイルなら、エージェント自身がチェックして直せるし、人間もAsepriteでそのまま編集を続けられる。",
+     "notes": [
+      "editable source file … 編集可能な元データ（ソースファイル）",
+      "palette … 使える色の一覧（カラーパレット）",
+      "layers and frames … レイヤー（階層）とフレーム（アニメーションの各コマ）"
+     ]
+    },
+    {
+     "en": "* 4 tools, \\~1,500 tokens (an Aseprite MCP server I compared loads 123 tools, \\~26,000 tokens)\n* a whole animated sprite per call, in milliseconds",
+     "ja": "・ツールはたった4つで、トークン数は約1,500（比較してみた別のAseprite用MCPサーバーは123個のツールを読み込んでいて、約26,000トークンも使っていた）\n・1回の呼び出しで、アニメーション付きのスプライト一式をミリ秒単位で生成できる",
+     "notes": [
+      "tokens … AIモデルが処理する文章の単位（トークン）。少ないほど処理が軽い",
+      "load … （ツールの定義などを）読み込む",
+      "sprite … ゲームで使う2Dの画像素材（キャラクターなど）"
+     ]
+    },
+    {
+     "en": "* every reply flags stray pixels, too many colours, flicker between frames\n* ships with a pixel-art skill so agents avoid the usual AI-art mistakes",
+     "ja": "・返ってくる結果はすべて、はみ出したピクセルや色の多さ、フレーム間のちらつきを自動でチェックして知らせてくれる\n・AIがよくやるピクセルアートの失敗を避けられるよう、専用の「スキル」も同梱されている",
+     "notes": [
+      "flag … 問題点を指摘する、フラグを立てる",
+      "stray pixels … 意図せず飛び出した余計なピクセル",
+      "flicker … ちらつき（アニメーションのフレーム間で色がブレること）",
+      "ships with … 〜を同梱して提供される",
+      "skill … ここではAIエージェント向けに用意された手順・知識のセット（Agent Skillと呼ばれる機能のこと）"
+     ]
+    },
+    {
+     "en": "I gave the same brief (a 32x32 skeleton walk) to Claude Code, Codex and Antigravity",
+     "ja": "同じ指示（32x32サイズのスケルトンの歩行アニメーション）を、Claude Code、Codex、Antigravityの3つに出してみた。",
+     "notes": [
+      "brief … 依頼内容、指示書",
+      "Claude Code / Codex / Antigravity … いずれもAIコーディングエージェントのツール名（AnthropicのClaude Code、OpenAIのCodex、GoogleのAntigravity）"
+     ]
+    },
+    {
+     "en": "https://i.redd.it/klc19qwdoh5i1.png",
+     "ja": "https://i.redd.it/klc19qwdoh5i1.png",
+     "notes": []
+    },
+    {
+     "en": "https://i.redd.it/vp0ks4peoh5i1.png",
+     "ja": "https://i.redd.it/vp0ks4peoh5i1.png",
+     "notes": []
+    },
+    {
+     "en": "https://i.redd.it/w5795fbfoh5i1.png",
+     "ja": "https://i.redd.it/w5795fbfoh5i1.png",
+     "notes": []
+    }
+   ]
+  }
+ },
+ "published": "2026-12-05T11:44:07+00:00"
+}
