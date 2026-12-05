@@ -9,6 +9,17 @@
  "created_utc": 1788018975,
  "image": "",
  "over_18": false,
+ "media": [
+  {
+   "type": "reddit_video",
+   "hls": "https://v.redd.it/qb9ytoa96cmh1/HLSPlaylist.m3u8",
+   "mp4": "https://v.redd.it/qb9ytoa96cmh1/CMAF_720.mp4?source=fallback",
+   "poster": "https://external-preview.redd.it/OTVjdTdkNjk2Y21oMTPeWGIBUrZrhpWUCXOfzp2etkGXxfLCrpjcFwkyiY7D.png?format=pjpg&auto=webp&s=f9354a60e5510f4bbd3ec3c7e6bd2a235061c410",
+   "gif": false,
+   "w": 720,
+   "h": 1066
+  }
+ ],
  "video": true,
  "link": "",
  "permalink": "https://www.reddit.com/r/Infuriating/comments/1w1q6vo/",
@@ -155,68 +166,210 @@
   }
  ],
  "ja": {
-  "title": "ボディカメラがあればこういう行為はなくなる、って言われてたの覚えてる?",
-  "context": "アメリカでは2014年のファーガソン事件などを機に、警察官にボディカメラを着用させれば過剰な暴力行為を抑止できるとされ、導入が広がった。本スレは、時速130マイル(約210km)の追跡の末に捕まった乗客を、州警官がドレッドヘアを引っ張って殴ったとされるボディカム映像を受けて、「結局カメラがあっても何も変わっていないじゃないか」という皮肉を込めた投稿。",
+  "title": "ボディカメラがあれば、こういう行為はなくなるって言われてたよね",
+  "context": "アメリカでは警官の不適切な行為への対策として、ボディカメラ（警官が身に着ける小型カメラ）の導入が進められてきた。コメントに出てくる「限定的免責（qualified immunity）」は、警官などの公務員が職務中の行為について民事の賠償責任を問われにくくなる法理。",
   "tags": [
    "ニュース",
-   "社会"
+   "政治"
   ],
   "body": "",
   "comments": {
-   "p6mq2jk": "正直言ってただのPR対策だったんだよ。本当の問題は「クオリファイド・イミュニティ」の方さ。カメラにこんな酷い所業、いやもっと酷い所業が映ってたとしても、検察官や裁判官まで警官の味方だっていう事実と組み合わさると、有罪にするのはほぼ不可能になるんだ。",
-   "p6mx6ju": "ただ、この野郎は絶対に給料をもらい続けるんだろうね。僕らの税金でさ……",
-   "p6n5lib": "警官は全員クソ野郎さ。",
-   "p6mr6nv": "気になる人向けに、この件を伝えてる記事のリンクを貼っておくよ:\n\nhttps://neareport.com/2026/08/29/video-trooper-pulls-passenger-by-his-dreadlocks-punches-him-twice-after-130-mph-pursuit/",
-   "p6mv4vh": "もし彼に奥さんがいるなら、その奥さんに同情するよ。\n\n神様、助けてくれ――この男は本当にヤバい問題を抱えてるね。",
-   "p6nl0sz": "この警官は感情的になりすぎてて、制御が効いてないように見えるね。それでも、記事のこの一文が印象に残ったよ。「助手席の乗客は警官の指示に従い、起訴されずに解放された」",
-   "p6mstt2": "このクソ野郎は有給休暇をもらってるのに、被害者側は地獄を見て生き延びなきゃいけないんだぜ。",
-   "p6mrvge": "「這って出てこい」って言ってるのか? なんで這わなきゃいけないんだ? ドアちゃんと開くだろ。",
-   "p6n0hbd": "それは彼の尊厳を奪うのが目的だからさ。",
-   "p6nj5ej": "そいつは運転手でもないんだぜ。ちょっと冷静になれよ、あの男だって道路上の他の誰とも同じくらい被害者側なんだから。",
-   "p6msdzh": "豚はいつまでも豚のままなんだよ。カメラは説明責任を果たさせるために存在してるはずなのに、実際はそうあるべき頻度では機能してないけどね。",
-   "p6mtdjm": "[この曲は特別な連中に捧げるよ\n岩の下や物置に隠れているような連中に\nどこへ行こうとも\n立派な人間だという見せかけの裏に隠れて\n自分のタイプライターの後ろに隠れる卑怯なジャーナリスト\n反撃できない人々を利用する奴\n人を不意打ちする暗殺者\n警察バッジの後ろに隠れるサディストの変態野郎\n他人に暴力犯罪を働くために\nどんな役を演じていようと\nこういうクズどもはいつも同じ\n豚は豚だから\nそれだけさ](https://youtu.be/YZwRSfm5_A8)",
-   "p6nkgbg": "頼むからそんな風に可愛い生き物(豚)を侮辱しないでくれ。豚にそんな比較をされる資格はないよ。",
-   "p6mq3o6": "面白いと思わないかい? ボディカメラをつけろって叫んでいたのと同じ連中が、法執行機関の肩を持つためにその映像を使うはずだったのに、本当の行動が映ると、今度は映像が間違ってる、改ざんされてる、無効だ、あるいはただの人種差別だって叫び出すんだから。友達に聞かれたから言ってるだけだけどね。",
+   "p6mx6ju": "ああ、それでもあの男は間違いなく金を受け取ることになるぜ。僕らの税金からな……",
+   "p6n5lib": "警官なんて、みんなろくでなしさ。",
+   "p6mv4vh": "もし彼に奥さんがいるなら、その奥さんが本当に気の毒だわ。\n\n神様、お慈悲を。この男は深刻な問題を抱えてる。",
+   "p6nl0sz": "この警官は感情的になりすぎていて、自制を失っているように見える。それはそうと、記事のこの一文が目に留まったんだ。\n\n「助手席の同乗者は警官の指示に従い、罪に問われることなく解放された」",
+   "p6mstt2": "このクソ野郎は有給休暇をもらって、その一方で被害者は地獄のような思いをするんだぜ。",
+   "p6mrvge": "あいつ「這って出ろ」って言ってるのか？ なんで這わなきゃいけないんだ？ ドアは普通に開くじゃないか。",
+   "p6n0hbd": "相手に屈辱を与えるのが目的だからさ。",
+   "p6nj5ej": "彼は運転手ですらないんだぞ。落ち着けってんだよ。あの人だって、道路にいた他のみんなと同じくらい被害者だったんだ。",
+   "p6msdzh": "ブタはいつまでたってもブタだ。カメラは責任を問えるようにするためにあるんだが、本来あるべきほどには、そうなっていないね。",
+   "p6nkgbg": "こんな形で愛らしい生き物を侮辱しないでくれ。ブタはそんなものと比べられるいわれはないよ。",
+   "p6mq3o6": "面白いと思わないか？ あれだけボディカメラを求めて叫んでいたのに、いざ映像にその人たちの本当の行動が映ると、映像は間違いだ、加工されてる、無効だ、あるいは単に人種差別的だ、なんて叫ぶんだからな。警察を支持しろと迫られていた件も絡めてね。いや、友達の代わりに聞いてるだけなんだけど。",
    "p6mr6os": "😡",
-   "p6msqnl": "これは「法執行官」全員の話だよ。全員だ。彼らがこんなクソを見て黙り続ける限り、組合がそれを擁護し続ける限りはね。ACAB。",
-   "p6mpu9m": "これはAIが生成したものだよ。",
-   "p6mpjo3": "良い警官もいれば悪い警官もいるさ。"
+   "p6msqnl": "これは警察官全員の問題だ。一人残らずな。こんなクソみたいなことを見ても黙っている限り、組合がそれをかばう限りはね。ACABだ。",
+   "p6mpu9m": "これはAIで生成された映像だよ。",
+   "p6mpjo3": "いい警官もいれば、悪い警官もいるさ。",
+   "p6mq2jk": "正直言って、ただの宣伝用のでまかせだったのさ。もっと大きな問題は「限定的免責」なんだから。\n\n警官がこんなひどいことや、もっと悪いことをしてる姿がカメラに映っていてもだ。限定的免責がある上に、検察官も判事も警官の味方ときてる。これが合わさると、警官を有罪にするのはほぼ不可能なんだよ。",
+   "p6mr6nv": "気になる人のために、この件を扱った記事を貼っておくよ：\n\n[https://neareport.com/2026/08/29/video-trooper-pulls-passenger-by-his-dreadlocks-punches-him-twice-after-130-mph-pursuit/](https://neareport.com/2026/08/29/video-trooper-pulls-passenger-by-his-dreadlocks-punches-him-twice-after-130-mph-pursuit/)",
+   "p6mtdjm": "（曲の歌詞の引用なので全訳はせず要約）この曲を、岩陰やクローゼットに隠れているような、ある種の人間に捧げる、という前置き。\n\n（要約）まず槍玉に挙がるのは、立派そうな体裁の裏やタイプライターの陰に隠れる、卑怯な記者。\n\n（要約）続いて、反撃できない人を食い物にする者や、不意打ちを仕掛ける者が挙げられる。\n\n（要約）さらに、警官バッジを盾にして人に暴力犯罪を働く、加虐的な者も名指しされる。\n\n（要約）どんな役回りを演じていようと、そういう嫌なやつらの本質は同じだ、という内容。\n\n（要約）締めは「ブタはブタ、それだけのことだ」という趣旨の決め文句。リンク付き：https://youtu.be/YZwRSfm5_A8"
   },
   "notes": {
-   "p6mq2jk": [
-    "qualified immunity(クオリファイド・イミュニティ、適格免責)… 米国の法理で、公務員が「明確に確立された権利」を侵害したと証明できない限り、民事責任を免除される仕組み。警察の過剰暴力の責任追及を難しくしているとして批判されている。"
+   "title": [
+    "Remember when ... … 「〜だった頃を覚えてる？」。昔の約束や発言を持ち出して、「話が違うじゃないか」と皮肉るときの定番の形",
+    "we were told that ... … 「私たちは〜と聞かされていた」。受け身にすることで「そう説明されたのに」という不満がにじむ",
+    "body cameras … 警官が制服などに装着する小型カメラ。bodycamとも言う",
+    "eliminate … 〜を完全になくす、排除する",
+    "this type of behavior … こういう類いの振る舞い。ここでは映像の中の警官の行為を指す"
+   ],
+   "p6mx6ju": [
+    "dude … 「あいつ」「あの男」。ここでは被害を受けた側が賠償金や和解金を得る、という意味に読める",
+    "is gonna get paid … 金を手にすることになる（gonna = going to）",
+    "though … 文末に付けて「でもまあ」「とはいえ」",
+    "tax dollars … 税金。警察の不祥事の和解金は、多くの場合、自治体や州の公費から支払われる"
    ],
    "p6n5lib": [
-    "All cops are bastards(ACAB)… 警察批判でよく使われる定番のスローガン・頭字語。"
+    "All cops are bastards. … 反警察の有名なスローガン。頭文字を取ってACABと略される",
+    "bastard … 「ろくでなし」「くそ野郎」という強い罵り言葉"
+   ],
+   "p6mv4vh": [
+    "I feel terrible for ... … 〜が本当に気の毒だ",
+    "Lord have mercy … 「神様お助けを」「なんてこと」。驚きや嘆きを表す決まり文句",
+    "has serious issues … 深刻な問題を抱えている。issuesは精神面や性格の問題を指すことが多い"
+   ],
+   "p6nl0sz": [
+    "out of control … 抑えがきかない、自制を失った",
+    "Still … 「それでも」「その上で」",
+    "stood out to me … 私の目に留まった。stand outは「目立つ」",
+    "complied with ... … 〜（命令や規則）に従った",
+    "released without charges … 起訴や容疑をかけられることなく解放された"
    ],
    "p6mstt2": [
-    "paid vacation(有給休暇)… ここでは問題を起こした警官が捜査中に「有給の自宅待機(行政休暇)」になることを、皮肉って「休暇」と呼んでいる。"
+    "MF … motherfuckerの略。非常に汚い罵り言葉",
+    "paid vacation … 有給休暇。不祥事を起こした警官が調査中に有給の休職扱い（paid leave）になることを皮肉っている",
+    "gots to … have got to（〜しなければならない）のくだけた言い方",
+    "go (to) hell and back … 地獄のようなつらい経験をくぐり抜ける。ここではtoが抜けている"
+   ],
+   "p6mrvge": [
+    "crawl out … 這って出る",
+    "why doe he have to ... … why does heの打ち間違い",
+    "the door works … ドアはちゃんと機能する。workは「正常に動く」"
+   ],
+   "p6n0hbd": [
+    "the point is to ... … 狙いは〜することだ",
+    "degrade … 〜をおとしめる、尊厳を傷つける"
+   ],
+   "p6nj5ej": [
+    "isn't even ... … 〜ですらない",
+    "chill the fuck out … 「いいから落ち着けよ」。chill out（落ち着く）をthe fuckで荒っぽく強めた形",
+    "as much of a victim as ... … 〜と同じくらい被害者"
    ],
    "p6msdzh": [
-    "Pigs(豚)… 警官を指す蔑称スラング。反権力的な文脈で使われる定番の言い方。"
+    "Pigs … 警官を指す侮蔑的なスラング",
+    "provide accountability … 説明責任を果たさせる、行いの責任を問えるようにする",
+    "as often as it should … 本来そうあるべき頻度で"
    ],
-   "p6mtdjm": [
-    "これはアンダーグラウンドのパンクソング(腐敗した権力者を批判する内容)の歌詞を引用したもの。直前の「Pigs(豚)=警官」という言い方を受けて、「結局、豚は豚でしかない」という最後の一文につなげている。"
+   "p6nkgbg": [
+    "insult ... this way … こんなふうに〜を侮辱する",
+    "deserve … 〜を受けて当然である。don't deserveで「そんな扱いを受けるいわれはない」。警官ではなくブタの方をかばうのがオチ",
+    "comparison … 比較、たとえに使うこと"
    ],
    "p6mq3o6": [
-    "Asking for a friend… 直訳は「友達のために聞いてるだけ」。実際は自分自身が言いたいことや聞きたいことを、少し距離を置いた体で言うときの決まり文句。ここでは皮肉っぽく使われている。"
+    "Ain't it interesting that ... … 「〜とは面白いじゃないか」。Ain'tはIsn'tの口語形で、皮肉を込めた言い方",
+    "scream for ... … 〜を声高に要求する",
+    "back up law enforcement … 警察を支持する、裏付ける。この文は構造が崩れていて、誰が何を求めたのかは少し曖昧",
+    "doctored … 改ざんされた、加工された",
+    "Asking for a friend. … 「友達の代わりに聞いてるんだけど」。聞きにくい質問や皮肉の後に添えるネット定番の言い回し"
    ],
    "p6msqnl": [
-    "LEO… Law Enforcement Officer(法執行官)の略。米国で警官・保安官など取締機関の職員を指す行政・ニュース用語。"
+    "LEO … law enforcement officer（法執行官、警察官）の略",
+    "stay quiet … 黙っている、見て見ぬふりをする",
+    "union … ここでは警察官の労働組合。不祥事を起こした警官を擁護すると批判されることがある",
+    "excuse … 〜を大目に見る、正当化する",
+    "ACAB … All Cops Are Bastards（警官はみんなろくでなし）の略"
+   ],
+   "p6mpu9m": [
+    "Ai generated … AIが生成した。普通はAI-generatedと書く"
+   ],
+   "p6mpjo3": [
+    "There are good ... and bad ... … 「いい〜もいれば悪い〜もいる」。ひとくくりにするなと言うときの定番の形"
    ]
   },
-  "parts": {}
+  "parts": {
+   "p6mq2jk": [
+    {
+     "en": "Was just PR bs tbh. Cause qualified immunity, is the bigger issue.",
+     "ja": "正直言って、ただの宣伝用のでまかせだったのさ。もっと大きな問題は「限定的免責」なんだから。",
+     "notes": [
+      "PR bs … イメージ作りのためのでたらめ。PRは広報、bsはbullshit（たわごと）の略",
+      "tbh … to be honestの略で「正直に言うと」",
+      "Cause … becauseの口語的な省略形",
+      "qualified immunity … 限定的免責。公務員個人が職務上の行為で民事訴訟を起こされても、責任を免れやすくする法理"
+     ]
+    },
+    {
+     "en": "Even if a cop is caught on cam doing something horrible like this or worse, that qualified immunity makes it near impossible to get a cop convicted when you combine it with the fact prosecutors and judges are on the cops side as well.",
+     "ja": "警官がこんなひどいことや、もっと悪いことをしてる姿がカメラに映っていてもだ。限定的免責がある上に、検察官も判事も警官の味方ときてる。これが合わさると、警官を有罪にするのはほぼ不可能なんだよ。",
+     "notes": [
+      "caught on cam … カメラに捉えられる、現場を撮られる",
+      "makes it near impossible to ... … 〜するのをほぼ不可能にする（near = nearly）",
+      "get a cop convicted … 警官を有罪にする。get＋人＋過去分詞で「人を〜された状態にする」。なお限定的免責は本来は民事の法理で、刑事裁判の有罪・無罪を直接左右するものではない",
+      "on the cops side … 警官の側についている（正しくはcops'）。be on one's sideで「〜の味方」"
+     ]
+    }
+   ],
+   "p6mr6nv": [
+    {
+     "en": "Here's an article covering this for anyone curious:",
+     "ja": "気になる人のために、この件を扱った記事を貼っておくよ：",
+     "notes": [
+      "Here's an article covering ... … 「〜を報じた記事はこれだよ」。coverはここでは「報道する、扱う」",
+      "for anyone curious … 気になる人向けに（anyone who is curiousの省略）"
+     ]
+    },
+    {
+     "en": "[https://neareport.com/2026/08/29/video-trooper-pulls-passenger-by-his-dreadlocks-punches-him-twice-after-130-mph-pursuit/](https://neareport.com/2026/08/29/video-trooper-pulls-passenger-by-his-dreadlocks-punches-him-twice-after-130-mph-pursuit/)",
+     "ja": "[https://neareport.com/2026/08/29/video-trooper-pulls-passenger-by-his-dreadlocks-punches-him-twice-after-130-mph-pursuit/](https://neareport.com/2026/08/29/video-trooper-pulls-passenger-by-his-dreadlocks-punches-him-twice-after-130-mph-pursuit/)",
+     "notes": [
+      "trooper … 州警察の警官（state trooper）",
+      "dreadlocks … ドレッドヘア",
+      "130 mph pursuit … 時速130マイル（約210キロ）での追跡劇。mphはmiles per hour"
+     ]
+    }
+   ],
+   "p6mtdjm": [
+    {
+     "en": "[Now this song is dedicated to a special kind of person\nThe kind of person that's hiding under rocks and in closets",
+     "ja": "（曲の歌詞の引用なので全訳はせず要約）この曲を、岩陰やクローゼットに隠れているような、ある種の人間に捧げる、という前置き。",
+     "notes": [
+      "this song is dedicated to ... … この曲を〜に捧げる",
+      "a special kind of person … 「特別な種類の人間」。ここでは皮肉で、悪い意味",
+      "hiding under rocks … 岩の下に隠れる。こそこそした虫のような人物を思わせる表現"
+     ]
+    },
+    {
+     "en": "Wherever you go\nHiding behind a guise of respectability\nThe cowardly journalist who hides behind his typewriter",
+     "ja": "（要約）まず槍玉に挙がるのは、立派そうな体裁の裏やタイプライターの陰に隠れる、卑怯な記者。",
+     "notes": [
+      "behind a guise of ... … 〜を装った陰に。guiseは「見せかけ」",
+      "respectability … 世間体、まともそうに見えること"
+     ]
+    },
+    {
+     "en": "Exploiting people who can't fight back\nThe assassin who strikes people by surprise",
+     "ja": "（要約）続いて、反撃できない人を食い物にする者や、不意打ちを仕掛ける者が挙げられる。",
+     "notes": [
+      "exploit … 〜を食い物にする、搾取する",
+      "fight back … やり返す、抵抗する",
+      "by surprise … 不意を突いて"
+     ]
+    },
+    {
+     "en": "The sickie sadist who hides behind his police badge\nTo commit crimes of violence against other people",
+     "ja": "（要約）さらに、警官バッジを盾にして人に暴力犯罪を働く、加虐的な者も名指しされる。",
+     "notes": [
+      "sickie … 病的な人、異常なやつ（俗語）",
+      "sadist … 他人を苦しめて喜ぶ人",
+      "police badge … 警察バッジ。警官の権限の象徴"
+     ]
+    },
+    {
+     "en": "Whatever role they are playing\nThese creeps are always the same",
+     "ja": "（要約）どんな役回りを演じていようと、そういう嫌なやつらの本質は同じだ、という内容。",
+     "notes": [
+      "play a role … 役を演じる",
+      "creep … 気味の悪いやつ、嫌なやつ"
+     ]
+    },
+    {
+     "en": "Because a pig is a pig\nAnd that's that!](https://youtu.be/YZwRSfm5_A8)",
+     "ja": "（要約）締めは「ブタはブタ、それだけのことだ」という趣旨の決め文句。リンク付き：https://youtu.be/YZwRSfm5_A8",
+     "notes": [
+      "And that's that! … 「それで話は終わり」「それ以上でも以下でもない」と言い切る決まり文句"
+     ]
+    }
+   ]
+  }
  },
  "published": "2026-12-03T16:49:24+00:00",
- "media": [
-  {
-   "type": "reddit_video",
-   "hls": "https://v.redd.it/qb9ytoa96cmh1/HLSPlaylist.m3u8",
-   "mp4": "https://v.redd.it/qb9ytoa96cmh1/CMAF_720.mp4?source=fallback",
-   "poster": "https://external-preview.redd.it/OTVjdTdkNjk2Y21oMTPeWGIBUrZrhpWUCXOfzp2etkGXxfLCrpjcFwkyiY7D.png?format=pjpg&auto=webp&s=f9354a60e5510f4bbd3ec3c7e6bd2a235061c410",
-   "gif": false,
-   "w": 720,
-   "h": 1066
-  }
- ]
+ "retranslated": "2026-12-05"
 }

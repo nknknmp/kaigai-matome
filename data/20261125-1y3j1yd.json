@@ -4,10 +4,12 @@
  "title": "Nvidia reinstates Jensen Huang as CEO",
  "selftext": "",
  "author": "No_Idea_Guy",
- "score": 28946,
- "num_comments": 3264,
+ "score": 29140,
+ "num_comments": 3277,
  "created_utc": 1795442622,
  "image": "",
+ "over_18": false,
+ "media": [],
  "video": false,
  "link": "https://www.reuters.com/technology/nvidia-reinstates-jensen-huang-ceo-2026-11-23/",
  "permalink": "https://www.reddit.com/r/news/comments/1y3j1yd/",
@@ -38,21 +40,21 @@
   {
    "id": "19t2qeaih02v9",
    "author": "Lord_Bobbymort",
-   "score": 504,
+   "score": 510,
    "is_op": false,
    "body": "\"Trump backs Huang's return, saying it poses no national security risk\" is insane for multiple reasons",
    "replies": [
     {
      "id": "19t2qi7i76d8i",
      "author": "TrickySnicky",
-     "score": 139,
+     "score": 140,
      "is_op": false,
      "body": "This has much more to do with putting a band aid on a flailing market sector than anything else. They're even willing to forgo national security concerns.It just shows how it's all just gambling for already rich people."
     },
     {
      "id": "19t2qls6355s0",
      "author": "TheGreatStories",
-     "score": 19,
+     "score": 20,
      "is_op": false,
      "body": "POTUS actively managing businesses is a ridiculous added duty to the job description"
     }
@@ -61,14 +63,14 @@
   {
    "id": "19t2pwha1vc05",
    "author": "fucking_hardcore",
-   "score": 233,
+   "score": 236,
    "is_op": false,
    "body": "Its so cool that my 401K and an inheritance annuity are solely based on vibes.",
    "replies": [
     {
      "id": "19t2ql3ic89s0",
      "author": "Evening-Rutabaga1781",
-     "score": 54,
+     "score": 55,
      "is_op": false,
      "body": "The commander in chief is a ranting 80 year old dementa patient. Backed by unqualified, immoral, greedy ass lickers.\n\nWhy cant you just learn something from the french? "
     },
@@ -116,7 +118,7 @@
   {
    "id": "19t2pwk78ue80",
    "author": "StJeanMark",
-   "score": 33,
+   "score": 34,
    "is_op": false,
    "body": "Listening to some of these money addicted immoral ghouls on MS NOW this morning is just crazy. These people are sick in the head. Just jumping out the gate \"he's innocent, he would never, theres no motivation\" just blind rabid support. I'm fucking sick and tired of people having their finger on the scale.\n\n\n\nAh I see, he's a fake bullshitter with his mouth fastened to the buttholes of coruption. \"SI, he's a special unicorn, he HAS to be in charge because of MONEY. CHINA!\" Like, of course he has no actual point and nothing of value to say but he's been paid to deliver a message and this is the best he could come up with. It's the same Trump logic all the way down. \"Ignore the problems, we're going to get rich!\"",
    "replies": []
@@ -170,100 +172,339 @@
   }
  ],
  "ja": {
-  "title": "ジェンスン・フアンがCEOに復帰、まさかの展開に　「やっぱり金持ちには勝てないのさ」",
-  "context": "NVIDIA（エヌビディア）はAI向け半導体で急成長した大企業で、ジェンスン・フアンは創業者でCEOです。スレのコメントによると、部下との不倫や中国へのチップ流出疑惑でCEOを外されていたようです。",
+  "title": "Nvidia、ジェンスン・フアンをCEOに復帰させる",
+  "context": "ジェンスン・フアンは、AI向け半導体最大手Nvidiaの創業者でCEO。コメント欄では、部下との不倫、スパイとの関係、輸出規制逃れの疑惑などが理由で一度外れた彼の復帰と、それを後押しするトランプ大統領の発言が話題になっている。",
   "tags": [
    "ニュース",
-   "政治"
+   "テック"
   ],
   "body": "",
   "comments": {
-   "19t2p318nuwlf": "なるほどね。部下をもてあそんでも、人事規定やハラスメント防止法に違反しても、いいんだな。身内で取引を回して利益を偽装しても、株価をつり上げて偽の需要を作っても、アメリカの敵対国とつるんでも、仕事は取り戻せるわけだ。しかも元の仕事どころか、CEOの座にだぜ。たぶん昇給もするんだろうな。\n\nもう勘弁してくれよ。このシステムが金持ちと権力者のために作られてるって思わないなら、俺には言うことがないね。",
-   "19t2qqqbfp01v": "遅かれ早かれ、これは崩れるよ。そして真面目に働いてきた人たちが壁にぶち当たるのさ。\n\nその残骸の中から、いつか清算の日が来ることを願うばかりだね。",
-   "19t2q73fd5668": "大事なのは「利益」って言葉さ。本物だろうと偽物だろうと、権力者はそれ以外どうでもいいんだ。",
-   "19t2qeaih02v9": "「トランプ、フアンの復帰を支持。国家安全保障上のリスクはないと発言」って、いくつもの意味でとんでもない話だぜ。",
-   "19t2qi7i76d8i": "これは、ぐらつく市場を絆創膏でごまかそうとしてるだけだろ。国家安全保障の心配まで進んで無視するんだぜ。結局、すでに金持ちの連中のギャンブルでしかないってことさ。",
-   "19t2qls6355s0": "大統領が企業経営にまで口を出すなんて、仕事の範囲を広げすぎだろ。ばかげてるよ。",
-   "19t2pwha1vc05": "僕の401Kと相続した年金保険が、全部「雰囲気」だけで成り立ってるなんて最高だね（皮肉）。",
-   "19t2ql3ic89s0": "最高司令官は、わめき散らす80歳の認知症患者だ。まわりを固めてるのも、無能で不道徳で欲深いごますりばっかり。\n\nなんでフランス人を見習えないんだい？",
-   "19t30zjundqpx": "みんなの貯金や年金を人質に取って政治をするなんて。救いのない世の中だね。",
-   "19t2p3jlzz4ar": "> 彼は部下と何度も不倫したんだぞ！\n\n「そうだけど、株価は上がってるよ」\n\n> スパイとも関係を持ったんだぞ！\n\n「そうだけど……株価は上がってるよ」\n\n> そのスパイは、取引制限を逃れて禁止市場にチップを売るための隠れ蓑だったんだぞ！\n\n「どう言えば伝わるのかな。株価。は。上がる。のさ」",
-   "19t2ol32dyfes": "中間管理職が部下と不倫したら、その週のうちにクビだぜ。なのに取締役会は、今後あらゆるハラスメント訴訟の火種を自分で作っちまったわけだ。あそこの法務部にだけは入りたくないね。",
-   "19t2opxvwmmit": "彼らもバカじゃないさ。ちゃんと計算したんだよ。不倫相手と示談にするほうが、株価が上がる分だけ安くつくってね。",
-   "19t2r17kivq0z": "いろんな意味でとんでもないよ。\n\nインサイダーたちはこれで大儲けするんだろ。それこそ犯罪にすべきなのに。\n\n彼が何の報いも受けないなんて、人類の敗北だね。",
-   "19t2pwk78ue80": "今朝MS NOWで金に取りつかれた恥知らずの連中が喋ってるのを聞いたけど、頭がおかしいよ。いきなり「彼は潔白だ、そんなことするわけない、動機もない」って、盲目的に擁護しやがる。みんなが秤に指を乗せるのは、もううんざりなんだよ。\n\nああ、なるほどね。腐敗のケツに口をくっつけた、ただのインチキ野郎か。「そう、彼は特別なユニコーンだ、カネのために彼が指揮を執らなきゃならない。中国が！」だとさ。もちろん、まともな主張も中身のある話もなし。でも伝言を頼まれて金をもらってるから、これが精一杯なんだろう。トランプと同じ理屈が底まで続いてるのさ。「問題は無視しろ、俺たちは金持ちになるんだ！」ってね。",
-   "19t2nze0ox9qa": "むしろこれは、NVIDIAの未来が相当まずいっていう、いちばんはっきりした証拠だと思うね。まともな取締役会なら、運営に欠かせない人物でもない限り、この男をCEOに呼び戻したりしないよ。ジェンスン・フアンがいないと会社が成り立たないなら、もう終わりさ。",
-   "19t2osbk606mb": "株式市場はそう見てないけどね。",
-   "19t2onk42nam9": "トランプが100%関わってるね。最新のメッセージを見ればわかるよ。\n\n>「NVIDIA取締役会は、ジェンスン・フアンをCEOに復帰させるという正しく適切な決断を下した。わが国は、NVIDIAの成功と繁栄のため、ひいてはアメリカ経済のために、ジェンスンのリーダーシップを必要としている。米国政府は、ジェンスンの復帰が国家安全保障上のリスクになると考える理由を持たない。司法長官は、政府が彼の違法行為の証拠を持っていないことを確認した。個人的なことを言えば、私はジェンスンをよく知るようになったが、彼は偉大な愛国者であり、国の宝だ」\n\nつまりトランプが、自分の財布をさらに膨らませるためにジェンスンをCEOに戻したってことさ。この国はもう終わりだよ。",
-   "19t2qnuyy6hdt": "君の退職金ファンドが5%下がったのは、エプスタイン級のクズ野郎がズボンの中身を我慢できなかったせいだぜ。\n\nよく噛みしめてくれよ。",
-   "19t2qw2hbhimb": "フェアに言えば、ジェンスンが浮気した相手は年齢相応の女性だけだぜ。それなら完全に合法さ。不道徳ではあるけどね、違法ではないんだ。",
-   "19t2qpu0uyah1": "僕らはかなり前から、資本主義のトレンチコートを着た三重の封建制の中にいたみたいだね。あいつらが言ってた「トリクルダウン」とは、ちょっと違うな。"
+   "19t2qqqbfp01v": "遅かれ早かれ、というか早いうちに全部崩れるよ。そして真面目に働いてる大勢の人たちが痛い目を見るんだ。\n\nその残骸の中から、きっちり落とし前をつける時が来るのを願うしかないね。",
+   "19t2q73fd5668": "そこでのキーワードは「利益」だよ。本物だろうが偽物だろうが、権力者はそれ以外どうでもいいのさ。",
+   "19t2qeaih02v9": "「トランプ、フアンの復帰を支持。国家安全保障上のリスクはないと発言」って、いろんな意味でどうかしてるよ。",
+   "19t2qi7i76d8i": "これは何よりも、もがいている市場の一分野に絆創膏を貼ってるって話だよ。そのためなら国家安全保障の懸念すら喜んで目をつぶる。結局、すでに金持ちの連中のためのギャンブルでしかないってことがよく分かるね。",
+   "19t2qls6355s0": "大統領が企業経営に積極的に口を出すなんて、職務内容への追加としてはバカげてるよ。",
+   "19t2pwha1vc05": "俺の401Kと相続した年金保険が、完全に雰囲気だけで決まってるなんて、最高にクールだね。",
+   "19t2ql3ic89s0": "軍の最高司令官は、わめき散らす80歳の認知症患者だぞ。それを支えてるのは、無能で不道徳で強欲なゴマすりどもだ。\n\nどうして君たちはフランス人から何か学べないんだい？",
+   "19t30zjundqpx": "人々の貯金や年金を文字どおり人質に取って政治をするなんて、なんて暗い世の中なんだ。",
+   "19t2ol32dyfes": "中間管理職が直属の部下と不倫したら、その週のうちにクビだよ。つまり取締役会は、今後のハラスメント案件すべてに訴訟の火種を作ったわけだ。あの会社の法務部にはいたくないね。",
+   "19t2opxvwmmit": "連中はバカじゃないよ。ちゃんと計算して、不倫相手たちと和解金で片をつけて、株価の上昇を手にするほうが安上がりだと判断したのさ。",
+   "19t2r17kivq0z": "いろんな意味でとんでもない話だ。\n\nインサイダーはこれで大儲けする。こんなの犯罪にすべきだろ。\n\n彼が自分の行いの報いを何も受けないなんて、人類の敗北だよ。",
+   "19t2osbk606mb": "株式市場はそうは見てないけどね。",
+   "19t2qnuyy6hdt": "エプスタイン階級のクソ野郎がたった1人、下半身を抑えられなかったせいで、君の老後資金は5%も下がったんだ。\n\nよく噛みしめてくれ。",
+   "19t2qw2hbhimb": "公平を期して言うと、ジェンスンの浮気相手は年齢的に問題ない女性だけだから、完全に合法だよ。不道徳ではある。でも合法だ。",
+   "19t2qpu0uyah1": "どうやら俺たちは、もうずいぶん前から「資本主義のトレンチコートを着た3つの封建制」だったらしいな。彼らが言ってた「トリクルダウン」とはちょっと違うよね。",
+   "19t2p318nuwlf": "なるほどね。じゃあ従業員と好き勝手に関係を持って、社内の人事規定もハラスメント関連の法律も破って、閉じた循環市場を作って利益が出ているように見せかけて、価格を不当に吊り上げて偽の需要を作り出して、アメリカの敵対相手として知られるやつと結託しても、まだ仕事に戻れるわけだ。しかもただの仕事じゃない、CEOとしてだぜ。\n\nたぶん昇給までするんだろうな。\n\nもう知ったことか。この仕組みが金持ちと権力者に有利なように仕組まれてると思わないなら、俺にはもう何も言えないよ。",
+   "19t2p3jlzz4ar": "> 彼は部下と何度も不倫してたんだぞ！\n\nああ、でもグラフの線は上がってる。\n\n> 彼はスパイと不倫してたんだぞ！\n\nああ…でも線は上がってる。\n\n> そのスパイは、輸出規制をかいくぐって、禁止されてる市場にチップを売るためのダミーだったんだぞ！\n\nこれ以上どう分かりやすく言えばいいんだ。線。が。上がって。る。",
+   "19t2pwk78ue80": "今朝、MS NOWで金に取りつかれた不道徳な亡者どもの話を聞いてたけど、本当にどうかしてる。あいつら頭が病んでるよ。\n\nのっけから「彼は無実だ、そんなことするはずがない、動機がない」だぜ。ただただ盲目的で熱狂的な擁護だよ。不公平に肩入れする連中には心底うんざりだ。\n\nああなるほど、こいつは腐敗のケツの穴に口をぴったり貼り付けた、インチキのデタラメ野郎なわけだ。「そう、彼は特別なユニコーンなんです、『お金』のためには彼がトップでなきゃダメなんです。\n\n中国が！」ってね。当然、まともな論点も中身のある話もないんだけど、メッセージを届けるために金をもらってて、ひねり出せた精一杯がこれなんだろう。\n\n根っこから全部同じトランプ流の理屈さ。「問題は無視しろ、俺たちは金持ちになるんだ！」ってね。",
+   "19t2nze0ox9qa": "むしろこれは、Nvidiaの未来がものすごく暗いってことを、今までで一番はっきり示してるよ。まともな取締役会なら、彼が事業に絶対欠かせない存在でもない限り、この男をCEOに戻したりしないからね。\n\nそれに、もしNvidiaがジェンスン・フアンなしでは存続できないなら、もう完全に詰んでるよ。",
+   "19t2onk42nam9": "最新の発言を見る限り、これは100%トランプが影響してるね。\n\n>「NVIDIAの取締役会は、ジェンスン・フアンをCEOの職に戻すという、正しく適切な決定を下した。\n\nこの国には、会社だけでなくアメリカ経済の成功と繁栄を確かなものにするために、NVIDIAでのジェンスンのリーダーシップが必要なのだ。\n\n合衆国政府には、ジェンスンのNVIDIA復帰が国家安全保障に何らかのリスクをもたらすと考える理由はない。\n\n合衆国司法長官は、彼が違法行為に関与したという証拠を政府は持っていないと確認した。個人的なことを言えば、私はジェンスンと知り合うようになったが、彼は偉大な愛国者であり、国の宝だ」\n\n文字どおり、トランプは自分の財布をもっと膨らませるためにジェンスンをCEOに戻したんだ…この国はもう終わりだよ。"
   },
   "notes": {
-   "19t2p318nuwlf": [
-    "screw around with ... … 〜をもてあそぶ、好き勝手する（ここでは部下との不適切な関係）",
-    "closed loop market … 閉じた市場（身内同士で取引を回して数字を作る）",
-    "rigged … 不正に操作された、出来レースの"
+   "title": [
+    "reinstate … （解任・停職した人を）元の地位に戻す、復職させる",
+    "reinstate 人 as 役職 … 人を〜の役職に復帰させる（as の後の CEO は無冠詞が普通）"
    ],
    "19t2qqqbfp01v": [
-    "hit the wall … 行き詰まる、限界にぶち当たる",
+    "sooner rather than later … 後回しではなく早いうちに、そう遠くないうちに",
+    "fall apart … 崩壊する、ばらばらになる",
+    "hit the wall … 行き詰まる、限界にぶつかる",
+    "wreckage … 残骸。ここでは崩壊の後に残るもの",
     "reckoning … 清算、報いを受ける時"
    ],
+   "19t2q73fd5668": [
+    "Key word in there is ... … その中で重要な言葉は〜だ",
+    "don't care about anything else … ほかのことは一切気にしない",
+    "people in power … 権力の座にいる人たち"
+   ],
+   "19t2qeaih02v9": [
+    "back … （動詞で）支持する、後押しする",
+    "pose a risk … 危険をもたらす、リスクになる",
+    "insane for multiple reasons … いくつもの理由でまともじゃない"
+   ],
    "19t2qi7i76d8i": [
-    "band aid … 応急処置、その場しのぎ（Band-Aidは絆創膏の商品名）",
-    "flailing … もがいている、じたばたしている"
+    "have much more to do with ... than ... … 〜よりもずっと…に関係している",
+    "put a band aid on … 〜に絆創膏を貼る → 根本解決せず応急処置でごまかす",
+    "flailing … じたばたしている、苦戦している",
+    "forgo … 〜をなしで済ます、見送る",
+    "be willing to … 〜するのをいとわない"
+   ],
+   "19t2qls6355s0": [
+    "POTUS … President of the United States（アメリカ大統領）の略",
+    "job description … 職務内容（書）",
+    "added duty … 追加された任務"
    ],
    "19t2pwha1vc05": [
-    "401K … アメリカの企業年金制度（日本のDCに近い）",
-    "vibes … 雰囲気、ノリ（根拠のない空気感）"
+    "Its so cool that ... … 〜なんて最高だね（ここは皮肉。Its は It's のこと）",
+    "401K … アメリカの確定拠出型の企業年金制度。運用成績で老後資金が増減する",
+    "inheritance annuity … 相続で受け取った年金保険",
+    "be based on vibes … 根拠ではなく雰囲気・ノリで決まっている（vibes はスラングで「空気感」）"
    ],
    "19t2ql3ic89s0": [
-    "ass licker … ごますり、おべっか使い（下品な言い方）"
+    "commander in chief … 最高司令官。アメリカでは大統領のこと",
+    "ranting … わめき散らしている",
+    "dementa … dementia（認知症）の打ち間違い",
+    "ass lickers … ゴマすり、権力者に媚びる人（下品な言い方）",
+    "learn something from the french … フランス人は大規模なデモや革命で知られるので、「もっと立ち上がれ」という意味"
    ],
    "19t30zjundqpx": [
     "hold ... hostage … 〜を人質に取る",
-    "bleak … 暗い、救いのない"
-   ],
-   "19t2p3jlzz4ar": [
-    "line goes up … 株価（グラフの線）が上がればそれでいい（ネットミーム）",
-    "cutout … 隠れ蓑、仲介役（スパイ用語）"
+    "governing by ...ing … 〜することによって統治する",
+    "what a bleak world … なんて希望のない世界だ。bleak は「荒涼とした、暗い」"
    ],
    "19t2ol32dyfes": [
-    "direct reports … 直属の部下"
+    "middle manager … 中間管理職",
+    "direct report … 直属の部下",
+    "fire … 解雇する",
+    "the board … 取締役会",
+    "I would not want to be in ... … 〜の立場にはなりたくない"
    ],
    "19t2opxvwmmit": [
-    "do the math … 損得を計算する",
-    "settle with ... … 〜と示談にする"
+    "do the math … 計算する、損得をよく考える",
+    "settle with … 〜と和解する、示談にする",
+    "affair partner … 不倫相手",
+    "stock value … 株の価値"
    ],
    "19t2r17kivq0z": [
-    "make bank … 大金を稼ぐ"
+    "This is wild … これはとんでもない、信じられない",
+    "on so many levels … いろんな意味で",
+    "make bank … 大金を稼ぐ（スラング）",
+    "have no consequence to one's actions … 行動の報いを受けない",
+    "a failing of humanity … 人類の欠点、人間社会の失敗"
    ],
-   "19t2pwk78ue80": [
-    "MS NOW … 米ニュース局MSNBCの新しい名前",
-    "ghoul … 他人の不幸につけ込む人、亡者",
-    "finger on the scale … 秤に指を乗せる（不正に結果を操作する）"
-   ],
-   "19t2nze0ox9qa": [
-    "in its right mind … 正気の、まともな",
-    "fucked … 詰んだ、まずいことになった（下品）"
-   ],
-   "19t2onk42nam9": [
-    "pad one's wallet … 懐を肥やす"
+   "19t2osbk606mb": [
+    "see it that way … そのように見る、そう考える"
    ],
    "19t2qnuyy6hdt": [
-    "douchenozzle … 嫌なやつ、クズ（douchebagの派生語）",
-    "keep it in his pants … 下半身を自制する",
-    "let that sink in … その意味をじっくり考えて"
+    "Epstein class … 「エプスタイン階級」。少女の性的搾取事件で知られる富豪エプスタインになぞらえ、好き放題する富裕層・権力者層を指す言い方",
+    "douchenozzle … 嫌なやつ、クソ野郎（douche から派生した悪口）",
+    "couldn't keep it in his pants … 性的な欲求を抑えられなかった（it は男性器の婉曲表現）",
+    "Let that sink in. … その意味をよく考えてみて。ネットの決まり文句"
    ],
    "19t2qw2hbhimb": [
-    "age appropriate … 年齢にふさわしい（ここでは成人同士という皮肉）"
+    "To be fair … 公平に言えば（擁護や補足を始めるときの言い方）",
+    "cheat with … 〜と浮気する",
+    "age appropriate … 年齢的にふさわしい。ここは未成年が被害者だったエプスタインとの違いを皮肉っぽく指摘している"
    ],
    "19t2qpu0uyah1": [
-    "X in a trenchcoat … 〜が別の何かに化けている（「トレンチコートの中に子供が3人」のネットミーム）",
-    "trickle down … トリクルダウン（富裕層が潤えば下にも波及するという経済理論）"
+    "three ... in a ... trenchcoat … 「トレンチコートを着た3人の子ども」のネタが元。子どもが肩車してコートを着て大人のふりをする定番ギャグで、「見かけは〜だが中身は別物」という意味",
+    "feudalism … 封建制",
+    "for quite some time … かなり前から",
+    "Not exactly ... … 必ずしも〜ではない、〜とはだいぶ違う（皮肉）",
+    "trickle down … トリクルダウン。富裕層が潤えば富が下へしたたり落ちるという経済の考え方"
+   ]
+  },
+  "parts": {
+   "19t2p318nuwlf": [
+    {
+     "en": "Okay then, you can screw around with your employees, violate HR rules and harassment laws, create a false sense of profit by creating a closed loop market  to give a false sense of profit, falsely inflate prices to create fake demand, collude with a know adversary of the United States and still get your job back, but not just your job, but as CEO.",
+     "ja": "なるほどね。じゃあ従業員と好き勝手に関係を持って、社内の人事規定もハラスメント関連の法律も破って、閉じた循環市場を作って利益が出ているように見せかけて、価格を不当に吊り上げて偽の需要を作り出して、アメリカの敵対相手として知られるやつと結託しても、まだ仕事に戻れるわけだ。しかもただの仕事じゃない、CEOとしてだぜ。",
+     "notes": [
+      "screw around with … 〜と遊びで性的関係を持つ（くだけた言い方）。「ふざける、いい加減に扱う」の意味もある",
+      "HR rules … 人事部の規則。HR は Human Resources（人事）",
+      "closed loop market … 閉じた循環の市場。企業同士でお金を回し合い、売上があるように見える状態を指している",
+      "collude with … 〜と共謀する、結託する",
+      "a know adversary … known adversary（敵対者として知られる相手）の打ち間違い"
+     ]
+    },
+    {
+     "en": "He’ll also probably get a raise.",
+     "ja": "たぶん昇給までするんだろうな。",
+     "notes": [
+      "get a raise … 昇給する",
+      "probably … たぶん、おそらく（かなり確度が高いときの言い方）"
+     ]
+    },
+    {
+     "en": "Fuck it all, if you don’t think the system is rigged for the rich and powerful, I don’t know what else to say.",
+     "ja": "もう知ったことか。この仕組みが金持ちと権力者に有利なように仕組まれてると思わないなら、俺にはもう何も言えないよ。",
+     "notes": [
+      "Fuck it all … 「もうどうにでもなれ」「ふざけんな」という強い悪態",
+      "the system is rigged … 仕組みが不正に操作されている。rig は「（選挙や試合を）仕組む」",
+      "I don't know what else to say … ほかに何と言えばいいのか分からない"
+     ]
+    }
+   ],
+   "19t2p3jlzz4ar": [
+    {
+     "en": "> He had multiple affairs with subordinates!",
+     "ja": "> 彼は部下と何度も不倫してたんだぞ！",
+     "notes": [
+      "have an affair with … 〜と不倫する",
+      "subordinate … 部下",
+      "> … Reddit で引用を表す記号。ここでは相手の抗議を引用する形で一人二役の会話にしている"
+     ]
+    },
+    {
+     "en": "Yeah, but line goes up.",
+     "ja": "ああ、でもグラフの線は上がってる。",
+     "notes": [
+      "line goes up … 「線が上がる」＝株価や数字が伸びていれば何でもいい、という風潮を皮肉るネットミーム"
+     ]
+    },
+    {
+     "en": "> He had an affair with a spy!",
+     "ja": "> 彼はスパイと不倫してたんだぞ！",
+     "notes": [
+      "spy … スパイ。最初の抗議より深刻な内容を重ねていくのがこのジョークの形"
+     ]
+    },
+    {
+     "en": "Yeah... but line goes up.",
+     "ja": "ああ…でも線は上がってる。",
+     "notes": [
+      "Yeah, but ... … 「そうだね、でも…」。何を言われても同じ返しをするのが笑いどころ"
+     ]
+    },
+    {
+     "en": "> The spy was a cutout used to evade trade restrictions and sell chips to prohibited markets!",
+     "ja": "> そのスパイは、輸出規制をかいくぐって、禁止されてる市場にチップを売るためのダミーだったんだぞ！",
+     "notes": [
+      "cutout … 仲介役、隠れみのになる人物（諜報用語）",
+      "evade … （規制などを）逃れる、かいくぐる",
+      "trade restrictions … 貿易規制"
+     ]
+    },
+    {
+     "en": "I don't know how to make it more clear. Line. Goes. Up.",
+     "ja": "これ以上どう分かりやすく言えばいいんだ。線。が。上がって。る。",
+     "notes": [
+      "I don't know how to make it more clear … これ以上はっきり説明しようがない",
+      "Line. Goes. Up. … 単語ごとにピリオドを打つのは、一語ずつ強調して言い聞かせる書き方"
+     ]
+    }
+   ],
+   "19t2pwk78ue80": [
+    {
+     "en": "Listening to some of these money addicted immoral ghouls on MS NOW this morning is just crazy. These people are sick in the head.",
+     "ja": "今朝、MS NOWで金に取りつかれた不道徳な亡者どもの話を聞いてたけど、本当にどうかしてる。あいつら頭が病んでるよ。",
+     "notes": [
+      "MS NOW … アメリカのニュース専門局。旧MSNBC",
+      "money addicted … 金中毒の",
+      "ghoul … 食屍鬼。ここでは「人でなし、亡者」という悪口",
+      "sick in the head … 頭がおかしい"
+     ]
+    },
+    {
+     "en": "Just jumping out the gate \"he's innocent, he would never, theres no motivation\" just blind rabid support. I'm fucking sick and tired of people having their finger on the scale.",
+     "ja": "のっけから「彼は無実だ、そんなことするはずがない、動機がない」だぜ。ただただ盲目的で熱狂的な擁護だよ。不公平に肩入れする連中には心底うんざりだ。",
+     "notes": [
+      "jump out the gate … 出だしからいきなり〜する（競馬のゲートから飛び出すイメージ）",
+      "rabid … 狂信的な、熱狂的な",
+      "sick and tired of … 〜にはうんざりしている",
+      "have one's finger on the scale … はかりに指を乗せる → こっそり片方に有利になるようにする"
+     ]
+    },
+    {
+     "en": "Ah I see, he's a fake bullshitter with his mouth fastened to the buttholes of coruption. \"SI, he's a special unicorn, he HAS to be in charge because of MONEY.",
+     "ja": "ああなるほど、こいつは腐敗のケツの穴に口をぴったり貼り付けた、インチキのデタラメ野郎なわけだ。「そう、彼は特別なユニコーンなんです、『お金』のためには彼がトップでなきゃダメなんです。",
+     "notes": [
+      "bullshitter … デタラメばかり言うやつ（下品）",
+      "fastened to … 〜に固定された",
+      "coruption … corruption（腐敗）の打ち間違い",
+      "SI … スペイン語の Sí（はい）と思われるが、so などの打ち間違いの可能性もある",
+      "unicorn … ユニコーン。めったにいない特別な存在。評価額の高い未上場企業を指すビジネス用語でもある"
+     ]
+    },
+    {
+     "en": "CHINA!\" Like, of course he has no actual point and nothing of value to say but he's been paid to deliver a message and this is the best he could come up with.",
+     "ja": "中国が！」ってね。当然、まともな論点も中身のある話もないんだけど、メッセージを届けるために金をもらってて、ひねり出せた精一杯がこれなんだろう。",
+     "notes": [
+      "CHINA! … 前の部分から続く物まね。「中国に負けるぞ」と持ち出して議論を押し切る様子",
+      "have no actual point … 実のある主張がない",
+      "nothing of value to say … 言う価値のあることがない",
+      "come up with … 〜を思いつく、ひねり出す"
+     ]
+    },
+    {
+     "en": "It's the same Trump logic all the way down. \"Ignore the problems, we're going to get rich!\"",
+     "ja": "根っこから全部同じトランプ流の理屈さ。「問題は無視しろ、俺たちは金持ちになるんだ！」ってね。",
+     "notes": [
+      "all the way down … どこまで掘っても、徹頭徹尾。「亀の下にも亀がずっと続く（turtles all the way down）」という言い回しが有名",
+      "logic … 理屈、論法"
+     ]
+    }
+   ],
+   "19t2nze0ox9qa": [
+    {
+     "en": "If anything this is the clearest indication we've ever gotten that Nvidia's future is very, very grim. No board in its right mind would ever bring this man back on as CEO unless he was completely vital to operations.",
+     "ja": "むしろこれは、Nvidiaの未来がものすごく暗いってことを、今までで一番はっきり示してるよ。まともな取締役会なら、彼が事業に絶対欠かせない存在でもない限り、この男をCEOに戻したりしないからね。",
+     "notes": [
+      "If anything … どちらかと言えば、むしろ",
+      "grim … 暗い、厳しい",
+      "in its right mind … 正気の、まともな",
+      "bring ... back on … 〜を復帰させる",
+      "vital to … 〜に不可欠な"
+     ]
+    },
+    {
+     "en": "And if Nvidia can't exist without Jensen Huang, they're very fucked.",
+     "ja": "それに、もしNvidiaがジェンスン・フアンなしでは存続できないなら、もう完全に詰んでるよ。",
+     "notes": [
+      "can't exist without … 〜なしでは存在できない",
+      "they're very fucked … 完全に終わってる、詰んでいる（下品なスラング）"
+     ]
+    }
+   ],
+   "19t2onk42nam9": [
+    {
+     "en": "Trump 100% had influence on this based on his latest message",
+     "ja": "最新の発言を見る限り、これは100%トランプが影響してるね。",
+     "notes": [
+      "have influence on … 〜に影響を与える",
+      "based on … 〜から判断すると"
+     ]
+    },
+    {
+     "en": ">\"The NVIDIA Board of Directors has made the correct and proper decision to return Jensen Huang to the position of CEO.",
+     "ja": ">「NVIDIAの取締役会は、ジェンスン・フアンをCEOの職に戻すという、正しく適切な決定を下した。",
+     "notes": [
+      "correct and proper … 正しくて適切な。似た意味の語を重ねた強調",
+      "return 人 to the position of … 人を〜の職に戻す"
+     ]
+    },
+    {
+     "en": "The Country needs Jensen’s leadership at NVIDIA in order to ensure the Success and Prosperity of not only the Company, but the American Economy.",
+     "ja": "この国には、会社だけでなくアメリカ経済の成功と繁栄を確かなものにするために、NVIDIAでのジェンスンのリーダーシップが必要なのだ。",
+     "notes": [
+      "in order to … 〜するために",
+      "ensure … 〜を確実にする",
+      "Country, Success, Prosperity … 文中の普通の単語を大文字で始めるのは、トランプ氏の投稿によく見られる書き方"
+     ]
+    },
+    {
+     "en": "The United States Government has no reason to believe that Jensen’s return to NVIDIA poses any risk to National Security.",
+     "ja": "合衆国政府には、ジェンスンのNVIDIA復帰が国家安全保障に何らかのリスクをもたらすと考える理由はない。",
+     "notes": [
+      "have no reason to believe that ... … 〜と考える理由はない",
+      "National Security … 国家安全保障"
+     ]
+    },
+    {
+     "en": "The Attorney General of the United States has confirmed that the U.S. Government does not possess evidence that he has engaged in any unlawful conduct. On a personal note, I have gotten to know Jensen, and he is a Great Patriot and National Treasure.\"",
+     "ja": "合衆国司法長官は、彼が違法行為に関与したという証拠を政府は持っていないと確認した。個人的なことを言えば、私はジェンスンと知り合うようになったが、彼は偉大な愛国者であり、国の宝だ」",
+     "notes": [
+      "Attorney General … 司法長官",
+      "engage in … 〜に関与する、〜を行う",
+      "unlawful conduct … 違法行為",
+      "On a personal note … 個人的な話をすると",
+      "get to know … 〜と知り合う、人柄が分かってくる",
+      "National Treasure … 国の宝"
+     ]
+    },
+    {
+     "en": "Quite literally Trump put Jensen back as CEO to pad his wallets even more.... this country is gone.",
+     "ja": "文字どおり、トランプは自分の財布をもっと膨らませるためにジェンスンをCEOに戻したんだ…この国はもう終わりだよ。",
+     "notes": [
+      "Quite literally … まさに文字どおり",
+      "pad one's wallet … 私腹を肥やす。pad は「詰め物をして膨らませる」",
+      "this country is gone … この国はもうダメだ"
+     ]
+    }
    ]
   }
  },
  "published": "2026-11-25T12:32:40+00:00",
- "media": []
+ "retranslated": "2026-12-05"
 }

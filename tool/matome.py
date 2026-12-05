@@ -103,7 +103,9 @@ def fetch_thread(post, cfg):
 
     def pack(c, op_author):
         return {"id": c["id"], "author": c["author"], "score": c["score"],
-                "is_op": c["author"] == op_author, "body": c["body"][:10000]}  # 前は 1200 字で切っていた
+                "is_op": c["author"] == op_author, "body": c["body"][:10000]}
+    # コメントは長さで切らない（10000 字は Reddit の上限）。前は 1200 字で切っていた。
+    # 2026-12-05 にユーザーから「コメントの文字数制限は困る。件数が絞ってあるならそれでいい」と言われた。量は件数（config.json）で絞る
 
     tops = sorted([n for n in tree if usable(n)], key=lambda n: n["data"]["score"], reverse=True)
     fresh = bool(tops) and tops[0]["data"]["score"] <= 1
@@ -553,18 +555,7 @@ def main():
         add_notes(cfg)
         return
     if sys.argv[1:] == ["--retranslate"]:  # 訳し方を変えたとき、今ある記事を全部訳し直す
-        for f in sorted(ARTICLES.glob("*.json")):
-            a = json.loads(f.read_text(encoding="utf-8"))
-            try:
-                ja = ask_claude(a, cfg["claude_model"])
-                if ja.get("skip"):
-                    log(f"  ただのいい話と判定（今の訳のまま残す）: {a['ja']['title'][:50]}")
-                    continue
-                a["ja"] = ja
-                f.write_text(json.dumps(a, ensure_ascii=False, indent=1), encoding="utf-8")
-                log(f"  ✔ 解説 {sum(map(len, a['ja']['notes'].values()))} 個: {a['ja']['title'][:50]}")
-            except Exception as e:
-                log(f"  {a['id']}: 失敗 {e}")
+        retranslate_all(cfg)
         return
     if len(sys.argv) == 3 and sys.argv[1] == "--raindrop":  # 例: python matome.py --raindrop 1y6i5ip
         save_to_raindrop(sys.argv[2], cfg)
@@ -658,9 +649,43 @@ def main():
     log(f"完了: {made} 本作成")
 
 
-def make_article(p, cfg, force=False):
-    """スレ1本を訳して data/articles/ に保存する。force=True なら「いい話は除外」の判定をしない。
-    コメントが取れなければ None、除外されたら {"skip": True}、作れたら訳（ja）を返す。"""
+RETRANS_MARK = "2026-12-05"  # この印が付いた記事は訳し直し済み（途中で止まっても、次は続きから）
+
+
+def retranslate_all(cfg):
+    """今ある記事を全部訳し直す。python matome.py --retranslate
+    - スレを Arctic Shift から取り直す（古い記事は本文 3000 字・コメント 1200 字で切れて保存されているため）
+    - 記事の日付・ファイル名は元のまま（全部が「今日の新着」としてフィードの一番上に来ないように）
+    - Claude の上限に当たったら止める。もう一度実行すれば、訳し直していない記事から続ける"""
+    files = sorted(ARTICLES.glob("*.json"), reverse=True)  # 新しい記事（フィードに出ている）から
+    todo = [f for f in files if json.loads(f.read_text(encoding="utf-8")).get("retranslated") != RETRANS_MARK]
+    log(f"訳し直す記事: {len(todo)} / {len(files)} 本")
+    for n, f in enumerate(todo, 1):
+        old = json.loads(f.read_text(encoding="utf-8"))
+        try:
+            posts = api_get("/posts/ids", ids=old["id"])["data"]
+            thread = build_thread(posts[0], cfg) if posts else None
+            if not thread:
+                thread = {k: v for k, v in old.items() if k not in ("ja", "published")}
+                log(f"  {old['id']}: 取り直せないので保存してある原文で訳す")
+            # 取り直したら本文やコメントが消されていた（削除済み）ときは、保存してある方を使う
+            if not thread["selftext"] and old.get("selftext"):
+                thread["selftext"] = old["selftext"]
+            if not thread["comments"]:
+                thread["comments"] = old["comments"]
+            ja = ask_claude(thread, cfg["claude_model"], force=True)
+            article = {**thread, "ja": ja, "published": old["published"], "retranslated": RETRANS_MARK}
+            f.write_text(json.dumps(article, ensure_ascii=False, indent=1), encoding="utf-8")
+            log(f"  ✔ {n}/{len(todo)} 解説 {sum(map(len, ja['notes'].values())) + sum(len(p['notes']) for v in ja['parts'].values() for p in v)} 個: {ja['title'][:40]}")
+        except Exception as e:
+            log(f"  {old['id']}: 失敗 {str(e)[:200]}")
+            if re.search(r"usage limit|rate limit|limit reached|hit your .{0,12}limit|quota|resets? ", str(e), re.I):
+                log("Claude の上限に当たったようなので止める。時間をおいてもう一度 --retranslate すれば続きから")
+                return
+
+
+def build_thread(p, cfg):
+    """スレの投稿とコメントを、訳す前の記事の形にする。コメントが取れなければ None。"""
     thread = {"id": p["id"], "subreddit": p["subreddit"], "title": p["title"],
               # 本文は切らない（前は 3000 字で切っていて、長い記事の後半が訳されなかった）
               "selftext": (p.get("selftext") or "")[:40000], "author": p["author"],
@@ -675,6 +700,13 @@ def make_article(p, cfg, force=False):
     if thread["selftext"] in ("[deleted]", "[removed]"):
         thread["selftext"] = ""
     thread["comments"] = fetch_thread(p, cfg)
+    return thread
+
+
+def make_article(p, cfg, force=False):
+    """スレ1本を訳して data/articles/ に保存する。force=True なら「いい話は除外」の判定をしない。
+    コメントが取れなければ None、除外されたら {"skip": True}、作れたら訳（ja）を返す。"""
+    thread = build_thread(p, cfg)
     if not thread["comments"]:
         log(f"  {p['id']}: コメントが取れない")
         return None

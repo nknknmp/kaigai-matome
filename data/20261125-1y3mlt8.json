@@ -4,31 +4,40 @@
  "title": "TIL in 2019 DoorDash listed a pizzeria without permission and sold its $24 pizzas for $16, so the owner ordered his own pizzas and kept the $8 difference",
  "selftext": "",
  "author": "PolarisXvi",
- "score": 50689,
- "num_comments": 1592,
+ "score": 61568,
+ "num_comments": 1679,
  "created_utc": 1795451023,
  "image": "",
+ "over_18": false,
+ "media": [
+  {
+   "type": "thumb",
+   "url": "https://external-preview.redd.it/Y_trG07Yg-_KK2TMaQ-byb5b4ZToGV4knB9Utw_GLjI.jpeg?auto=webp&s=a0b927fd898c1cd451d26a28727f1f64378aba13",
+   "link": "https://gizmodo.com/doordash-pizza-arbitrage-shows-the-fubar-economics-of-d-1843530770"
+  }
+ ],
+ "video": false,
  "link": "https://gizmodo.com/doordash-pizza-arbitrage-shows-the-fubar-economics-of-d-1843530770",
  "permalink": "https://www.reddit.com/r/todayilearned/comments/1y3mlt8/",
  "comments": [
   {
    "id": "19t2tm7bzu6ud",
    "author": "Achaion34",
-   "score": 18432,
+   "score": 23749,
    "is_op": false,
    "body": "For everyone else confused by this situation. Pizzas sell for $24. Doordash, trying to strongarm business into using them by drumming up delivery traffic, offers the pizzas for $16 while still paying the restaurant $24 for each one. Owner realized he could pay $16 on Doordash for his own pizza, and Doordash would pay his restaurant the full $24. After trying this a few times, he decided to just start filling the boxes he ordered with dough and nothing else, increasing the profit margin since there was no delivery customer to complain. ",
    "replies": [
     {
      "id": "19t2vkzlsr0v7",
      "author": "hypercosm_dot_net",
-     "score": 6840,
+     "score": 8158,
      "is_op": false,
      "body": "Funny enough they used this as a plot in Silicon Valley. \n\nThe main character loses all of his devs to a pizza delivery service called *Sliceline*. He discovers that they're losing money on each pizza, and knows they have limited funding. So he creates a botnet to strategically order pizzas to bleed their company. \n\nI would not be surprised if this was the inspiration for that plot."
     },
     {
      "id": "19t2ttr0w90yo",
      "author": "colantor",
-     "score": 770,
+     "score": 796,
      "is_op": false,
      "body": "Who did they deliver to? Did he just hand them a pizza box and they handed it back to him?"
     }
@@ -37,21 +46,21 @@
   {
    "id": "19t2sx31oehpc",
    "author": "PolarisXvi",
-   "score": 9828,
+   "score": 10216,
    "is_op": true,
    "body": "then he started ordering boxes of just dough. doordash still paid full price every time and he cleared about $75 before they stopped",
    "replies": [
     {
      "id": "19t2tbfqnj7s5",
      "author": "grasssnakequeen",
-     "score": 5379,
+     "score": 5631,
      "is_op": false,
      "body": "75 bucks? They caught on pretty quickly."
     },
     {
      "id": "19t2txgk3u97n",
      "author": "AbabababababababaIe",
-     "score": 425,
+     "score": 439,
      "is_op": false,
      "body": "Turns out Doordash does this as part of a “demand review” so they can approach business and show them just how much they could be making with them. DD assumes responsibility for anything that goes  wrong with orders in this time"
     }
@@ -60,21 +69,21 @@
   {
    "id": "19t2tayeo5c85",
    "author": "ffsnametaken",
-   "score": 3296,
+   "score": 3403,
    "is_op": false,
    "body": "I don't know if I'm bad at maths or if this makes no sense. I'd be very easy to scam",
    "replies": [
     {
      "id": "19t2tlopbumn9",
      "author": "King_Kthulhu",
-     "score": 2376,
+     "score": 2435,
      "is_op": false,
      "body": "Doordash had an error where they charged people 16$  for a pizza, but doordash the company still had to pay the full price of 24$ per pizza.  So the owner just ordered their own pizzas from doordash, paid them $16, they paid him $24. Effectively paying him 8$ Everytime he ordered a pizza. "
     },
     {
      "id": "19t2telavul29",
      "author": "CapNCookM8",
-     "score": 435,
+     "score": 440,
      "is_op": false,
      "body": "Yeah, unless they were sure this was going to be refunded, this sounds like the episode of Arrested Development where the kids throw away a banana while pocketing a dollar, thinking they were breaking even when really they were doubling losses. "
     }
@@ -83,21 +92,21 @@
   {
    "id": "19t2tftkx1wrk",
    "author": "JFeth",
-   "score": 2093,
+   "score": 2339,
    "is_op": false,
    "body": "DD used to do that all the time. I was a dasher back in the day and the number of owners that didn't know they were on the app was ridiculous. ",
    "replies": [
     {
      "id": "19t2tmw1joftu",
      "author": "Travis238",
-     "score": 947,
+     "score": 988,
      "is_op": false,
      "body": "I felt bad for the drivers, but when they did this to my place we simply refused to give them the food and told them to tell the customer to issue a chargeback, and to tell their boss we don't do business with DD.\n\nEmails and phonecalls didn't get us taken off, but that did."
     },
     {
      "id": "19t2tp7if16ar",
      "author": "Vandirac",
-     "score": 802,
+     "score": 928,
      "is_op": false,
      "body": "A few restaurants in my city have a \"no doordash/Uber eats\" policy after finding out they were listed without their knowledge, and having had issues with delivery turned into bad reviews for the restaurant.\n\nIt was on local news a while ago."
     }
@@ -106,7 +115,7 @@
   {
    "id": "19t2thty3njfk",
    "author": "fatyg5",
-   "score": 227,
+   "score": 229,
    "is_op": false,
    "body": "Basically, Doordash was using the wrong price for his pizzas. The orders were being picked up by a driver and paid for by the Doordash credit card. They do this to try to approach businesses later and show how Doordash has made their business more volume in sales.\n\nBefore Doordash was made aware of the pricing issue, he ordered his own pizza for $16 but Doordash's credit card paid him $24. I don't believe Doordash was collecting a massive fee because they were trying to incentivize ordering from his business to weasel their way into making him a legit supported business on their app.",
    "replies": [
@@ -122,7 +131,7 @@
   {
    "id": "19t2tgpxkpkpv",
    "author": "ghillisuit95",
-   "score": 90,
+   "score": 91,
    "is_op": false,
    "body": "I keep trying to reply to people with this, but then it says “parent comment has been deleted”. Idk what’s up with that. But here’s a summary:\n\nThe restaurant owner made money, by ordering pizzas on the app (paying $16/pizza to DoorDash) and charging the driver who came to pick it up the actual menu price ($24/pizza). \n\nBasically, at the time, DoorDash was trying to get more restaurants onto the app by scraping their online menu and putting it on the app, and sending drivers to the restaurant with a cc that charged DoorDash for the meal. This restaurant owner realized the company was paying him $24 for the pizzas, and charging customers $16 because their menu scraper made a mistake",
    "replies": [
@@ -138,14 +147,14 @@
   {
    "id": "19t2tfr7vicyp",
    "author": "Halkabot",
-   "score": 72,
+   "score": 75,
    "is_op": false,
    "body": "Doordash does this as demand testing. Basically,  theyll list a place and show all the customers to the business owner to convince them to join. ",
    "replies": [
     {
      "id": "19t2tua23ebky",
      "author": "BeetEater_",
-     "score": 33,
+     "score": 37,
      "is_op": false,
      "body": "Pretty scummy to list items for 2/3rds the price and then do that. Not a surprise from DD though."
     }
@@ -154,7 +163,7 @@
   {
    "id": "19t2tcfi5p3xc",
    "author": "90403scompany",
-   "score": 59,
+   "score": 60,
    "is_op": false,
    "body": "That is almost the plot of a *Silicon Valley* episode. ",
    "replies": [
@@ -200,99 +209,391 @@
   }
  ],
  "ja": {
-  "title": "勝手にDoorDashに載せられたピザ屋、自分の店のピザを注文して荒稼ぎ　「合法的な錬金術だな」",
-  "context": "DoorDashはアメリカの大手フードデリバリーアプリ。『シリコンバレー』は IT業界を風刺した人気ドラマ。『Arrested Development』は家族のドタバタを描いたコメディドラマで、バナナ売りのエピソードが有名。",
+  "title": "2019年、DoorDashがピザ屋を無断で掲載して24ドルのピザを16ドルで販売、そこで店主は自分のピザを注文して差額の8ドルを手に入れた",
+  "context": "DoorDash（ドアダッシュ）はアメリカ最大手のフードデリバリーサービスで、配達員は「ダッシャー」と呼ばれる。このスレの話では、店と契約する前に勝手にメニューをアプリに載せ、配達員が店で商品を買って客に届けていた。",
   "tags": [
-   "ニュース",
-   "仕事"
+   "テック",
+   "笑い"
   ],
   "body": "",
   "comments": {
-   "19t2tm7bzu6ud": "この状況がよく分からない人のために説明するよ。\nピザは1枚24ドルで売られている。DoorDashは配達の注文を呼び込んで、店に自分たちのサービスを使わせようと力ずくで迫っていたのさ。そのために、ピザを16ドルで提供しつつ、店には1枚につき24ドルをきっちり払っていたんだ。\n店主は気づいた。DoorDashで自分の店のピザを16ドルで買えば、DoorDashが店に満額の24ドルを払ってくれるってね。\n何回かやってみた後、彼は注文された箱にピザ生地だけを詰めることにした。これで利益率はさらに上がる。文句を言う配達先の客なんて、そもそもいないんだからな。",
-   "19t2vkzlsr0v7": "面白いことに、『シリコンバレー』でこれがそのままネタになってたよ。\n主人公は開発者を全員、*Sliceline* っていうピザ配達サービスに引き抜かれてしまう。そこで彼は、その会社がピザ1枚ごとに赤字を出していて、資金にも限りがあると知るんだ。だからボットネットを作って、戦略的にピザを注文しまくって会社の金を搾り取る。\nこれがあの筋書きのヒントになったとしても、僕は驚かないね。",
-   "19t2ttr0w90yo": "彼らは誰に届けたんだい？ 彼がピザの箱をそのまま渡して、相手がそれを彼に返したってこと？",
-   "19t2sx31oehpc": "それから彼は生地だけの箱を注文し始めたのさ。DoorDashはそれでも毎回満額を払って、彼は止められるまでに75ドルくらい稼いだんだ。",
-   "19t2tbfqnj7s5": "75ドル？ 意外とすぐ気づかれたんだな。",
-   "19t2txgk3u97n": "実はね、DoorDashはこれを「需要レビュー」の一環としてやってるんだ。店に話を持ちかけて、うちを使えばこんなに稼げますよって見せるためにさ。この間に注文でトラブルが起きても、責任はDoorDashが負うんだよ。",
-   "19t2tayeo5c85": "僕の計算がダメなのか、それとも話が意味不明なのか分からないよ。僕なら簡単に騙されそうだ。",
-   "19t2tlopbumn9": "DoorDashにミスがあってね、客にはピザ1枚16ドルで請求していたのに、会社は1枚につき満額の24ドルを店に払わなきゃいけなかったんだ。\nだから店主は自分の店のピザをDoorDashで注文して、16ドルを払った。すると向こうが彼に24ドルを払う。つまり注文のたびに8ドルもらえたってわけさ。",
-   "19t2telavul29": "ああ、返金されるって確信がない限り、『Arrested Development』のあのエピソードみたいだな。子供たちが1ドルをポケットに入れてバナナを捨てて、収支はトントンだと思ってたのに、実は損を倍にしてたって話さ。",
-   "19t2tftkx1wrk": "DDは昔しょっちゅうこれをやってたよ。俺は当時ダッシャー（配達員）をやってたんだけど、自分の店がアプリに載ってるのを知らないオーナーの数は、ばかばかしいほどだったね。",
-   "19t2tmw1joftu": "配達員は気の毒だったけど、うちの店でやられたときは、料理を渡すのを断ったんだ。客にチャージバックを申請するよう伝えろ、それと上司にうちはDDとは取引しないと言っとけってね。\nメールも電話も、掲載を外してもらう役には立たなかった。でもこれは効いたんだよ。",
-   "19t2tp7if16ar": "僕の街にも「DoorDash／Uber Eatsお断り」の店が何軒かあるよ。知らないうちに載せられていて、配達のトラブルが店の悪い評価につながったのが分かったからなんだ。\n少し前に地元ニュースにもなったんだぜ。",
-   "19t2thty3njfk": "要するに、DoorDashは彼のピザに間違った価格を使っていたんだ。注文は配達員が受け取りに行って、支払いはDoorDashのクレジットカードでやっていた。後から店に営業をかけて、DoorDashのおかげでこんなに売上が増えましたと見せるために、こういうことをするのさ。\nDoorDashが価格の問題に気づく前に、彼は自分のピザを16ドルで注文した。でもDoorDashのカードは彼に24ドルを払った。DoorDashがたっぷり手数料を取っていたとは思えないね。彼の店からの注文を増やして、正式にアプリの提携店にさせようと、うまく取り入ろうとしていただけだろう。",
-   "19t2u70lae1ic": "そう、それがタイトルだよ。",
-   "19t2tgpxkpkpv": "みんなにこれを返信しようとしてるんだけど、「親コメントは削除されました」って出るんだ。どうなってるんだろう。とにかく要約するよ。\n店主は、アプリでピザを注文して（DoorDashに1枚16ドル払って）、受け取りに来た配達員にメニュー通りの値段（1枚24ドル）を請求して、お金を稼いだのさ。\n当時のDoorDashは、店のオンラインメニューを自動で拾ってアプリに載せて、料理代をDoorDash持ちにするカードを持たせた配達員を店に送り込んで、もっとレストランを増やそうとしていた。この店主は、会社が自分に24ドルを払い、客には16ドルで売っていると気づいたんだ。メニューを拾うプログラムがミスをしたせいでね。",
-   "19t2txz52naxs": "みんな、他のコメントで間違いを指摘されたか、まあ可能性は低そうだけど記事を実際に読んだかして、自分のコメントを消しちゃうんだよ。だからあのポップアップが出るのさ。",
-   "19t2tfr7vicyp": "DoorDashは需要テストとしてこれをやるんだ。店を勝手に載せて、集まった客を全部オーナーに見せて、加盟するよう説得するのさ。",
-   "19t2tua23ebky": "値段を3分の2にして載せておいて、それをやるなんてだいぶ汚いやり方だな。まあDDらしいけど。",
-   "19t2tcfi5p3xc": "それ、『シリコンバレー』のあるエピソードの筋書きとほぼ同じだぜ。",
-   "19t2tfhxpcdnk": "あのエピソードはこの事件がヒントだったはずだけど？",
-   "19t2tefjcaasj": "誰かタイトルを英語に翻訳してくれないかな？",
-   "19t2tlazjo7xf": "DoorDashが彼のピザ屋を、本人に知らせず許可も取らずにプラットフォームに追加したんだ。彼はそれを喜んでなかった。\n当時（今もかもしれないけど）、DoorDashはアプリの料理代を実質的に補助して、ユーザーにとって魅力的に見せていたんだよ。つまり、誰かがピザを16ドルで注文すると、DoorDashは店にそのピザを24ドルで注文する。ユーザーを増やすために、わざと損を引き受けていたのさ。利用者が十分に増えた後で値上げするという長期的な狙いがあってね。\n店主は何が起きているか気づいて、それを利用した。DoorDashで自分の店のピザを注文して16ドルを払うと、DoorDashがその代金として24ドルを払ってくれる。何もしなくても8ドルが手に入るってわけさ。",
-   "19t2tiwi9855w": "彼は24ドルで売ってる、DDは16ドルで売ってる。注文が入ったら彼がDDで買って、8ドルが手元に残る。",
-   "19t2t80wpa7fk": "さあね、タイトルを見れば十分明らかだと思うけど。彼らは満額を払っていたのに、彼のピザをそれより8ドル安く売ってたんだ。誰かがピザを注文したら、彼も同じものを注文する。無駄が出ないと分かってるからさ。"
+   "19t2ttr0w90yo": "じゃあ誰に配達したんだい？彼がピザの箱を渡して、それをそのまま彼に返してもらったとか？",
+   "19t2sx31oehpc": "それから彼は生地だけの箱を注文し始めたんだ。DoorDashは毎回ちゃんと全額払って、向こうがやめるまでに彼は75ドルくらい稼いだよ",
+   "19t2tbfqnj7s5": "75ドル？ずいぶん早く気づかれたんだな。",
+   "19t2txgk3u97n": "実はDoorDashは「需要調査」の一環としてこれをやってるらしい。店に営業をかけて、うちと組めばこれだけ稼げますよって見せるためにね。この期間中に注文で何かトラブルがあれば、DDが責任を持つんだ",
+   "19t2tayeo5c85": "僕の数学が弱いのか、そもそも話が破綻してるのか分からないよ。僕なら簡単に詐欺に引っかかりそうだ",
+   "19t2telavul29": "ああ、これが返金されるって確信がなかったのなら、『アレステッド・ディベロプメント』のあの回みたいな話に聞こえるね。子供たちがバナナを捨てて1ドルをポケットに入れて、損も得もしてないつもりが、実は損を倍にしてたってやつさ。",
+   "19t2tftkx1wrk": "DDは前はしょっちゅうそれをやってたよ。僕は昔ダッシャーだったけど、自分の店がアプリに載ってるのを知らないオーナーがとんでもない数いたんだ。",
+   "19t2tp7if16ar": "僕の街にも「DoorDashとUber Eatsはお断り」って方針の店がいくつかあるよ。知らないうちに掲載されてたのが分かって、しかも配達のトラブルが店の悪いレビューになっちゃったからなんだ。\n\n少し前に地元のニュースでやってた。",
+   "19t2u70lae1ic": "そうだね、それがタイトルだよ。",
+   "19t2txz52naxs": "みんなコメントを消しちゃうんだよ。自分がなぜ間違ってるかを説明する他のコメントを読んだか、まあこっちはずっと可能性が低そうだけど、ちゃんと記事を読んだときにね。だからその表示が出るのさ",
+   "19t2tfr7vicyp": "DoorDashはこれを需要テストとしてやってるんだ。要するに、店を勝手に掲載して、客がこんなにいますよってオーナーに見せて、加入するよう説得するのさ。",
+   "19t2tua23ebky": "商品を3分の2の値段で載せておいてそれをやるなんて、かなり汚いな。まあDDなら驚かないけど。",
+   "19t2tcfi5p3xc": "それ、ほとんど『*シリコンバレー*』のある回の筋書きだね。",
+   "19t2tfhxpcdnk": "その回のほうが、この出来事を元にしたんじゃなかったっけ？",
+   "19t2tefjcaasj": "誰かこのタイトルを英語に翻訳してくれないか？",
+   "19t2tiwi9855w": "彼は24ドルで売ってる、DDは16ドルで売る、彼は注文を受ける、DDで買う、8ドルが手元に残る",
+   "19t2t80wpa7fk": "どうかな、タイトルでかなりはっきり分かると思うけど。向こうは彼に定価を払いながら、彼のピザをそれより8ドル安く売ってた。誰かがピザを注文したら、彼は無駄にならないと分かったうえで同じものを注文するんだ。",
+   "19t2tm7bzu6ud": "この状況がよく分からないって人のために説明しよう。ピザの値段は24ドルだ。\n\nDoorDashは配達の注文をどんどん作り出して、店に無理やりサービスを使わせようとしてたんだ。それでピザを16ドルで出しつつ、店には1枚につきちゃんと24ドル払ってたのさ。\n\n店主は気づいたんだ。DoorDashで自分の店のピザを16ドルで買えば、DoorDashが自分の店に24ドルまるまる払ってくれるってね。\n\n何回か試したあと、彼は注文した箱にピザ生地だけ入れて、他は何も入れないことにした。配達先で文句を言う客はいないから、これで利幅がさらに増えるってわけさ。",
+   "19t2vkzlsr0v7": "面白いことに、これ『シリコンバレー』の筋書きに使われてるんだよ。\n\n主人公は開発者を全員、*Sliceline* っていうピザ配達サービスに引き抜かれちまう。で、そこがピザ1枚ごとに赤字を出してること、しかも資金に限りがあることを突き止めるんだ。\n\nそこで彼はボットネットを作って、狙いすましてピザを注文しまくり、相手の会社の資金を干上がらせるのさ。\nこの事件がその筋書きの元ネタだったとしても、僕は驚かないね。\n\nこれがあの筋書きの元ネタだったとしても、僕は驚かないね。",
+   "19t2tlopbumn9": "DoorDashにミスがあって、客にはピザ1枚16ドルを請求してたのに、会社としてのDoorDashは店に1枚24ドル全額を払わなきゃいけなかったんだ。だから店主はDoorDashで自分のピザを注文した。彼が16ドル払うと、向こうは彼に24ドル払うってわけ。\n\nつまりピザを1回注文するたびに、彼は実質8ドルもらえてたんだよ。",
+   "19t2tmw1joftu": "配達員には悪いと思ったよ。でも、うちの店がこれをやられたとき、僕らはとにかく料理を渡すのを断ったんだ。そして、客にはチャージバックを申請するように伝えて、上司には「うちはDDとは取引しない」と言ってくれと頼んだのさ。\n\nメールや電話じゃ掲載を外してもらえなかったけど、それをやったら外れたよ。",
+   "19t2thty3njfk": "要するに、DoorDashは彼のピザに間違った値段を使ってたんだ。注文品は配達員が受け取りに来て、DoorDashのクレジットカードで支払ってた。\n\n彼らがこういうことをするのは、あとで店に営業をかけて、DoorDashのおかげで売上の量がこれだけ増えましたよって見せるためなんだ。\n\nDoorDashが値段の問題に気づくまでの間、彼は自分のピザを16ドルで注文して、DoorDashのクレジットカードは彼に24ドル払ってたのさ。\n\nDoorDashが多額の手数料を取ってたとは思わないな。彼の店への注文を促して、うまいこと自分たちのアプリの正式な提携店に引き込もうとしてたんだからね。",
+   "19t2tgpxkpkpv": "これでみんなに返信しようと何度も試してるんだけど、「親コメントは削除されました」って出るんだ。何が起きてるんだろうね。\n\nとにかく、まとめるとこうだ。\n\n店のオーナーは、アプリでピザを注文して（DoorDashに1枚16ドル払って）、受け取りに来た配達員には本来のメニュー価格（1枚24ドル）を請求することで儲けたんだ。\n\n基本的に当時のDoorDashは、ネット上のメニューを自動で抜き出してアプリに載せ、食事代がDoorDash持ちになるクレジットカードを持たせた配達員を店に送ることで、アプリに載る店を増やそうとしてたんだ。\n\nこのオーナーは、メニューの収集プログラムがミスしたせいで、会社が自分にはピザ代として24ドル払い、客には16ドルしか請求してないことに気づいたってわけさ。",
+   "19t2tlazjo7xf": "DoorDashは彼が知らないうちに、許可もなく彼のピザ屋をプラットフォームに追加した。彼はそれを快く思わなかった。当時（今もかもしれないけど、分からない）、DoorDashはユーザーにとって魅力的になるように、アプリ上の料理代を実質的に肩代わりしてたんだ。\n\nどうなるかというと、誰かがピザを16ドルで注文すると、DoorDashはそのピザを店に24ドルで注文するんだ。\n\nユーザーをもっと集めるために、わざと損をかぶってたんだ。十分にユーザーが増えたら値上げするという長期的な狙いでね。店主は何が起きているかに気づいて、それを利用した。\n\n彼はDoorDashで自分の店のピザを注文して、16ドルを払う。するとDoorDashは今度は彼にピザ代として24ドルを払うんだ。\n\nおかげで彼は、実際には何もしなくても8ドル稼げたのさ。"
   },
   "notes": {
    "title": [
-    "TIL … Today I Learned の略（「今日知ったこと」を共有するRedditの板）",
-    "listed ... without permission … 無断で掲載した（list は一覧・出品サイトに載せること）"
+    "TIL … 「Today I Learned（今日知ったこと）」の略。Redditの掲示板 r/todayilearned の投稿の頭に付ける",
+    "list … （サイトやアプリに）掲載する、載せる",
+    "without permission … 無断で、許可なしに",
+    "pizzeria … ピザ専門店",
+    "keep the difference … 差額を自分のものにする。ここでは $24 − $16 = $8"
    ],
-   "c:19t2tm7bzu6ud": [
-    "strongarm ... … 力ずくで〜させる（強引に迫る）",
-    "drum up ... … 〜を掻き集める、呼び込む",
-    "profit margin … 利益率"
+   "19t2ttr0w90yo": [
+    "deliver to … 〜に配達する。Who did they deliver to? で「配達先は誰？」",
+    "hand 人 物 … 人に物を手渡す",
+    "hand it back … それを返す。店主が渡して店主が受け取るという奇妙な光景を想像している"
    ],
-   "c:19t2vkzlsr0v7": [
-    "bleed ... … 〜から金を搾り取る（本来は「出血させる」）"
+   "19t2sx31oehpc": [
+    "boxes of just dough … 生地だけが入った箱",
+    "pay full price … 定価を全額払う",
+    "clear $75 … 75ドルの純益を得る。この clear は「（経費を引いて）稼ぐ」"
    ],
-   "c:19t2sx31oehpc": [
-    "cleared ... … 〜の純利益を得た（clear は「手元に残す」）"
+   "19t2tbfqnj7s5": [
+    "bucks … ドルのくだけた言い方",
+    "catch on … （状況に）気づく、勘づく",
+    "pretty quickly … かなり早く"
    ],
-   "c:19t2txgk3u97n": [
-    "demand review … 需要調査（ここでは営業用の試験的な注文）"
+   "19t2txgk3u97n": [
+    "Turns out … 調べてみると〜らしい、実は〜だと分かった",
+    "as part of … 〜の一環として",
+    "approach a business … 店や企業に話を持ちかける、営業する",
+    "assume responsibility for … 〜の責任を負う。この assume は「仮定する」ではなく「引き受ける」",
+    "DD … DoorDash の略"
    ],
-   "c:19t2tayeo5c85": [
-    "scam … 〜を騙す、詐欺（ここでは騙される側の話）"
+   "19t2tayeo5c85": [
+    "I don't know if A or if B … AなのかBなのか分からない",
+    "be bad at maths … 数学が苦手。maths はイギリス英語（米は math）",
+    "make no sense … 意味が通らない",
+    "easy to scam … だましやすい、カモにしやすい"
    ],
-   "c:19t2telavul29": [
-    "break even … 収支がトントンになる、損得なしになる",
-    "pocket ... … 〜をくすねる、懐に入れる"
+   "19t2telavul29": [
+    "unless … 〜でない限り",
+    "refund … 返金する",
+    "Arrested Development … 裕福だった一家の騒動を描くアメリカのコメディドラマ。一家はバナナ販売のスタンドを持っている",
+    "pocket a dollar … 1ドルを自分のポケットに入れる",
+    "break even … 損得ゼロになる、収支トントン",
+    "double losses … 損失を2倍にする。商品を失ったうえに、レジに入るはずの代金も抜いているというオチ"
    ],
-   "c:19t2tftkx1wrk": [
-    "back in the day … 昔は、あの頃は"
+   "19t2tftkx1wrk": [
+    "used to … 以前はよく〜していた",
+    "all the time … しょっちゅう",
+    "dasher … DoorDashの配達員",
+    "back in the day … 昔、あの頃",
+    "ridiculous … ここでは「（数が）ありえないほど多い」"
    ],
-   "c:19t2tmw1joftu": [
-    "chargeback … チャージバック（カード会社への返金請求）"
+   "19t2tp7if16ar": [
+    "a \\\"no doordash/Uber eats\\\" policy … 「DoorDash・Uber Eats お断り」という方針",
+    "find out … 知る、突き止める",
+    "without their knowledge … 本人たちが知らないうちに",
+    "have issues with … 〜で問題を抱える",
+    "turn into … 〜に変わる、〜につながる",
+    "a while ago … 少し前に"
    ],
-   "c:19t2thty3njfk": [
-    "weasel one's way into ... … 〜にうまく取り入る、ずるく入り込む"
+   "19t2u70lae1ic": [
+    "That is the title, yes. … 長々と説明されたけど、それはスレのタイトルに全部書いてある、という皮肉"
    ],
-   "c:19t2tgpxkpkpv": [
-    "scrape … （サイトから情報を自動で）抜き出す",
-    "Idk … I don't know の略"
+   "19t2txz52naxs": [
+    "keep 〜ing … 次々と〜する",
+    "far less likely it seems … そっちの可能性はずっと低そうだが。Redditでは記事を読まずにコメントする人が多い、という皮肉",
+    "actually … 実際にちゃんと",
+    "Hence … だから、それゆえ",
+    "popup … 画面に出るメッセージ"
    ],
-   "c:19t2tua23ebky": [
-    "scummy … 汚い、卑劣な"
+   "19t2tfr7vicyp": [
+    "demand testing … 需要があるかを試す調査",
+    "list a place … 店を掲載する",
+    "convince 人 to … 人を説得して〜させる",
+    "join … 加入する、提携する"
    ],
-   "c:19t2tefjcaasj": [
-    "Can somebody translate ... into English? … タイトルが分かりにくいという皮肉（実際には英語のまま）"
+   "19t2tua23ebky": [
+    "Pretty scummy … かなり卑劣だ（scum = クズ）",
+    "2/3rds the price … 値段の3分の2（two thirds）。$16 は $24 の3分の2",
+    "Not a surprise from … 〜なら意外でもない",
+    "though … 文末で「まあ〜だけどね」"
    ],
-   "c:19t2tlazjo7xf": [
-    "eat the loss … 損失を引き受ける",
-    "turn around and ... … 一転して〜する、その足で〜する"
+   "19t2tcfi5p3xc": [
+    "That is almost the plot of … それはほぼ〜の筋書きそのものだ",
+    "episode … （ドラマの）1話、回"
    ],
-   "c:19t2t80wpa7fk": [
-    "Idk … I don't know の略"
+   "19t2tfhxpcdnk": [
+    "Pretty sure … たしか〜のはず（I'm を省いた口語表現）",
+    "be inspired by … 〜に着想を得ている",
+    "incident … 出来事、一件"
+   ],
+   "19t2tefjcaasj": [
+    "translate the title into English … タイトルは元々英語なので、「文章が分かりにくくて何を言っているのか理解できない」というジョーク",
+    "Can somebody 〜? … 誰か〜してくれない？"
+   ],
+   "19t2tiwi9855w": [
+    "he gets order … 注文が入る。冠詞などを省いた、箇条書きのような短い書き方",
+    "buys on DD … DoorDash上で買う",
+    "keep $8 … 8ドルを手元に残す"
+   ]
+  },
+  "parts": {
+   "19t2tm7bzu6ud": [
+    {
+     "en": "For everyone else confused by this situation. Pizzas sell for $24.",
+     "ja": "この状況がよく分からないって人のために説明しよう。ピザの値段は24ドルだ。",
+     "notes": [
+      "For everyone else confused by this situation … この状況に混乱している他の人たちのために。解説を始めるときの定番の切り出し方",
+      "sell for $24 … 24ドルで売られている（sell は「〜の値段で売れる」という自動詞の使い方）"
+     ]
+    },
+    {
+     "en": "Doordash, trying to strongarm business into using them by drumming up delivery traffic, offers the pizzas for $16 while still paying the restaurant $24 for each one.",
+     "ja": "DoorDashは配達の注文をどんどん作り出して、店に無理やりサービスを使わせようとしてたんだ。それでピザを16ドルで出しつつ、店には1枚につきちゃんと24ドル払ってたのさ。",
+     "notes": [
+      "strongarm 人 into 〜ing … 人に圧力をかけて無理やり〜させる（strong arm = 腕ずく）",
+      "drum up … （需要や注文を）かき集める、掘り起こす。太鼓（drum）を叩いて客を呼ぶイメージ",
+      "delivery traffic … 配達の注文の流れ。この traffic は「交通」ではなく「客や注文の量」",
+      "while still paying … それでいて〜は払い続ける"
+     ]
+    },
+    {
+     "en": "Owner realized he could pay $16 on Doordash for his own pizza, and Doordash would pay his restaurant the full $24.",
+     "ja": "店主は気づいたんだ。DoorDashで自分の店のピザを16ドルで買えば、DoorDashが自分の店に24ドルまるまる払ってくれるってね。",
+     "notes": [
+      "realize … 気づく、悟る",
+      "the full $24 … 24ドル全額。the full + 金額で「まるまる〜」"
+     ]
+    },
+    {
+     "en": "After trying this a few times, he decided to just start filling the boxes he ordered with dough and nothing else, increasing the profit margin since there was no delivery customer to complain.",
+     "ja": "何回か試したあと、彼は注文した箱にピザ生地だけ入れて、他は何も入れないことにした。配達先で文句を言う客はいないから、これで利幅がさらに増えるってわけさ。",
+     "notes": [
+      "a few times … 何回か、2、3回",
+      "decide to just start 〜ing … いっそ〜し始めることにする",
+      "dough and nothing else … 生地だけで他には何もなし",
+      "profit margin … 利幅、利益率"
+     ]
+    }
+   ],
+   "19t2vkzlsr0v7": [
+    {
+     "en": "Funny enough they used this as a plot in Silicon Valley.",
+     "ja": "面白いことに、これ『シリコンバレー』の筋書きに使われてるんだよ。",
+     "notes": [
+      "Funny enough … 面白いことに（funnily enough とも言う）",
+      "plot … （物語の）筋、ストーリー展開",
+      "Silicon Valley … IT業界を舞台にしたアメリカHBOのコメディドラマ"
+     ]
+    },
+    {
+     "en": "The main character loses all of his devs to a pizza delivery service called *Sliceline*. He discovers that they're losing money on each pizza, and knows they have limited funding.",
+     "ja": "主人公は開発者を全員、*Sliceline* っていうピザ配達サービスに引き抜かれちまう。で、そこがピザ1枚ごとに赤字を出してること、しかも資金に限りがあることを突き止めるんだ。",
+     "notes": [
+      "lose A to B … AをBに奪われる",
+      "devs … developers（開発者）の略",
+      "lose money on … 〜で損をする、赤字になる",
+      "limited funding … 限られた資金"
+     ]
+    },
+    {
+     "en": "So he creates a botnet to strategically order pizzas to bleed their company.",
+     "ja": "そこで彼はボットネットを作って、狙いすましてピザを注文しまくり、相手の会社の資金を干上がらせるのさ。\nこの事件がその筋書きの元ネタだったとしても、僕は驚かないね。",
+     "notes": [
+      "botnet … 遠隔操作される大量の端末のネットワーク。ここでは自動で注文を出させるために使う",
+      "bleed a company … 会社からじわじわ金を流出させる（bleed = 出血させる）",
+      "I would not be surprised if … 〜だとしても不思議じゃない",
+      "inspiration … ヒント、元ネタ"
+     ]
+    },
+    {
+     "en": "I would not be surprised if this was the inspiration for that plot.",
+     "ja": "これがあの筋書きの元ネタだったとしても、僕は驚かないね。",
+     "notes": [
+      "I would not be surprised if ... … 〜だとしても驚かない（「たぶん〜だろう」と推測するときの定番の言い方）",
+      "the inspiration for ... … 〜の着想のもと、元ネタ（inspiration はここでは「ひらめき」より「作品のヒントになったもの」）",
+      "that plot … あの筋書き（plot はここでは「陰謀」ではなく物語の「あらすじ・展開」。that は話題に出ている作品の筋を指す）"
+     ]
+    }
+   ],
+   "19t2tlopbumn9": [
+    {
+     "en": "Doordash had an error where they charged people 16$  for a pizza, but doordash the company still had to pay the full price of 24$ per pizza. So the owner just ordered their own pizzas from doordash, paid them $16, they paid him $24.",
+     "ja": "DoorDashにミスがあって、客にはピザ1枚16ドルを請求してたのに、会社としてのDoorDashは店に1枚24ドル全額を払わなきゃいけなかったんだ。だから店主はDoorDashで自分のピザを注文した。彼が16ドル払うと、向こうは彼に24ドル払うってわけ。",
+     "notes": [
+      "charge 人 金額 for … 人に〜の代金として金額を請求する",
+      "Doordash the company … 会社としてのDoorDash（アプリと区別した言い方）",
+      "the full price of … 〜という定価の全額"
+     ]
+    },
+    {
+     "en": "Effectively paying him 8$ Everytime he ordered a pizza.",
+     "ja": "つまりピザを1回注文するたびに、彼は実質8ドルもらえてたんだよ。",
+     "notes": [
+      "effectively … 実質的に、事実上（「効果的に」と取り違えやすい）",
+      "every time he ordered … 彼が注文するたびに（原文の Everytime は every time のこと）"
+     ]
+    }
+   ],
+   "19t2tmw1joftu": [
+    {
+     "en": "I felt bad for the drivers, but when they did this to my place we simply refused to give them the food and told them to tell the customer to issue a chargeback, and to tell their boss we don't do business with DD.",
+     "ja": "配達員には悪いと思ったよ。でも、うちの店がこれをやられたとき、僕らはとにかく料理を渡すのを断ったんだ。そして、客にはチャージバックを申請するように伝えて、上司には「うちはDDとは取引しない」と言ってくれと頼んだのさ。",
+     "notes": [
+      "feel bad for … 〜を気の毒に思う",
+      "my place … うちの店",
+      "simply refuse to … きっぱり〜するのを断る",
+      "issue a chargeback … クレジットカードの支払い取り消し（チャージバック）を申請する",
+      "do business with … 〜と取引する"
+     ]
+    },
+    {
+     "en": "Emails and phonecalls didn't get us taken off, but that did.",
+     "ja": "メールや電話じゃ掲載を外してもらえなかったけど、それをやったら外れたよ。",
+     "notes": [
+      "get 人 taken off … 人を（一覧やアプリから）外してもらう",
+      "but that did … でもそれは効いた。did は got us taken off の代わり"
+     ]
+    }
+   ],
+   "19t2thty3njfk": [
+    {
+     "en": "Basically, Doordash was using the wrong price for his pizzas. The orders were being picked up by a driver and paid for by the Doordash credit card.",
+     "ja": "要するに、DoorDashは彼のピザに間違った値段を使ってたんだ。注文品は配達員が受け取りに来て、DoorDashのクレジットカードで支払ってた。",
+     "notes": [
+      "Basically … 要するに",
+      "pick up … （商品を）受け取りに行く",
+      "paid for by … 〜によって代金が支払われる"
+     ]
+    },
+    {
+     "en": "They do this to try to approach businesses later and show how Doordash has made their business more volume in sales.",
+     "ja": "彼らがこういうことをするのは、あとで店に営業をかけて、DoorDashのおかげで売上の量がこれだけ増えましたよって見せるためなんだ。",
+     "notes": [
+      "try to approach … 〜に話を持ちかけようとする",
+      "later … あとになってから",
+      "volume in sales … 販売量、売上のボリューム"
+     ]
+    },
+    {
+     "en": "Before Doordash was made aware of the pricing issue, he ordered his own pizza for $16 but Doordash's credit card paid him $24.",
+     "ja": "DoorDashが値段の問題に気づくまでの間、彼は自分のピザを16ドルで注文して、DoorDashのクレジットカードは彼に24ドル払ってたのさ。",
+     "notes": [
+      "be made aware of … 〜を知らされる、〜に気づく",
+      "pricing issue … 価格設定の問題"
+     ]
+    },
+    {
+     "en": "I don't believe Doordash was collecting a massive fee because they were trying to incentivize ordering from his business to weasel their way into making him a legit supported business on their app.",
+     "ja": "DoorDashが多額の手数料を取ってたとは思わないな。彼の店への注文を促して、うまいこと自分たちのアプリの正式な提携店に引き込もうとしてたんだからね。",
+     "notes": [
+      "collect a fee … 手数料を徴収する",
+      "incentivize … （得をさせて）〜するよう促す",
+      "weasel one's way into … ずる賢く立ち回って〜に持ち込む（weasel = イタチ）",
+      "legit … legitimate の略で「正式な、ちゃんとした」"
+     ]
+    }
+   ],
+   "19t2tgpxkpkpv": [
+    {
+     "en": "I keep trying to reply to people with this, but then it says “parent comment has been deleted”. Idk what’s up with that.",
+     "ja": "これでみんなに返信しようと何度も試してるんだけど、「親コメントは削除されました」って出るんだ。何が起きてるんだろうね。",
+     "notes": [
+      "keep trying to … 何度も〜しようとする",
+      "Idk … I don't know の略",
+      "what's up with that … それはどうなってるんだ",
+      "parent comment … 返信先のコメント"
+     ]
+    },
+    {
+     "en": "But here’s a summary:",
+     "ja": "とにかく、まとめるとこうだ。",
+     "notes": [
+      "But here's a summary … でもとりあえず要約はこれ"
+     ]
+    },
+    {
+     "en": "The restaurant owner made money, by ordering pizzas on the app (paying $16/pizza to DoorDash) and charging the driver who came to pick it up the actual menu price ($24/pizza).",
+     "ja": "店のオーナーは、アプリでピザを注文して（DoorDashに1枚16ドル払って）、受け取りに来た配達員には本来のメニュー価格（1枚24ドル）を請求することで儲けたんだ。",
+     "notes": [
+      "make money by 〜ing … 〜することで稼ぐ",
+      "actual menu price … 実際のメニュー上の価格"
+     ]
+    },
+    {
+     "en": "Basically, at the time, DoorDash was trying to get more restaurants onto the app by scraping their online menu and putting it on the app, and sending drivers to the restaurant with a cc that charged DoorDash for the meal.",
+     "ja": "基本的に当時のDoorDashは、ネット上のメニューを自動で抜き出してアプリに載せ、食事代がDoorDash持ちになるクレジットカードを持たせた配達員を店に送ることで、アプリに載る店を増やそうとしてたんだ。",
+     "notes": [
+      "at the time … 当時",
+      "get A onto B … AをBに載せる、参加させる",
+      "scrape … （プログラムでウェブから）情報を自動で収集する",
+      "cc … credit card の略"
+     ]
+    },
+    {
+     "en": "This restaurant owner realized the company was paying him $24 for the pizzas, and charging customers $16 because their menu scraper made a mistake",
+     "ja": "このオーナーは、メニューの収集プログラムがミスしたせいで、会社が自分にはピザ代として24ドル払い、客には16ドルしか請求してないことに気づいたってわけさ。",
+     "notes": [
+      "menu scraper … ウェブからメニュー情報を抜き出すプログラム",
+      "make a mistake … 間違える",
+      "charge customers $16 … 客に16ドルを請求する"
+     ]
+    }
+   ],
+   "19t2tlazjo7xf": [
+    {
+     "en": "DoorDash added his pizza shop to their platform without his knowledge or permission, which he wasn’t thrilled with. Back then (and maybe still now, not sure) DoorDash used to essentially subsidize the cost of food on the app to make it more appealing to users.",
+     "ja": "DoorDashは彼が知らないうちに、許可もなく彼のピザ屋をプラットフォームに追加した。彼はそれを快く思わなかった。当時（今もかもしれないけど、分からない）、DoorDashはユーザーにとって魅力的になるように、アプリ上の料理代を実質的に肩代わりしてたんだ。",
+     "notes": [
+      "wasn't thrilled with … 〜をあまり喜ばなかった（不満を控えめに言う表現）",
+      "Back then … 当時",
+      "essentially … 実質的に",
+      "subsidize … 補助金を出す、費用の一部を負担する",
+      "appealing … 魅力的な"
+     ]
+    },
+    {
+     "en": "What would happen is that someone would order a pizza for 16 dollars, DoorDash would then order the pizza from the shop for 24 dollars.",
+     "ja": "どうなるかというと、誰かがピザを16ドルで注文すると、DoorDashはそのピザを店に24ドルで注文するんだ。",
+     "notes": [
+      "What would happen is that … どういうことが起きるかというと",
+      "would … ここでは過去によく起きていたことを表す"
+     ]
+    },
+    {
+     "en": "They were intentionally eating the loss to drive more users to platform without the long term goal of increasing prices after they had enough users. The shop owner realized what was happening and took advantage.",
+     "ja": "ユーザーをもっと集めるために、わざと損をかぶってたんだ。十分にユーザーが増えたら値上げするという長期的な狙いでね。店主は何が起きているかに気づいて、それを利用した。",
+     "notes": [
+      "eat the loss … 損失を自分でかぶる",
+      "drive users to … ユーザーを〜へ呼び込む",
+      "without the long term goal … 文脈から見て with the long term goal（長期的な目標を持って）の書き間違いと思われる",
+      "take advantage … （状況を）うまく利用する"
+     ]
+    },
+    {
+     "en": "He would order a pizza from his shop on DoorDash, and pay they 16 dollars. DoorDash then turned around and paid him 24 dollars for the pizza.",
+     "ja": "彼はDoorDashで自分の店のピザを注文して、16ドルを払う。するとDoorDashは今度は彼にピザ代として24ドルを払うんだ。",
+     "notes": [
+      "turn around and 〜 … 今度は逆に〜する、返す刀で〜する",
+      "pay they 16 dollars … pay them の書き間違い"
+     ]
+    },
+    {
+     "en": "Allowing him to 8 dollars without actually having to do anything",
+     "ja": "おかげで彼は、実際には何もしなくても8ドル稼げたのさ。",
+     "notes": [
+      "Allowing him to 8 dollars … to のあとに make（稼ぐ）が抜けている",
+      "without actually having to do anything … 実際には何もする必要なしに"
+     ]
+    }
    ]
   }
  },
  "published": "2026-11-25T11:54:02+00:00",
- "media": [
-  {
-   "type": "thumb",
-   "url": "https://external-preview.redd.it/Y_trG07Yg-_KK2TMaQ-byb5b4ZToGV4knB9Utw_GLjI.jpeg?auto=webp&s=a0b927fd898c1cd451d26a28727f1f64378aba13",
-   "link": "https://gizmodo.com/doordash-pizza-arbitrage-shows-the-fubar-economics-of-d-1843530770"
-  }
- ]
+ "retranslated": "2026-12-05"
 }

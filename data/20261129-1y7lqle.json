@@ -4,11 +4,17 @@
  "title": "Seen in subway stations in china. Any idea? Bomb disposal?",
  "selftext": "",
  "author": "ggexplorer",
- "score": 573,
- "num_comments": 230,
+ "score": 648,
+ "num_comments": 245,
  "created_utc": 1795871369,
  "image": "https://i.redd.it/40wqiw5lrc4i1.jpeg",
  "over_18": false,
+ "media": [
+  {
+   "type": "image",
+   "url": "https://i.redd.it/40wqiw5lrc4i1.jpeg"
+  }
+ ],
  "video": false,
  "link": "",
  "permalink": "https://www.reddit.com/r/whatisit/comments/1y7lqle/",
@@ -16,14 +22,14 @@
   {
    "id": "19tbhgffd58qr",
    "author": "metrix",
-   "score": 631,
+   "score": 724,
    "is_op": false,
    "body": "That is exactly what they are. Bomb disposal tanks.",
    "replies": [
     {
      "id": "19tbi0bwe69oh",
      "author": "AstraeusGB",
-     "score": 259,
+     "score": 296,
      "is_op": false,
      "body": "I am guessing more often they are excellent receptacles for safely containing cheap, venting power banks"
     },
@@ -39,14 +45,14 @@
   {
    "id": "19tbhnelxkjgg",
    "author": "Filandro",
-   "score": 193,
+   "score": 210,
    "is_op": false,
    "body": "Explosive Container FBQ-2-450 / FBQ-3-410 specifically.  🙂",
    "replies": [
     {
      "id": "19tbp38jirouc",
      "author": "potatocyborg",
-     "score": 36,
+     "score": 39,
      "is_op": false,
      "body": "Why do you know this?"
     }
@@ -55,14 +61,14 @@
   {
    "id": "19tbksuurisn5",
    "author": "ct451t",
-   "score": 95,
+   "score": 108,
    "is_op": false,
    "body": "https://i.redd.it/99an4m2y4d4i1.png\n\nIt can bare 2 kg of TNT. ",
    "replies": [
     {
      "id": "19tbliubmtrwh",
      "author": "kernelangus420",
-     "score": 34,
+     "score": 39,
      "is_op": false,
      "body": "https://i.redd.it/h97vxmu58d4i1.jpeg\n\n"
     }
@@ -71,14 +77,14 @@
   {
    "id": "19tbhgkn7icu9",
    "author": "darkgothvamptress",
-   "score": 45,
+   "score": 49,
    "is_op": false,
    "body": "Maybe for compromised batteries? ",
    "replies": [
     {
      "id": "19tbhiqsnw7es",
      "author": "ggexplorer",
-     "score": 35,
+     "score": 37,
      "is_op": true,
      "body": "Ah this feels more likely than the dozens of bombs they need to dispose of "
     },
@@ -94,7 +100,7 @@
   {
    "id": "19tbhk2khqg03",
    "author": "Lemnisgames",
-   "score": 43,
+   "score": 47,
    "is_op": false,
    "body": "Emergency with cauldron. With the quality of last harry potter maybe its from there,.but otherwise bomb isolator",
    "replies": [
@@ -149,78 +155,247 @@
   {
    "id": "19tc6e4wk6hz7",
    "author": "IncorporateThings",
-   "score": 14,
+   "score": 19,
    "is_op": false,
    "body": "It's kind of insane how many safety precautions they take in China sometimes. Makes me wonder how much crazy shit goes on over there that just never makes the news.",
-   "replies": []
+   "replies": [
+    {
+     "id": "19tcyavd737nm",
+     "author": "dowker1",
+     "score": 14,
+     "is_op": false,
+     "body": "It's partly crazy shit going on, and partly the fact that if you're the official who didn't take enough precautions and something goes wrong Bad Shit will happen to you. So there's a tendency to err on the side of over-caution."
+    },
+    {
+     "id": "19tcloqibwubn",
+     "author": "IAmFitzRoy",
+     "score": 5,
+     "is_op": false,
+     "body": "Bruh, China is not in another planet, people in Reddit still believes that there is a draconian censorship going on when in reality the firewall it’s just a suggestion at this point. \n\nEveryone use VPNs and the only reason they exists is to stop Americans companies to operate freely.\n\nI live in China and Hundred of Thousands of foreigners too. It’s not a black box anymore.\n\nThe amount of news coming from China are overwhelming and completely raw. The reason you don’t see much Chinese here in Reddit is because Reddit sucks and because average American don’t speak Chinese. \n\nIf there would be a bomb in a metro would be in the news right away."
+    }
+   ]
   },
   {
    "id": "19tbpiz5y32bk",
    "author": "sigsegv4004",
-   "score": 11,
+   "score": 13,
    "is_op": false,
    "body": "Oh! This! I’ve seen this at the Shanghai airport!\nA staff member thought my water bottle was a bomb or something and tried to throw it into that pot.\nAfter explaining it a few times, they gave me my water bottle back.",
-   "replies": []
+   "replies": [
+    {
+     "id": "19tbxtzudj4w1",
+     "author": "Dry-Ad-8948",
+     "score": 5,
+     "is_op": false,
+     "body": "Uhm. So why *your* water bottle?"
+    }
+   ]
   },
   {
    "id": "19tbupfudw4n5",
    "author": "Proper-Photograph-76",
-   "score": 8,
+   "score": 9,
    "is_op": false,
    "body": "At my workplace, we have one of those next to the parcel scanner; let’s hope it never has to be used.",
    "replies": []
   }
  ],
  "ja": {
-  "title": "中国の地下鉄で見かけたこれ、何だか分かる人いる？ 爆発物処理用？",
-  "context": "中国の地下鉄では乗客の荷物にX線検査があるのが一般的で、駅に置かれたこの金属製の容器は爆発物やそれに類するものを安全に封じ込めるための設備だと考えられている。",
+  "title": "中国の地下鉄の駅で見かけたこれ、何だろう？爆弾処理用？",
+  "context": "",
   "tags": [
-   "雑学",
-   "生活"
+   "生活",
+   "雑学"
   ],
   "body": "",
   "comments": {
-   "19tbhgffd58qr": "「まさにその通り。爆発物処理用の容器だよ」",
-   "19tbi0bwe69oh": "「でも実際には、安物のモバイルバッテリーが発煙・発火し始めたときに、安全に閉じ込めておくための容器として使われることの方が多いと思うな」",
-   "19tbtzb1zveyp": "「『スパイシー・ピロー』対策にも使われてるかもね。むしろそっちの方が多いんじゃないかな」",
-   "19tbhnelxkjgg": "「正確に言うと『FBQ-2-450』と『FBQ-3-410』という名前の爆発物格納容器だよ 🙂」",
-   "19tbp38jirouc": "「なんでそんなこと知ってるんだい？」",
-   "19tbksuurisn5": "「https://i.redd.it/99an4m2y4d4i1.png\n\nTNT2kg分の爆発にも耐えられるらしいよ」",
-   "19tbliubmtrwh": "「https://i.redd.it/h97vxmu58d4i1.jpeg」",
-   "19tbhgkn7icu9": "「もしかして、不具合を起こしたバッテリー用じゃないかな？」",
-   "19tbhiqsnw7es": "「ああ、それの方が『山ほどの爆弾を処理しなきゃいけない』って説よりしっくりくるね」",
-   "19tbu4skutj7k": "「それ、実際にありえる話だよ。中国でバッテリーが火を噴いてる動画、山ほど見たことあるからね」",
-   "19tbhk2khqg03": "「『緊急用の大鍋』ってことか。最近のハリーポッターのクオリティを考えると、あの作品から来てるのかもね。でもまあ普通に考えれば、爆発物隔離容器だろうね」",
-   "19tbje1zfcozk": "「こんな小さいもので、どれだけの爆弾を隔離できるっていうんだよ？」",
-   "19tbq9mv9obd1": "「地下鉄スープ用だよ」",
-   "19tbsw1lojg5g": "「![gif](giphy|iEq554yYHbjNbDVdsv)」",
-   "19tbvue14cj9h": "「https://i.redd.it/sjnidr9gde4i1.gif」",
-   "19tbhtuk4e1s0": "「爆弾を持ってる人は、地下鉄に乗る前にこの容器に入れてくださいね」",
-   "19tbinh2joghx": "「もし僕の爆弾が100ml以下だったらどうすればいいんだい？」",
-   "19tc6e4wk6hz7": "「中国って時々、信じられないくらい厳重な安全対策をしてるよね。ニュースにならないだけで、実際どれだけとんでもないことが起きてるんだろうって考えちゃうよ」",
-   "19tbpiz5y32bk": "「ああ、これ！上海の空港で見たことあるよ！スタッフが僕の水のボトルを爆弾か何かだと思って、その容器に放り込もうとしたんだ。何度も説明して、やっと返してもらえたよ」",
-   "19tbupfudw4n5": "「僕の職場にも、荷物スキャナーの横にこれが置いてあるよ。使われる日が来ないことを祈ってるよ」"
+   "19tbhgffd58qr": "まさにそれだよ。爆弾処理用のタンクさ。",
+   "19tbi0bwe69oh": "僕の予想だと、実際には安物の膨らんでガスを噴くモバイルバッテリーを安全に閉じ込める、最高の入れ物として活躍することのほうが多いんじゃないかな。",
+   "19tbtzb1zveyp": "「スパイシーな枕」用って線もあるな。こっちのほうが発生率は高そうだ。",
+   "19tbhnelxkjgg": "正確には「防爆容器 FBQ-2-450 / FBQ-3-410」だね。🙂",
+   "19tbp38jirouc": "なんで君はそんなこと知ってるんだい？",
+   "19tbksuurisn5": "https://i.redd.it/99an4m2y4d4i1.png\n\nTNT火薬2kgまで耐えられるんだってさ。",
+   "19tbliubmtrwh": "https://i.redd.it/h97vxmu58d4i1.jpeg",
+   "19tbhgkn7icu9": "もしかして、ダメになったバッテリー用とか？",
+   "19tbhiqsnw7es": "ああ、そっちのほうがありえそうだ。処理しなきゃいけない爆弾が何十個もあるって考えるよりはね。",
+   "19tbu4skutj7k": "それ、実際あり得るかも。\n中国でバッテリーが炎上モードに入る動画、めちゃくちゃたくさん見たからね。",
+   "19tbhk2khqg03": "大釜を使った緊急事態だな。最近のハリー・ポッターのクオリティからして、そこから来たのかも。そうじゃなきゃ爆弾の隔離容器だね。",
+   "19tbje1zfcozk": "こんなちっこいやつで、どれだけの爆弾を隔離できるっていうんだい？",
+   "19tbq9mv9obd1": "それは地下鉄スープ用の鍋だよ。",
+   "19tbsw1lojg5g": "![gif](giphy|iEq554yYHbjNbDVdsv)",
+   "19tbvue14cj9h": "https://i.redd.it/sjnidr9gde4i1.gif",
+   "19tbhtuk4e1s0": "爆弾をお持ちのお客様は、地下鉄にご乗車の前にこちらの容器へお入れください。",
+   "19tbinh2joghx": "僕の爆弾が100ml未満だった場合はどうなるんだい？",
+   "19tc6e4wk6hz7": "中国の安全対策って、ときどき尋常じゃないレベルだよな。ニュースにならないだけで、向こうではどれだけヤバいことが起きてるんだろうって考えちゃうよ。",
+   "19tcyavd737nm": "実際にヤバいことが起きてるってのもある。でももう一つは、対策が足りなかった担当の役人が自分で、何か問題が起きたら「ひどい目」にあうってことさ。だから、用心しすぎるくらいの方向に傾きがちなんだ。",
+   "19tbpiz5y32bk": "おお！これ！上海の空港で見たことあるわ！\nスタッフが私の水筒を爆弾か何かだと思って、あの鍋に放り込もうとしたの。\n何度か説明したら、水筒を返してくれたわ。",
+   "19tbxtzudj4w1": "ええと。で、なんでよりによって「君の」水筒だったんだい？",
+   "19tbupfudw4n5": "うちの職場にも、荷物スキャナーの横にこれが1つ置いてあるよ。一度も使わずに済むことを祈ろう。",
+   "19tcloqibwubn": "おいおい、中国は別の惑星にあるわけじゃないぜ。Redditの連中はいまだに強烈な検閲があると信じてるけど、実際のところ、ファイアウォールなんて今じゃただの「おすすめ」みたいなもんさ。\n\nみんなVPNを使ってるし、あれが存在する理由は、アメリカの企業に自由に商売させないためだけなんだ。\n\n僕は中国に住んでるし、何十万人もの外国人も住んでる。もう中身の見えないブラックボックスじゃないんだよ。\n\n中国から出てくるニュースの量は圧倒的だし、完全に生のままだ。Redditで中国人をあまり見かけないのは、Redditがクソだからと、平均的なアメリカ人が中国語を話せないからさ。\n\nもし地下鉄で爆弾騒ぎがあれば、すぐにニュースになるはずだよ。"
   },
   "notes": {
+   "title": [
+    "Seen in ... … 「〜で見かけた」。文頭の I や This was が省略された、ネット投稿でよくある書き方",
+    "subway station … 地下鉄の駅（イギリス英語では underground station や tube station）",
+    "Any idea? … 「何か分かる？」。Do you have any idea? を縮めた口語表現",
+    "bomb disposal … 爆弾処理。disposal は「処分・処理」"
+   ],
+   "19tbhgffd58qr": [
+    "That is exactly what they are. … 「まさにその通りのものだよ」。相手の推測を全面的に肯定する言い方",
+    "tank … ここでは戦車ではなく、液体や物を入れる頑丈な「容器・タンク」"
+   ],
    "19tbi0bwe69oh": [
-    "venting power banks … バッテリーの不良で内部ガスが噴き出す（発煙・発火の前兆）状態のモバイルバッテリーのこと"
+    "I am guessing ... … 「たぶん〜だと思う」",
+    "more often … 「〜であることのほうが多い」。爆弾よりバッテリーの出番が多いという意味",
+    "receptacle … 入れ物、容器（container より堅い言葉）",
+    "venting … 電池が異常を起こしてガスや煙を噴き出している状態",
+    "power bank … モバイルバッテリー。「モバイルバッテリー」は和製英語"
    ],
    "19tbtzb1zveyp": [
-    "spicy pillow … 膨らんで枕のような形になったリチウムバッテリーを指すネットスラング。発火の危険があることを「スパイシー（辛い＝危険）」と表現している"
+    "Could also be for ... … 「〜用ってこともありえる」。文頭の It が省略されている",
+    "spicy pillow … 膨張したリチウム電池を指すネットスラング。枕のようにパンパンに膨らみ、発火の危険がある（辛い＝ヤバい）ことから",
+    "a higher percentage occurrence … 「より高い割合で起きること」",
+    "suspect … ここでは「〜じゃないかとにらんでいる」。「容疑者」の意味ではない"
+   ],
+   "19tbhnelxkjgg": [
+    "Explosive Container … 直訳は「爆発物の容器」。ここでは爆発物を入れて被害を抑える防爆容器の製品名",
+    "specifically … 「具体的に言うと」「正確には」"
+   ],
+   "19tbp38jirouc": [
+    "Why do you know this? … 「なんでそんなこと知ってるの？」。妙に詳しい人への定番ツッコミ。How do you know より「なぜそんな知識を持ってるんだ」という驚きが強い"
+   ],
+   "19tbksuurisn5": [
+    "bare … 正しくは bear（耐える）のつづり間違い。bare は「むき出しの」という別の単語",
+    "TNT … 代表的な爆薬の一種。爆発の威力を表す基準にもよく使われる"
+   ],
+   "19tbhgkn7icu9": [
+    "Maybe for ...? … 「ひょっとして〜用？」。控えめに推測を出す言い方",
+    "compromised … ここでは「損傷した」「安全性が損なわれた」。「妥協した」の意味ではない"
+   ],
+   "19tbhiqsnw7es": [
+    "feel more likely … 「そっちのほうがありそうに思える」",
+    "dozens of ... … 何十もの〜（dozen は12個のまとまり）",
+    "dispose of ... … 〜を処分する、始末する"
+   ],
+   "19tbu4skutj7k": [
+    "That actually might be valid. … 「それ、案外当たってるかも」。valid は「筋が通っている」",
+    "a LOT of ... … たくさんの〜。大文字の LOT は強調",
+    "go fire mode … 「炎モードに突入する」。発火することをゲーム風に言ったくだけた表現"
    ],
    "19tbhk2khqg03": [
-    "cauldron … 魔法使いが使う大きな鍋。ハリーポッター作品に登場する道具で、形が似ていることから連想したジョーク"
+    "cauldron … 魔女や魔法使いが使う大釜。容器の形がそれに似ているというネタ",
+    "With the quality of last harry potter … 「最近のハリポタの出来を考えると」。どの作品を指すかははっきりしないが、出来の悪さを皮肉っているとみられる。この一文は英語がかなり崩れている",
+    "otherwise … 「そうでなければ」",
+    "isolator … 隔離するもの、隔離装置"
+   ],
+   "19tbje1zfcozk": [
+    "How much bomb ... … 本来 bomb は数えられる名詞なので how many bombs だが、量のように how much と言うことで「どれほどの威力の爆発まで」というニュアンスになっている",
+    "this little thing … 「このちっこいやつ」",
+    "be going to ... … ここでは「〜できるっていうのか」という疑いを込めた言い方"
+   ],
+   "19tbq9mv9obd1": [
+    "subway soup … 容器が大きな寸胴鍋に見えることからのボケ。サンドイッチチェーンの Subway のスープともかけている可能性がある",
+    "It's for ... … 「それは〜用だよ」。真顔でウソの用途を言うジョーク"
+   ],
+   "19tbhtuk4e1s0": [
+    "If you are carrying ..., please ... … 駅や空港のアナウンス風の丁寧な言い回し。それを爆弾に使っているのが笑いどころ",
+    "drop A in B … AをBに入れる、投入する",
+    "get on ... … （電車やバスに）乗る"
    ],
    "19tbinh2joghx": [
-    "100ml … 空港の手荷物検査で液体物の持ち込みが100ml以下に制限されているルールのパロディ。液体の代わりに「爆弾」を当てはめたジョーク"
+    "What if ...? … 「もし〜だったらどうなる？」",
+    "less than 100ml … 飛行機の国際線では、機内に持ち込める液体は容器1つ100ml以下というルールがある。それを爆弾にも当てはめたジョーク"
+   ],
+   "19tc6e4wk6hz7": [
+    "It's kind of insane ... … 「〜ってちょっとどうかしてるレベルだ」。insane は「とんでもない」",
+    "safety precautions … 安全対策、予防措置。take precautions で「用心する」",
+    "It makes me wonder ... … 「〜なのかと考えてしまう」",
+    "crazy shit … 「ヤバい出来事」。shit は下品な言葉で、ここでは「こと」の意味",
+    "over there … 向こうで、あっちでは",
+    "make the news … ニュースになる、報道される"
+   ],
+   "19tcyavd737nm": [
+    "It's partly ..., and partly ... … 「一つには〜、もう一つには〜」",
+    "the fact that if you're the official who ... … 「もし君が〜した役人なら…という事実」。you は一般の人を指す",
+    "Bad Shit will happen to you … 「ろくでもないことが身に降りかかる」。大文字にして、はっきり言えない恐ろしい処分をほのめかしている",
+    "there's a tendency to ... … 〜する傾向がある",
+    "err on the side of caution … 「念には念を入れる、慎重すぎるほうを選ぶ」という決まり文句。ここでは over-caution と強めている"
+   ],
+   "19tbpiz5y32bk": [
+    "I've seen this at ... … 「〜で見たことがある」。経験を表す現在完了",
+    "staff member … 職員、スタッフの一人",
+    "or something … 「〜か何か」",
+    "try to throw A into B … AをBに投げ入れようとする",
+    "water bottle … 水筒、水のボトル",
+    "give 人 物 back … 人に物を返す"
+   ],
+   "19tbxtzudj4w1": [
+    "Uhm. … 「えーと」「うーん」。戸惑いを表す",
+    "So why *your* water bottle? … *で囲むのは強調。「なぜほかでもない君の水筒が？」と、何か怪しい水筒だったのではと軽く突っ込んでいる"
+   ],
+   "19tbupfudw4n5": [
+    "At my workplace … 私の職場では",
+    "next to ... … 〜の隣に",
+    "parcel scanner … 小包・荷物を調べるスキャナー",
+    "let's hope ... … 〜だといいね、〜を祈ろう",
+    "never has to be used … 「一度も使う必要が出ない」"
+   ]
+  },
+  "parts": {
+   "19tcloqibwubn": [
+    {
+     "en": "Bruh, China is not in another planet, people in Reddit still believes that there is a draconian censorship going on when in reality the firewall it’s just a suggestion at this point.",
+     "ja": "おいおい、中国は別の惑星にあるわけじゃないぜ。Redditの連中はいまだに強烈な検閲があると信じてるけど、実際のところ、ファイアウォールなんて今じゃただの「おすすめ」みたいなもんさ。",
+     "notes": [
+      "Bruh … 「おいおい」「マジかよ」。bro がくずれたスラングで、あきれたときに使う",
+      "draconian … 非常に厳しい、過酷な。古代ギリシャの厳罰で知られる立法者ドラコンに由来",
+      "the firewall … 中国のネット検閲システム「グレート・ファイアウォール（金盾）」のこと",
+      "just a suggestion … 「ただの提案」。守っても守らなくてもいい形だけのルール、という皮肉っぽい言い方",
+      "at this point … 今となっては、もはや"
+     ]
+    },
+    {
+     "en": "Everyone use VPNs and the only reason they exists is to stop Americans companies to operate freely.",
+     "ja": "みんなVPNを使ってるし、あれが存在する理由は、アメリカの企業に自由に商売させないためだけなんだ。",
+     "notes": [
+      "VPN … 仮想の専用回線。中国ではネット規制を回避する手段として知られる",
+      "the only reason they exists is to ... … 「存在する唯一の理由は〜するため」。they exists は文法ミスで、文脈上はファイアウォールのような規制を指すとみられる",
+      "stop 人 to ... … 「人が〜するのを止める」。正しくは stop 人 from ...ing",
+      "operate … ここでは「事業を行う」。「手術する」ではない"
+     ]
+    },
+    {
+     "en": "I live in China and Hundred of Thousands of foreigners too. It’s not a black box anymore.",
+     "ja": "僕は中国に住んでるし、何十万人もの外国人も住んでる。もう中身の見えないブラックボックスじゃないんだよ。",
+     "notes": [
+      "Hundred of Thousands of ... … 何十万もの〜（正しくは hundreds of thousands of）",
+      "black box … 中の様子が外から分からないもののたとえ",
+      "not ... anymore … もはや〜ではない"
+     ]
+    },
+    {
+     "en": "The amount of news coming from China are overwhelming and completely raw. The reason you don’t see much Chinese here in Reddit is because Reddit sucks and because average American don’t speak Chinese.",
+     "ja": "中国から出てくるニュースの量は圧倒的だし、完全に生のままだ。Redditで中国人をあまり見かけないのは、Redditがクソだからと、平均的なアメリカ人が中国語を話せないからさ。",
+     "notes": [
+      "overwhelming … 圧倒されるほど多い",
+      "raw … 「生の」。加工や編集がされていないという意味",
+      "The reason ... is because ~ … 「〜な理由は…だからだ」。口語でよく使う形",
+      "sucks … 「最悪だ」「ダメだ」というスラング",
+      "average American … 平均的なアメリカ人、普通のアメリカ人"
+     ]
+    },
+    {
+     "en": "If there would be a bomb in a metro would be in the news right away.",
+     "ja": "もし地下鉄で爆弾騒ぎがあれば、すぐにニュースになるはずだよ。",
+     "notes": [
+      "If there would be ... would be in the news … 正しくは If there were a bomb ..., it would be in the news。現実と違う仮定を表す仮定法",
+      "metro … 地下鉄",
+      "right away … すぐに"
+     ]
+    }
    ]
   }
  },
  "published": "2026-11-29T13:25:58+00:00",
- "media": [
-  {
-   "type": "image",
-   "url": "https://i.redd.it/40wqiw5lrc4i1.jpeg"
-  }
- ]
+ "retranslated": "2026-12-05"
 }

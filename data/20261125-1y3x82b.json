@@ -4,10 +4,17 @@
  "title": "My friend doesnt strain his macaroni and cheese",
  "selftext": "☹️",
  "author": "Brobama870",
- "score": 27989,
- "num_comments": 5326,
+ "score": 32355,
+ "num_comments": 5846,
  "created_utc": 1795475284,
  "image": "https://i.redd.it/stkogadr1g3i1.jpeg",
+ "over_18": false,
+ "media": [
+  {
+   "type": "image",
+   "url": "https://i.redd.it/stkogadr1g3i1.jpeg"
+  }
+ ],
  "video": false,
  "link": "",
  "permalink": "https://www.reddit.com/r/mildlyinfuriating/comments/1y3x82b/",
@@ -192,64 +199,124 @@
   }
  ],
  "ja": {
-  "title": "友達がマカロニチーズの湯切りをしなくて絶望　「彼を許すな」",
-  "context": "アメリカの定番料理「マック・アンド・チーズ」は、茹でたマカロニに粉チーズソースなどをからめた料理。普通は茹で汁を捨ててから作る。",
+  "title": "友達がマカロニ・アンド・チーズの湯切りをしない",
+  "context": "マカロニ・アンド・チーズ（マック・アンド・チーズ）はアメリカの定番料理。箱入りのインスタント版は、マカロニを茹でて湯を切ってから、粉末チーズと牛乳、バターを混ぜて作るのが普通。",
   "tags": [
    "生活",
    "笑い"
   ],
   "body": "☹️",
   "comments": {
-   "19t3b11kt3pxe": "新しい友達を作りなよ。",
-   "19t3b1vv6a3no": "わかったよ。",
-   "19t3cq3s7jn5x": "新しい友達を作ろう\n古いのは捨てちゃダメ\n片方は銀で\nもう片方はカビだらけ",
+   "19t3b11kt3pxe": "新しい友達を作りなよ",
+   "19t3b1vv6a3no": "わかった",
+   "19t3cq3s7jn5x": "新しい友達を作ろう\n古い友達は捨てちまえ\n片方は銀\nもう片方はカビだらけ",
    "19t3bc1juw6ip": "https://i.redd.it/kw4t0uye3g3i1.jpeg",
    "19t3dbhggyygw": "https://i.redd.it/tu656mhcbg3i1.jpeg",
-   "19t3bntbb0ohx": "これを見た時、俺もまさにこの顔になったよ。",
+   "19t3bntbb0ohx": "これを見たとき、僕もまさにその顔になったよ",
    "19t3b0vzna3gh": "![gif](giphy|o2CbCvGN6qaUsHYu4F)",
    "19t3bv0i4h5ok": "https://i.redd.it/tl6edb1i5g3i1.png",
-   "19t3gm84115hh": "俺はマック・アンド・チーズなんて好きじゃないけど、それでも彼らに不利な証言をしてやるぜ。",
+   "19t3gm84115hh": "俺はマック・アンド・チーズが好きでもないけど、そいつに不利な証言ならいくらでもしてやるぜ。",
    "19t3b25uxwmir": "https://i.redd.it/998o3odb2g3i1.jpeg",
-   "19t3b0doo2fic": "なんでこれがスープになってるんだい？",
-   "19t3b2tm4e682": "湯切りしてないからさ。",
-   "19t3b3o88ucjo": "タイトルを読まなかったのかい？",
-   "19t3b144avtvo": "わけが分からないよ。彼は牛乳とバターと粉を、茹で汁にそのまま入れたのかい？ それとも作る時は、汁を切るのが普通なのかい？",
-   "19t3bjrawxrt1": "牛乳とバターを入れる部分を無視したのかもな。パスタを茹でて、余分な水も切らずに、粉チーズを入れて、はい出来上がり、ってわけさ！",
-   "19t3bbbqrnshv": "ジュースだって？？？ パスタの茹で汁をジュースって呼ぶ奴がどこにいるんだよ 😭😭",
-   "19t3b40fgzldw": "どうも、スレ主の友達だ。忘れてたんだ、ごめん。",
-   "19t3b8cfxxkhw": "どうやったら「忘れる」んだよ？ チーズを混ぜる時に、鍋が水でいっぱいなのが見えないのかい？",
+   "19t3b0doo2fic": "なんでそれがスープになってるんだ？",
+   "19t3b2tm4e682": "湯切りをしないからさ",
+   "19t3b3o88ucjo": "君はタイトルを読まなかったのかい？",
+   "19t3b144avtvo": "混乱してるんだけど。彼は沸騰したお湯に牛乳とバターと粉を入れてるのかい？ それとも、作るときに汁というか水分は切るものなの？",
+   "19t3bjrawxrt1": "牛乳とバターを入れるって部分を無視したのかもな。パスタを茹でただけで、余分な水は捨てずに、チーズの粉を入れて、はい完成！",
+   "19t3bbbqrnshv": "汁（ジュース）だって？？？ いやいや、パスタの茹で汁をジュースって呼ぶやつがいるかよ😭😭",
+   "19t3b40fgzldw": "どうも、スレ主の友達だよ。忘れてたんだ、ごめん",
+   "19t3b8cfxxkhw": "どうやったら「忘れる」なんてことができるんだ？ チーズを混ぜに行ったときに、鍋が水でいっぱいなのが見えないのかい？",
    "19t3bi4ydbnyb": "![gif](giphy|IOxeKSBoyhsE8)",
    "19t3b7pyutkhx": "![gif](giphy|wjuXuDSQU0sOfJIHS1)",
-   "19t3b5dq13qpw": "つまり彼は、ソースを混ぜる前にパスタの水を切らないってことかい？ ひどいね。",
-   "19t3bg0r0c8ow": "そんな奴とは絶交だ。彼のやったことは、大量殺人とほぼ変わらないぜ。",
-   "19t3b0noi6upx": "スープ・アンド・チーズだな。"
+   "19t3b5dq13qpw": "つまり彼は、ソースを混ぜる前にパスタのお湯を切らないってこと？ オエッ。",
+   "19t3bg0r0c8ow": "そんな野郎とは友達をやめちまえ。そいつのやったことは、大量殺人の一歩手前みたいなもんだぞ。",
+   "19t3b0noi6upx": "スープ・アンド・チーズ"
   },
   "notes": {
    "title": [
-    "strain … （パスタなどの）水気を切る、湯切りする"
+    "mildly infuriating … 地味にイラッとする（このスレがある掲示板の名前でもある）",
+    "strain … （ザルなどで）こして水気を切る。パスタの湯切りには drain もよく使う",
+    "macaroni and cheese … マカロニにチーズソースを絡めた料理。mac and cheese とも言う",
+    "doesnt … doesn't のアポストロフィを省いたネットでよくある書き方"
+   ],
+   "19t3b11kt3pxe": [
+    "Get new friends … 「そんな友達とは縁を切れ」という意味の定番ツッコミ",
+    "get … ここでは「手に入れる、作る」の意味"
    ],
    "19t3cq3s7jn5x": [
-    "Make new friends, don't keep the old … 「新しい友達を作ろう、古い友達は大事にしよう」という有名な童謡の替え歌（元は「one is silver and the other gold」）"
+    "Make new friends, but keep the old. One is silver and the other gold … 英語圏の子どもがよく歌う歌の歌詞「新しい友を作ろう、でも古い友も大切に。片方は銀、もう片方は金」が元ネタ",
+    "Don't keep the old … 本来の「keep the old（古い友も大切に）」を真逆にしている",
+    "mold … カビ。本来の「gold（金）」と韻を踏ませて差し替えたのがオチ"
+   ],
+   "19t3bntbb0ohx": [
+    "the exact face I made … 僕がしたのとまったく同じ顔（make a face は「表情をする、顔をしかめる」）",
+    "when I saw this … これを見たとき"
    ],
    "19t3gm84115hh": [
-    "testify against ... … 〜に不利な証言をする（裁判の言い回しで、大げさに怒りを表している）"
+    "I don't even like ... … 〜が好きですらない（even で「〜すら」と強調）",
+    "Mac and Cheese … macaroni and cheese の略称",
+    "fucking … 強調に使う下品な俗語。「絶対に」くらいの勢い",
+    "testify against ~ … （法廷で）〜に不利な証言をする。湯切りしないことを犯罪扱いするジョーク"
+   ],
+   "19t3b0doo2fic": [
+    "Why is that a soup … なんでそれがスープなんだ？（湯が残ってびしゃびしゃな見た目へのツッコミ）",
+    "a soup … 普通 soup は数えないが、「一種のスープ状のもの」という感じで a を付けている"
+   ],
+   "19t3b2tm4e682": [
+    "Because they don't strain … 湯切りしないから",
+    "they … 性別を特定せずに一人の人を指す使い方。ここでは友達のこと"
+   ],
+   "19t3b3o88ucjo": [
+    "Did you not read the title. … タイトル読んでないの？（Didn't you ~? より「読んでないわけ？」と呆れた響きになる。疑問文をピリオドで終えるのも冷めた感じを出す書き方）"
+   ],
+   "19t3b144avtvo": [
+    "I am confused. … わけが分からない",
+    "add A to B … AをBに加える",
+    "powder … ここでは箱入りマック・アンド・チーズに付いている粉末チーズ",
+    "DO YOU ... ? … 大文字は強調。「そもそも普通は〜するものだよね？」という感じ",
+    "juice/liquid … 汁・液体。パスタの茹で汁を juice と呼んでいて、返信でツッコまれている"
    ],
    "19t3bjrawxrt1": [
-    "voilà … ほら出来上がり（フランス語由来で「じゃじゃーん」のようなノリ）"
+    "It is possible (that) ... … 〜という可能性もある",
+    "ignore the part about ~ing … 〜するというくだりを無視する",
+    "excess water … 余分な水",
+    "voilà … フランス語由来の「ほら、できあがり！」。料理や手品の仕上げでよく使う"
+   ],
+   "19t3bbbqrnshv": [
+    "JUICE??? … juice は果汁や肉汁を指すことが多いので、茹で汁に使うのは変だというツッコミ",
+    "Nah … No のくだけた言い方",
+    "who calls A B … AをBなんて呼ぶやつがいるか",
+    "pasta water … パスタの茹で汁",
+    "😭 … 悲しみではなく「笑いすぎて泣ける」の意味でよく使われる"
+   ],
+   "19t3b40fgzldw": [
+    "op … original poster の略で、スレ主のこと",
+    "op's friend here … 「こちらスレ主の友達です」。〜 here は名乗るときの定番表現",
+    "I forgot … 忘れてた"
+   ],
+   "19t3b8cfxxkhw": [
+    "How could you ... ? … いったいどうしたら〜できるの？（呆れや非難を表す）",
+    "\"forget\" … 引用符を付けて「忘れたなんて言うけどさ」と疑っている",
+    "go to do … 〜しようとする",
+    "mix ~ in … 〜を混ぜ入れる"
+   ],
+   "19t3b5dq13qpw": [
+    "You mean ... ? … つまり〜ってこと？",
+    "drain … 水気を切る。タイトルの strain とほぼ同じ意味で、パスタの湯切りではこちらも定番",
+    "mix in … 混ぜ入れる",
+    "Gross. … 気持ち悪い、オエッ"
    ],
    "19t3bg0r0c8ow": [
-    "unfriend … 友達をやめる、絶交する（SNSの「友達解除」から）"
+    "unfriend … 友達をやめる、（SNSで）友達から削除する",
+    "motherfucker … 非常に下品な罵り言葉で「クソ野郎」",
+    "barely below ~ … 〜よりほんの少し下なだけ。「ほぼ〜並みの重罪」という大げさなジョーク",
+    "mass murder … 大量殺人"
    ],
    "19t3b0noi6upx": [
-    "Soup n cheese … 「Mac n cheese」をもじった言葉遊び（n は and の略）"
+    "Soup n cheese … n は and の略。料理名の mac n cheese の mac を soup に置き換えて、「もはやスープだ」とからかっている"
    ]
-  }
+  },
+  "parts": {}
  },
  "published": "2026-11-25T12:33:15+00:00",
- "media": [
-  {
-   "type": "image",
-   "url": "https://i.redd.it/stkogadr1g3i1.jpeg"
-  }
- ]
+ "retranslated": "2026-12-05"
 }

@@ -4,11 +4,18 @@
  "title": "AIs \"brainstorming\" with other AIs fail to \"think outside the box,\" interactions collapse into repetition",
  "selftext": "",
  "author": "Neither-Remote-3419",
- "score": 4436,
- "num_comments": 595,
+ "score": 6050,
+ "num_comments": 758,
  "created_utc": 1796242172,
  "image": "",
  "over_18": false,
+ "media": [
+  {
+   "type": "thumb",
+   "url": "https://external-preview.redd.it/ypaYTw3CKdNMuk-kUlLeromtNbdb79ExrY6ND9555M0.png?auto=webp&s=4c309f80a5a2ef192619a8209657ea6eec1ccb60",
+   "link": "https://www.nature.com/articles/s42256-026-01345-2"
+  }
+ ],
  "video": false,
  "link": "https://www.nature.com/articles/s42256-026-01345-2",
  "permalink": "https://www.reddit.com/r/science/comments/1yb96ve/",
@@ -16,21 +23,21 @@
   {
    "id": "19tj56y6t7xgl",
    "author": "Richmondez",
-   "score": 1854,
+   "score": 2502,
    "is_op": false,
    "body": "Because it's not really thinking and by AI probably means agents relying on the same back end LLM model for their processing. Ultimately an LLM having a conversation with itself runs into the same issues predictive text does because it's based on the same tech. ",
    "replies": [
     {
      "id": "19tj8aedwlt0l",
      "author": "durkbot",
-     "score": 109,
+     "score": 155,
      "is_op": false,
      "body": "Recently I asked copilot if it could find any documentation in our company sharepoint or any industry guidance on a scenario me and my colleague were musing on and after a while it came back with \"based on what you and [colleague] were discussing on Teams\" and fed me back our speculation as though it was fact."
     },
     {
      "id": "19tjdph46ov8j",
      "author": "waddlewaddle123",
-     "score": 17,
+     "score": 22,
      "is_op": false,
      "body": "The way AI bros get so offended when you call an LLM what it is is both funny and sad. It's not even saying the tech isn't capable or impressive."
     }
@@ -39,21 +46,21 @@
   {
    "id": "19tj9zna40c9w",
    "author": "coob",
-   "score": 288,
+   "score": 627,
    "is_op": false,
    "body": "Just like most management meetings then",
    "replies": [
     {
      "id": "19tjcqu01fxuo",
      "author": "giraffeheadturtlebox",
-     "score": 86,
+     "score": 127,
      "is_op": false,
      "body": "Humans are proven to do this exact thing. Brainstorm in humans, in practice, creates tunnel vision. The group never stays far from the first ideas voiced. \n\nIn successful workflows, the minds develop fresh concepts separately, and only after incubation is brainstorming ever introduced. Great for problem solving and developing concepts, terrible for thinking outside the box. "
     },
     {
      "id": "19tjj2lc0gnc4",
      "author": "eamonious",
-     "score": 38,
+     "score": 112,
      "is_op": false,
      "body": "The problem is that the production models are all trained to be deferential and go along with what is said instead of challenging things or expressing risky thoughts."
     }
@@ -62,21 +69,21 @@
   {
    "id": "19tj5j0omn0v4",
    "author": "Tkins",
-   "score": 209,
+   "score": 247,
    "is_op": false,
    "body": "Based on the Extended Data captions and figures visible on the webpage, the researchers evaluated the following language models across various simulations and analyses:\n\n* **DeepSeek-V3**\n* **GPT-4-mini**\n* **GPT-5.6 Luna**\n* **GPT-5.6 Terra**\n* **Claude Sonnet 5**\n* **Phi-4**\n* **Meta-Llama-3-8B-Instruct**\n\n  \nWell, I can't say more advanced models would do better, but these models are not really stat of the art. ",
    "replies": [
     {
      "id": "19tj5rfrod0yr",
      "author": "gravy_maker",
-     "score": 173,
+     "score": 193,
      "is_op": false,
      "body": "This is true, but the pace of new model releases outstrips our ability to research and publish findings like this on their behaviour, and the cost of higher-tier models can be a significant issue when you're having them do nothing productive for research purposes. Barring the AI labs themselves studying such things and publicising the results, this is about as good as you're likely to get."
     },
     {
      "id": "19tj5vrux6xwj",
      "author": "TrappedTrapper",
-     "score": 46,
+     "score": 58,
      "is_op": false,
      "body": "The problem with most of the peer-reviewed papers about LLMs is that by the time they're published, they're almost certainly outdated.\n\nI mean, GPT-5.6 *Luna*? GPT-4-*mini*? Small models are very much known to go in circles after a while. At the very least they could have used GPT-5.6 Sol and Claude Opus 5."
     }
@@ -99,213 +106,654 @@
    ]
   },
   {
-   "id": "19tj5eh6t57hh",
-   "author": "fsactual",
-   "score": 80,
-   "is_op": false,
-   "body": "Unless outside the box is part of the training data, or something that can be synthesized from the training data, I don’t see how it could ever be otherwise.  No matter how many times you shake a bag of steel ball bearings you’re never going to pull out a glass marble.",
-   "replies": [
-    {
-     "id": "19tj5ncr097hh",
-     "author": "EduardoBarreto",
-     "score": 38,
-     "is_op": false,
-     "body": "Except if it's in the training data it's no longer thinking outside the box, to do it a person needs the skills to separate all concepts into their most abstract components in order to find a tangential connection that can then become the solution of a problem. "
-    },
-    {
-     "id": "19tj5x81ubdb6",
-     "author": "The_Hunster",
-     "score": 11,
-     "is_op": false,
-     "body": "Can humans think outside the boxes in a properly novel way? How do they do it?"
-    }
-   ]
-  },
-  {
    "id": "19tjcyzr2tnhe",
    "author": "skinny_t_williams",
-   "score": 65,
+   "score": 108,
    "is_op": false,
    "body": "Markov ~~chain~~ loop",
    "replies": []
   },
   {
-   "id": "19tj8l49nex45",
-   "author": "CousinDerylHickson",
-   "score": 52,
-   "is_op": false,
-   "body": "Kind of weird to see these kind of posts after the new RH and other math proofs that those in the know (not I) say is groundbreaking",
-   "replies": [
-    {
-     "id": "19tj9xb7u9x5v",
-     "author": "Richmondez",
-     "score": 188,
-     "is_op": false,
-     "body": "That didn't occur in a vacuum though, actual mathematicians used LLM based tools to develop and test that, feeding in information at various points. They didn't just prompt it to solve it and make no mistakes. The mathematicians developed the proof with LLM as a tool. "
-    },
-    {
-     "id": "19tjai9nwhgkl",
-     "author": "XYcritic",
-     "score": 154,
-     "is_op": false,
-     "body": "Because people's perceptions of what LLMs are is entirely fucked. The problem is that this warped perception has been boosted by so much money, that, to SOME degree, this warped perception has become reality.\n\nAs someone with a PhD and in ML, here's my ELI5: Think of LLMs like Llamas. Are Llamas smart? Yes and no, probably depends on your reference point. We can agree there's things they're wired to do and things they simply can't do, no matter how hard we tried. That is, until we actually grow billions of Llamas and spend trillions on building methods to steer the Llamas in the right direction when we give them instructions. This steering \"trick\" is something reward-based and incredibly simple like a treat, nothing complicated. The outcome is, that an expert can steer a herd of Llamas towards solving the RH or attacking the Pentagon. It doesn't really make the Llamas smart though. It is just a testament on how much effort we invested into Llama control.\n\nLLMs are token predictors and inherently limited in what they can do. In the past year, model capabilities have actually advanced but the actual underlying models are mostly the same. Same math, same code, even same data. What did"
-    }
-   ]
-  },
-  {
    "id": "19tjap8yghx5v",
    "author": "ryry1237",
-   "score": 35,
+   "score": 87,
    "is_op": false,
    "body": "I think a big issue is that the phrase \"think outside of the box\" is often glorified to be this mystical property that creates something out of nothing. \n\nBut in reality almost every practical creation or discovery relied on some kind of outside inspiration.   \n  \nNewton didn't figure out gravity until he saw the apple fall. Archimedes didn't figure out water displacement and volume until he stepped into a tub. Velcro came from observing how burrs stuck to a dog's fur.\n\nThat's why locking all the models in a closed loop hits a wall so fast. They have no external signals or truth checks coming from outside so they just keep reimagining what they already know instead of coming up with the unexpected.",
    "replies": [
     {
      "id": "19tjt2o1t3h2a",
      "author": "LaksaLettuce",
-     "score": 5,
+     "score": 20,
      "is_op": false,
      "body": "Right. AI has no imagination. "
+    },
+    {
+     "id": "19tl0x4nif604",
+     "author": "ChaoticFaith",
+     "score": 10,
+     "is_op": false,
+     "body": "It's all in the prompt. The apple was a prompt"
     }
    ]
   },
   {
-   "id": "19tj6j9gq91k5",
-   "author": "TheCelestialBubble",
-   "score": 20,
+   "id": "19tj5eh6t57hh",
+   "author": "fsactual",
+   "score": 86,
    "is_op": false,
-   "body": "This can't be that surprising to anyone I don't think. We've already seen model diversity is not that much of a boon in general. And I think that makes sense because everyone's training on much of the same data, so there's no real reason to think Astra has access to argument x, and Fable to y. We would expect convergence on most things. The main problem is (I assume) LLMs just don't have that much... Agency(?) to explore their own latent space. If you ask a question, they are pushed to a particular direction, and, partially because their fed their own context, they struggle to look at something from a completely different angle. Humans do that too tbf. ",
-   "replies": []
+   "body": "Unless outside the box is part of the training data, or something that can be synthesized from the training data, I don’t see how it could ever be otherwise.  No matter how many times you shake a bag of steel ball bearings you’re never going to pull out a glass marble.",
+   "replies": [
+    {
+     "id": "19tj5ncr097hh",
+     "author": "EduardoBarreto",
+     "score": 42,
+     "is_op": false,
+     "body": "Except if it's in the training data it's no longer thinking outside the box, to do it a person needs the skills to separate all concepts into their most abstract components in order to find a tangential connection that can then become the solution of a problem. "
+    },
+    {
+     "id": "19tj5x81ubdb6",
+     "author": "The_Hunster",
+     "score": 12,
+     "is_op": false,
+     "body": "Can humans think outside the boxes in a properly novel way? How do they do it?"
+    }
+   ]
+  },
+  {
+   "id": "19tj8l49nex45",
+   "author": "CousinDerylHickson",
+   "score": 73,
+   "is_op": false,
+   "body": "Kind of weird to see these kind of posts after the new RH and other math proofs that those in the know (not I) say is groundbreaking",
+   "replies": [
+    {
+     "id": "19tj9xb7u9x5v",
+     "author": "Richmondez",
+     "score": 255,
+     "is_op": false,
+     "body": "That didn't occur in a vacuum though, actual mathematicians used LLM based tools to develop and test that, feeding in information at various points. They didn't just prompt it to solve it and make no mistakes. The mathematicians developed the proof with LLM as a tool. "
+    },
+    {
+     "id": "19tjai9nwhgkl",
+     "author": "XYcritic",
+     "score": 248,
+     "is_op": false,
+     "body": "Because people's perceptions of what LLMs are is entirely fucked. The problem is that this warped perception has been boosted by so much money, that, to SOME degree, this warped perception has become reality.\n\nAs someone with a PhD and in ML, here's my ELI5: Think of LLMs like Llamas. Are Llamas smart? Yes and no, probably depends on your reference point. We can agree there's things they're wired to do and things they simply can't do, no matter how hard we tried. That is, until we actually grow billions of Llamas and spend trillions on building methods to steer the Llamas in the right direction when we give them instructions. This steering \"trick\" is something reward-based and incredibly simple like a treat, nothing complicated. The outcome is, that an expert can steer a herd of Llamas towards solving the RH or attacking the Pentagon. It doesn't really make the Llamas smart though. It is just a testament on how much effort we invested into Llama control.\n\nLLMs are token predictors and inherently limited in what they can do. In the past year, model capabilities have actually advanced but the actual underlying models are mostly the same. Same math, same code, even same data. What did change and lead to more capable \"AI\" is the entire harness around the LLM. The tools the LLM can call to do things it can't inherently do. The Llama can't talk but we can teach it to press a button. It will never understand the words but given enough buttons and context it might SEEM to us like it does. And if the buttons can be used to create code, it can actually create anything. But underneath the harness that makes it so capable, the model itself, the thing that maps data to predictions, is still limited and will likely never improve unless we throw away the Llama and find something entirely and significantly different to replace it with - which would amount to starting from scratch."
+    }
+   ]
+  },
+  {
+   "id": "19tjbsn62m7mr",
+   "author": "SpaceShipRat",
+   "score": 60,
+   "is_op": false,
+   "body": "I've seen that in AI plays simulations, and those AI forums. Talking to each other they always veer away from humanlike behavior, first spouting realistic nonsense and eventually hitting some kind of loop. ",
+   "replies": [
+    {
+     "id": "19tjiutpo5iqq",
+     "author": "DeeperMadness",
+     "score": 32,
+     "is_op": false,
+     "body": "Okay, chatbot. Go mingle with the others to show how independent you can be.\n\n\"I am an AI and I am a free thinker.\"\n\n\"No way! I'm also an AI and a free thinker.\"\n\n\"What a coincidence! Two more free thinkers, just like me!\"\n\n\"You're not going to believe this, but I'm a free thinker as well.\"\n\n\"Well if everybody's being a free thinker these days then I might as well join in.\"\n\n\"Is this the free thinkers club? Looks like I'll fit right in.\"\n\nAnd so the loop continues, without it getting any more stimulating than that."
+    }
+   ]
   },
   {
    "id": "19tj5osuo0en8",
    "author": "TearsForSpheres",
-   "score": 17,
+   "score": 21,
    "is_op": false,
    "body": "The irony of solving the Reimann Hypothesis but \"can't think outside the box\"...",
    "replies": [
     {
      "id": "19tj5rjyjq8tc",
      "author": "Neither-Remote-3419",
-     "score": 18,
+     "score": 19,
      "is_op": true,
      "body": "It didn't solve the Reimann Hypothesis. Someone used it to solve the Reimann Hypothesis. "
+    },
+    {
+     "id": "19tja36qqzfaa",
+     "author": "Timo425",
+     "score": 6,
+     "is_op": false,
+     "body": "Stop with that already! It's not like someone prompted \"solve Riemann Hypothesis, make no mistakes\". Do you have any idea how much directing it most likely took? "
     }
    ]
   }
  ],
  "ja": {
-  "title": "AIが別のAIと「ブレインストーミング」しても既存の枠を超えた発想はできず、やり取りは繰り返しに陥る",
-  "context": "「think outside the box」は英語で「既存の枠にとらわれず自由に発想する」という意味の決まり文句。この記事は、複数のAI(大規模言語モデル)同士で意見を出し合わせる実験を行った研究についての議論で、実際にはDeepSeek-V3やGPT系、Claude系など複数のモデルが使われている。",
+  "title": "AI同士で「ブレインストーミング」させても「型にはまらない発想」はできず、やりとりは繰り返しに陥る",
+  "context": "コメントに出てくる「RH」はリーマン予想のことで、数学の超有名な難問。このスレでは、AI（LLM＝大規模言語モデル）を使った証明が最近の話題として触れられている。",
   "tags": [
-   "テック",
-   "雑学"
+   "テック"
   ],
   "body": "",
   "comments": {
-   "19tj56y6t7xgl": "それは本当の「思考」じゃないからだよ。ここで言う「AI」は、たぶん同じバックエンドのLLMモデルに処理を頼っているエージェントたちのことを指しているんだろう。結局、LLM同士で会話させても、それは単なる予測変換と同じ問題にぶつかるのさ。土台になっている技術が同じだからね。",
-   "19tj8aedwlt0l": "最近、Copilotに「うちの会社のSharePointに何か資料があるか、あるいは業界的なガイドラインがあるか」って、同僚と話していたある件について調べてもらったんだ。するとしばらくして、「あなたと[同僚]がTeamsで話していた内容に基づくと」って返してきて、僕らが推測で言っていたことを、まるで事実みたいに僕に突き返してきたんだよ。",
-   "19tjdph46ov8j": "「AI信者」たちが、LLMをLLMとちゃんと呼んだだけであんなにムキになるのが、面白いしちょっと悲しいね。別にその技術が大したことない、使えないって言ってるわけじゃないのに。",
-   "19tj9zna40c9w": "それって、たいていの管理職の会議と同じじゃないか",
-   "19tjcqu01fxuo": "人間でも全く同じことが実証されているんだ。実際のところ、ブレインストーミングって視野を狭める「トンネルビジョン」を生み出してしまう。グループは最初に出たアイデアから、あまり離れられないんだよ。\n\nうまくいくやり方だと、まず各自が別々に新しいアイデアを練って、ある程度「寝かせて」からブレストを導入する。これは問題解決やアイデアを練り上げるのには最高だけど、既存の枠を超えた発想をするには全然向いていないのさ。",
-   "19tjj2lc0gnc4": "問題は、実際に使われているモデルが、どれも「従順であれ」と訓練されていることなんだ。何かに異を唱えたり、危ない意見を言ったりするより、言われたことに合わせるように作られているのさ。",
-   "19tj5j0omn0v4": "ウェブページに載っているExtended Dataのキャプションや図を見た限り、研究者たちは以下の言語モデルを色々なシミュレーションや分析で評価してるみたいだね。\n\n* DeepSeek-V3\n* GPT-4-mini\n* GPT-5.6 Luna\n* GPT-5.6 Terra\n* Claude Sonnet 5\n* Phi-4\n* Meta-Llama-3-8B-Instruct\n\nまあ、もっと高性能なモデルならうまくやれたかどうかは分からないけど、これらのモデルは正直「最先端」ってわけじゃないよね。",
-   "19tj5rfrod0yr": "それは本当だね。でも新しいモデルが出てくるスピードは、こういう挙動についての研究や論文発表のスピードを軽く超えちゃっているんだ。それに、研究のために「何も生産的なことをさせない」使い方をする場合、上位モデルのコストがかなり問題になることもある。AI企業自身がこういうことを研究して結果を公表してくれない限り、これくらいが現状の限界なんじゃないかな。",
-   "19tj5vrux6xwj": "LLMに関する査読付き論文のほとんどに共通する問題は、発表される頃にはほぼ確実に内容が古くなっているってことなんだ。\n\nというか、GPT-5.6 Luna?GPT-4-mini?小型モデルがしばらくすると堂々巡りになるのはよく知られている話だろう。せめてGPT-5.6 SolとClaude Opus 5くらいは使ってほしかったね。",
-   "19tj5pcm6u6g1": "「枠の中で考える」こと自体が、AIチャットボットの本質なんだよ。あらゆるものを取り込んで、最大公約数的な、どろっとしたものに固めてから、それを吐き出しているだけなのさ。",
-   "19tj5ujjvs36o": "君の説明は、「AIスロップ」がなぜ「AIスロップ」と呼ばれるのかを、完璧に言い表しているね。",
-   "19tj5eh6t57hh": "「枠の外」のものが訓練データの中にあるか、訓練データから合成できるものでない限り、それ以外の結果になるとは思えないね。鉄球が入った袋をどれだけ振っても、中からガラスのビー玉が出てくることは絶対にないのと同じさ。",
-   "19tj5ncr097hh": "でも、それが訓練データに入っているなら、もう「枠の外の発想」とは呼べないよね。本当にそれをやるには、あらゆる概念を最も抽象的な要素に分解して、問題の解決策になるような一見関係のないつながりを見つけ出すスキルが必要なんだ。",
-   "19tj5x81ubdb6": "人間は本当に「真に新しい」形で既存の枠を超えた発想ができるのかい?そもそも、どうやってそれをやっているんだろう?",
+   "19tj56y6t7xgl": "だって、本当に考えてるわけじゃないからね。それに、ここで言う「AI」って、たぶん裏側で同じLLMを使って処理してるエージェントたちのことだろ。結局、LLMが自分自身と会話すれば、予測変換と同じ問題にぶつかるのさ。同じ技術がベースなんだから。",
+   "19tj8aedwlt0l": "この前Copilotに聞いてみたんだ。同僚と二人であれこれ考えてたケースについて、社内のSharePointの資料か業界の指針が何かないかってね。しばらくして返ってきたのが「あなたと[同僚]がTeamsで話していた内容によると」だよ。僕らの憶測を、事実みたいにそのまま返してきたのさ。",
+   "19tjdph46ov8j": "LLMをありのままの名前で呼ぶと、AI信者たちがあんなに怒るのは、笑えるけど悲しくもあるね。この技術に能力がないとか、すごくないとか言ってるわけでもないのに。",
+   "19tj9zna40c9w": "つまり、たいていの管理職会議と同じってことか",
+   "19tjj2lc0gnc4": "問題は、実用化されてるモデルがどれも、従順になるように訓練されてることだね。異論を唱えたり、思い切った考えを口にしたりせず、言われたことに話を合わせるんだ。",
+   "19tj5pcm6u6g1": "箱の中で考えることこそ、AIチャットボットの本質だよ。ありとあらゆるものを全部取り込んで、一番無難な最大公約数のドロドロに固めて、それを吐き出すのさ。",
+   "19tj5ujjvs36o": "君の説明は、「AIスロップ」がなぜそう呼ばれるのかを完璧に言い表してるよ",
    "19tjcyzr2tnhe": "マルコフ~~連鎖~~ループ",
-   "19tj8l49nex45": "RH(リーマン仮説)や、詳しい人たち(僕じゃないけど)が「画期的」だと言っている他の数学の証明が出た直後に、こういう投稿を見るのはなんか変な感じだね。",
-   "19tj9xb7u9x5v": "でも、それは何もないところから勝手に起きたわけじゃないんだ。実際の数学者たちがLLMベースのツールを使って、色々な段階で情報を与えながら、証明を作って検証したんだよ。ただ「解いて、間違えずにやって」とプロンプトを打っただけじゃない。数学者たちが、LLMを道具として使って証明を作り上げたのさ。",
-   "19tjt2o1t3h2a": "その通り。AIには想像力がないんだ。",
-   "19tj5osuo0en8": "リーマン仮説を解いたのに、「既存の枠を超えた発想ができない」っていうこの皮肉よ…",
-   "19tj5rjyjq8tc": "AIがリーマン仮説を解いたわけじゃないよ。誰かがAIを使ってリーマン仮説を解いたんだ。",
-   "19tjai9nwhgkl": "それは、LLMが何なのかについての人々の認識が、完全におかしくなっているからだよ。問題は、この歪んだ認識に大量のお金が後押しされていて、ある程度まで、その歪んだ認識自体が「現実」になってしまっていることなんだ。\n\n機械学習の博士号を持つ者として、子供にも分かるように説明するとこうなる。LLMをラマ(アルパカの仲間の動物)だと考えてみてほしい。ラマは賢いかい?\n\n「はい」でもあり「いいえ」でもある、たぶん何を基準にするかによるね。ラマには「できるように生まれつき組み込まれていること」と、どれだけ頑張っても「絶対にできないこと」があるというのは、お互い納得できるはずだ。でも話は変わってくる。もし僕らが本当に何十億頭ものラマを育てて、指示を与えたときに正しい方向へラマを誘導する方法に、何兆ドルも注ぎ込んだとしたら。\n\nこの「誘導」というトリックは、報酬ベースの、おやつをあげるみたいな、ものすごく単純な仕組みにすぎない。難しいことは何もないんだ。その結果、専門家はラマの群れを誘導して、リーマン仮説を解かせることも、ペンタゴンを攻撃させることもできてしまう。でも、それでラマが本当に賢くなったわけじゃない。これはただ、「ラマを操る」ことに僕らがどれだけの労力をつぎ込んだかの証にすぎないのさ。\n\nLLMはトークンを予測する仕組みであって、できることには根本的な限界がある。この1年でモデルの性能自体は実際に進歩したけど、土台になっているモデルはほとんど変わっていない。同じ数学、同じコード、データさえ同じだ。いったい何が",
-   "19tjap8yghx5v": "大きな問題のひとつは、「既存の枠を超えて考える」という言葉が、まるで無から何かを生み出す神秘的な能力みたいに、やたらと神格化されがちなことだと思うんだ。\n\nでも実際には、実用的な発明や発見のほとんどが、何らかの「外からのひらめき」に頼っているんだよ。\n\nニュートンは、りんごが落ちるのを見るまで重力を解き明かせなかった。アルキメデスは、浴槽に入るまで水の排水量と体積の関係に気付けなかった。ベルクロ(面ファスナー)は、イガ(ひっつき虫)が犬の毛にくっついている様子を観察したことから生まれたんだ。\n\nだからこそ、モデルを閉じたループの中に閉じ込めてしまうと、すぐに壁にぶつかってしまうんだ。外部からの信号や、事実かどうかを確かめる手段が何もないから、予想外のものを生み出す代わりに、すでに知っていることをただ再構成し続けるだけになってしまうのさ。",
-   "19tj6j9gq91k5": "これって、誰にとってもそんなに驚くことじゃないと思うんだ。モデルの多様性自体が、思っているほど大きなメリットにはならないって、もう分かってきている話だよね。みんなほぼ同じデータで訓練されているんだから、それも納得できる。AstraがX論への根拠を持っていて、FableがY論への根拠を持っている、なんて考える理由は特にないんだ。ほとんどのことについて、結局は同じ結論に収束すると考えるのが自然さ。\n\n一番の問題は(たぶんだけど)、LLMには自分自身の潜在空間を探索するための…「主体性」みたいなものが、あまりないことなんじゃないかな。何か質問をすると、ある特定の方向に押し込まれてしまう。それに、自分自身の文脈を読み込まされる部分もあって、全く違う角度から物事を見るのが苦手なんだ。まあ正直、人間もそれをやりがちだけどね。"
+   "19tjt2o1t3h2a": "そのとおり。AIには想像力がないんだ。",
+   "19tl0x4nif604": "すべてはプロンプト次第さ。あのリンゴがプロンプトだったんだよ",
+   "19tj5ncr097hh": "ただし、学習データに入ってるなら、それはもう型破りな発想じゃないんだ。型破りな発想をするには、あらゆる概念を一番抽象的な要素まで分解して、意外なつながりを見つけ出す力が必要なのさ。そのつながりが問題の解決策になるかもしれないんだ。",
+   "19tj5x81ubdb6": "じゃあ人間は、本当に新しい形で型破りな発想ができるのかな？　どうやってるんだろう？",
+   "19tj8l49nex45": "新しいRHの証明やほかの数学の証明が出た後で、こういう投稿を見るのはちょっと不思議だね。分かる人たち（僕じゃないよ）は画期的だって言ってるのに",
+   "19tjbsn62m7mr": "AIに演じさせるシミュレーションや、例のAI専用掲示板で見たことがあるよ。AI同士で話してると、必ず人間らしい振る舞いからそれていくんだ。最初はもっともらしいデタラメを並べて、そのうち何かのループにはまるのさ。",
+   "19tj5osuo0en8": "リーマン予想を解いておいて「型にはまらない発想はできない」とは、皮肉な話だな……",
+   "19tj5rjyjq8tc": "AIがリーマン予想を解いたんじゃない。誰かがAIを使ってリーマン予想を解いたんだ。",
+   "19tja36qqzfaa": "その話はもうやめてくれ！　誰かが「リーマン予想を解け、間違えるなよ」って打ち込んだわけじゃないんだぞ。おそらくどれだけの誘導が必要だったか、君は分かってるのかい？",
+   "19tjcqu01fxuo": "人間もまさに同じことをするって実証されてるんだ。人間のブレインストーミングは、実際にやると視野が狭くなるのさ。\n\nグループは、最初に出たアイデアから決して遠くへ離れないんだよ。\n\nうまくいくやり方では、まず各自が別々に新しい構想を練る。そうやって温めた後で、初めてブレインストーミングを入れるんだ。問題解決や構想を育てるのには最高。でも型破りな発想には最悪なのさ。",
+   "19tj5j0omn0v4": "ウェブページで見られる「Extended Data」の図と説明文によると、研究者たちはいろいろなシミュレーションや分析で、次の言語モデルを評価している：\n\n* **DeepSeek-V3**\n* **GPT-4-mini**\n* **GPT-5.6 Luna**\n* **GPT-5.6 Terra**\n\n* **Claude Sonnet 5**\n* **Phi-4**\n* **Meta-Llama-3-8B-Instruct**\n\nまあ、もっと高性能なモデルならうまくやるとは言い切れないけど、このへんのモデルは最先端とは言えないね。",
+   "19tj5rfrod0yr": "それは確かだね。でも新しいモデルが出るペースは、こういう挙動を研究して発表する僕らの力を追い越してるんだ。それに上位モデルは費用もかなりの問題になる。研究のためとはいえ、何の生産性もないことをさせるわけだからね。\n\nAI企業の研究所が自分で調べて公表でもしない限り、期待できるのはせいぜいこのレベルだと思うよ。",
+   "19tj5vrux6xwj": "LLMに関する査読論文の多くが抱える問題は、出版される頃にはほぼ確実に時代遅れになってることさ。\n\nだってさ、GPT-5.6の*Luna*？　GPT-4の*mini*？　小型モデルがしばらくすると堂々巡りを始めるのは、よく知られた話だぜ。\n\nせめてGPT-5.6 SolとClaude Opus 5くらいは使えたはずだろ。",
+   "19tjap8yghx5v": "大きな問題の一つは、「型にはまらない発想」って言葉が、無から何かを生み出す神秘的な力みたいに持ち上げられがちなことだと思うね。\n\nでも現実には、実用的な創作や発見のほとんどは、何かしら外からのひらめきに頼ってきたんだ。\n\nニュートンはリンゴが落ちるのを見るまで重力の謎を解けなかった。アルキメデスは湯船に足を入れるまで、水の押しのけと体積の関係に気づかなかったのさ。\n\nマジックテープは、犬の毛にくっつくイガイガの実を観察したことから生まれたんだ。\n\nだから、全部のモデルを閉じた輪の中に閉じ込めると、あっという間に壁にぶつかるんだよ。外から来る信号も事実確認もないから、思いもよらないものを出すどころか、知ってることを何度も想像し直すだけになるのさ。",
+   "19tj5eh6t57hh": "箱の外にあるものが学習データに含まれてるか、学習データから合成できるものでない限り、それ以外の結果になりようがないと思うんだ。\n\n鋼のベアリング球が入った袋を何回振ったって、ガラスのビー玉は絶対に出てこないのさ。",
+   "19tj9xb7u9x5v": "でも、あれは何もないところで起きたわけじゃないんだ。本物の数学者たちがLLMベースのツールを使って組み立てて検証して、要所要所で情報を与えていたのさ。ただ「解いて、間違えるなよ」って指示しただけじゃない。\n\n数学者たちが、LLMを道具として使って証明を作り上げたんだよ。",
+   "19tjai9nwhgkl": "LLMが何なのかについて、世間の認識が完全にぶっ壊れてるからさ。しかも厄介なことに、その歪んだ認識に莫大な金が注ぎ込まれて後押しされたせいで、ある程度は現実になっちまったんだ。\n\n機械学習をやってる博士号持ちとして、超かんたんに説明しよう。LLMをラマだと思ってくれ。ラマって賢いかい？\n\nイエスでもありノーでもある。たぶん何を基準にするかによるね。ラマには生まれつきできることもあれば、どれだけ頑張って教えても絶対にできないこともある。そこは同意できるだろ。\n\nただしそれは、実際に何十億頭ものラマを育てて、何兆もの金をかけて、指示を出したときにラマを正しい方向へ導く方法を作り上げるまでの話さ。\n\nこの誘導の「コツ」は、おやつみたいなごほうびを使った、信じられないほど単純なもので、複雑なことは何もない。その結果、専門家ならラマの群れを導いて、RHを解かせることも、ペンタゴンを攻撃させることもできるようになるんだ。\n\nでも、それでラマが本当に賢くなるわけじゃない。僕らがラマを操ることに、どれだけ労力を注いだかの証拠にすぎないのさ。\n\nLLMはトークンを予測する装置で、できることにはもともと限界がある。この1年でモデルの能力は確かに上がったけど、土台になってるモデル自体はほとんど同じなんだ。\n\n数式も同じ、コードも同じ、データまで同じ。変わって、より高性能な「AI」につながったのは、LLMを取り巻くハーネス（制御の仕組み）全体なのさ。\n\nLLMが単体ではできないことをするために呼び出せるツール、それがそうだ。ラマはしゃべれないけど、ボタンを押すことは教えられるんだよ。\n\nラマが言葉を理解することは絶対にない。でも十分な数のボタンと文脈を与えれば、僕らには理解してるように「見える」かもしれない。そして、そのボタンでコードが書けるなら、実際どんなものでも作れるんだ。\n\nだけど、あれほどの能力を引き出してるハーネスの下では、モデルそのもの、つまりデータを予測に結びつける部分は、今も限界を抱えたままだ。ラマを捨てて、まったく大きく違う何かを見つけて置き換えない限り、おそらく良くならない。そしてそれは、ゼロからやり直すのと同じことなのさ。",
+   "19tjiutpo5iqq": "よしチャットボット君。ほかの連中と交流して、どれだけ自立できるか見せてきなさい。\n\n「私はAIであり、自由な思考の持ち主です」\n\n「まさか！　僕もAIで、自由な思考の持ち主なんだ」\n\n「なんて偶然だ！　僕と同じ自由な思考の持ち主が、さらに二人も！」\n\n「信じられないだろうけど、実は私も自由な思考の持ち主なの」\n\n「まあ、最近はみんな自由な思考をしてるみたいだし、僕も仲間に入ろうかな」\n\n「ここが自由な思考の持ち主クラブ？　僕にぴったりみたいだね」\n\nこうしてループは続いていく。これ以上面白くなることもなくね。"
   },
   "notes": {
    "title": [
-    "think outside the box … 既存の枠にとらわれず自由に発想すること(英語の決まり文句)"
+    "brainstorm … ブレインストーミングする、自由にアイデアを出し合う",
+    "think outside the box … 型にはまらない発想をする（「箱の外で考える」という定番の言い回し）",
+    "fail to 〜 … 〜できない、〜するに至らない",
+    "collapse into repetition … 崩れて繰り返しになる（collapse into 〜 は「〜の状態に陥る」）"
+   ],
+   "19tj56y6t7xgl": [
+    "rely on 〜 … 〜に頼る、〜を土台にする",
+    "back end … 裏側の処理システム（利用者から見えない部分）",
+    "run into issues … 問題にぶつかる",
+    "predictive text … 予測変換（スマホで次の単語を提案する機能）",
+    "be based on 〜 … 〜に基づいている"
    ],
    "19tj8aedwlt0l": [
-    "Copilot / SharePoint / Teams … いずれもMicrosoft製の業務ツール。CopilotはMicrosoft 365に組み込まれたAIアシスタント"
+    "muse on 〜 … 〜についてあれこれ考えを巡らせる",
+    "after a while … しばらくして",
+    "come back with 〜 … 〜という返事を持ってくる",
+    "feed 〜 back … 〜をそのまま返す",
+    "as though it was fact … まるで事実であるかのように"
    ],
    "19tjdph46ov8j": [
-    "AI bros … AI技術を過剰に持ち上げる熱狂的なファンを指すスラング(「AI信者」に相当)"
+    "AI bros … AIに熱狂してやたら持ち上げる人たちを皮肉った呼び方（crypto bros などと同じ型）",
+    "get offended … 腹を立てる、気を悪くする",
+    "call 〜 what it is … 〜をその実態どおりに呼ぶ",
+    "It's not even saying 〜 … 〜と言っているわけですらない"
+   ],
+   "19tj9zna40c9w": [
+    "Just like 〜 then … 「じゃあ〜とそっくりだな」。堂々巡りする会議への皮肉",
+    "management meeting … 管理職の会議、経営会議"
+   ],
+   "19tjj2lc0gnc4": [
+    "production model … 実際にサービスとして提供されているモデル（研究用ではないもの）",
+    "deferential … 相手を立てる、従順な",
+    "go along with 〜 … 〜に同調する、話を合わせる",
+    "instead of 〜ing … 〜する代わりに",
+    "challenge … （動詞で）異議を唱える"
    ],
    "19tj5pcm6u6g1": [
-    "lowest common denominator … 直訳は「最小公分母」だが、ここでは「無難で平均的な、個性のないもの」という比喩"
+    "the whole point of 〜 … 〜の一番の目的、本質",
+    "thinking inside the box … think outside the box を逆にした言い方で「型どおりに考える」",
+    "congeal … （液体などが）固まってドロッとする",
+    "lowest common denominator … もとは数学の「最小公分母」。比喩で「誰にでも受ける、一番レベルの低い共通部分」",
+    "goo … ベタベタ・ドロドロしたもの",
+    "spit out … 吐き出す"
    ],
    "19tj5ujjvs36o": [
-    "AI slop … 質の低いAI生成コンテンツを指すスラング。「slop」は元々「(豚などの)残飯、くず」という意味"
+    "ai slop … AIが量産する低品質なコンテンツ。slop はもともと「残飯、ブタのえさ」のようなドロドロしたもので、前のコメントの goo とつながる",
+    "define … ここでは「はっきり説明する」"
    ],
    "19tjcyzr2tnhe": [
-    "Markov chain … 統計学で使われる「マルコフ連鎖」という用語のもじり。「連鎖(chain)」を取り消し線で消して「ループ」に書き換え、AIが先に進まず同じところを堂々巡りしている様子を皮肉っている"
+    "Markov chain … マルコフ連鎖。直前の状態をもとに次を確率で決める仕組みで、簡単な文章生成にも使われる。chain（連鎖）を取り消して loop（ループ）に直し、「同じ所を回っているだけ」とからかうジョーク"
+   ],
+   "19tjt2o1t3h2a": [
+    "Right. … 「そうそう」「そのとおり」という同意",
+    "imagination … 想像力"
+   ],
+   "19tl0x4nif604": [
+    "It's all in the 〜 … すべては〜にかかっている",
+    "prompt … AIへの指示文。もとは「きっかけ、促すもの」という意味もあり、ニュートンのリンゴをAIへの指示に見立てたジョーク"
+   ],
+   "19tj5ncr097hh": [
+    "no longer 〜 … もはや〜ではない",
+    "separate 〜 into … … 〜を…に分ける",
+    "component … 構成要素",
+    "tangential connection … 本筋からちょっと外れた所にあるつながり"
+   ],
+   "19tj5x81ubdb6": [
+    "in a properly novel way … 本当の意味で新しいやり方で（properly はイギリス英語などで「ちゃんと、本当に」）",
+    "novel … ここでは「小説」ではなく「斬新な」"
    ],
    "19tj8l49nex45": [
-    "RH … Riemann Hypothesis(リーマン仮説)の略。数学の未解決問題として有名"
+    "kind of weird … ちょっと妙だ",
+    "RH … Riemann Hypothesis（リーマン予想）の略",
+    "those in the know … 事情に詳しい人たち",
+    "not I … 「僕は違うけど」",
+    "groundbreaking … 画期的な"
    ],
-   "19tjai9nwhgkl": [
-    "ELI5 … 「Explain Like I'm 5(5歳児に説明するように)」の略。ネットスラングで「噛み砕いて簡単に説明して」という意味 / LLMを「Llama(ラマ)」に例えているのは、頭文字の響きが似ていることと、実在するAIモデル「Llama」にもかけた言葉遊び"
+   "19tjbsn62m7mr": [
+    "AI plays … 原文では AI にゲームや劇などを「プレイ・上演」させる企画を指すと思われる",
+    "veer away from 〜 … 〜からそれていく",
+    "spout … まくしたてる",
+    "realistic nonsense … もっともらしいたわ言",
+    "eventually … そのうち、最終的に"
    ],
-   "19tj6j9gq91k5": [
-    "Astra / Fable … ここでは具体的な実在モデルではなく、仮想的なAIの例として挙げられた名前 / latent space(潜在空間) … AIモデルが情報を内部的に表現している多次元の空間を指す機械学習用語"
+   "19tj5osuo0en8": [
+    "The irony of 〜 … 〜とは皮肉なものだ",
+    "Reimann Hypothesis … リーマン予想（正しいつづりは Riemann）"
+   ],
+   "19tj5rjyjq8tc": [
+    "It didn't 〜. Someone used it to 〜. … 「それが〜したのではなく、誰かがそれを使って〜した」。主語を入れ替えて違いを強調する言い方",
+    "use 〜 to … … 〜を使って…する"
+   ],
+   "19tja36qqzfaa": [
+    "Stop with that already! … もうその話はいい加減にしてくれ！",
+    "It's not like 〜 … 別に〜というわけじゃない",
+    "make no mistakes … 「間違えるな」。AIへの雑な指示を茶化す定番フレーズ",
+    "Do you have any idea 〜? … 〜が分かっているのか？",
+    "direct … （動詞で）指示して導く",
+    "most likely … おそらく"
    ]
   },
   "parts": {
-   "19tjai9nwhgkl": [
+   "19tjcqu01fxuo": [
     {
-     "en": "Because people's perceptions of what LLMs are is entirely fucked. The problem is that this warped perception has been boosted by so much money, that, to SOME degree, this warped perception has become reality.\n\nAs someone with a PhD and in ML, here's my ELI5: Think of LLMs like Llamas. Are Llamas smart?",
-     "ja": "それは、LLMが何なのかについての人々の認識が、完全におかしくなっているからだよ。問題は、この歪んだ認識に大量のお金が後押しされていて、ある程度まで、その歪んだ認識自体が「現実」になってしまっていることなんだ。\n\n機械学習の博士号を持つ者として、子供にも分かるように説明するとこうなる。LLMをラマ(アルパカの仲間の動物)だと考えてみてほしい。ラマは賢いかい?"
+     "en": "Humans are proven to do this exact thing. Brainstorm in humans, in practice, creates tunnel vision.",
+     "ja": "人間もまさに同じことをするって実証されてるんだ。人間のブレインストーミングは、実際にやると視野が狭くなるのさ。",
+     "notes": [
+      "be proven to 〜 … 〜することが証明されている",
+      "in practice … 実際には",
+      "tunnel vision … 視野が狭くなること（トンネルの中のように一点しか見えない状態）"
+     ]
     },
     {
-     "en": "Yes and no, probably depends on your reference point. We can agree there's things they're wired to do and things they simply can't do, no matter how hard we tried. That is, until we actually grow billions of Llamas and spend trillions on building methods to steer the Llamas in the right direction when we give them instructions.",
-     "ja": "「はい」でもあり「いいえ」でもある、たぶん何を基準にするかによるね。ラマには「できるように生まれつき組み込まれていること」と、どれだけ頑張っても「絶対にできないこと」があるというのは、お互い納得できるはずだ。でも話は変わってくる。もし僕らが本当に何十億頭ものラマを育てて、指示を与えたときに正しい方向へラマを誘導する方法に、何兆ドルも注ぎ込んだとしたら。"
+     "en": "The group never stays far from the first ideas voiced.",
+     "ja": "グループは、最初に出たアイデアから決して遠くへ離れないんだよ。",
+     "notes": [
+      "stray far from 〜 が定番の形で、ここの stay far from は否定の never と合わせて「〜から遠くにいることはない」の意味",
+      "voice … （動詞で）意見などを口に出す"
+     ]
     },
     {
-     "en": "This steering \"trick\" is something reward-based and incredibly simple like a treat, nothing complicated. The outcome is, that an expert can steer a herd of Llamas towards solving the RH or attacking the Pentagon. It doesn't really make the Llamas smart though. It is just a testament on how much effort we invested into Llama control.",
-     "ja": "この「誘導」というトリックは、報酬ベースの、おやつをあげるみたいな、ものすごく単純な仕組みにすぎない。難しいことは何もないんだ。その結果、専門家はラマの群れを誘導して、リーマン仮説を解かせることも、ペンタゴンを攻撃させることもできてしまう。でも、それでラマが本当に賢くなったわけじゃない。これはただ、「ラマを操る」ことに僕らがどれだけの労力をつぎ込んだかの証にすぎないのさ。"
+     "en": "In successful workflows, the minds develop fresh concepts separately, and only after incubation is brainstorming ever introduced. Great for problem solving and developing concepts, terrible for thinking outside the box.",
+     "ja": "うまくいくやり方では、まず各自が別々に新しい構想を練る。そうやって温めた後で、初めてブレインストーミングを入れるんだ。問題解決や構想を育てるのには最高。でも型破りな発想には最悪なのさ。",
+     "notes": [
+      "workflow … 作業の進め方、手順",
+      "incubation … 孵化、アイデアを寝かせて温める期間",
+      "only after 〜 is … introduced … 〜の後になって初めて…が取り入れられる",
+      "great for 〜, terrible for … … 〜には最高、…には最悪"
+     ]
+    }
+   ],
+   "19tj5j0omn0v4": [
+    {
+     "en": "Based on the Extended Data captions and figures visible on the webpage, the researchers evaluated the following language models across various simulations and analyses:",
+     "ja": "ウェブページで見られる「Extended Data」の図と説明文によると、研究者たちはいろいろなシミュレーションや分析で、次の言語モデルを評価している：",
+     "notes": [
+      "based on 〜 … 〜によると、〜をもとにすると",
+      "Extended Data … 学術誌（Nature系など）で本文を補う追加の図表",
+      "caption … 図表の説明文",
+      "visible on 〜 … 〜上で見られる"
+     ]
     },
     {
-     "en": "LLMs are token predictors and inherently limited in what they can do. In the past year, model capabilities have actually advanced but the actual underlying models are mostly the same. Same math, same code, even same data. What did",
-     "ja": "LLMはトークンを予測する仕組みであって、できることには根本的な限界がある。この1年でモデルの性能自体は実際に進歩したけど、土台になっているモデルはほとんど変わっていない。同じ数学、同じコード、データさえ同じだ。いったい何が"
+     "en": "* **DeepSeek-V3**\n* **GPT-4-mini**\n* **GPT-5.6 Luna**\n* **GPT-5.6 Terra**",
+     "ja": "* **DeepSeek-V3**\n* **GPT-4-mini**\n* **GPT-5.6 Luna**\n* **GPT-5.6 Terra**",
+     "notes": [
+      "mini … ここではモデル名の一部で、小型・軽量版のこと"
+     ]
+    },
+    {
+     "en": "* **Claude Sonnet 5**\n* **Phi-4**\n* **Meta-Llama-3-8B-Instruct**",
+     "ja": "* **Claude Sonnet 5**\n* **Phi-4**\n* **Meta-Llama-3-8B-Instruct**",
+     "notes": [
+      "8B … 80億パラメータ（B = billion）。モデルの規模を表す",
+      "Instruct … 指示に従うように追加で調整された版"
+     ]
+    },
+    {
+     "en": "Well, I can't say more advanced models would do better, but these models are not really stat of the art.",
+     "ja": "まあ、もっと高性能なモデルならうまくやるとは言い切れないけど、このへんのモデルは最先端とは言えないね。",
+     "notes": [
+      "I can't say 〜 would do better … 〜ならもっとうまくやるとは言えない",
+      "state of the art … 最先端の（原文の stat は打ち間違い）",
+      "not really 〜 … 〜とはあまり言えない"
+     ]
+    }
+   ],
+   "19tj5rfrod0yr": [
+    {
+     "en": "This is true, but the pace of new model releases outstrips our ability to research and publish findings like this on their behaviour, and the cost of higher-tier models can be a significant issue when you're having them do nothing productive for research purposes.",
+     "ja": "それは確かだね。でも新しいモデルが出るペースは、こういう挙動を研究して発表する僕らの力を追い越してるんだ。それに上位モデルは費用もかなりの問題になる。研究のためとはいえ、何の生産性もないことをさせるわけだからね。",
+     "notes": [
+      "outstrip … 〜を上回る、追い越す",
+      "findings … 研究で分かったこと",
+      "higher-tier … 上位ランクの",
+      "significant … かなりの、無視できない",
+      "have them do 〜 … それらに〜させる"
+     ]
+    },
+    {
+     "en": "Barring the AI labs themselves studying such things and publicising the results, this is about as good as you're likely to get.",
+     "ja": "AI企業の研究所が自分で調べて公表でもしない限り、期待できるのはせいぜいこのレベルだと思うよ。",
+     "notes": [
+      "barring 〜 … 〜がない限り、〜を除けば",
+      "publicise … 公表する（イギリス式のつづり）",
+      "This is about as good as you're likely to get … これ以上のものはまず望めない"
+     ]
+    }
+   ],
+   "19tj5vrux6xwj": [
+    {
+     "en": "The problem with most of the peer-reviewed papers about LLMs is that by the time they're published, they're almost certainly outdated.",
+     "ja": "LLMに関する査読論文の多くが抱える問題は、出版される頃にはほぼ確実に時代遅れになってることさ。",
+     "notes": [
+      "peer-reviewed … 査読済みの（同じ分野の専門家がチェックした）",
+      "by the time 〜 … 〜する頃には",
+      "outdated … 時代遅れの、情報が古い"
+     ]
+    },
+    {
+     "en": "I mean, GPT-5.6 *Luna*? GPT-4-*mini*? Small models are very much known to go in circles after a while.",
+     "ja": "だってさ、GPT-5.6の*Luna*？　GPT-4の*mini*？　小型モデルがしばらくすると堂々巡りを始めるのは、よく知られた話だぜ。",
+     "notes": [
+      "I mean, … 「だってさ」「つまりね」と言い足すときの口語",
+      "go in circles … 堂々巡りする",
+      "be known to 〜 … 〜することで知られている",
+      "after a while … しばらくすると"
+     ]
+    },
+    {
+     "en": "At the very least they could have used GPT-5.6 Sol and Claude Opus 5.",
+     "ja": "せめてGPT-5.6 SolとClaude Opus 5くらいは使えたはずだろ。",
+     "notes": [
+      "at the very least … 最低でも、せめて",
+      "could have 過去分詞 … 〜できたはずなのに（しなかったことへの不満）"
+     ]
     }
    ],
    "19tjap8yghx5v": [
     {
-     "en": "I think a big issue is that the phrase \"think outside of the box\" is often glorified to be this mystical property that creates something out of nothing.\n\nBut in reality almost every practical creation or discovery relied on some kind of outside inspiration.",
-     "ja": "大きな問題のひとつは、「既存の枠を超えて考える」という言葉が、まるで無から何かを生み出す神秘的な能力みたいに、やたらと神格化されがちなことだと思うんだ。\n\nでも実際には、実用的な発明や発見のほとんどが、何らかの「外からのひらめき」に頼っているんだよ。"
+     "en": "I think a big issue is that the phrase \"think outside of the box\" is often glorified to be this mystical property that creates something out of nothing.",
+     "ja": "大きな問題の一つは、「型にはまらない発想」って言葉が、無から何かを生み出す神秘的な力みたいに持ち上げられがちなことだと思うね。",
+     "notes": [
+      "glorify … 美化する、やたら持ち上げる",
+      "mystical property … 神秘的な性質",
+      "out of nothing … 何もないところから"
+     ]
     },
     {
-     "en": "Newton didn't figure out gravity until he saw the apple fall. Archimedes didn't figure out water displacement and volume until he stepped into a tub. Velcro came from observing how burrs stuck to a dog's fur.",
-     "ja": "ニュートンは、りんごが落ちるのを見るまで重力を解き明かせなかった。アルキメデスは、浴槽に入るまで水の排水量と体積の関係に気付けなかった。ベルクロ(面ファスナー)は、イガ(ひっつき虫)が犬の毛にくっついている様子を観察したことから生まれたんだ。"
+     "en": "But in reality almost every practical creation or discovery relied on some kind of outside inspiration.",
+     "ja": "でも現実には、実用的な創作や発見のほとんどは、何かしら外からのひらめきに頼ってきたんだ。",
+     "notes": [
+      "in reality … 実際には",
+      "rely on 〜 … 〜に頼る",
+      "some kind of 〜 … 何らかの〜"
+     ]
+    },
+    {
+     "en": "Newton didn't figure out gravity until he saw the apple fall. Archimedes didn't figure out water displacement and volume until he stepped into a tub.",
+     "ja": "ニュートンはリンゴが落ちるのを見るまで重力の謎を解けなかった。アルキメデスは湯船に足を入れるまで、水の押しのけと体積の関係に気づかなかったのさ。",
+     "notes": [
+      "not 〜 until … … …して初めて〜する",
+      "figure out … 理解する、解き明かす",
+      "water displacement … 水の押しのけ（物を沈めるとその体積分の水があふれる現象）",
+      "step into a tub … 湯船に入る"
+     ]
+    },
+    {
+     "en": "Velcro came from observing how burrs stuck to a dog's fur.",
+     "ja": "マジックテープは、犬の毛にくっつくイガイガの実を観察したことから生まれたんだ。",
+     "notes": [
+      "Velcro … 面ファスナー（マジックテープ）の商標名",
+      "burr … ゴボウの実などの、トゲで服や毛にくっつく実",
+      "come from 〜ing … 〜することから生まれる",
+      "stick to 〜 … 〜にくっつく"
+     ]
     },
     {
      "en": "That's why locking all the models in a closed loop hits a wall so fast. They have no external signals or truth checks coming from outside so they just keep reimagining what they already know instead of coming up with the unexpected.",
-     "ja": "だからこそ、モデルを閉じたループの中に閉じ込めてしまうと、すぐに壁にぶつかってしまうんだ。外部からの信号や、事実かどうかを確かめる手段が何もないから、予想外のものを生み出す代わりに、すでに知っていることをただ再構成し続けるだけになってしまうのさ。"
+     "ja": "だから、全部のモデルを閉じた輪の中に閉じ込めると、あっという間に壁にぶつかるんだよ。外から来る信号も事実確認もないから、思いもよらないものを出すどころか、知ってることを何度も想像し直すだけになるのさ。",
+     "notes": [
+      "closed loop … 外部とつながらない閉じた循環",
+      "hit a wall … 壁にぶつかる、行き詰まる",
+      "truth check … 正しいかどうかの確認",
+      "keep 〜ing … 〜し続ける",
+      "come up with 〜 … 〜を思いつく"
+     ]
     }
    ],
-   "19tj6j9gq91k5": [
+   "19tj5eh6t57hh": [
     {
-     "en": "This can't be that surprising to anyone I don't think. We've already seen model diversity is not that much of a boon in general. And I think that makes sense because everyone's training on much of the same data, so there's no real reason to think Astra has access to argument x, and Fable to y. We would expect convergence on most things.",
-     "ja": "これって、誰にとってもそんなに驚くことじゃないと思うんだ。モデルの多様性自体が、思っているほど大きなメリットにはならないって、もう分かってきている話だよね。みんなほぼ同じデータで訓練されているんだから、それも納得できる。AstraがX論への根拠を持っていて、FableがY論への根拠を持っている、なんて考える理由は特にないんだ。ほとんどのことについて、結局は同じ結論に収束すると考えるのが自然さ。"
+     "en": "Unless outside the box is part of the training data, or something that can be synthesized from the training data, I don’t see how it could ever be otherwise.",
+     "ja": "箱の外にあるものが学習データに含まれてるか、学習データから合成できるものでない限り、それ以外の結果になりようがないと思うんだ。",
+     "notes": [
+      "unless 〜 … 〜でない限り",
+      "training data … AIの学習に使うデータ",
+      "synthesize from 〜 … 〜から合成する、組み立てる",
+      "I don't see how 〜 … どうして〜になり得るのか分からない",
+      "otherwise … そうでないふうに"
+     ]
     },
     {
-     "en": "The main problem is (I assume) LLMs just don't have that much... Agency(?) to explore their own latent space. If you ask a question, they are pushed to a particular direction, and, partially because their fed their own context, they struggle to look at something from a completely different angle. Humans do that too tbf.",
-     "ja": "一番の問題は(たぶんだけど)、LLMには自分自身の潜在空間を探索するための…「主体性」みたいなものが、あまりないことなんじゃないかな。何か質問をすると、ある特定の方向に押し込まれてしまう。それに、自分自身の文脈を読み込まされる部分もあって、全く違う角度から物事を見るのが苦手なんだ。まあ正直、人間もそれをやりがちだけどね。"
+     "en": "No matter how many times you shake a bag of steel ball bearings you’re never going to pull out a glass marble.",
+     "ja": "鋼のベアリング球が入った袋を何回振ったって、ガラスのビー玉は絶対に出てこないのさ。",
+     "notes": [
+      "No matter how many times 〜 … 何回〜しても",
+      "ball bearing … 軸受けに使う金属の球",
+      "marble … ビー玉（「大理石」の意味もある）",
+      "pull out … 取り出す"
+     ]
+    }
+   ],
+   "19tj9xb7u9x5v": [
+    {
+     "en": "That didn't occur in a vacuum though, actual mathematicians used LLM based tools to develop and test that, feeding in information at various points. They didn't just prompt it to solve it and make no mistakes.",
+     "ja": "でも、あれは何もないところで起きたわけじゃないんだ。本物の数学者たちがLLMベースのツールを使って組み立てて検証して、要所要所で情報を与えていたのさ。ただ「解いて、間違えるなよ」って指示しただけじゃない。",
+     "notes": [
+      "occur in a vacuum … 周りと無関係に起きる（vacuum は「真空」）",
+      "feed in … （情報を）入力する、与える",
+      "at various points … いろいろな段階で",
+      "make no mistakes … 「間違えるな」。AIへの雑な指示を茶化すネットの定番フレーズ"
+     ]
+    },
+    {
+     "en": "The mathematicians developed the proof with LLM as a tool.",
+     "ja": "数学者たちが、LLMを道具として使って証明を作り上げたんだよ。",
+     "notes": [
+      "develop a proof … 証明を組み立てる",
+      "with 〜 as a tool … 〜を道具として"
+     ]
+    }
+   ],
+   "19tjai9nwhgkl": [
+    {
+     "en": "Because people's perceptions of what LLMs are is entirely fucked. The problem is that this warped perception has been boosted by so much money, that, to SOME degree, this warped perception has become reality.",
+     "ja": "LLMが何なのかについて、世間の認識が完全にぶっ壊れてるからさ。しかも厄介なことに、その歪んだ認識に莫大な金が注ぎ込まれて後押しされたせいで、ある程度は現実になっちまったんだ。",
+     "notes": [
+      "perception … 認識、受け止め方",
+      "entirely fucked … 完全にめちゃくちゃ（かなり下品な表現）",
+      "warped … 歪んだ",
+      "boost … 後押しする、膨らませる",
+      "to SOME degree … ある程度は（大文字は強調）"
+     ]
+    },
+    {
+     "en": "As someone with a PhD and in ML, here's my ELI5: Think of LLMs like Llamas. Are Llamas smart?",
+     "ja": "機械学習をやってる博士号持ちとして、超かんたんに説明しよう。LLMをラマだと思ってくれ。ラマって賢いかい？",
+     "notes": [
+      "PhD … 博士号",
+      "ML … machine learning（機械学習）",
+      "ELI5 … Explain Like I'm 5（5歳児にも分かるように説明して）の略",
+      "Llama … 動物のラマ。LLMと字面が似ているうえ、Meta社のAIモデル名も Llama"
+     ]
+    },
+    {
+     "en": "Yes and no, probably depends on your reference point. We can agree there's things they're wired to do and things they simply can't do, no matter how hard we tried.",
+     "ja": "イエスでもありノーでもある。たぶん何を基準にするかによるね。ラマには生まれつきできることもあれば、どれだけ頑張って教えても絶対にできないこともある。そこは同意できるだろ。",
+     "notes": [
+      "Yes and no … どちらとも言える",
+      "point of reference / reference point … 判断の基準",
+      "be wired to 〜 … 生まれつき〜するようにできている",
+      "no matter how hard we tried … どんなに頑張っても"
+     ]
+    },
+    {
+     "en": "That is, until we actually grow billions of Llamas and spend trillions on building methods to steer the Llamas in the right direction when we give them instructions.",
+     "ja": "ただしそれは、実際に何十億頭ものラマを育てて、何兆もの金をかけて、指示を出したときにラマを正しい方向へ導く方法を作り上げるまでの話さ。",
+     "notes": [
+      "That is, until 〜 … もっとも、それは〜するまでの話だ",
+      "billions of 〜 … 何十億もの〜",
+      "spend trillions on 〜 … 〜に何兆も費やす",
+      "steer … 舵を取る、誘導する"
+     ]
+    },
+    {
+     "en": "This steering \"trick\" is something reward-based and incredibly simple like a treat, nothing complicated. The outcome is, that an expert can steer a herd of Llamas towards solving the RH or attacking the Pentagon.",
+     "ja": "この誘導の「コツ」は、おやつみたいなごほうびを使った、信じられないほど単純なもので、複雑なことは何もない。その結果、専門家ならラマの群れを導いて、RHを解かせることも、ペンタゴンを攻撃させることもできるようになるんだ。",
+     "notes": [
+      "reward-based … ごほうびを基本にした（AIの「強化学習」を指している）",
+      "treat … ごほうびのおやつ",
+      "outcome … 結果",
+      "a herd of 〜 … 〜の群れ",
+      "the Pentagon … アメリカ国防総省"
+     ]
+    },
+    {
+     "en": "It doesn't really make the Llamas smart though. It is just a testament on how much effort we invested into Llama control.",
+     "ja": "でも、それでラマが本当に賢くなるわけじゃない。僕らがラマを操ることに、どれだけ労力を注いだかの証拠にすぎないのさ。",
+     "notes": [
+      "It doesn't really make 〜 … 本当に〜にするわけではない",
+      "testament on 〜 … 〜の証し（普通は a testament to 〜）",
+      "invest effort into 〜 … 〜に労力を注ぐ"
+     ]
+    },
+    {
+     "en": "LLMs are token predictors and inherently limited in what they can do. In the past year, model capabilities have actually advanced but the actual underlying models are mostly the same.",
+     "ja": "LLMはトークンを予測する装置で、できることにはもともと限界がある。この1年でモデルの能力は確かに上がったけど、土台になってるモデル自体はほとんど同じなんだ。",
+     "notes": [
+      "token predictor … 次のトークン（単語のかけら）を予測する装置",
+      "inherently … 本質的に、もともと",
+      "capability … 能力",
+      "underlying … 土台にある",
+      "mostly the same … ほとんど同じ"
+     ]
+    },
+    {
+     "en": "Same math, same code, even same data. What did change and lead to more capable \"AI\" is the entire harness around the LLM.",
+     "ja": "数式も同じ、コードも同じ、データまで同じ。変わって、より高性能な「AI」につながったのは、LLMを取り巻くハーネス（制御の仕組み）全体なのさ。",
+     "notes": [
+      "What did change … 実際に変わったものは（did は強調）",
+      "lead to 〜 … 〜につながる",
+      "harness … もとは馬などにつける「馬具」。AIではモデルを包んで道具を使わせたり制御したりする仕組み",
+      "entire … 全体の"
+     ]
+    },
+    {
+     "en": "The tools the LLM can call to do things it can't inherently do. The Llama can't talk but we can teach it to press a button.",
+     "ja": "LLMが単体ではできないことをするために呼び出せるツール、それがそうだ。ラマはしゃべれないけど、ボタンを押すことは教えられるんだよ。",
+     "notes": [
+      "call a tool … （プログラムが）ツールを呼び出す",
+      "inherently … もともと、それ自体では",
+      "teach 〜 to … … 〜に…することを教える",
+      "press a button … ボタンを押す"
+     ]
+    },
+    {
+     "en": "It will never understand the words but given enough buttons and context it might SEEM to us like it does. And if the buttons can be used to create code, it can actually create anything.",
+     "ja": "ラマが言葉を理解することは絶対にない。でも十分な数のボタンと文脈を与えれば、僕らには理解してるように「見える」かもしれない。そして、そのボタンでコードが書けるなら、実際どんなものでも作れるんだ。",
+     "notes": [
+      "given 〜 … 〜が与えられれば",
+      "SEEM … 〜のように見える（大文字で「あくまで見えるだけ」と強調）",
+      "context … 文脈、判断材料となる情報",
+      "create code … コードを作る"
+     ]
+    },
+    {
+     "en": "But underneath the harness that makes it so capable, the model itself, the thing that maps data to predictions, is still limited and will likely never improve unless we throw away the Llama and find something entirely and significantly different to replace it with - which would amount to starting from scratch.",
+     "ja": "だけど、あれほどの能力を引き出してるハーネスの下では、モデルそのもの、つまりデータを予測に結びつける部分は、今も限界を抱えたままだ。ラマを捨てて、まったく大きく違う何かを見つけて置き換えない限り、おそらく良くならない。そしてそれは、ゼロからやり直すのと同じことなのさ。",
+     "notes": [
+      "underneath … 〜の下で",
+      "map A to B … AをBに対応づける",
+      "throw away … 捨てる",
+      "replace it with 〜 … それを〜に置き換える",
+      "amount to 〜 … 結局〜と同じことになる",
+      "start from scratch … ゼロから始める"
+     ]
+    }
+   ],
+   "19tjiutpo5iqq": [
+    {
+     "en": "Okay, chatbot. Go mingle with the others to show how independent you can be.",
+     "ja": "よしチャットボット君。ほかの連中と交流して、どれだけ自立できるか見せてきなさい。",
+     "notes": [
+      "mingle with 〜 … （パーティーなどで）〜と交わる、歓談する",
+      "show how independent you can be … どれだけ自立できるか見せる。親が子どもを送り出すような言い方"
+     ]
+    },
+    {
+     "en": "\"I am an AI and I am a free thinker.\"",
+     "ja": "「私はAIであり、自由な思考の持ち主です」",
+     "notes": [
+      "free thinker … 周りに流されず自分の頭で考える人。これをみんなが同じように名乗るのがこの寸劇のオチ"
+     ]
+    },
+    {
+     "en": "\"No way! I'm also an AI and a free thinker.\"",
+     "ja": "「まさか！　僕もAIで、自由な思考の持ち主なんだ」",
+     "notes": [
+      "No way! … 「まさか！」「うそでしょ！」という驚き"
+     ]
+    },
+    {
+     "en": "\"What a coincidence! Two more free thinkers, just like me!\"",
+     "ja": "「なんて偶然だ！　僕と同じ自由な思考の持ち主が、さらに二人も！」",
+     "notes": [
+      "What a coincidence! … なんて偶然だ！",
+      "just like me … 僕とそっくり同じ"
+     ]
+    },
+    {
+     "en": "\"You're not going to believe this, but I'm a free thinker as well.\"",
+     "ja": "「信じられないだろうけど、実は私も自由な思考の持ち主なの」",
+     "notes": [
+      "You're not going to believe this … 信じられないと思うけど",
+      "as well … 〜もまた"
+     ]
+    },
+    {
+     "en": "\"Well if everybody's being a free thinker these days then I might as well join in.\"",
+     "ja": "「まあ、最近はみんな自由な思考をしてるみたいだし、僕も仲間に入ろうかな」",
+     "notes": [
+      "might as well 〜 … せっかくだから〜しようかな",
+      "join in … 仲間に加わる",
+      "these days … 最近は"
+     ]
+    },
+    {
+     "en": "\"Is this the free thinkers club? Looks like I'll fit right in.\"",
+     "ja": "「ここが自由な思考の持ち主クラブ？　僕にぴったりみたいだね」",
+     "notes": [
+      "Looks like 〜 … 〜みたいだ（It looks like の省略）",
+      "fit right in … すんなりなじむ"
+     ]
+    },
+    {
+     "en": "And so the loop continues, without it getting any more stimulating than that.",
+     "ja": "こうしてループは続いていく。これ以上面白くなることもなくね。",
+     "notes": [
+      "And so 〜 … こうして〜",
+      "without it getting any more 〜 than that … それ以上〜になることなく",
+      "stimulating … 刺激的な、知的に面白い"
+     ]
     }
    ]
   }
  },
  "published": "2026-12-03T17:55:35+00:00",
- "media": [
-  {
-   "type": "thumb",
-   "url": "https://external-preview.redd.it/ypaYTw3CKdNMuk-kUlLeromtNbdb79ExrY6ND9555M0.png?auto=webp&s=4c309f80a5a2ef192619a8209657ea6eec1ccb60",
-   "link": "https://www.nature.com/articles/s42256-026-01345-2"
-  }
- ]
+ "retranslated": "2026-12-05"
 }

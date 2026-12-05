@@ -4,11 +4,18 @@
  "title": "Most gun owners use lead ammunition, yet half don’t practice hygiene behaviors after shooting",
  "selftext": "",
  "author": "Excellent-Aioli-4169",
- "score": 22767,
- "num_comments": 2558,
+ "score": 27226,
+ "num_comments": 2662,
  "created_utc": 1795550139,
  "image": "",
  "over_18": false,
+ "media": [
+  {
+   "type": "thumb",
+   "url": "https://external-preview.redd.it/IdpEueRDJDhXRhTKCjRkqS7cQ8eCcGHnNlp5cLe2kdU.jpeg?auto=webp&s=cc5aacdaf6875e4169701aee6446cb372c9d38d0",
+   "link": "https://hsph.harvard.edu/news/most-gun-owners-use-lead-ammunition-yet-half-dont-practice-hygiene-behaviors-after-shooting/"
+  }
+ ],
  "video": false,
  "link": "https://hsph.harvard.edu/news/most-gun-owners-use-lead-ammunition-yet-half-dont-practice-hygiene-behaviors-after-shooting/",
  "permalink": "https://www.reddit.com/r/science/comments/1y4n1ha/",
@@ -193,59 +200,383 @@
   }
  ],
  "ja": {
-  "title": "銃を撃った後、手を洗わない人が半数も　「それって普通に危ないだろ」",
-  "context": "アメリカでは射撃は一般的な趣味で、屋内・屋外に射撃場も多数ある。弾丸や雷管（火薬に点火する部品）には鉛が使われており、撃った後の手洗いや清拭が推奨されている。",
+  "title": "銃を持つ人の多くは鉛の弾薬を使っているのに、半数は射撃後の衛生対策をしていない",
+  "context": "アメリカでは射撃場で銃を撃つのが趣味として広く根付いている。弾薬の多くには鉛が使われていて、撃つと鉛の粉じんが飛び、手や服に付いたり吸い込んだりすることがある。",
   "tags": [
-   "雑学",
+   "生活",
    "ニュース"
   ],
   "body": "",
   "comments": {
-   "19t4uume786aq": "昔の同僚がひどく体調を崩してね、医者も原因が分からず困っていたんだ。実は彼、競技用の練習で私設の射撃場に頻繁に通っていたんだけど、営業時間外に行っていて換気システムが切られていたのさ。結局、鉛中毒だったと診断されたんだよ。",
-   "19t4vrp06nun8": "「射撃場で鉛中毒になった」って聞くと、てっきり全然違う出来事を想像しちゃうよね!",
-   "19t4xi0xfp9sy": "昔、よく屋内射撃場に通っていたんだ。ある日オーナーに運営コストが高いのか聞いてみたら、一番の経費は保険で、次が換気システムだって言っていたよ。\n\n施設内の空気を何分おきかで全部入れ替えないといけない規則があるらしくて、具体的な数字は覚えていないけど、単位は分、時間じゃなかったんだ。\n\nその換気システムには射撃場の奥に鉛を受け止める素材があって、気流でその素材を持ち上げて鉛を残しつつ回収・処理できる仕組みも見せてもらったよ。\n\n全部、理屈にかなっていたね。でも、それ以来行った他の屋内射撃場では、そんな設備を一度も見たことがない。\n\n今は屋外でしか撃たないようにしているよ。",
-   "19t4uqjlus6ar": "正直、この話は初耳だよ。射撃場でどれくらい汚染されるものなんだい?",
-   "19t4uvxlt504k": "僕は週に数百発撃っていて、病院で鉛の血中濃度を調べてもらっているんだけど、結構な量になることがあるんだ。いつもバッグに鉛用のウェットティッシュを入れておいて、帰る前に拭き取るようにしているし、鉛専用のソープで手も洗っているよ。",
-   "19t4uv643dbz4": "屋内射撃場には換気システムがあるはずなんだけど、実際にはあまり良くないことが多いって聞くね。粉塵を取り除くために清掃も必要なんだけど、床に積もった火薬が発火する映像を見たこともあるよ。\n\n屋外で撃つ場合はどうなのか分からないけど、僕はそれでも撃った後は対策を欠かさないようにしているね。",
-   "19t4ut28a609v": "これに関連した話なんだけど、僕と2人の兄弟が小さい頃、父が昔ながらの先込め式ライフルの撃ち方を教えてくれたんだ。これは銃口から鉛の弾を詰め込むタイプでね。それに関連して、父は鉛を溶かして自分で弾を鋳造していたりもしたよ。でも、その後に手を洗えと言われたことも、必要以上に弾を触るなと注意されたことも、一度も覚えていないんだ。僕の家族のメンタルヘルスの問題は、どれくらい鉛の弾の扱いに関係しているんだろうね。",
-   "19t4v2s82zq3o": "うちの父さんは鋳鉄製のダッチオーブンを使って、タイヤの重り用の鉛を溶かして弾や釣り用の重りを作っていたよ。次の質問の答えはイエスさ、父さんが『ちゃんと綺麗にしたから』って言った後も、そのダッチオーブンで料理を続けていたんだ。:'(",
-   "19t4w6pydjqat": "それは僕には信じられない話だね。僕なんて、ほとんど何をする前も後も手を洗えって教えられてきたから。ガレージで道具を使う?手を洗え。庭仕事に出る?手を洗え。古着屋で物をあさる?手を洗え、って感じさ。\n\n僕の両親は潔癖症ってわけじゃなかったけど、子供の頃はとにかく手を清潔にしておくようによく言われていたよ。",
-   "19t4v1k0w68kh": "もっと安い鉛フリーの代替品が出てきたら嬉しいんだけどね。",
-   "19t4v4w3jpk2p": "弾道性能的には鉛が一番優れた素材だから、それが変わることはないと思うよ。",
-   "19t4w8up1zvtu": "鉛の大部分は弾丸じゃなくて雷管由来なんだ。それでも大半の弾丸は底面にコーティングがないから、鉛がより露出しているけどね。\n\nFMJよりちょっと高いだけでTMJ（弾丸全体を金属で覆ったタイプ）を買うこともできるし、鉛フリーの雷管を使った弾丸も買えるよ。ただそこはコストが少し上がりがちだね。それでもいい値段のものは見つかるし、9mm弾で1発あたり5〜10セント高くなる程度で済むよ。",
-   "19t4uwnnuiaqr": "鉛が体に良くないのは確かだと思うけど、主な健康被害は雷管が燃える時に出る化学物質だと思っていたよ。特に屋内で撃った後に鼻をかむと何か出てくる、みたいな話じゃなかった?",
-   "19t4vrbj3vpb5": "雷管の大半にも鉛が含まれているんだよ。\n\n僕の理解では、むしろそっちの方が多くの射撃者にとって鉛暴露の大きな原因になっているんだ。雷管の鉛は気化しやすくて吸い込みやすいし、あらゆる表面に付着するからね。\n\nみんな弾丸そのものが問題だと思いがちだけど、大半の人はジャケット弾を撃っていて、的の裏にある鉛の集積場を掘り返しているわけじゃないからね。",
-   "19t4vg4sc8w69": "それも結局、鉛だったってわけさ。",
-   "19t4us6r6q5ls": "僕の知っている銃の所有者たちは、トイレの後ですら基本的な衛生習慣を守らないから、これは全然驚くことじゃないね。鉛や細菌みたいな目に見えない危険に対して用心する必要なんてないと思っている人たちと、銃を撃つ人たちのベン図は、ほとんど重なり合う円になっているのさ。",
-   "19t4v637fvjs5": "君が知っている銃所有者たちのトイレ後の手洗い習慣を、どうやって把握しているのか気になるね。\n\nそれは実際に観察したのかい? それともアンケートで集めたデータなのかい?",
-   "19t4uzv3s2lep": "僕はいつも射撃場に行った後、しっかり手を洗うようにしているよ。気のせいかもしれないけど、肌の上に何かついているのを感じられるくらいなんだ。それと、換気の悪い屋内射撃場には絶対行かないようにしているね。",
-   "19t4v1042b8bo": "それでアメリカの銃所有に対する考え方の一端が説明できるのかもしれないね!",
-   "19t4uyjqb5cdh": "そういえば、僕も釣り用の鉛の重りをたくさん持っていたことがあるよ。ある日、簡単に溶けるって知って、それでいろいろ作って遊んでいたんだ。誰も気にも留めなかったけどね。",
-   "19t4uw4fkncv8": "衛生面でのこんな大きなギャップを騒ぎ立てている割に、それが本当に問題だという根拠を示していないのが面白いね。\n\n僕のオフィスには5ポンドの鉛製の計量用おもりがあるけど、それを見ただけで手を洗ったりはしないよ。",
-   "19t4v2w77x9eq": "常温での固体の鉛は基本的にほとんど反応しない物質なんだ。部屋に鉛の塊が置いてあるだけの状態と、爆発を伴う鉛に晒されること、あるいは何週間も何ヶ月も鉛の弾が埋まった肉を食べ続けることの間には、大きな違いがあるんだよ。",
-   "19t4v411gwq8w": "記事では、問題になっているのは弾丸自体の鉛じゃなくて雷管の鉛だという点にも触れていないんだよね。"
+   "19t4vrp06nun8": "「射撃場で『鉛中毒』になった」なんて聞くと、まったく別の事件を想像しちゃうよ！",
+   "19t4uqjlus6ar": "正直なところ、こんな話は今まで聞いたことがなかったよ。射撃場ではどれくらい汚染されるものなんだい？",
+   "19t4uvxlt504k": "僕は週に数百発撃っていて、病院で鉛の値を検査してもらっているんだが、かなりの量になることもあるよ。普段はバッグに鉛除去用のウェットシートを入れていて、帰るときに体を拭く。それから、洗うための鉛除去用せっけんも持っているんだ。",
+   "19t4v2s82zq3o": "うちの親父は、車のホイールについている鉛のおもりを溶かして、弾薬と釣りのおもりの両方を作っていたよ。うちの鋳鉄製のダッチオーブンを使ってね。次に出る質問の答えは「イエス」だ。親父が「しっかりきれいにした」後も、その鍋で料理を続けていたのさ。:’/",
+   "19t4v1k0w68kh": "もっと安い鉛フリーの代替品が出てくれるとうれしいんだけどな。",
+   "19t4v4w3jpk2p": "弾道学の面から言うと、鉛が最高の素材なんだ。だから、そこは変わらないんじゃないかな。",
+   "19t4uwnnuiaqr": "鉛が体に良くないのは確かだろうけど、一番の健康被害は、燃える雷管の化学物質だと思っていたよ。撃った後、特に屋内では鼻の中をきれいにしろ、みたいな話があったような…",
+   "19t4vg4sc8w69": "実はそれも鉛なんだな、これが。",
+   "19t4v637fvjs5": "知り合いの銃所有者がトイレの後に手を洗うかどうか、どうやって知ったのか気になるんだけど？\n\n観察したのかい？それともアンケートで集めたとか？",
+   "19t4uzv3s2lep": "僕は射撃場に行った後は、いつもしっかり体を洗っていたよ。僕だけかもしれないけど、体に付いているのがほとんど感じ取れるくらいだったんだ。それに、換気の悪い屋内射撃場には絶対に行かないね。",
+   "19t4v1042b8bo": "アメリカの銃所持に対する考え方も、これで少し説明がつきそうだね！",
+   "19t4uyjqb5cdh": "僕も昔は、釣り用の鉛のおもりを山ほど持っていたよ。ある日、簡単に溶けるって知って、いろいろ作って遊んでいたんだ。誰も気にもしなかったね。",
+   "19t4uw4fkncv8": "衛生面で大きな抜けがあると騒いでいるわりに、それが問題だという証拠をまったく示していないのは興味深いね。\n\n僕のオフィスには5ポンドの鉛の分銅があるけど、それを眺めた後に手を洗ったりはしないよ。",
+   "19t4v2w77x9eq": "室温の固体の鉛は、基本的にほぼ反応しないんだ。部屋に鉛の塊が置いてあるのと、爆発を伴って出てきた鉛にさらされたり、何週間も何か月も鉛の弾が埋まっていた肉を食べたりするのとでは、大違いだよ。",
+   "19t4v411gwq8w": "それに記事では、問題なのは弾頭の鉛じゃなくて雷管の鉛だってことにも触れていないね。",
+   "19t4uume786aq": "昔の同僚がひどく体調を崩していってね、医者も原因が何なのか首をひねっていたんだ。調べてみたら、彼は大会に向けた練習で、民間の射撃場にしょっちゅう通っていたのさ。\n\nただし、彼が行っていたのは営業時間外で、換気システムは止まっていた。診断は鉛中毒だったそうだよ。",
+   "19t4xi0xfp9sy": "以前はよく屋内射撃場に通っていたんだ。ある日オーナーと話していて、運営にはお金がかかるのかって聞いてみた。\n\n彼が言うには、一番の出費は保険で、そのすぐ後に換気システムが来るんだそうだ。\n\n施設内の空気を何分かごとに全部入れ替えることが義務づけられている、とも教えてくれた。数字は覚えていないけど、時間じゃなくて分の単位だったよ。\n\n一度、彼の設備の仕組みも見せてくれた。射撃場の奥に鉛を受け止める素材のようなものがあって、システムが風の力でその素材を持ち上げると、鉛だけが残って、回収して処理できるんだ。\n\nどれも納得のいく話だった。でもそれ以来、僕が行ったほかの屋内射撃場では、あんな設備は一度も見たことがないんだ。\n\n今は屋外で撃つことにしているよ。",
+   "19t4uv643dbz4": "屋内射撃場には換気システムがあるはずなんだけど、あまり性能が良くないことも多いって聞くね。\n\n粉じんの掃除も必要なんだけど、これも、床にたまった火薬に火がつく動画を見たことがあるよ。屋外射撃についてはわからないけど、それでも僕は撃った後は用心しているんだ。",
+   "19t4ut28a609v": "これに関係する話なんだが、僕と兄弟2人が小さかった頃、父が昔ながらの前装式ライフルの撃ち方を教えてくれたんだ。ライフルの銃口から鉛の玉を込めるやつさ。\n\nついでに言うと、父は鉛を溶かして、そのライフル用の弾を自分で鋳造してもいた。その後に手を洗えとか、むやみに弾を触るなとか言われた覚えは、一度たりともないね。\n\nうちの家族の心の不調のうち、どれくらいが鉛の弾を触っていたことと関係しているんだろうな。",
+   "19t4w6pydjqat": "僕には信じられない話だよ。だって僕は、何をするにもだいたい前と後に手を洗えって教わったからね。ガレージで工具を使う作業かい？\n\n手を洗え。外で庭いじりかい？手を洗え。リサイクルショップで品物をあさる？\n\n手を洗え。\n\nうちの親は潔癖症ってわけじゃなかったけど、子どもの僕らには、手は清潔にしておけってよく口うるさく言っていたんだ。",
+   "19t4w8up1zvtu": "鉛の大部分は弾頭じゃなくて雷管から出るんだ。とはいえ、ほとんどの弾は底がコーティングされていないから、鉛がむき出しの部分が多い。\n\nTMJ（トータル・メタル・ジャケット）なら、FMJよりほんの少し高いだけで買える。鉛フリー雷管の弾薬も買えるけど、値段がちょっと上がるのはたいていそこだね。\n\nそれでもお得なものは見つかるけど、9mm弾1発あたり5〜10セントくらい多く払うことになるよ。",
+   "19t4vrbj3vpb5": "たいていの雷管にも鉛が含まれているんだ。\n\n僕の理解では、ほとんどの射撃者にとっては、実はそっちのほうが大きな鉛の摂取源なんだ。空気中に舞いやすくて、吸い込んだり、あちこちの表面に付いたりするからね。\n\nみんな弾そのものが問題だと思いがちだけど、たいていの人が撃つのは金属で覆われた弾だし、的の後ろの弾受けを掘り返したりもしないからね。",
+   "19t4us6r6q5ls": "僕の知り合いの銃を持っている連中は、用を足した後の基本的な衛生すら守らないからね。この結果には全然驚かないよ。\n\n鉛やばい菌みたいな目に見えない危険には用心なんていらないと思っている人たちと、銃を撃つ人たち。この2つのベン図は、ほぼ重なった円になるね。"
   },
   "notes": {
-   "19t4uume786aq": [
-    "Turned out ... 実は〜だったと分かる（意外な事実が判明する時の決まり文句）"
+   "title": [
+    "gun owners … 銃の所有者",
+    "lead ammunition … 鉛の弾薬。この lead は「鉛」で発音は「レッド」。「導く」の lead（リード）とは別の読み方",
+    "yet … それなのに（but より少し硬く、意外さを出す接続詞）",
+    "hygiene behaviors … 衛生行動（手洗いや着替えなど、体を清潔に保つための習慣）"
    ],
    "19t4vrp06nun8": [
-    "lead poisoning ... 鉛中毒（\"lead\"には「銃弾」の意味もあり、言葉だけ聞くと銃で撃たれた話に聞こえてしまう言葉遊び）"
+    "lead poisoning … 本来は「鉛中毒」だが、「銃弾（鉛）を撃ち込まれて死ぬこと」を指すスラングでもある。射撃場でこう聞くと「撃たれたのか？」と思える、というのがオチ",
+    "wildly different … まるっきり違う",
+    "assumption of events … 何が起きたかについての推測",
+    "lead to ... … 〜につながる。この文の leads は「導く（リーズ）」で、lead poisoning の「鉛」とは別の単語"
    ],
-   "19t4vrbj3vpb5": [
-    "backstop ... 弾を受け止める土手・壁（射撃場の設備の名称）"
+   "19t4uqjlus6ar": [
+    "Honestly … 正直言って",
+    "contamination … 汚染。ここでは体に有害物質が付くこと",
+    "firing range … 射撃場（shooting range と同じ）"
+   ],
+   "19t4uvxlt504k": [
+    "a few hundred rounds … 数百発。round は弾の「1発」",
+    "get my lead levels checked … 鉛の値を検査してもらう（get + 物 + 過去分詞 = 〜してもらう）",
+    "substantial … かなりの量の",
+    "lead wipes … 鉛を拭き取る専用のウェットシート",
+    "wash off … 洗い落とす"
+   ],
+   "19t4v2s82zq3o": [
+    "pop … お父さん、親父（くだけた言い方）",
+    "wheel weights … タイヤのバランス調整用にホイールに付けるおもり",
+    "cast iron Dutch oven … 鋳鉄製の分厚いふた付き鍋",
+    "The answer to the next question is yes … 「まさかその鍋で料理も？」という聞かれそうな質問に先回りした言い方",
+    "cleaned it out real good … 「しっかり洗った」。real good は really well のくだけた言い方で、親の口ぶりを引用している",
+    ":’/ … 泣き顔と困り顔を合わせたような顔文字"
+   ],
+   "19t4v1k0w68kh": [
+    "It would be nice to ... … 〜できたらいいのに",
+    "lead free … 鉛を含まない",
+    "alternative … 代わりになるもの"
+   ],
+   "19t4v4w3jpk2p": [
+    "Ballistically … 弾道学的に言うと",
+    "I doubt that will change … それは変わらないと思う（doubt = 〜ではないと思う）"
+   ],
+   "19t4uwnnuiaqr": [
+    "isnt good for you … 体に良くない（isn't のアポストロフィ抜け）",
+    "it I thought … but I thought の打ち間違いと思われる",
+    "health hazard … 健康への危険",
+    "clear one's nose … 鼻をかんで中をきれいにする",
+    "Something about ... … たしか〜とかいう話"
+   ],
+   "19t4vg4sc8w69": [
+    "That too is lead … それもまた鉛だ（雷管の化学物質にも鉛が含まれるということ）",
+    "as it turns out … 実のところ、調べてみると"
+   ],
+   "19t4v637fvjs5": [
+    "Curious as to ... … 〜が気になる（I'm curious の省略）",
+    "post-bathroom handwashing habits … トイレ後の手洗い習慣。わざと研究用語のように言ってからかっている",
+    "observational … 観察研究による。科学の板らしい言い方のツッコミ",
+    "survey … アンケート調査"
+   ],
+   "19t4uzv3s2lep": [
+    "wash really well … とてもしっかり洗う",
+    "Maybe just me … 僕だけかもしれないけど",
+    "you could almost feel it on you … 体に付いているのが感じられそうなほど（you は一般の人）",
+    "poor ventilation … 不十分な換気"
+   ],
+   "19t4v1042b8bo": [
+    "would explain something about ... … 〜について何か説明がつきそうだ。鉛中毒は判断力にも影響するので、「だからああいう考え方なのか」という皮肉",
+    "view on ... … 〜に対する見方",
+    "I suppose … たぶんね"
    ],
    "19t4uyjqb5cdh": [
-    "batted an eye ... 全く気にしない、驚かない（慣用句）"
+    "I mean … というか、僕の場合も",
+    "a ton of ... … 山ほどの〜",
+    "mess around ...ing … 〜して遊ぶ、いじくり回す",
+    "No one batted an eye. … 誰もまばたき一つしなかった＝誰も気にしなかった"
+   ],
+   "19t4uw4fkncv8": [
+    "tout … 盛んに言い立てる、宣伝する",
+    "major gap … 大きな欠落",
+    "at all … まったく（否定の強調）",
+    "5lb … 5ポンド（約2.3kg）",
+    "scale weight … はかり用の分銅",
+    "after I've looked at it … 「眺めた後」。見ただけなら手を洗わないのは当然、というとぼけた言い方"
+   ],
+   "19t4v2w77x9eq": [
+    "inert … 化学反応しにくい、不活性な",
+    "There is a big difference between A and B … A と B では大違いだ",
+    "be exposed to ... … 〜にさらされる",
+    "embedded … 埋め込まれた"
+   ],
+   "19t4v411gwq8w": [
+    "go into ... … 〜を詳しく取り上げる",
+    "the fact that ... … 〜という事実",
+    "it's not A, it's B … 問題は A ではなく B だ",
+    "projectile … 飛翔体。ここでは弾頭"
+   ]
+  },
+  "parts": {
+   "19t4uume786aq": [
+    {
+     "en": "An old coworker was getting really sick and the doctor was confused on what might be causing it. Turned out he was going to a private shooting range, a lot, practicing for competition.",
+     "ja": "昔の同僚がひどく体調を崩していってね、医者も原因が何なのか首をひねっていたんだ。調べてみたら、彼は大会に向けた練習で、民間の射撃場にしょっちゅう通っていたのさ。",
+     "notes": [
+      "coworker … 同僚",
+      "get sick … 具合が悪くなる。was getting really sick で「どんどん悪くなっていた」",
+      "turned out … 結局〜だとわかった（Turned out の前の It が省略された口語）",
+      "private shooting range … 民間（会員制など）の射撃場。range はここでは「射撃場」"
+     ]
+    },
+    {
+     "en": "But, he was going after hours and the ventilation system was off. They said it was lead poisoning.",
+     "ja": "ただし、彼が行っていたのは営業時間外で、換気システムは止まっていた。診断は鉛中毒だったそうだよ。",
+     "notes": [
+      "after hours … 営業時間外に、閉店後に",
+      "ventilation system … 換気システム",
+      "lead poisoning … 鉛中毒"
+     ]
+    }
+   ],
+   "19t4xi0xfp9sy": [
+    {
+     "en": "I used to go to an indoor range regularly. I was talking to the owner one day, and asked him if it was expensive to run.",
+     "ja": "以前はよく屋内射撃場に通っていたんだ。ある日オーナーと話していて、運営にはお金がかかるのかって聞いてみた。",
+     "notes": [
+      "used to … 以前はよく〜していた（今はしていない）",
+      "indoor range … 屋内射撃場",
+      "expensive to run … 運営費が高い。run は「経営する」"
+     ]
+    },
+    {
+     "en": "He said his number one expense was insurance, followed closely by his ventillation system.",
+     "ja": "彼が言うには、一番の出費は保険で、そのすぐ後に換気システムが来るんだそうだ。",
+     "notes": [
+      "number one expense … 一番大きな出費",
+      "followed closely by ... … 僅差で〜が続く"
+     ]
+    },
+    {
+     "en": "He told me that it was required to cycle all of the air in the facility every x number of minutes. I don't remember the number, but it was minutes, not hours.",
+     "ja": "施設内の空気を何分かごとに全部入れ替えることが義務づけられている、とも教えてくれた。数字は覚えていないけど、時間じゃなくて分の単位だったよ。",
+     "notes": [
+      "be required to ... … 〜することが義務づけられている",
+      "cycle the air … 空気を循環させて入れ替える",
+      "every x number of minutes … 何分かごとに（x は忘れた数字の代わり）"
+     ]
+    },
+    {
+     "en": "He also showed me one time how his system (which had some sort of material at the back of the range to catch lead) could lift that material (via airflow, leaving the lead behind for collection and remediation.",
+     "ja": "一度、彼の設備の仕組みも見せてくれた。射撃場の奥に鉛を受け止める素材のようなものがあって、システムが風の力でその素材を持ち上げると、鉛だけが残って、回収して処理できるんだ。",
+     "notes": [
+      "at the back of the range … 射撃場の奥（的の後ろ側）に",
+      "airflow … 空気の流れ",
+      "leave ... behind … 〜を後に残す",
+      "remediation … 汚染物の除去・浄化処理"
+     ]
+    },
+    {
+     "en": "That all made sense. I've never seen any of it in any other indoor range I've been to since.",
+     "ja": "どれも納得のいく話だった。でもそれ以来、僕が行ったほかの屋内射撃場では、あんな設備は一度も見たことがないんだ。",
+     "notes": [
+      "That all made sense. … どれも筋が通っていた（make sense = 納得がいく）",
+      "I've never seen any of it … そういうものは一切見たことがない",
+      "since … それ以来"
+     ]
+    },
+    {
+     "en": "I shoot ourdoors, now.",
+     "ja": "今は屋外で撃つことにしているよ。",
+     "notes": [
+      "ourdoors … outdoors（屋外で）の打ち間違い"
+     ]
+    }
+   ],
+   "19t4uv643dbz4": [
+    {
+     "en": "Indoor ranges are supposed to have ventilation systems but I've heard they frequently aren't great. They also need to clean the range for dust but again, I've seen videos of built up gunpowder on the ground igniting.",
+     "ja": "屋内射撃場には換気システムがあるはずなんだけど、あまり性能が良くないことも多いって聞くね。",
+     "notes": [
+      "be supposed to ... … 〜することになっている、〜のはず（実際は違うかもという含み）",
+      "I've heard ... … 〜と聞いている",
+      "frequently aren't great … たいてい大したことがない"
+     ]
+    },
+    {
+     "en": "No idea on shooting outdoor, but i still take precautions afterwards.",
+     "ja": "粉じんの掃除も必要なんだけど、これも、床にたまった火薬に火がつく動画を見たことがあるよ。屋外射撃についてはわからないけど、それでも僕は撃った後は用心しているんだ。",
+     "notes": [
+      "built up … たまった、蓄積した",
+      "gunpowder … 火薬",
+      "ignite … 発火する",
+      "No idea on ... … 〜についてはさっぱりわからない（I have no idea の省略）",
+      "take precautions … 予防策をとる"
+     ]
+    }
+   ],
+   "19t4ut28a609v": [
+    {
+     "en": "Related story to this, when myself and my 2 brothers were young, our father taught us traditional muzzle loading rifle shooting. This involves loading a lead ball into the muzzle of the rifle.",
+     "ja": "これに関係する話なんだが、僕と兄弟2人が小さかった頃、父が昔ながらの前装式ライフルの撃ち方を教えてくれたんだ。ライフルの銃口から鉛の玉を込めるやつさ。",
+     "notes": [
+      "Related story to this … これに関連する話なんだけど",
+      "muzzle loading rifle … 前装式（先込め式）ライフル。弾と火薬を銃口側から入れる昔の方式",
+      "muzzle … 銃口",
+      "involve ...ing … 〜する作業を含む"
+     ]
+    },
+    {
+     "en": "Relatedly, my father also melted lead and cast his own shot for these rifles. Never once do I recall being told to wash my hands afterwards, or to not handle the shot unnecessarily.",
+     "ja": "ついでに言うと、父は鉛を溶かして、そのライフル用の弾を自分で鋳造してもいた。その後に手を洗えとか、むやみに弾を触るなとか言われた覚えは、一度たりともないね。",
+     "notes": [
+      "cast one's own shot … 自分で弾を鋳造する。cast は「型に流して作る」、shot は「弾丸」",
+      "Never once do I recall ... … 一度も〜した覚えがない（否定語を文頭に出した強調の倒置）",
+      "handle … 手で触る、扱う"
+     ]
+    },
+    {
+     "en": "I wonder how much of the mental health issues in my family are related to our handling of lead shot",
+     "ja": "うちの家族の心の不調のうち、どれくらいが鉛の弾を触っていたことと関係しているんだろうな。",
+     "notes": [
+      "I wonder how much ... … どれくらい〜なんだろう",
+      "mental health issues … 心の健康の問題。鉛中毒は神経や精神にも影響するとされる",
+      "lead shot … 鉛の弾丸"
+     ]
+    }
+   ],
+   "19t4w6pydjqat": [
+    {
+     "en": "That's crazy to me because I was taught to wash your hands before and after doing any activity pretty much. Working with tools in the garage?",
+     "ja": "僕には信じられない話だよ。だって僕は、何をするにもだいたい前と後に手を洗えって教わったからね。ガレージで工具を使う作業かい？",
+     "notes": [
+      "That's crazy to me … 自分には信じられない",
+      "I was taught to ... … 〜するように教わった",
+      "pretty much … だいたい、ほぼ"
+     ]
+    },
+    {
+     "en": "Wash your hands. Going outside to garden? Wash your hands. Going through stuff at the thrift store?",
+     "ja": "手を洗え。外で庭いじりかい？手を洗え。リサイクルショップで品物をあさる？",
+     "notes": [
+      "garden … ここでは動詞で「庭仕事をする」",
+      "go through stuff … 物をあれこれ見て回る、あさる",
+      "thrift store … 中古品を安く売る店"
+     ]
+    },
+    {
+     "en": "Wash your hands.",
+     "ja": "手を洗え。",
+     "notes": [
+      "Wash your hands. … 同じ命令文を繰り返して、口ぐせのように言われていた感じを出している"
+     ]
+    },
+    {
+     "en": "My parents weren't germaphobes, but they we on us as kids to keep our hands clean more often than not.",
+     "ja": "うちの親は潔癖症ってわけじゃなかったけど、子どもの僕らには、手は清潔にしておけってよく口うるさく言っていたんだ。",
+     "notes": [
+      "germaphobe … 潔癖症の人、ばい菌恐怖症の人",
+      "they we on us … they were on us の打ち間違い。be on someone で「（人に）口うるさく言う」",
+      "more often than not … たいていの場合"
+     ]
+    }
+   ],
+   "19t4w8up1zvtu": [
+    {
+     "en": "Most of the lead is due to the primers, not the bullets. Still most bullets don't have a coating on the bottom, so more exposed lead.",
+     "ja": "鉛の大部分は弾頭じゃなくて雷管から出るんだ。とはいえ、ほとんどの弾は底がコーティングされていないから、鉛がむき出しの部分が多い。",
+     "notes": [
+      "due to ... … 〜が原因で",
+      "primer … 雷管。薬きょうの底にあり、叩かれると発火して火薬に火をつける部品",
+      "bullet … 弾頭（飛んでいく部分）",
+      "exposed … むき出しの"
+     ]
+    },
+    {
+     "en": "You can buy TMJ- total metal jacket, for just a little bit more than FMJ. And then you can buy lead free primer bullets, but that's where cost usually goes up a bit.",
+     "ja": "TMJ（トータル・メタル・ジャケット）なら、FMJよりほんの少し高いだけで買える。鉛フリー雷管の弾薬も買えるけど、値段がちょっと上がるのはたいていそこだね。",
+     "notes": [
+      "TMJ … 弾頭の底まで全体を金属で覆った弾",
+      "FMJ … フルメタルジャケット。弾頭を金属で覆っているが、底は鉛が露出していることが多い",
+      "for just a little bit more than ... … 〜よりほんの少し高い値段で",
+      "that's where cost usually goes up … 値段が上がるのはたいていそこ"
+     ]
+    },
+    {
+     "en": "Still can find good deals but you'll pay like 5-10 cents more per 9mm round.",
+     "ja": "それでもお得なものは見つかるけど、9mm弾1発あたり5〜10セントくらい多く払うことになるよ。",
+     "notes": [
+      "good deals … お買い得品",
+      "per ... round … 弾1発あたり",
+      "9mm … 拳銃でとても一般的な弾の口径"
+     ]
+    }
+   ],
+   "19t4vrbj3vpb5": [
+    {
+     "en": "Most primers also contain lead.",
+     "ja": "たいていの雷管にも鉛が含まれているんだ。",
+     "notes": [
+      "contain … 含む",
+      "Most ... also … ほとんどの〜もまた"
+     ]
+    },
+    {
+     "en": "My understanding that's actually the bigger source of lead exposure for most shooters, since it more easily aerosolizes and gets breathed in and coats surfaces.",
+     "ja": "僕の理解では、ほとんどの射撃者にとっては、実はそっちのほうが大きな鉛の摂取源なんだ。空気中に舞いやすくて、吸い込んだり、あちこちの表面に付いたりするからね。",
+     "notes": [
+      "My understanding (is) that ... … 僕の理解では〜（is が抜けている）",
+      "source of lead exposure … 鉛にさらされる原因",
+      "aerosolize … 細かい粒子になって空気中に漂う",
+      "coat … 表面を覆う"
+     ]
+    },
+    {
+     "en": "People usually think of the bullets themselves as the problem, but most people shoot jacketed bullets and aren't digging around in the backstop.",
+     "ja": "みんな弾そのものが問題だと思いがちだけど、たいていの人が撃つのは金属で覆われた弾だし、的の後ろの弾受けを掘り返したりもしないからね。",
+     "notes": [
+      "think of A as B … A を B だとみなす",
+      "jacketed bullet … 金属の被膜で覆われた弾",
+      "dig around … あちこち掘って探る",
+      "backstop … 的の後ろで弾を受け止める土手や壁"
+     ]
+    }
+   ],
+   "19t4us6r6q5ls": [
+    {
+     "en": "Considering the gun owners I know don't practice basic hygiene after taking a piss, this is not surprising at all.",
+     "ja": "僕の知り合いの銃を持っている連中は、用を足した後の基本的な衛生すら守らないからね。この結果には全然驚かないよ。",
+     "notes": [
+      "Considering ... … 〜ということを考えれば",
+      "take a piss … おしっこをする（下品な口語）",
+      "not surprising at all … まったく意外じゃない"
+     ]
+    },
+    {
+     "en": "The venn diagram of people who don't think they need to take precautions for invisible dangers like lead or germs and those who fire guns are a nearly overlapping circle.",
+     "ja": "鉛やばい菌みたいな目に見えない危険には用心なんていらないと思っている人たちと、銃を撃つ人たち。この2つのベン図は、ほぼ重なった円になるね。",
+     "notes": [
+      "venn diagram … ベン図。集合の重なりを円で表す図",
+      "The venn diagram of A and B is a circle … 「A と B はほぼ同じ人たちだ」と皮肉る、ネットでよくある言い回し",
+      "take precautions … 用心する",
+      "germs … ばい菌"
+     ]
+    }
    ]
   }
  },
  "published": "2026-11-27T04:37:22+00:00",
- "media": [
-  {
-   "type": "thumb",
-   "url": "https://external-preview.redd.it/IdpEueRDJDhXRhTKCjRkqS7cQ8eCcGHnNlp5cLe2kdU.jpeg?auto=webp&s=cc5aacdaf6875e4169701aee6446cb372c9d38d0",
-   "link": "https://hsph.harvard.edu/news/most-gun-owners-use-lead-ammunition-yet-half-dont-practice-hygiene-behaviors-after-shooting/"
-  }
- ]
+ "retranslated": "2026-12-05"
 }

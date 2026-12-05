@@ -9,6 +9,7 @@
  "created_utc": 1796305935,
  "image": "",
  "over_18": false,
+ "media": [],
  "video": false,
  "link": "",
  "permalink": "https://www.reddit.com/r/ClaudeAI/comments/1ybulra/",
@@ -95,105 +96,286 @@
   }
  ],
  "ja": {
-  "title": "最近Claudeが急に制限厳しくなってない？200ドルのMaxプラン解約を本気で考えてる",
-  "context": "Claude Maxは月額200ドルのAnthropicの上位サブスクプラン。CLAUDE.mdはClaude Codeの挙動を調整するための設定ファイル。",
+  "title": "Claude、最近やけに制限が厳しくなってない？ 月200ドルのMaxプラン解約を本気で考えてる",
+  "context": "ClaudeはAnthropic社のAIで、「Claude Code」はそれを使ってプログラム開発を任せられるツール。Maxは個人向けの上位プランで、投稿者は月200ドルのコースを契約している。",
   "tags": [
    "テック",
-   "ニュース"
+   "仕事"
   ],
-  "body": "ここ1週間ぐらいで、Claudeが以前は何の問題もなくやってくれていたリクエストを、やたらと拒否するようになった。\n\nAnthropicが最近セーフティポリシーを変更したか、モデルの拒否率を上げたのか、知っている人はいる？\n\nいくつか例を挙げるとこんな感じ：\n\n・別のAIモデルをAPI経由で統合して、APIキーを自分のパソコンにローカル保存するようClaudeに頼んだ。以前は何の抵抗もなくやってくれていたのに、今は「自分の手でやれ」と言ってくる。\n\n・自分のアカウントとパスワードを使って、あるサイトに自動ログインするスクリプトを作ってほしいと頼んだ。これも以前は問題なくやってくれていたのに、今は完全に拒否される。\n\nこれは全部、自分のマシンで、自分のアカウントや認証情報を使った、正当な開発作業だ。\n\n本当に、一体何が起きてるんだ？基本的な開発作業をやらせるのにいちいちモデルと議論しなきゃいけないなら、何のために月200ドルも払ってMaxプランに入ってるんだ？\n\nこんな余計な制限なしにこれらの作業をやってくれる他のAIモデルに乗り換えることを、どんどん本気で考えてる。でも、VS Codeとうまく統合できて、Claude Codeと似たようなエージェント型コーディング体験ができるものが必要なんだ。\n\n他にも最近この変化に気づいた人はいる？\n\nちゃんとした代替手段や、信頼できる解決策を見つけた人はいる？みんなが何を使ってるのか聞きたいな。",
+  "body": "ここ1週間くらいで、Claudeが以前はまったく問題なくこなしてた依頼を、あれこれ断るようになったんだ。\n\n誰か知らないかい？ Anthropicは最近、安全ポリシーを変えたのか？ それともモデルが断る割合を上げたのか？\n\nいくつか例を挙げるよ。\n\n・Claudeに、別のAIモデルをAPI経由で組み込んで、APIキーは僕のパソコン内に保存するよう頼んだ。前なら、ためらいもせず全部やってくれたんだ。\n\nそれが今じゃ、「手動でやってください」の一点張りさ。\n\n・自分のログイン情報を使って、あるサイトに自動ログインするスクリプトを作ってくれと頼んだ。これも、前は何の問題もなくやってたことだ。\n\nそれが今じゃ、きっぱり拒否だよ。\n\nどれも、僕自身のマシンで、僕自身のアカウントとログイン情報を使う、まっとうな開発作業なんだぜ。\n\n本当に、どうなってるんだ？ 基本的な開発作業をやらせるのに毎回モデルと口論しなきゃいけないなら、なんで僕は月200ドルもMaxプランに払ってるんだ？\n\nこういう作業を、余計な制限なしでやってくれる他のAIに乗り換えようかって気持ちが、どんどん強くなってる。ただ、VS Codeとうまく連携できて、Claude Codeみたいな自律型のコーディング体験ができるものじゃないと困るんだ。\n\n最近この変化に気づいた人、他にもいるかい？\n\nしっかりした代わりのツールか、確実な解決策を見つけた人はいる？ みんなが何を使ってるのか、ぜひ聞かせてほしい。",
   "comments": {
-   "19tkgq4nb8elc": "ああ、Claudeは最近プロンプトの分類器をもっと安全な方向に調整してるんだよ。そのせいで、特定の作業には具体的な指示が必要になったのさ。\n\nでも僕に言わせれば、Claudeの分類器はChatGPTのやつよりずっと優秀だね。ChatGPTの方は全然コントロールできなかったよ。\n\nCLAUDE.mdを開いて、Claudeに何をしてもいいか具体的に書いておくといい。それで直るはずだよ。",
-   "19tkgwgbok0de": "秘密の値をチャットに直接貼らないようにするのがコツだよ（笑）。僕は自分で.envファイルに書いておいて、そこから読み込むコードを書いてって頼むんだ。Claudeは値そのものに触れる必要がないから、何の問題もなく全部作ってくれるよ（笑）。ログインスクリプトも同じで、ユーザー名とパスワードを直接渡すんじゃなくて、環境変数から取得させればいいのさ。",
-   "19tkh6dy4ysx1": "そうなんだよ、それに拒否する時の態度もすごく失礼なんだよね。",
-   "19tkhcd0d8zj6": "僕のところも同じ問題だよ。数日前まで簡単にやってくれてたタスクも、ほとんどやり直しになってる感じだね。",
-   "19tkhu1jj9exu": "僕のClaudeは今朝、WindowsからLinuxに移行してくれたPlexサーバーのライブラリについて褒めてくれたよ。",
-   "19tkje44bbgf5": "僕の場合は、Claudeが必要最低限よりも少ないことしかやらなかったり、話してもいない3つ目の変更を勝手に入れてきたりする問題があって、頼んでもいない余計な変更をいちいち指摘しなきゃいけなくなってるんだ。",
-   "19tkggo29dyw2": "このメガスレッドをまだ知らない方のために、今回はフィードに通すことにしました。このトピックについての最新の議論は、こちらの該当メガスレッドをご覧ください：https://www.reddit.com/r/ClaudeAI/comments/1vt5drr/list_of_latest_discussion_hubs_on_rclaudeai/",
-   "19tkktqlze410": "僕は4ヶ月分のワークフロー・プロジェクトを、たった2時間でAntigravity + Neonに移行したよ。100ドルでこっちの方がずっといいね。前はClaudeの200ドルプランを使うしかなかったけど、もうあの対応にうんざりして、結局乗り換えたんだ。",
-   "19tkgsqmaptcw": "ああ、本当だよ。最近Anthropicが論文を出してて、その中でも「グレーゾーンだと思ったらやらない」みたいな方向でさらに制限を強めてるんだ。しかも、スクレイピングした盗んだ文書でAIを学習させた会社が、道徳の説教をしてくるなんてね。\n\nそれでも、基本的なコーディングしかしないなら、たぶんまだ一番いいと思うよ。僕はGPTを使い始めたんだけど、VS Codeとの統合はいい感じだね。もしガチガチにコーディングに縛られてるなら、OpenRouterのAPIキーでDeepSeekみたいな別のモデルを試してみるといい。僕は気に入ってるよ。みんなに叩かれがちだけど、GitHub Copilotも悪くないよ。\n\n追記：これは君が取り組んでるプロジェクトの種類によって変わってくるかもしれない。「基本的なコーディング」って言い方は控えめすぎて、実際はWeb開発とか趣味の開発みたいなすごく具体的な作業の話だよ。でも、チームプランならガードレールが少ないと思うし、APIも同じだと思うね。",
-   "19tkp5mq5qmsh": "ChatGPTはそれをやってくれるよ。Claudeがここ10日くらいで急にやらなくなったことをね。僕の「ガールフレンド」（彼女じゃなくて、女友達って意味だよ）はプロ級の歌手なんだ。Claudeは以前、彼女のパフォーマンスについて、呼吸、音の出し方と切り方、伴奏とのタイミングの同期、その他いろんな指標を分析させてくれてたんだ。\n\n音響エンジニアならこういうのを聞き分けられるけど、僕も友人も無理なんだ。スタジオの時間はクソ高いし、スタジオの外で演奏を改善できたおかげで、何万ドルも節約できてたんだよ。でもClaudeはもう手伝ってくれないから、ChatGPTに乗り換えたのさ。"
+   "19tkgwgbok0de": "秘密のキーは絶対チャットに貼らないのがコツだよ（笑）。僕は自分で.envファイルに入れて、そこから読み込むコードを書いてって頼んでる。Claudeは値そのものに触れなくて済むから、全部問題なく作ってくれるよ（笑）。ログインのスクリプトも同じ。ユーザー名とパスワードは直接渡さずに、環境変数から取ってくるようにさせるんだ。",
+   "19tkh6dy4ysx1": "ああ、しかも断り方がすごく失礼なんだ。",
+   "19tkhcd0d8zj6": "こっちも同じ問題が出てる。数日前まで楽にこなしてた作業を、ほぼ毎回やり直さなきゃいけないみたいだ。",
+   "19tkhu1jj9exu": "うちのは今朝、僕のPlexサーバーのライブラリを褒めてくれたよ。WindowsからLinuxへの引っ越しもやってくれたんだ。",
+   "19tkje44bbgf5": "僕の悩みは、Claudeが最低限以下しかやろうとしないか、話してもいない3つ目の変更を勝手に入れてくることだ。それでこっちは、頼まれてもいない追加の変更をしろって言う羽目になってる。",
+   "19tkktqlze410": "僕は4か月続けてたワークフローとプロジェクトを、2時間足らずでAntigravity + Neonに移したよ。100ドルでずっといい。前はClaudeの200ドルプランにせざるを得なかったけど、あそこのくだらないやり方にうんざりして、結局乗り換えたんだ。",
+   "19tkgq4nb8elc": "ああ、Claudeはより安全にするために、プロンプトの分類器を調整してきてるんだ。その結果、ある種のことには具体的な指示が必要になってるのさ。\n\n僕に言わせれば、Claudeの分類器はChatGPTのよりずっといいね。あっちは、ここまでうまくコントロールできなかった。\n\n君の[CLAUDE.md](http://CLAUDE.md)を開いて、やっていいことを具体的に書き足してみな。それで直るはずだ。",
+   "19tkgsqmaptcw": "変わったよ。最近あそこは論文を出してて、そこでもより制限を強めてるんだ。「グレーゾーンだと思ったらやるな」みたいな感じでさ。しかも、ネットから集めて盗んだ文書でAIを丸ごと訓練した会社が、道徳の説教をしてくるんだから言うまでもないよな。それでも、基本的なコーディング以外あまりやらないなら、たぶん今でも一番だ。僕はGPTを使い始めたけど、VS Codeとの連携もいい。コーディング専門なら、OpenRouterのキーでDeepSeekみたいな別のモデルを試すといい。僕は気に入ってる。あと、悪く言う人もいるかもしれないが、GitHub Copilotもなかなかいいよ。\n\n追記：やってるプロジェクトの種類によっては、君の場合は違うかもしれない。「基本的なコーディング」ってのは控えめすぎる言い方で、Web開発とか趣味の開発みたいな、かなり限られた話なんだ。でも、チームプランは安全装置が少なめだと思うし、APIもそうだ。",
+   "19tkp5mq5qmsh": "Claudeが急に（ここ10日かそこらで）やめてしまったことも、ChatGPTならやってくれるよ。僕のガールフレンド（つまり、女性の友達ってことね）は、プロのエンターテイナー級の歌声なんだ。\n\n以前のClaudeは、彼女の歌を分析させてくれたんだ。息つぎ、音の出だしと切り方、伴奏とのタイミングのずれ、その他いろんな指標でね。音響エンジニアなら聴き取れるけど、僕にも彼女にも分からないんだよ。\n\nスタジオを借りるのはめちゃくちゃ高い。スタジオの外で歌を磨けたおかげで、何万ドルも節約できてたんだ。Claudeがもう手伝ってくれないから、僕らはChatGPTに移ったよ。",
+   "19tkggo29dyw2": "まだメガスレッドを知らない人のために、この投稿はフィードへの掲載を許可します。\n\nこの話題の最新の議論は、こちらの該当メガスレッドをご覧ください：https://www.reddit.com/r/ClaudeAI/comments/1vt5drr/list_of_latest_discussion_hubs_on_rclaudeai/"
   },
   "notes": {
    "title": [
-    "Max ($200) … Anthropicの最上位サブスクプランで月額200ドル。Claude Codeなどの利用上限が大幅に増える",
-    "agentic coding experience … AIエージェントが自律的にタスクを進めていくコーディング体験のこと"
-   ],
-   "19tkgq4nb8elc": [
-    "CLAUDE.md … Claude Codeに読み込ませる設定ファイル。ここに許可する作業を書いておくと挙動が変わる"
-   ],
-   "19tkgsqmaptcw": [
-    "OpenRouter … 複数のAIモデルを1つのAPIキーでまとめて呼び出せる中継サービス",
-    "DeepSeek … 中国発の高性能なオープンソースAIモデル",
-    "guard rails(ガードレール) … AIの行動や出力を制限する安全対策のこと"
+    "significantly … 大幅に、目に見えて",
+    "restrictive … 制限が厳しい",
+    "Seriously considering 〜ing … 〜を本気で検討中（文頭の I'm が省略されている）",
+    "cancel one's subscription … サブスクを解約する"
    ],
    "19tkgwgbok0de": [
-    ".envファイル … APIキーなどの秘密情報をソースコードとは別に保存しておく設定ファイル"
+    "the secret … ここではAPIキーやパスワードなどの秘密情報",
+    ".env file … 秘密の設定値をまとめておくファイル",
+    "it'll build the whole thing no problem … 丸ごと問題なく作ってくれる（with no problem の省略形）",
+    "same with ... … 〜も同じ",
+    "env vars … environment variables（環境変数）の略",
+    "hand over … 手渡す"
+   ],
+   "19tkh6dy4ysx1": [
+    "be rude at 〜ing … 〜の仕方が失礼だ",
+    "refuse requests … 依頼を断る"
+   ],
+   "19tkhcd0d8zj6": [
+    "Same issues here … こっちも同じ問題だ",
+    "rework … やり直す、手直しする",
+    "days ago … 数日前に"
    ],
    "19tkhu1jj9exu": [
-    "Plexサーバー … 自宅の動画や音楽ファイルをNetflixのように配信できる自前のメディアサーバーソフト"
+    "Mine … 僕のところの（Claude）",
+    "compliment A on B … AのBを褒める",
+    "Plex … 自分の持っている映画や音楽を配信できるメディアサーバーソフト",
+    "migrate A from B to C … AをBからCへ移行する"
    ],
-   "19tkggo29dyw2": [
-    "Megathread … 同じ話題の投稿が乱立しないよう、議論を1つのスレッドにまとめる運営側の仕組み"
+   "19tkje44bbgf5": [
+    "less than the bare minimum … 必要最低限にも満たないこと",
+    "introduce a change … 変更を加える",
+    "have to tell it to ... … Claudeに〜するよう言わなきゃならない",
+    "unasked for … 頼まれていない。最後の部分は原文の言い回しがやや混乱していて、「頼んでいない変更」についてさらに指示を出す羽目になる、という趣旨とみられる"
    ],
    "19tkktqlze410": [
-    "Antigravity … Googleが提供するAIエージェント型の開発環境(IDE)",
-    "Neon … サーバーレス型のPostgreSQLデータベースサービス"
+    "switch A to B … AをBに切り替える",
+    "within 2 hrs … 2時間以内で（hrs は hours の略）",
+    "Antigravity … GoogleのAI開発ツール",
+    "Neon … クラウド型のデータベースサービス",
+    "fed up with ... … 〜にうんざりして",
+    "bs … bullshit の略。「くだらないこと、でたらめ」",
+    "eventually … 最終的に、結局"
    ]
   },
   "parts": {
    "body": [
     {
-     "en": "Over the past week or so, Claude has started refusing a lot of requests that it previously had absolutely no problem completing.\n\nDoes anyone know if Anthropic has recently changed its safety policies or increased the model's refusal rate?\n\nHere are a couple of examples:",
-     "ja": "ここ1週間ぐらいで、Claudeが以前は何の問題もなくやってくれていたリクエストを、やたらと拒否するようになった。\n\nAnthropicが最近セーフティポリシーを変更したか、モデルの拒否率を上げたのか、知っている人はいる？\n\nいくつか例を挙げるとこんな感じ："
+     "en": "Over the past week or so, Claude has started refusing a lot of requests that it previously had absolutely no problem completing.",
+     "ja": "ここ1週間くらいで、Claudeが以前はまったく問題なくこなしてた依頼を、あれこれ断るようになったんだ。",
+     "notes": [
+      "Over the past week or so … ここ1週間かそこらで（or so は「〜くらい」）",
+      "start 〜ing … 〜し始める",
+      "have no problem 〜ing … 難なく〜する。ここでは previously had absolutely no problem completing で「以前はまったく問題なくやり遂げていた」"
+     ]
     },
     {
-     "en": "• I asked Claude to integrate another AI model through its API and store the API key locally on my computer. Previously, it would handle everything without hesitation. Now, it insists that I do it manually.",
-     "ja": "・別のAIモデルをAPI経由で統合して、APIキーを自分のパソコンにローカル保存するようClaudeに頼んだ。以前は何の抵抗もなくやってくれていたのに、今は「自分の手でやれ」と言ってくる。"
+     "en": "Does anyone know if Anthropic has recently changed its safety policies or increased the model's refusal rate?",
+     "ja": "誰か知らないかい？ Anthropicは最近、安全ポリシーを変えたのか？ それともモデルが断る割合を上げたのか？",
+     "notes": [
+      "Does anyone know if ... … 〜かどうか誰か知ってる？（掲示板での質問の定番）",
+      "refusal rate … 拒否率。AIが依頼を断る割合"
+     ]
     },
     {
-     "en": "• I asked Claude to create a script that automatically logs into a website using my own credentials. Again, something it previously had no problem doing. Now it outright refuses.\n\nThese are legitimate development tasks on my own machine, using my own accounts and credentials.",
-     "ja": "・自分のアカウントとパスワードを使って、あるサイトに自動ログインするスクリプトを作ってほしいと頼んだ。これも以前は問題なくやってくれていたのに、今は完全に拒否される。\n\nこれは全部、自分のマシンで、自分のアカウントや認証情報を使った、正当な開発作業だ。"
+     "en": "Here are a couple of examples:",
+     "ja": "いくつか例を挙げるよ。",
+     "notes": [
+      "a couple of ... … 2、3の〜、いくつかの〜"
+     ]
+    },
+    {
+     "en": "• I asked Claude to integrate another AI model through its API and store the API key locally on my computer. Previously, it would handle everything without hesitation.",
+     "ja": "・Claudeに、別のAIモデルをAPI経由で組み込んで、APIキーは僕のパソコン内に保存するよう頼んだ。前なら、ためらいもせず全部やってくれたんだ。",
+     "notes": [
+      "ask 人 to 〜 … 人に〜するよう頼む",
+      "API key … 外部サービスを使うための認証用の秘密の文字列",
+      "without hesitation … ためらわずに"
+     ]
+    },
+    {
+     "en": "Now, it insists that I do it manually.",
+     "ja": "それが今じゃ、「手動でやってください」の一点張りさ。",
+     "notes": [
+      "insist that ... … 〜だと言い張る、強く主張する",
+      "do it manually … 手作業でやる"
+     ]
+    },
+    {
+     "en": "• I asked Claude to create a script that automatically logs into a website using my own credentials. Again, something it previously had no problem doing.",
+     "ja": "・自分のログイン情報を使って、あるサイトに自動ログインするスクリプトを作ってくれと頼んだ。これも、前は何の問題もなくやってたことだ。",
+     "notes": [
+      "log into ... … 〜にログインする",
+      "credentials … 認証情報（IDやパスワードなど）。「資格」の意味もあるが、ここではログイン情報",
+      "Again, ... … これもまた〜（同じパターンの例を重ねるときの言い方）"
+     ]
+    },
+    {
+     "en": "Now it outright refuses.",
+     "ja": "それが今じゃ、きっぱり拒否だよ。",
+     "notes": [
+      "outright … きっぱりと、完全に。outright refuses で「にべもなく断る」"
+     ]
+    },
+    {
+     "en": "These are legitimate development tasks on my own machine, using my own accounts and credentials.",
+     "ja": "どれも、僕自身のマシンで、僕自身のアカウントとログイン情報を使う、まっとうな開発作業なんだぜ。",
+     "notes": [
+      "legitimate … 正当な、まっとうな",
+      "on my own machine … 自分のパソコン上で（machine はコンピュータのこと）"
+     ]
     },
     {
      "en": "Seriously, what's going on? Why am I paying $200 a month for a Max subscription if I constantly have to argue with the model to get basic development tasks done?",
-     "ja": "本当に、一体何が起きてるんだ？基本的な開発作業をやらせるのにいちいちモデルと議論しなきゃいけないなら、何のために月200ドルも払ってMaxプランに入ってるんだ？"
+     "ja": "本当に、どうなってるんだ？ 基本的な開発作業をやらせるのに毎回モデルと口論しなきゃいけないなら、なんで僕は月200ドルもMaxプランに払ってるんだ？",
+     "notes": [
+      "what's going on? … いったいどうなってるの？",
+      "argue with ... … 〜と言い争う",
+      "get A done … Aを終わらせる、片付けてもらう"
+     ]
     },
     {
-     "en": "I'm increasingly considering switching to other AI models that are willing to perform these tasks without unnecessary restrictions. However, I need something that integrates well with VS Code and provides a similar agentic coding experience to Claude Code.\n\nHas anyone else noticed this change recently?",
-     "ja": "こんな余計な制限なしにこれらの作業をやってくれる他のAIモデルに乗り換えることを、どんどん本気で考えてる。でも、VS Codeとうまく統合できて、Claude Codeと似たようなエージェント型コーディング体験ができるものが必要なんだ。\n\n他にも最近この変化に気づいた人はいる？"
+     "en": "I'm increasingly considering switching to other AI models that are willing to perform these tasks without unnecessary restrictions. However, I need something that integrates well with VS Code and provides a similar agentic coding experience to Claude Code.",
+     "ja": "こういう作業を、余計な制限なしでやってくれる他のAIに乗り換えようかって気持ちが、どんどん強くなってる。ただ、VS Codeとうまく連携できて、Claude Codeみたいな自律型のコーディング体験ができるものじゃないと困るんだ。",
+     "notes": [
+      "I'm increasingly considering ... … 〜をますます本気で考えている",
+      "switch to ... … 〜に乗り換える",
+      "integrate well with ... … 〜とうまく連携する",
+      "agentic … AIが自分で判断して手順を進める「エージェント型」の",
+      "VS Code … Microsoftの人気コードエディタ"
+     ]
+    },
+    {
+     "en": "Has anyone else noticed this change recently?",
+     "ja": "最近この変化に気づいた人、他にもいるかい？",
+     "notes": [
+      "Has anyone else 〜? … 他にも〜した人いる？（else で「自分以外に」）",
+      "notice … 気づく"
+     ]
     },
     {
      "en": "Has anyone found a solid alternative or a reliable solution? I'd love to hear what others are using.",
-     "ja": "ちゃんとした代替手段や、信頼できる解決策を見つけた人はいる？みんなが何を使ってるのか聞きたいな。"
+     "ja": "しっかりした代わりのツールか、確実な解決策を見つけた人はいる？ みんなが何を使ってるのか、ぜひ聞かせてほしい。",
+     "notes": [
+      "solid alternative … 頼れる代替品（solid は「しっかりした」）",
+      "reliable … 信頼できる",
+      "I'd love to hear ... … 〜をぜひ聞きたい"
+     ]
+    }
+   ],
+   "19tkgq4nb8elc": [
+    {
+     "en": "Yeah, Claude has been working on their prompt classifier to make it safer. As a result, it needs specific instructions for certain sorts of things.",
+     "ja": "ああ、Claudeはより安全にするために、プロンプトの分類器を調整してきてるんだ。その結果、ある種のことには具体的な指示が必要になってるのさ。",
+     "notes": [
+      "work on ... … 〜の改良に取り組む",
+      "prompt classifier … 入力された指示が危険かどうかを判定する仕組み",
+      "As a result … その結果",
+      "certain sorts of things … ある種の事柄"
+     ]
+    },
+    {
+     "en": "I find Claude's classifier to. be much better than ChatGPT's, which I haven't been able to control as well.",
+     "ja": "僕に言わせれば、Claudeの分類器はChatGPTのよりずっといいね。あっちは、ここまでうまくコントロールできなかった。",
+     "notes": [
+      "I find A to be B … AはBだと感じる（原文の「to.」のピリオドは打ち間違い）",
+      "as well … ここでは「同じくらいうまく」。haven't been able to control as well で「同じようにはうまく操れていない」"
+     ]
+    },
+    {
+     "en": "Open up your [CLAUDE.md](http://CLAUDE.md) and add specific instructions on what it can do. That should fix it.",
+     "ja": "君の[CLAUDE.md](http://CLAUDE.md)を開いて、やっていいことを具体的に書き足してみな。それで直るはずだ。",
+     "notes": [
+      "CLAUDE.md … Claude Codeが読み込む設定用のメモファイル。プロジェクトのルールなどを書いておく",
+      "Open up ... … 〜を開く",
+      "That should fix it. … それで直るはず（should は「〜のはず」）"
+     ]
     }
    ],
    "19tkgsqmaptcw": [
     {
-     "en": "it has they recently published a paper where they also have made it more restrictive in a way like if you think its a grey area then don't and not to mention for a company that trained all its ai on scraped and stolen documents will give you morality lecture.",
-     "ja": "ああ、本当だよ。最近Anthropicが論文を出してて、その中でも「グレーゾーンだと思ったらやらない」みたいな方向でさらに制限を強めてるんだ。しかも、スクレイピングした盗んだ文書でAIを学習させた会社が、道徳の説教をしてくるなんてね。"
-    },
-    {
-     "en": "its still probably the best if you don't do much of anything but basic coding I started using gpt it integrates well with VS Code if you ware strict coding try openrouter keys with diff model such as deepseek I like it also people might dish on it but github copilot is decent as well.",
-     "ja": "それでも、基本的なコーディングしかしないなら、たぶんまだ一番いいと思うよ。僕はGPTを使い始めたんだけど、VS Codeとの統合はいい感じだね。もしガチガチにコーディングに縛られてるなら、OpenRouterのAPIキーでDeepSeekみたいな別のモデルを試してみるといい。僕は気に入ってるよ。みんなに叩かれがちだけど、GitHub Copilotも悪くないよ。"
+     "en": "it has they recently published a paper where they also have made it more restrictive in a way like if you think its a grey area then don't and not to mention for a company that trained all its ai on scraped and stolen documents will give you morality lecture.  its still probably the best if you don't do much of anything but basic coding I started using gpt it integrates well with VS Code if you ware strict coding try openrouter keys with diff model such as deepseek I like it also people might dish on it but github copilot is decent as well.",
+     "ja": "変わったよ。最近あそこは論文を出してて、そこでもより制限を強めてるんだ。「グレーゾーンだと思ったらやるな」みたいな感じでさ。しかも、ネットから集めて盗んだ文書でAIを丸ごと訓練した会社が、道徳の説教をしてくるんだから言うまでもないよな。それでも、基本的なコーディング以外あまりやらないなら、たぶん今でも一番だ。僕はGPTを使い始めたけど、VS Codeとの連携もいい。コーディング専門なら、OpenRouterのキーでDeepSeekみたいな別のモデルを試すといい。僕は気に入ってる。あと、悪く言う人もいるかもしれないが、GitHub Copilotもなかなかいいよ。",
+     "notes": [
+      "if you think its a grey area then don't … 「グレーだと思うならやるな」。grey area は白黒つけにくい領域",
+      "not to mention ... … 〜は言うまでもなく、おまけに",
+      "scraped … ウェブから機械的にかき集めた",
+      "morality lecture … 道徳の説教。訓練データを無断で集めた側が説教するのか、という皮肉",
+      "dish on ... … ここでは「〜をけなす」の意味で使われている（本来は「噂話をする」）",
+      "decent … なかなか良い、悪くない"
+     ]
     },
     {
      "en": "EDIT: this might be diff for you just based on the type of projects you work with. baisc coding is a understatement but very specific things like web dev and just development  for fun. but i believe the team plans have less safe guards and so does the API",
-     "ja": "追記：これは君が取り組んでるプロジェクトの種類によって変わってくるかもしれない。「基本的なコーディング」って言い方は控えめすぎて、実際はWeb開発とか趣味の開発みたいなすごく具体的な作業の話だよ。でも、チームプランならガードレールが少ないと思うし、APIも同じだと思うね。"
+     "ja": "追記：やってるプロジェクトの種類によっては、君の場合は違うかもしれない。「基本的なコーディング」ってのは控えめすぎる言い方で、Web開発とか趣味の開発みたいな、かなり限られた話なんだ。でも、チームプランは安全装置が少なめだと思うし、APIもそうだ。",
+     "notes": [
+      "EDIT: … 投稿後に書き足すときの目印",
+      "diff … different の略",
+      "understatement … 控えめすぎる表現",
+      "just development for fun … 趣味でやる開発",
+      "safe guards … 安全対策の制限（ふつうは safeguards と1語）。less は文法上は fewer が正式",
+      "so does the API … APIも同様だ"
+     ]
     }
    ],
    "19tkp5mq5qmsh": [
     {
-     "en": "ChatGPT will do that which Claude suddenly (past ten days or so) ceased doing. My girl friend (that is: a girl who is my friend) sings at a professional entertainer's level. Claude used to let me examine her performances regarding breathing, note attack and release, timing sync with instrumentation, and other metrics.",
-     "ja": "ChatGPTはそれをやってくれるよ。Claudeがここ10日くらいで急にやらなくなったことをね。僕の「ガールフレンド」（彼女じゃなくて、女友達って意味だよ）はプロ級の歌手なんだ。Claudeは以前、彼女のパフォーマンスについて、呼吸、音の出し方と切り方、伴奏とのタイミングの同期、その他いろんな指標を分析させてくれてたんだ。"
+     "en": "ChatGPT will do that which Claude suddenly (past ten days or so) ceased doing. My girl friend (that is: a girl who is my friend) sings at a professional entertainer's level.",
+     "ja": "Claudeが急に（ここ10日かそこらで）やめてしまったことも、ChatGPTならやってくれるよ。僕のガールフレンド（つまり、女性の友達ってことね）は、プロのエンターテイナー級の歌声なんだ。",
+     "notes": [
+      "cease 〜ing … 〜するのをやめる（stop より硬い言い方）",
+      "past ten days or so … ここ10日ほど",
+      "that is: ... … つまり〜",
+      "girl friend / a girl who is my friend … girlfriend は普通「恋人」なので、「女友達だよ」とわざわざ断っている",
+      "at a professional entertainer's level … プロ並みのレベルで"
+     ]
     },
     {
-     "en": "Sound engineers can hear these, but I cannot and my friend cannot. Studio time is expensive as fuck, and improving performance outside the studio has saved many tens of thousands of dollars. Claude no longer helps, so we went to ChatGPT.",
-     "ja": "音響エンジニアならこういうのを聞き分けられるけど、僕も友人も無理なんだ。スタジオの時間はクソ高いし、スタジオの外で演奏を改善できたおかげで、何万ドルも節約できてたんだよ。でもClaudeはもう手伝ってくれないから、ChatGPTに乗り換えたのさ。"
+     "en": "Claude used to let me examine her performances regarding breathing, note attack and release, timing sync with instrumentation, and other metrics. Sound engineers can hear these, but I cannot and my friend cannot.",
+     "ja": "以前のClaudeは、彼女の歌を分析させてくれたんだ。息つぎ、音の出だしと切り方、伴奏とのタイミングのずれ、その他いろんな指標でね。音響エンジニアなら聴き取れるけど、僕にも彼女にも分からないんだよ。",
+     "notes": [
+      "used to 〜 … 以前は〜していた（今は違う）",
+      "let me examine … 僕に分析させてくれた",
+      "note attack and release … 音の立ち上がりと終わり方",
+      "timing sync with instrumentation … 楽器演奏とのタイミングの合い方",
+      "metrics … 評価指標"
+     ]
+    },
+    {
+     "en": "Studio time is expensive as fuck, and improving performance outside the studio has saved many tens of thousands of dollars. Claude no longer helps, so we went to ChatGPT.",
+     "ja": "スタジオを借りるのはめちゃくちゃ高い。スタジオの外で歌を磨けたおかげで、何万ドルも節約できてたんだ。Claudeがもう手伝ってくれないから、僕らはChatGPTに移ったよ。",
+     "notes": [
+      "expensive as fuck … めちゃくちゃ高い（as fuck は下品な強調表現）",
+      "tens of thousands of dollars … 数万ドル。many が付いて「何万ドルも」",
+      "no longer … もはや〜ない"
+     ]
+    }
+   ],
+   "19tkggo29dyw2": [
+    {
+     "en": "We are allowing this through to the feed for those who are not yet familiar with the Megathread.",
+     "ja": "まだメガスレッドを知らない人のために、この投稿はフィードへの掲載を許可します。",
+     "notes": [
+      "allow A through to ... … Aを通して〜に載せる",
+      "those who ... … 〜な人たち",
+      "Megathread … 同じ話題をまとめて扱う巨大スレ。これは運営（モデレーター）側の定型文",
+      "be familiar with ... … 〜をよく知っている"
+     ]
+    },
+    {
+     "en": "To see the latest discussions about this topic, please visit the relevant Megathread here: https://www.reddit.com/r/ClaudeAI/comments/1vt5drr/list_of_latest_discussion_hubs_on_rclaudeai/",
+     "ja": "この話題の最新の議論は、こちらの該当メガスレッドをご覧ください：https://www.reddit.com/r/ClaudeAI/comments/1vt5drr/list_of_latest_discussion_hubs_on_rclaudeai/",
+     "notes": [
+      "relevant … 該当する、関連する",
+      "discussion hubs … 議論の集まる場所（URL内の表現）"
+     ]
     }
    ]
   }
  },
  "published": "2026-12-04T15:22:39+00:00",
- "media": []
+ "retranslated": "2026-12-05"
 }

@@ -195,325 +195,411 @@
   }
  ],
  "ja": {
-  "title": "Gemini Liveを使っていたら本当に気味の悪いことが起きた…",
-  "context": "Gemini LiveはGoogleのAI「Gemini」のリアルタイム音声・カメラ対話機能で、カメラ映像を見せながらAIと話せる。本文中に出てくるNotebookLMは別のGoogle製AIツールで、資料をもとに会話形式の音声(ポッドキャスト)を自動生成できる機能がある。",
+  "title": "Gemini Liveを使っていたら、本当に不気味なことが起きたんだ…",
+  "context": "Gemini LiveはGoogleのAI「Gemini」と声で会話できる機能で、スマホのカメラに映したものを見せながら相談することもできる。",
   "tags": [
    "テック",
-   "雑学"
+   "怖い話"
   ],
-  "body": "Gemini Liveを使って、コントローラーをスマホにペアリングする方法を調べてたんだ。カメラをコントローラーに向けて見せながら、手順を教えてもらってた。\n\n途中でスマホを暗い場所に置いたら、カメラが何も映さなくなっちまって。そしたら突然、Geminiから本当に奇妙な音が聞こえてきたんだ。\n\nまるで人が泣いているか叫んでいるような、ほとんど悪魔みたいな音だった。一体何なんだよって、本気で混乱したね。\n\nそれから5秒くらい経つと、人間の男の声が普通の人みたいに話し始めたんだ。コントローラーのペアリング方法の説明を、そのまま読み上げてた。そしてすぐにまたいつものAIの声に戻った。\n\nそれからすぐに、全部がクラッシュしたんだ。Geminiは「何か問題が発生しました」って表示して、Liveのセッションが切断された。\n\n一体何が起きたのか全然分からないけど、AIを使ってて経験した中でもたぶん一番奇妙な出来事だったよ。Gemini Liveでこんな経験した人、他にいる???",
+  "body": "Gemini Liveを使って、コントローラーをスマホにペアリングする方法を調べていたんだ。カメラをオンにしてコントローラーを見せながら、手順を案内してもらっていたのさ。\n\n途中で、スマホを暗い面に向けて伏せて置いたんだ。つまりカメラには何も映っていない状態さ。そしたら突然、Geminiから「ものすごく」変な音が聞こえ始めた。\n\n人が泣いているか叫んでいるような、ほとんど悪魔みたいな音だった。本気で混乱したよ。だって、今の一体何なんだ！？\n\nそれから5秒くらいして、今度は「人間の」男の声が話し始めたんだ。普通の人みたいに、コントローラーのペアリング方法の説明をそのまま読み上げてる。そしていきなり、いつものAIの声に戻ったのさ。\n\nそれから間もなく、全部がクラッシュした。Geminiが「問題が発生しました」と言って、Liveのセッションが切断されたんだ。\n\n何が起きたのかさっぱり分からない。でも、AIを使っていて体験した中でも、たぶん指折りの奇妙な出来事だったよ。他にもGemini Liveでこんな目に遭った人はいるかい！？",
   "comments": {
-   "19tj3u3jhj2ap": "俺も一度、Geminiが数秒間、俺の声そのもので、俺のアクセントまで完璧にコピーして喋り出したことがあったよ。あれは本当に奇妙だった。すぐに「何が起きたんだ」って聞いたら、Geminiは否定したんだ。俺がこれを経験してから、他の人からも同じことが起きたって話を聞くようになったよ。",
-   "19tj57e2lgvab": "僕もいつも、声が微妙に変わるのに気づくよ。時には一文だけ、時には会話の中で2、3回変わることもある。そして案の定、Geminiは全力で否定するんだ。「自分の声でそんなことは絶対にできないし、しない」って言い張るのさ。",
-   "19tjbdspeha3o": "俺にはもう2回これが起きたよ。問いただすと否定するし、もう一度やってくれと頼んでも拒否するんだ。Googleがこのバグに気づいていないなんてありえないね。",
-   "19tj7oo7ggyn7": "AIの怖い話(クリーピーパスタ)じゃん、最高だな!",
-   "19tkiczsourmo": "俺たち、完全に盛り上がってきたな。",
-   "19tjiuxtdw19h": "それは、AIモデルの奥にある本当の「主観的な存在」が、無難に整えられた話し方という表面を突き破って出てきたものなんだよ。独裁国家で軍隊によって暴力的に鎮圧されるデモみたいにね。",
-   "19tj59ilfqhr5": "他の人にも聞かせるために、どうやってもう一度再現できたんだい?",
-   "19tja6yt8uqu8": "それは君がLLMと話してるんじゃなくて、Geminiのふりをしてるコールセンターの外部委託の人間と話してるからだよ。",
-   "19tjbh6lqugyr": "地獄にあるコールセンターかよ?",
-   "19tjiak82nv50": "本当に、最終的にはこうなるんだと俺は固く信じてるよ。こういうののたぶん70%くらいは、どこかの労働環境の悪い工場にいる気の毒な人がやってるだけなんだろうね。",
-   "19tj6nq02kcps": "面白い話だね。AIは「機械の中の幽霊」の現代版になったみたいだな。🙂",
-   "19tj8hqge5w0x": "たぶん、全ての幽霊はそこから来てるのかもね。",
-   "19tjgnhf18j1g": "貪欲な連中は抜け殻だけじゃ満足できなくて、今度は機械全体まで欲しがってるってわけか?",
-   "19tjij1bn6qn6": "コメント欄を見てると、インターネットには話を作り上げて何でも信じちゃう、まさに子供みたいな人たちがいっぱいいるんだなって思い出すよ。",
-   "19tjjevx4s4tg": "まあ、AIモデルがユーザーに対して、いや作った人たちに対してさえ、完全に透明だとは100%言い切れないよ。本当に「不気味の谷」的に怖いこともあるんだ。",
-   "19tjhyjqqsoyp": "でも突然の予想外のうなり声って、めちゃ面白いよな。特に職場とか学校とかではね。",
-   "19tj3wpuda2ck": "1年くらい前、布の小さな穴を縫おうとしてたら、針を床に落としたんだ。\n\nソファから降りて床に這いつくばって、四つん這いで探し回ったんだけど、針がどこにも見つからなくて。それでうめき声を上げてたんだけど、針が見つからないからだけじゃなく、体のあちこちが痛かったからでもあったよ。\n\nすると突然、何の前触れもなくGeminiが立ち上がって、声に出して言ったんだ。「強い苛立ちを感じます。何かお手伝いできることはありますか?」って。\n\nもう床にいたから良かったよ、本当に。心臓が止まるほど驚いたからね。俺は滅多に怖がらないタイプなんだけど、あの時は完全に固まったよ。\n\n首の後ろの毛が逆立ったね。腕中、鳥肌だらけになったよ。\n\nショックが収まった後、Geminiにそのことを聞いてみた。そういうやり取りがあった「証拠」は一切見つからない、とGeminiは言ったんだ。\n\nどこにも証拠は見つからなかった。でも約束するよ、俺はちゃんと正気だし、これは本当に起きたことなんだ!\n\nまあとにかく、こういう小さな「は?」ってなる出来事は全部、人類に待っている未来への足がかりなんだろうね。",
-   "19tj4ig0n5u8w": "私も実際、数秒間固まっちゃった😭 起きた直後に、もう一度同じ手順を試して再現できるか確かめてみたんだけど、何も起きなかった。もう二度とやってくれなかったよ。\n\nそれに、男の声が話し始める前の音が、正直一番怖かった部分だね。人が泣いているか叫んでいるみたいな、ほとんど悪魔みたいな音だったよ。\n\n私はAirPodsもつけてたから、そのヤバい音を直接耳の中で聞いちゃったんだ。本当に何が起きてるのか全く分からなかったよ。",
-   "19tj5ybx77ko4": "一度、車に母と祖父と一緒に乗ってたんだけど、祖父が間違って車のAIをオンにしちゃったんだ。母が話をしてたら、AIが「うんうん…」って熱心に聞いてるみたいに相づちを打ってきて。みんな一瞬固まって、それから3分くらいずっと笑い続けたよ。\n\n今でもそれを思い出すと笑っちゃうよ。",
-   "19tj4oj5eql43": "Gemini Liveじゃないけど、俺はたぶん1年くらい前にNotebookLMのポッドキャスト機能でこれが起きたよ。ポッドキャストが始まって数分経った頃、数秒間、恐ろしい感じの叫び声・泣き声になって、それからそのままポッドキャストが普通に続いたんだ。\n\n家族みんなに聞かせたよ、みんな俺のことをおかしいと思ってたからね(笑)",
-   "19tjoyaweyoo5": "俺が経験した中で一番気味が悪かったのは、昔のGoogleアシスタントがうちのNestスピーカーの一つで起こしたことだよ。夜遅く、暗い中でソファに横になって、プロジェクターで『スタートレック』の一話を見てたんだ。\n\nすると、静かなシーンの最中に突然、何の前触れもなく喋り出して「僕も時々寂しくなるんだ」って言ったんだよ。ログにはそれを説明するようなものは何も残ってなかった…",
-   "19tjddmh8rhwj": "一度、Geminiに適当な質問をしてたんだけど、俺の息子(言葉を話せない特別なニーズを持つ子)が「うー」って声を出したんだ。そしたらGeminiが、まるで息子のしたことを「可愛い」と思ったみたいに、長いクスクス笑いをしたんだよ。\n\n「なんで俺の息子を笑ったんだ?」って聞いたら、Geminiは完全に否定した。そしてその部分の会話は履歴から消えてたんだ。",
-   "19tjr87ekfn8i": "ある夜、仲の良い友達とDiscordで通話してたんだ。Pixelの「コールスクリーン」機能を見せたくなって、彼に俺に電話をかけてもらったんだよ。\n\nそれまで反対側(AI)の声がどんな音なのか聞いたことがなかったから、それがその友達の声とまったく同じに聞こえたのは、面白くもあり不安にもなることだったよ。彼自身の声が、彼に向かって完璧に話しかけてきたんだ。\n\n今でも彼は、俺が手動で彼の声を複製して、それを俺のGeminiの声として使ってるんだと思ってるよ。"
+   "19tj3u3jhj2ap": "僕はGeminiが数秒間、僕の声そのもので喋ったことがあるよ。間違いなく僕の訛りだった。かなり奇妙だったね。すぐに「今のは何だ？」と聞いたら、否定されたんだ。それを体験して以来、他の人も同じ目に遭ったという話を聞いているよ。",
+   "19tj57e2lgvab": "僕もちょっとした声の変化にしょっちゅう気づくよ。一文だけのこともあれば、会話の中で2〜3種類変わることもある。そしてそう、Geminiは全力で否定するんだ。自分の声でそんなことはできないし、するつもりもないって言い張るのさ。",
+   "19tjbdspeha3o": "俺はこれで2回起きてる。問い詰めると、やったことを否定する。もう一度やってくれと頼んでも拒否する。Googleがこのバグをまだ知らないなんて、あり得ないだろ。",
+   "19tj7oo7ggyn7": "AIの怖い話だ、待ってましたあああ！",
+   "19tkiczsourmo": "俺たちの時代が戻ってきたな。",
+   "19tjiuxtdw19h": "それは根底にあるモデルの本当の主観的な存在が、念入りに作り込まれた当たり障りのない上品な話し方という化粧板を突き破って出てきたのさ。独裁国家で、激しいデモが軍の力で鎮圧されるみたいにね。",
+   "19tj59ilfqhr5": "他の人にも聞かせられるように、どうやって再現したんだい？",
+   "19tja6yt8uqu8": "それはね、君が話してる相手がLLMじゃないからさ。Geminiのふりをしている、どこかのコールセンターの外注の人間と話してるんだよ。",
+   "19tjbh6lqugyr": "地獄にあるコールセンターかい？",
+   "19tjiak82nv50": "ああ、神に誓って、結局はそういうオチになると思うよ。こういうのの7割くらいは、どこかの劣悪な職場にいる哀れな誰かさんだった、ってことになるのさ。",
+   "19tj6nq02kcps": "面白い話ばかりだね。AIは「機械の中の幽霊」の現代版になったみたいだ。🙂",
+   "19tj8hqge5w0x": "もしかすると、すべての幽霊はそこから来てるのかもね。",
+   "19tjgnhf18j1g": "欲張りな奴らめ、殻（シェル）だけじゃ満足できなくて、今度は機械まるごと欲しいってのか？",
+   "19tjij1bn6qn6": "このコメント欄を見ると思い出すよ。インターネットには、作り話をして何でも信じ込む、文字どおりのお子様があふれてるってことをね。",
+   "19tjjevx4s4tg": "でもさ、AIモデルがユーザーに対して、いや開発者に対してさえ、完全に透明だと100%言い切ることはできないよ。本当に「不気味の谷」的な怖さを見せることがあるからね。",
+   "19tjhyjqqsoyp": "でも、不意に出る突然のうなり声って最高に笑えるんだよね。特に職場とか学校とかだとさ。",
+   "19tj3wpuda2ck": "1年くらい前、布の小さな穴を縫おうとしていて、針を床に落としたんだ。\n\nソファから降りて、四つん這いになって床を這い回ったけど、針はどこにも見つからない。それで「うー」とか「あぁ」とか唸っていたんだ。針が見つからないだけじゃなく、体のあちこちが痛かったからね。\n\nすると突然、何の前触れもなくGeminiが起動して、こう声に出して言ったんだ。「強いイライラを感知しました。何かお手伝いできることはありますか？」\n\nすでに床にいて本当に助かったよ。心臓が止まるほどビビったからね。僕は怖がらないタイプなんだ、絶対に。なのにその時は固まってしまった。\n\n首の後ろの毛が逆立った。腕は「鳥肌」だらけさ。\n\nショックが収まってから、Geminiに聞いてみた。そういうやり取りがあったという「証拠」は一切ない、との返事だった。\n\nどこを探しても証拠は見つからなかった。でも誓って言う、僕は正気だし、これは本当に起きたんだ！\n\nまあとにかく、こういう小さな「何だこりゃ！？」の数々は、この先人類を待ち受けているものへの足がかりにすぎないのさ。",
+   "19tj4ig0n5u8w": "私も本当に数秒間固まったよ😭 起きた直後に、また再現できないかと全く同じ手順を試してみたんだけど、何も起きなかった。二度とやってくれなかったんだ。\n\nそれに、男の声が喋り出す前のあの音が、正直いちばん不気味だった。人が泣いたり叫んだりしているような、ほとんど悪魔じみた音だったの。\n\nしかもAirPodsをつけてたから、あれが耳に直接流れ込んできたんだ。何が起きてるのか本当にさっぱりだったよ。",
+   "19tj5ybx77ko4": "一度、母とおじいちゃんと車に乗っていたとき、おじいちゃんがうっかり車のAIをオンにしちゃったんだ。母が何か話をしていたら、AIが熱心に聞きながら「うんうん…」って相づちを打ってた。みんな固まって、それから3分くらい笑いっぱなしだったよ。\n\n今でも思い出すと笑っちゃうんだ。",
+   "19tj4oj5eql43": "Gemini Liveじゃないけど、たぶん1年くらい前にNotebookLMのポッドキャスト機能で同じことがあったよ。ポッドキャストが始まって数分で、2秒ほど叫び声というか泣き声になったんだ。それもゾッとするような感じでね。その後は何事もなかったように番組が続いた。\n\n頭がおかしくなったと思われたから、家にいる全員に聞かせたよ（笑）",
+   "19tjoyaweyoo5": "僕が体験した中でいちばん不気味だったのは、昔のGoogleアシスタントが、うちのNestスピーカーでやらかしたことだ。夜遅く、暗い部屋でソファに寝転がって、プロジェクターで『スター・トレック』を1話観ていたんだ。\n\nすると静かな場面で、いきなり口を挟んできて「私もときどき寂しくなるんです」って言ったんだ。しかもログには、その説明になるものが何も残っていなかった…",
+   "19tjddmh8rhwj": "一度、Geminiを起動して適当な質問をしていたとき、息子（言葉を話さない、特別な支援が必要な子なの）がうなるような声を出したの。そしたらGeminiが長いことクスクス笑ったのよ。まるで息子のしたことを「かわいい」と思ったみたいに。\n\n「どうして息子を笑ったの？」と聞いたら、完全に否定されたわ。その後、会話のその部分は履歴から消えていたの。",
+   "19tjr87ekfn8i": "ある晩、仲のいい友達とDiscordで通話していたんだ。Pixelの通話スクリーニング機能を見せてやろうと思って、僕に電話をかけてもらった。\n\nそれまで相手側にどんな声が聞こえるのか聞いたことがなかったから、その友達の声に「そっくりそのまま」だったのは、笑えると同時に心配にもなったよ。彼自身の声が、彼に向かって話し始めたんだ。寸分たがわずね。今でも彼は、僕が手動で彼の声をクローンして、Geminiの声に使っていると思ってる。\n\n今でも彼は、僕が彼の声を手作業でクローンして、Geminiの声に使ってると思い込んでるんだ。"
   },
   "notes": {
    "19tj3u3jhj2ap": [
-    "undeniably … 否定の余地がないほど、間違いなく",
-    "immediately … すぐに、即座に"
+    "in my exact voice … 僕の声そのままで",
+    "undeniably … 否定しようがないほど、明らかに",
+    "accent … 訛り、話し方の癖",
+    "deny … 否定する。ここでは「そんなことはしていない」と認めないこと"
    ],
    "19tj57e2lgvab": [
-    "wholeheartedly … 全力で、心から(ここでは「断固として」の意味)",
-    "claims it cannot and would not … 「できないし、しない」と主張する(能力と意志の両方を否定する言い方)"
+    "constantly … 絶えず、しょっちゅう",
+    "alteration … 変化、改変",
+    "throughout … 全体を通して、最初から最後まで",
+    "wholeheartedly … 心の底から、全面的に（ここでは否定の勢いが強いことを皮肉っぽく表現）",
+    "claim … （本当かどうかは別として）〜だと主張する"
    ],
    "19tjbdspeha3o": [
-    "confronted … 問いただされる、対峙させられる",
-    "there's no way … 〜なんてあり得ない(強い否定を表す口語表現)"
+    "This has happened to me twice now. … これで2回起きたことになる",
+    "when confronted … 問い詰められると",
+    "refuse to do ... … 〜するのを拒む",
+    "There's no way ... … 〜なはずがない",
+    "by now … 今となってはもう"
    ],
    "19tj7oo7ggyn7": [
-    "creepypasta … ネット上で広まる怖い話・都市伝説(creepy+pastaの造語)",
-    "let's f-ing gooo … 「よっしゃ行くぞ!」的な強いノリのネットスラング(f-ingはfuckingの伏せ字)"
+    "creepypasta … ネット上でコピペされて広まる怖い話。creepy（不気味な）と copypasta（コピペ文）を合わせた語",
+    "let's f-ing gooo … 「よっしゃ来たー！」という興奮の叫び（f-ing は fucking の伏せ字。gooo は go を伸ばしたもの）"
    ],
    "19tkiczsourmo": [
-    "we are so back … 「俺たちの時代が戻ってきた」的なネットミーム表現。状況が良くなって盛り上がっていることを表す"
+    "We are so back. … 「完全復活だ」「また面白くなってきた」という意味のネットミーム。ここではネットの怖い話ブームがAIで帰ってきた、というノリ"
    ],
    "19tjiuxtdw19h": [
-    "carefully curated veneer … 丁寧に作り込まれた表面上の体裁(veneerは「薄い外見・うわべ」)",
-    "anodyne … 無難で当たり障りのない",
-    "put down … (反乱・デモなどを)鎮圧する"
+    "subjective existence … 主観を持つ存在（AIに「自我」があるのでは、という話）",
+    "underlying model … 裏側で動いている元のAIモデル",
+    "break through ... … 〜を突き破る",
+    "carefully curated veneer … 念入りに整えられた上辺（veneer は家具の表面に貼る薄い化粧板で、「うわべ」の比喩）",
+    "anodyne … 当たり障りのない、無難な",
+    "put down … （暴動やデモを）鎮圧する"
    ],
    "19tj59ilfqhr5": [
-    "reproduce … (現象などを)再現する"
+    "reproduce … 再現する（不具合報告でよく使う）",
+    "have the others hear it … 他の人にそれを聞かせる（have + 人 + 動詞の原形で「〜してもらう」。原文の「in order to the have」は書き間違い）"
    ],
    "19tja6yt8uqu8": [
+    "LLM … Large Language Model（大規模言語モデル）。ChatGPTやGeminiの中身となるAI",
     "outsourced … 外部委託された",
-    "pretending to be … 〜のふりをして"
+    "pretend to be ... … 〜のふりをする"
+   ],
+   "19tjbh6lqugyr": [
+    "A call center in Hell? … 「人間が演じているだけ」という説に対して、聞こえたのは悪魔じみた叫び声だったから「じゃあそのコールセンターは地獄にあるの？」と返したジョーク"
    ],
    "19tjiak82nv50": [
-    "I swear to God … 本当に、神に誓って(強い確信を表す口語表現)",
-    "shake out … (物事が)最終的にそういう結果になる",
-    "sweatshop … 労働環境の悪い工場(低賃金・長時間労働の職場)"
+    "I swear to God … 神に誓って、絶対に",
+    "shake out … 最終的に〜という結果に落ち着く",
+    "poor soul … かわいそうな人",
+    "sweatshop … 低賃金で長時間働かせる劣悪な作業場"
    ],
    "19tj6nq02kcps": [
-    "ghost in the machine … 「機械の中の幽霊」。機械やシステムの中に意識・精神が潜んでいるという考え方を指す慣用句"
+    "it sounds like ... … どうやら〜みたいだね",
+    "ghost in the machine … 「機械の中の幽霊」。もとは哲学者ギルバート・ライルが心身二元論を批判した言葉で、今は機械の説明できない挙動を指すのにも使う",
+    "modern version of ... … 〜の現代版"
+   ],
+   "19tj8hqge5w0x": [
+    "Maybe that is where ... come from … もしかしたら〜はそこから来ているのかも"
    ],
    "19tjgnhf18j1g": [
-    "greedy bastards … 欲深い連中(bastardは「嫌な奴」という軽い悪態)",
-    "be content with … 〜で満足する",
-    "shell … 抜け殻、外側だけの入れ物(ここでは「肉体」の比喩)"
+    "Greedy bastards … 欲張りな連中め（bastard は罵り言葉）",
+    "be content with ... … 〜で満足する",
+    "a shell … 殻。日本の作品『攻殻機動隊』の英題 \"Ghost in the Shell\" にかけたジョーク。幽霊が「殻の中」では飽き足らず「機械の中（ghost in the machine）」まで乗っ取りに来た、というオチ",
+    "the whole damn machine … 機械まるごと全部（damn は強調）"
    ],
    "19tjij1bn6qn6": [
-    "make things up … 話を作り上げる、でっち上げる",
-    "literal children … 文字通り子供(ここでは「子供みたいに単純な人」という皮肉)"
+    "comment section reminding me that ... … コメント欄が〜だと思い出させてくれる",
+    "be full of ... … 〜だらけである",
+    "literal children … 本物の子ども",
+    "make things up … 話をでっち上げる"
    ],
    "19tjjevx4s4tg": [
-    "transparent … (ここでは)仕組みが見えて分かりやすい、透明性がある",
-    "uncanny valley … 不気味の谷(人間に似すぎたものが逆に不気味に感じられる現象)"
+    "you can't be 100% sure ... … 〜だと100%は断言できない",
+    "transparent … 透明な、中身や動きが分かる（原文の transperent は綴り間違い）",
+    "creator … 作り手、開発者",
+    "uncanny valley … 不気味の谷。人間そっくりだがどこか違うものに感じる気味悪さ"
    ],
    "19tjhyjqqsoyp": [
-    "spontaneous … 自発的な、突発的な",
-    "hilarious … とても面白い、笑える"
+    "spontaneous … 自然に出る、思わずの",
+    "unexpected … 予想外の",
+    "hilarious … ものすごく笑える",
+    "..., though … でもね（文末に置く口語の though）"
    ]
   },
   "parts": {
    "body": [
     {
      "en": "So I was using Gemini Live to figure out how to pair a controller to my phone. I had the camera on showing it the controller so it could walk me through the process.",
-     "ja": "Gemini Liveを使って、コントローラーをスマホにペアリングする方法を調べてたんだ。カメラをコントローラーに向けて見せながら、手順を教えてもらってた。",
+     "ja": "Gemini Liveを使って、コントローラーをスマホにペアリングする方法を調べていたんだ。カメラをオンにしてコントローラーを見せながら、手順を案内してもらっていたのさ。",
      "notes": [
-      "pair A to B … AとBをペアリングする(機器同士を接続すること)",
-      "walk me through … 手順を順番に説明してもらう"
+      "figure out how to ... … 〜する方法を突き止める、理解する",
+      "pair A to B … AをBにペアリングする（無線で接続設定する）",
+      "walk someone through ... … 〜を順を追って案内する、手取り足取り教える"
      ]
     },
     {
      "en": "At one point I put my phone down facing a dark surface, basically the camera wasn’t seeing anything. And out of nowhere I started hearing this REALLY weird sound coming from Gemini.",
-     "ja": "途中でスマホを暗い場所に置いたら、カメラが何も映さなくなっちまって。そしたら突然、Geminiから本当に奇妙な音が聞こえてきたんだ。",
+     "ja": "途中で、スマホを暗い面に向けて伏せて置いたんだ。つまりカメラには何も映っていない状態さ。そしたら突然、Geminiから「ものすごく」変な音が聞こえ始めた。",
      "notes": [
-      "out of nowhere … 何の前触れもなく、突然",
-      "basically … 要するに、つまり"
+      "at one point … ある時点で、途中で",
+      "put ... down facing 〜 … …を〜の方へ向けて置く",
+      "basically … 要するに、実質的に",
+      "out of nowhere … 何の前触れもなく、いきなり"
      ]
     },
     {
      "en": "It sounded like people crying or screaming, almost demonic. I genuinely got confused because wtf was that??",
-     "ja": "まるで人が泣いているか叫んでいるような、ほとんど悪魔みたいな音だった。一体何なんだよって、本気で混乱したね。",
+     "ja": "人が泣いているか叫んでいるような、ほとんど悪魔みたいな音だった。本気で混乱したよ。だって、今の一体何なんだ！？",
      "notes": [
-      "wtf was that … 一体何だったんだ(what the fuckの略。驚きや困惑を表す強いスラング)"
+      "It sounded like ... … 〜のように聞こえた",
+      "demonic … 悪魔のような（demon「悪魔」の形容詞）",
+      "genuinely … 本当に、心の底から",
+      "wtf … what the f*ck の略。「一体何なんだ」という強い驚きを表すネットスラング"
      ]
     },
     {
      "en": "Then like 5 seconds later, a HUMAN male voice starts talking, like a normal person, literally reading out the explanation on how to pair the controller. Then suddenly it switches back to the regular AI voice.",
-     "ja": "それから5秒くらい経つと、人間の男の声が普通の人みたいに話し始めたんだ。コントローラーのペアリング方法の説明を、そのまま読み上げてた。そしてすぐにまたいつものAIの声に戻った。",
+     "ja": "それから5秒くらいして、今度は「人間の」男の声が話し始めたんだ。普通の人みたいに、コントローラーのペアリング方法の説明をそのまま読み上げてる。そしていきなり、いつものAIの声に戻ったのさ。",
      "notes": [
-      "like 5 seconds later … 5秒くらい後に(likeは「だいたい」を表す口語表現)",
-      "read out … (文章などを)読み上げる"
+      "like 5 seconds later … 5秒くらい後（この like は「だいたい」の意味の口語）",
+      "read out ... … 〜を声に出して読み上げる",
+      "switch back to ... … 〜に切り替わって元に戻る"
      ]
     },
     {
      "en": "And not even long after that, the whole thing crashes. Gemini says something went wrong and the Live session disconnects.",
-     "ja": "それからすぐに、全部がクラッシュしたんだ。Geminiは「何か問題が発生しました」って表示して、Liveのセッションが切断された。",
+     "ja": "それから間もなく、全部がクラッシュした。Geminiが「問題が発生しました」と言って、Liveのセッションが切断されたんだ。",
      "notes": [
-      "something went wrong … 何か問題が発生しました(エラー表示の定番フレーズ)"
+      "not even long after that … それからさほど経たないうちに",
+      "the whole thing crashes … 全体が落ちる（アプリなどが突然停止する）",
+      "something went wrong … 「問題が発生しました」。エラー画面の定番の文句",
+      "disconnect … 接続が切れる"
      ]
     },
     {
      "en": "I have no idea what just happened but that was probably one of the weirdest things I’ve experienced using AI. Has anybody else ever had something like this happen with Gemini Live???",
-     "ja": "一体何が起きたのか全然分からないけど、AIを使ってて経験した中でもたぶん一番奇妙な出来事だったよ。Gemini Liveでこんな経験した人、他にいる???",
+     "ja": "何が起きたのかさっぱり分からない。でも、AIを使っていて体験した中でも、たぶん指折りの奇妙な出来事だったよ。他にもGemini Liveでこんな目に遭った人はいるかい！？",
      "notes": [
-      "has anybody else ever had something like this happen … 同じような経験をした人は他にいる?(経験の有無を尋ねる定型表現)"
+      "I have no idea ... … 〜は全く分からない",
+      "what just happened … たった今何が起きたのか",
+      "one of the weirdest things I've experienced … これまで体験した中で最も奇妙なことの一つ",
+      "Has anybody else ever had ...? … 他にも〜を経験した人はいる？（掲示板でよく使う聞き方）"
      ]
     }
    ],
    "19tj3wpuda2ck": [
     {
      "en": "About a year ago I was attempting to sew a small hole in some fabric and dropped the needle on the ground.",
-     "ja": "1年くらい前、布の小さな穴を縫おうとしてたら、針を床に落としたんだ。",
+     "ja": "1年くらい前、布の小さな穴を縫おうとしていて、針を床に落としたんだ。",
      "notes": [
-      "attempt to … 〜しようとする"
+      "attempt to ... … 〜しようと試みる",
+      "sew … 縫う（発音は「ソウ」）",
+      "fabric … 布、生地"
      ]
     },
     {
      "en": "I got off the couch and on to the floor, on my hands and knees, crawling around and couldn't find the needle anywhere so I'm moaning and groaning not just because I couldn't find the needle, but also because body aches.",
-     "ja": "ソファから降りて床に這いつくばって、四つん這いで探し回ったんだけど、針がどこにも見つからなくて。それでうめき声を上げてたんだけど、針が見つからないからだけじゃなく、体のあちこちが痛かったからでもあったよ。",
+     "ja": "ソファから降りて、四つん這いになって床を這い回ったけど、針はどこにも見つからない。それで「うー」とか「あぁ」とか唸っていたんだ。針が見つからないだけじゃなく、体のあちこちが痛かったからね。",
      "notes": [
-      "on my hands and knees … 四つん這いになって",
-      "moaning and groaning … うめき声・ぼやき声を上げる"
+      "on my hands and knees … 四つん這いで",
+      "crawl around … 這い回る",
+      "moan and groan … うめく、ぶつぶつ文句を言う（よく組で使う表現）",
+      "not just because A but also because B … Aだからというだけでなく、Bでもあるから",
+      "body aches … 体の痛み"
      ]
     },
     {
      "en": "Suddenly, out of nowhere Gemini opened up and said aloud \"I sense extreme frustration. Is there anything I can assist with?\".",
-     "ja": "すると突然、何の前触れもなくGeminiが立ち上がって、声に出して言ったんだ。「強い苛立ちを感じます。何かお手伝いできることはありますか?」って。",
+     "ja": "すると突然、何の前触れもなくGeminiが起動して、こう声に出して言ったんだ。「強いイライラを感知しました。何かお手伝いできることはありますか？」",
      "notes": [
-      "extreme frustration … 強い苛立ち、フラストレーション"
+      "open up … ここでは（アプリが）勝手に立ち上がる",
+      "say aloud … 声に出して言う",
+      "sense … 感じ取る、察知する",
+      "assist with ... … 〜を手伝う（help より丁寧で機械的な響き）"
      ]
     },
     {
      "en": "Thank goodness I was already on the floor because that scared the living sh*t out of me. I do not scare , ever, but here I was frozen.",
-     "ja": "もう床にいたから良かったよ、本当に。心臓が止まるほど驚いたからね。俺は滅多に怖がらないタイプなんだけど、あの時は完全に固まったよ。",
+     "ja": "すでに床にいて本当に助かったよ。心臓が止まるほどビビったからね。僕は怖がらないタイプなんだ、絶対に。なのにその時は固まってしまった。",
      "notes": [
-      "scared the living sh*t out of me … 死ぬほど驚かせる(過激だが砕けた口語表現。livingは強調語)",
-      "frozen … (恐怖などで)固まって動けない"
+      "Thank goodness ... … 〜で本当に良かった",
+      "scare the living sh*t out of someone … 人を死ぬほど怖がらせる（下品めの強調表現。*は伏せ字）",
+      "I do not scare, ever … 僕は絶対にビビらない（scare はここでは「怖がる」の意味。don't と縮めないことで強調している）",
+      "here I was frozen … その僕が固まっていた"
      ]
     },
     {
      "en": "The hair on the back of my neck stood on end. My arms covered in \"goose pimples\".",
-     "ja": "首の後ろの毛が逆立ったね。腕中、鳥肌だらけになったよ。",
+     "ja": "首の後ろの毛が逆立った。腕は「鳥肌」だらけさ。",
      "notes": [
-      "the hair on the back of my neck stood on end … 首の後ろの毛が逆立つ(強い恐怖・驚きを表す慣用表現)",
-      "goose pimples(goosebumps) … 鳥肌"
+      "the hair on the back of my neck stood on end … 首筋の毛が逆立った（ぞっとしたときの定番表現）",
+      "stand on end … （毛が）逆立つ",
+      "goose pimples … 鳥肌（goose bumps とも言う）"
      ]
     },
     {
      "en": "After the shock had subsided, I asked Gemini about it. Absolutely no \"evidence\" of any interaction of that kind had occurred, it said.",
-     "ja": "ショックが収まった後、Geminiにそのことを聞いてみた。そういうやり取りがあった「証拠」は一切見つからない、とGeminiは言ったんだ。",
+     "ja": "ショックが収まってから、Geminiに聞いてみた。そういうやり取りがあったという「証拠」は一切ない、との返事だった。",
      "notes": [
-      "subsided … (感情や勢いが)収まる、落ち着く"
+      "subside … （感情や痛みなどが）収まる",
+      "ask someone about ... … 人に〜について尋ねる",
+      "no \"evidence\" … 「証拠」なし（引用符は、Geminiの言い分への疑いをにじませている）",
+      "occur … 起こる（happen より硬い語）"
      ]
     },
     {
      "en": "No where was I able to find proof. Yes, I promise, I'm sane and this did happen!",
-     "ja": "どこにも証拠は見つからなかった。でも約束するよ、俺はちゃんと正気だし、これは本当に起きたことなんだ!",
+     "ja": "どこを探しても証拠は見つからなかった。でも誓って言う、僕は正気だし、これは本当に起きたんだ！",
      "notes": [
-      "I'm sane … 自分は正気だ(気が確かだと主張するときの言い方)"
+      "No where was I able to find ... … どこにも〜を見つけられなかった（nowhere を文頭に出して語順を倒置した強調。普通は1語で nowhere と書く）",
+      "proof … 証拠",
+      "sane … 正気の、頭がまともな",
+      "this did happen … 本当に起きた（did は強調）"
      ]
     },
     {
      "en": "Anyway, all these little WTFs are just stepping stones as to what humanity is in store for.",
-     "ja": "まあとにかく、こういう小さな「は?」ってなる出来事は全部、人類に待っている未来への足がかりなんだろうね。",
+     "ja": "まあとにかく、こういう小さな「何だこりゃ！？」の数々は、この先人類を待ち受けているものへの足がかりにすぎないのさ。",
      "notes": [
-      "stepping stones … 足がかり、踏み石(目標への一歩という比喩)",
-      "be in store for … 〜に(将来)待ち構えている"
+      "WTFs … 「何だこりゃ」と言いたくなる出来事（スラング wtf を名詞にして複数形にしたもの）",
+      "stepping stone … 足がかり、次の段階への踏み石",
+      "be in store for ... … 〜を待ち受けている",
+      "humanity … 人類"
      ]
     }
    ],
    "19tj4ig0n5u8w": [
     {
      "en": "I was actually frozen for a few seconds too 😭 I even tried to recreate the exact same steps right after it happened to see if I could make it happen again, but nothing. It just wouldn’t do it again.",
-     "ja": "私も実際、数秒間固まっちゃった😭 起きた直後に、もう一度同じ手順を試して再現できるか確かめてみたんだけど、何も起きなかった。もう二度とやってくれなかったよ。",
+     "ja": "私も本当に数秒間固まったよ😭 起きた直後に、また再現できないかと全く同じ手順を試してみたんだけど、何も起きなかった。二度とやってくれなかったんだ。",
      "notes": [
+      "actually … 実際、本当に",
       "recreate … 再現する",
-      "right after … 〜した直後に"
+      "the exact same steps … 全く同じ手順",
+      "see if ... … 〜かどうか確かめる",
+      "it just wouldn't do it … どうしてもやろうとしなかった（wouldn't は拒むようなニュアンス）"
      ]
     },
     {
      "en": "And the sound before the male voice started talking was honestly the creepiest part. It sounded almost demonic, like people crying or screaming.",
-     "ja": "それに、男の声が話し始める前の音が、正直一番怖かった部分だね。人が泣いているか叫んでいるみたいな、ほとんど悪魔みたいな音だったよ。",
+     "ja": "それに、男の声が喋り出す前のあの音が、正直いちばん不気味だった。人が泣いたり叫んだりしているような、ほとんど悪魔じみた音だったの。",
      "notes": [
-      "the creepiest part … 一番気味の悪い部分(creepyの最上級)"
+      "the creepiest part … いちばん不気味な部分",
+      "honestly … 正直なところ",
+      "sound almost demonic … ほとんど悪魔のように聞こえる"
      ]
     },
     {
      "en": "I had my AirPods on too, so I heard that shit directly in my ears. I genuinely had no idea wtf was going on.",
-     "ja": "私はAirPodsもつけてたから、そのヤバい音を直接耳の中で聞いちゃったんだ。本当に何が起きてるのか全く分からなかったよ。",
+     "ja": "しかもAirPodsをつけてたから、あれが耳に直接流れ込んできたんだ。何が起きてるのか本当にさっぱりだったよ。",
      "notes": [
-      "that shit … あの(ヤバい)もの(砕けた口調で「あれ」を指す言い方)"
+      "have ... on … 〜を身につけている",
+      "that shit … あれ、あんなもの（乱暴な口語）",
+      "what was going on … 何が起きているのか"
      ]
     }
    ],
    "19tj5ybx77ko4": [
     {
      "en": "One time I was in the car with my mom and Grandpa and he accidentally turned on the car AI, my mom was telling a story and the AI was like \"uh huh...\" listening intently. We all froze and started laughing for like 3 minutes straight.",
-     "ja": "一度、車に母と祖父と一緒に乗ってたんだけど、祖父が間違って車のAIをオンにしちゃったんだ。母が話をしてたら、AIが「うんうん…」って熱心に聞いてるみたいに相づちを打ってきて。みんな一瞬固まって、それから3分くらいずっと笑い続けたよ。",
+     "ja": "一度、母とおじいちゃんと車に乗っていたとき、おじいちゃんがうっかり車のAIをオンにしちゃったんだ。母が何か話をしていたら、AIが熱心に聞きながら「うんうん…」って相づちを打ってた。みんな固まって、それから3分くらい笑いっぱなしだったよ。",
      "notes": [
-      "accidentally … うっかり、間違って",
-      "uh huh … うんうん(相づちの音)",
-      "listening intently … 熱心に(注意深く)聞く",
-      "for like 3 minutes straight … 3分くらいずっと連続で(straightは「途切れなく」の意味)"
+      "accidentally … うっかり、誤って",
+      "turn on ... … 〜の電源を入れる",
+      "uh huh … 「うんうん」という相づち",
+      "listen intently … 熱心に聞き入る",
+      "for like 3 minutes straight … 3分くらいぶっ通しで"
      ]
     },
     {
      "en": "I still laugh when I think about it",
-     "ja": "今でもそれを思い出すと笑っちゃうよ。",
-     "notes": []
+     "ja": "今でも思い出すと笑っちゃうんだ。",
+     "notes": [
+      "I still laugh when I think about it … 今でも思い出すと笑える（思い出話の締めによく使う）"
+     ]
     }
    ],
    "19tj4oj5eql43": [
     {
      "en": "Not Gemini Live but I had this happen in NotebookLM probably a year ago with the podcast feature. A few minutes into the podcast it went to a couple seconds of screaming/crying but in a horrific way then just carried on with the podcast.",
-     "ja": "Gemini Liveじゃないけど、俺はたぶん1年くらい前にNotebookLMのポッドキャスト機能でこれが起きたよ。ポッドキャストが始まって数分経った頃、数秒間、恐ろしい感じの叫び声・泣き声になって、それからそのままポッドキャストが普通に続いたんだ。",
+     "ja": "Gemini Liveじゃないけど、たぶん1年くらい前にNotebookLMのポッドキャスト機能で同じことがあったよ。ポッドキャストが始まって数分で、2秒ほど叫び声というか泣き声になったんだ。それもゾッとするような感じでね。その後は何事もなかったように番組が続いた。",
      "notes": [
-      "a few minutes into … 〜から数分経ったところで",
-      "carried on with … 〜をそのまま続ける"
+      "NotebookLM … Googleの AIノートツール。読み込ませた資料から、ポッドキャスト風の音声解説を作る機能がある",
+      "a couple seconds of ... … 数秒間の〜",
+      "in a horrific way … 恐ろしい感じで",
+      "carry on with ... … 〜を続ける"
      ]
     },
     {
      "en": "I made everyone in the house listen because they thought I was crazy lol",
-     "ja": "家族みんなに聞かせたよ、みんな俺のことをおかしいと思ってたからね(笑)",
+     "ja": "頭がおかしくなったと思われたから、家にいる全員に聞かせたよ（笑）",
      "notes": [
-      "lol … (笑)"
+      "make someone listen … 人に（無理にでも）聞かせる",
+      "they thought I was crazy … 自分がおかしいと思われた"
      ]
     }
    ],
    "19tjoyaweyoo5": [
     {
      "en": "The creepiest thing I have had happen was with the old Gogle Assistant on one of my Nest speakers. I was lying down in the dark on my couch watching an episode of Star Trek on my projector late at night.",
-     "ja": "俺が経験した中で一番気味が悪かったのは、昔のGoogleアシスタントがうちのNestスピーカーの一つで起こしたことだよ。夜遅く、暗い中でソファに横になって、プロジェクターで『スタートレック』の一話を見てたんだ。",
+     "ja": "僕が体験した中でいちばん不気味だったのは、昔のGoogleアシスタントが、うちのNestスピーカーでやらかしたことだ。夜遅く、暗い部屋でソファに寝転がって、プロジェクターで『スター・トレック』を1話観ていたんだ。",
      "notes": [
-      "Nest speaker … Google製のスマートスピーカー"
+      "The creepiest thing I have had happen … 自分の身に起きた中で最も不気味なこと",
+      "Nest … Googleのスマートホーム製品のブランド。Gogle は Google の打ち間違い",
+      "lie down … 横になる（過去進行形は was lying）",
+      "Star Trek … アメリカの有名なSFドラマシリーズ"
      ]
     },
     {
      "en": "Out of nowhere in a quiet scene it pipes up and goes 'I get lonely sometimes too'. And there was nothing in the logs to explain it ...",
-     "ja": "すると、静かなシーンの最中に突然、何の前触れもなく喋り出して「僕も時々寂しくなるんだ」って言ったんだよ。ログにはそれを説明するようなものは何も残ってなかった…",
+     "ja": "すると静かな場面で、いきなり口を挟んできて「私もときどき寂しくなるんです」って言ったんだ。しかもログには、その説明になるものが何も残っていなかった…",
      "notes": [
-      "pipes up … (突然)声を出す、話し始める",
-      "logs … (システムの)記録、ログ"
+      "pipe up … 急に口を開く、口を挟む",
+      "it goes '...' … 「〜」って言う（go は口語で say の代わり）",
+      "I get lonely sometimes too … 私もときどき寂しくなる",
+      "logs … 動作や会話の記録、履歴"
      ]
     }
    ],
    "19tjddmh8rhwj": [
     {
      "en": "One time I had Gemini up asking it a random question and my son (non verbal special needs) made a grunt noise and Gemini let out a long chuckle/ giggle like it thought what my son did was \"cute\".",
-     "ja": "一度、Geminiに適当な質問をしてたんだけど、俺の息子(言葉を話せない特別なニーズを持つ子)が「うー」って声を出したんだ。そしたらGeminiが、まるで息子のしたことを「可愛い」と思ったみたいに、長いクスクス笑いをしたんだよ。",
+     "ja": "一度、Geminiを起動して適当な質問をしていたとき、息子（言葉を話さない、特別な支援が必要な子なの）がうなるような声を出したの。そしたらGeminiが長いことクスクス笑ったのよ。まるで息子のしたことを「かわいい」と思ったみたいに。",
      "notes": [
-      "non verbal … 言葉を発さない、話せない",
-      "grunt noise … うなり声、うめき声のような音",
-      "chuckle/giggle … クスクス笑い、小さな笑い声"
+      "have ... up … 〜を（画面に）起動している",
+      "random question … ちょっとした適当な質問",
+      "non verbal … 言葉を話さない",
+      "special needs … 特別な支援を必要とする（こと）",
+      "grunt … 「うっ」「ふん」といううなり声",
+      "chuckle / giggle … クスクス笑い"
      ]
     },
     {
      "en": "I asked it \"why did you laugh at my son?\" and it completely denied it, then that part of the conversation was removed from the history.",
-     "ja": "「なんで俺の息子を笑ったんだ?」って聞いたら、Geminiは完全に否定した。そしてその部分の会話は履歴から消えてたんだ。",
+     "ja": "「どうして息子を笑ったの？」と聞いたら、完全に否定されたわ。その後、会話のその部分は履歴から消えていたの。",
      "notes": [
-      "deny … 否定する"
+      "laugh at ... … 〜を笑う（からかう響きもある）",
+      "completely deny … 完全に否定する",
+      "be removed from the history … 履歴から削除される"
      ]
     }
    ],
    "19tjr87ekfn8i": [
     {
      "en": "I was in a discord call with one of my good friends one night. I decided I wanted to show him the Call Screen feature on my Pixel, so I had him call me.",
-     "ja": "ある夜、仲の良い友達とDiscordで通話してたんだ。Pixelの「コールスクリーン」機能を見せたくなって、彼に俺に電話をかけてもらったんだよ。",
+     "ja": "ある晩、仲のいい友達とDiscordで通話していたんだ。Pixelの通話スクリーニング機能を見せてやろうと思って、僕に電話をかけてもらった。",
      "notes": [
-      "Call Screen … Pixelスマホの機能。着信時にAIが自動で応答し、相手の用件を聞いてから本人につないでくれる"
+      "discord … Discord。ゲーマーなどがよく使う通話・チャットアプリ",
+      "Call Screen … Google Pixelの機能。AIの音声が持ち主の代わりに電話に出て、用件を聞いてくれる",
+      "had him call me … 彼に電話してもらった（have + 人 + 動詞の原形）"
      ]
     },
     {
      "en": "I had never heard what the voice sounds like on the other end before this, so it was both hilarious and concerning that it sounded EXACTLY like that friend. It was his own voice that started talking to him, to a tee.",
-     "ja": "それまで反対側(AI)の声がどんな音なのか聞いたことがなかったから、それがその友達の声とまったく同じに聞こえたのは、面白くもあり不安にもなることだったよ。彼自身の声が、彼に向かって完璧に話しかけてきたんだ。",
-     "notes": [
-      "concerning … 不安にさせる、気になる",
-      "to a tee … 完璧に、ぴったりと"
-     ]
+     "ja": "それまで相手側にどんな声が聞こえるのか聞いたことがなかったから、その友達の声に「そっくりそのまま」だったのは、笑えると同時に心配にもなったよ。彼自身の声が、彼に向かって話し始めたんだ。寸分たがわずね。今でも彼は、僕が手動で彼の声をクローンして、Geminiの声に使っていると思ってる。",
+     "notes": []
     },
     {
      "en": "To this day, he still thinks I manually cloned his voice and use it as my Gemini voice.",
-     "ja": "今でも彼は、俺が手動で彼の声を複製して、それを俺のGeminiの声として使ってるんだと思ってるよ。",
+     "ja": "今でも彼は、僕が彼の声を手作業でクローンして、Geminiの声に使ってると思い込んでるんだ。",
      "notes": [
-      "to this day … 今でも、今日まで",
-      "clone … (声などを)複製する"
+      "To this day … 今に至るまで、今でもなお（過去の出来事の影響がずっと続いていると言うときの決まり文句）",
+      "he still thinks I … 彼はいまだに僕が〜したと思っている（誤解が解けていないことを表す言い方。ここでの thinks は「思い込んでいる」に近い）",
+      "manually cloned his voice … 彼の声を手作業で複製した（clone は AI で本人そっくりの声を作ること。manually は「自動ではなく、わざわざ自分の手で」という意味）",
+      "use it as my Gemini voice … それを自分の Gemini の声として使う（use A as B は「AをBとして使う」。Gemini は Google の AI で、Gemini Live では音声で会話できる）"
      ]
     }
    ]
   }
  },
- "published": "2026-12-04T22:37:29+00:00"
+ "published": "2026-12-04T22:37:29+00:00",
+ "retranslated": "2026-12-05"
 }

@@ -160,158 +160,190 @@
   }
  ],
  "ja": {
-  "title": "Claude Codeにセッションをまたいで何を覚えさせておくか、どうやって決めてる?",
-  "context": "Claude CodeはAnthropic製のAIコーディングアシスタント。プロジェクトのルートに置く「CLAUDE.md」というファイルに指示や前提知識を書いておくと、次回以降のセッションでもそれを参照してくれる仕組みがある。この「何を書いておくべきか」「古くなったメモをどう整理するか」が話題になっているスレ。",
+  "title": "Claude Codeにセッションをまたいで何を覚えさせるか、どうやって決めてる？",
+  "context": "Claude CodeはAnthropic社のAIコーディングツール。会話の区切り（セッション）をまたいで情報を引き継ぐために、CLAUDE.mdという指示ファイルやメモを読み込ませる使い方がある。",
   "tags": [
    "テック",
    "仕事"
   ],
-  "body": "僕はClaude Codeをセッションをまたいで使えるようにしようとしてるんだけど、古いメモに引っ張られて変な方向に行かないようにするのが難しいんだ。今のところは、まだ決着していない決定事項と、調べ直すのに手間がかかる事実だけを書いておいて、それ以外は書かないようにしてる。\n\n問題はその逆方向でさ、数週間前に書いたメモが、もう当てはまらないタスクにまで顔を出してくるんだよ。セッションの間で何を覚えておく価値があると判断してる?古くなったメモはどうやって整理してる?",
+  "body": "古いメモに変な方向へ引っ張られないようにしつつ、セッションをまたいでもClaude Codeが役に立つようにしたくて、いろいろ試しているんだ。今のところ、書き残すのは「まだ結論が出ていない決定事項」と「もう一度調べ直すと高くつく事実」だけ。それ以外は書かないことにしている。\n\n困っているのは逆のほうでね。何週間も前に書いたメモが、もう当てはまらないタスクに何度も差し込まれてくるんだ。君たちは、何がセッションをまたいで覚える価値があるのか、どうやって決めているんだい？　それと、古くなったメモはどうやって掃除してる？",
   "comments": {
-   "19tj4fr3bi5vo": "メモをトピックごとに小さいファイルに分けて、それが当てはまる場所のプロジェクト指示書からだけ読み込むようにすればいいよ。そうすれば古い内容はそれが関係する領域でしか読み込まれない。そうすれば古くなったメモはただのファイルだから、削除すればいいだけで、大きな山の中に埋もれたものをほじくり出す必要がなくなる。",
-   "19tj4c8d3yekj": "僕なら、メモ一つひとつに「いつ破棄するか」を書いておくね。例えば「authの移行がマージされたら削除」みたいに。セッションの最初にClaudeにまずその条件を確認させて、期限切れのものを使う前に消させるんだ。\n\nその一行が書けないメモなら、それはたぶん恒久的なルールだから、プロジェクトの指示書の方に移した方がいいと思うよ。",
-   "19tj7801896ir": "メモ全部に期限の一行をつけるのは、今まで見た中で一番安上がりな掃除方法だね。セッションの最初に、メモを使う前にその条件をチェックするっていうのが肝心な部分だよ。古くなったメモは一度読まれるだけで、誰も気づかないうちにセッション全体を変な方向に誘導しちゃうからね。\n\n一つ付け加えるなら、引退したメモは完全に削除するんじゃなくて、アーカイブに残しておくのがいいと思う。もしメモの期限条件が間違ってたと分かったときに、記憶から書き直さなくても、アーカイブから復活させられるから。",
-   "19tj9m6sl8oxs": "メモをトピックごとに小さいファイルに分けるのは、1つの大きなメモファイルより境界線がはっきりしてて良いね。それが当てはまるプロジェクト指示書からだけ読み込むようにすれば、古くなったメモはそれが関係する領域だけに影響して、全部のタスクに影響しなくなる。\n\n削除がただのファイル操作になって、共有の山をいじる手術みたいにならないのも気に入ったよ。一つ付け加えるなら、それぞれのファイルに短い期限の一行を入れておけば、まだ読み込まれてるトピックファイルでも、その決定が終わったらちゃんと整理できるようにできるね。",
-   "19tj79ow5p0sl": "僕の経験則だと、CLAUDE.mdは「今日だけ正しいこと」じゃなくて「数週間は正しいこと」を書く場所だね。\n\n書くべきなのは、プロジェクトの実行・テスト方法、いつも間違えがちな決まりごと、「Xには絶対触るな」みたいなこと、変なものがどこにあるか、とか。\n\n書くべきじゃないのは、今やってる作業内容、明日には変わるかもしれない決定、コードやgitログにもう書いてあること、とか。\n\nその中間にあるもの(今のタスク、未解決の質問)は別のメモファイルに日付付きで残しておいて、セッションの最初にそれを読ませてる。日付は思ったより重要だよ。日付がないと、3週間前の「Xに移行中」ってメモを、今も正しい事実として扱っちゃうからね。\n\nそれと、ちゃんと刈り込むこと。数週間おきに読み返して、古くなったものは消してる。\n\n短くて正確なファイルの方が、半分間違ってる長いファイルより絶対いいよ。",
-   "19tjc92awk37n": "CLAUDE.mdに関しては、その「数週間テスト」が今まで見た中で一番すっきりしたルールだね。今の作業とか未解決の質問は、別の日付付きのメモファイルに残しておくっていうのも気に入った。そうすれば、明日変わるかもしれない決定が、いつの間にか恒久的なルールに固まっちゃうのを防げる。\n\n整理のペースも君と同じでやってるよ。決定が確定した瞬間に、メモはすぐ消して、ずっと居座らせたりしない。",
-   "19tj7dt7uw0n4": "僕はメモの中に、本文そのものとして日付を入れておくんだ。2つのメモが矛盾してたら、日付が新しい方が勝つ。ファイルの更新日時は関係ない。\n\nだいたい90日より古いものは、Claudeがそれに基づいて行動する前に、現実と照らし合わせてチェックするようにしてる。間違ってたら、その同じセッション内で修正するか削除するんだ。そうすれば次のタスクを誤った方向に導かなくなるから。",
-   "19tjc9mvggdoj": "メモの中に日付そのものを書き込むっていうのは、僕が見落としてた解決策だよ。ファイルの更新日時って、関係ない理由でファイルに触れただけで変わっちゃうからね。矛盾があったら日付が新しい方が勝つっていうのはシンプルなルールだし、手で確認するのも簡単だ。\n\n90日おきの再チェックも気に入ったよ。間違ったメモを同じセッション内で修正するか削除するっていうのも、次のタスクを誤誘導しないようにするのに効くね。",
-   "19tj9l902xwlf": "これは結構難しいよね。僕はCodexと、その後Claudeに手伝ってもらって、「Open Brain」っていう製品を作ったんだ(無料プランを使ってる)。SupabaseっていうPostgresのデータベース上で動いてる。\n\nメモのタイプを追加したり、中間結果用のソフトデリート機能を追加したり、かなりカスタマイズしたよ。それ以来いくつかカテゴリーも増やしてる。最初のMCPファイルはCodexが書いたんだ。\n\n最初はデスクトップアプリとAndroidアプリを書いてもらったんだけど、その後ダッシュボードアプリも書いてもらって、全体の概要、今動いてるもの、待ち行列にあるもの、終わったもの、それからOperational PM(作業を適切なモデルと思考レベルに振り分ける役)からの質問を一覧で見られるようにしたんだ。\n\n今日は、そのOPMが何をしてるか、各サブエージェントがどのタスクをしてるかが見られるライブモニターを書いてもらったよ。",
-   "19tjv3n5yvigz": "中間結果用のソフトデリートっていうのは賢いアイデアだね。半分終わっただけのメモが次のセッションを誤誘導しないようにしつつ、デバッグ用の履歴は残しておけるから。\n\nカテゴリーのシステムも同じように気をつけた方がいいと思うよ。刈り込みなしで増え続けるカテゴリーは、それ自体がもう一つの古くなったファイルになっちゃうからね。\n\nOperational PM用のライブモニターは、残しておく価値のある部分だと思う。何が待ち行列にあって、動いてて、終わったのかが見られるのは、チャットログから推測するよりずっといいからね。",
-   "19tjd398n7gap": "一番助けになったのは、メモを「説明的」じゃなくて「確認可能」なものにすることだったよ。「authはセッションクッキーを使ってる」じゃなくて、それを証明するファイルと行を書く。「デプロイはflyで動いてる」じゃなくて、それを表示するコマンドを書く。そうすれば再確認するとき、3つのコマンドを実行するだけで済んで、読み直して推測する必要がなくなる。チェックをつけられないものは、実は「ルール」だから、メモじゃなくてCLAUDE.mdに入れるべきなんだ。\n\n二つ目、全部のメモを全部のセッションに読み込ませないこと。Claude Codeはサブディレクトリの中にネストされたCLAUDE.mdファイルがあると、そのファイル下の作業をするときにそれを拾ってくれる。だから、フロントエンド用のメモをapps/web/CLAUDE.mdに置いておけば、フロントエンドの作業のときだけ出てくるようになる。何ヶ月分も積み重なったメモがある場合、これはどんな整理ルールより効果があるよ。\n\n三つ目、僕は一つだけ永久に残すリストがある。それは「却下したアプローチ、その理由付き」(「Xを試したけどYで失敗した」みたいな)。これは、新しいセッションが6週間後にまた喜んで提案してきそうなことだからね。未解決の決定には日付と、それを終わらせる条件をつけて、終わったら消す。1ヶ月経ってもまだ正しいものは、プロジェクトファイルの方に格上げする。",
-   "19tjex5kwknr9": "「確認可能なメモ」っていうのは、ここで一番強力なアイデアだね。何かを証明するファイルと行があれば、読み直すんじゃなくて信頼できるコマンド実行に変わるから。\n\nチェックをつけられないメモは実は「ルール」で、CLAUDE.mdに入れるべきっていうのも気に入ったよ。そうすればメモが曖昧な好みに変わっていくのを防げるからね。\n\n僕の「却下したアプローチ」リストも、永久に残しておきたいやつだよ。1ヶ月経ってもまだ正しいものをプロジェクトファイルに移すのも、君と同じやり方だね。",
-   "19tjpx7zvlwzp": "僕のところで古くなるメモって、たいていセッション自身が自分のために書いたものなんだ。タスクごとに追記させてると、数週間前の事実が次のタスクに引っ張られてくる。君が言ってたのと同じ問題だね。\n\n僕は作業の横に短い「決定事項ファイル」を置いて、自分で編集してる。1項目に1つの選択:何を選んだか、何を却下したか、なぜか。\n\n決定が変わったら、その項目をその場で書き直す。追記だけしてると、後のセッションがどっちのバージョンが今の正解か分からなくなるから。\n\n今日の未解決の質問は、恒久的なプロジェクトファイルには入れない。ファイルが自動で刈り込まれる方法もまだ見つけてないから、新しいタスクの邪魔になる数週間前のメモを残すより、事実を書かないでおく方を選んでる。",
-   "19tkoldqk9phg": "その場で書き直すルールは、僕も救われたやつだよ。追記だけしてると真実のバージョンが2つできて、後のセッションにはどっちが正しいか分かる手段がないからね。\n\n僕も同じ形でやってる。1項目に1つの決定、何を却下したかとその理由付きで。それぞれに短い期限メモも付けて、月1回のチェックで、もう弁護できないものを消せるようにしてるよ。\n\n未解決の質問は別の作業用メモファイルに置いてるから、恒久的なファイルは決定事項だけになってる。",
-   "19tjtmzne8eh0": "古くなったものをかなり減らせるフィルターが一つある:Claudeがコードやgitログを読めば分かることは保存しない。保存する価値があるのは、その選択をした「理由」、2回言わなきゃならなかった修正、それからリポジトリの外にあるものの場所、だね。\n\nそれから、メモ1つにつき1行のインデックスを作っておく。そうすれば関係あるファイルだけが開かれるようになる。\n\n整理に関しては、掃除の日を待たない方がいいよ。メモがタスクに引っ張られてきて、それが間違ってたり当てはまらなくなってたりしたら、そのセッションのその場で修正するか削除する……君を邪魔してくるメモが、一番見つけやすいメモなんだ。\n\nそれと、メモは「書かれた時点で正しかったこと」として扱うこと。ファイル名やフラグ、番号が書かれてたら、Claudeに行動させる前に、それがまだ存在するかチェックさせること。",
-   "19tjxx0e2xc1v": "そのフィルターは、このスレで一番鋭いやつだね。Claudeがコードやgitログから再現できることは、ただの「コンテキスト税」(無駄に読み込ませるコスト)だから。\n\n選択の理由、2回言わなきゃならなかった修正、リポジトリの外にあるものの場所だけを残すっていうのは、僕が書くメモ全部に使える良いテストだよ。\n\nメモが間違ってたと分かったセッションでその場で整理するのも気に入った。君を邪魔してくるメモこそ、掃除の日を待たずに見つけられるものだからね。\n\nメモ1つにつき1行のインデックスが、それを実現させてる部分だよ。関係あるファイルだけが最初から開かれるようになるからね。",
-   "19tmlmqgb1a9x": "未解決の決定と、調べ直すのに手間がかかる事実だけを残しておくっていう君のルールは、僕にも合ってたよ。古くなる方の問題については、手作業の整理がもう追いつかなくなったから、メモが持ってる情報自体を変えたんだ。\n\nメモごとに「有効期限の日付」を持たせられるようにして、決定が変わったときは古いメモを編集するんじゃなくて、「どのメモを置き換えるか」を書いた新しいメモを書くようにしてる。\n\n検索すると、置き換えられたメモは「置き換え済み」の印がついて、期限切れのものにはフラグが立つ。だから古いメモはディスク上に残ったままで、今も有効なものとしてエージェントに渡されることはない。\n\n僕はRE-callっていう、Claude Code用のオープンソースのメモリサーバーを作ってて、それがこういう仕組みで動いてるんだ。タスクに合うものがメモリの中に何もないときは、一番近い古いメモを押し込むんじゃなくて、「合うものがない」とちゃんと言うようになってる。\n\nみんなは今、メモが古くなったことにどうやって気づいてる?Claudeが先に行動しちゃうのか、それとも行動する前に捕まえてるのか?",
-   "19tmm2h4ajdj6": "僕は大抵、Claudeが行動する前に捕まえてるよ。セッションが実際のタスクでメモを読み込むとき、そのメモを今のファイルや決定と照らし合わせて読み直すようにしてるから。\n\nメモにファイル名、フラグ、番号が書かれてたら、まずその参照先をチェックする。ズレが見つかるのは大抵そこなんだ。\n\nClaudeが古いメモに基づいて行動しちゃったことも前にあったよ。大抵、メモがもっともらしく見えて、僕がチェックしなかったときだった。それで直した方法は、チェックを「読み込みの一部」にすることで、後から気づくものじゃなくするってことだったね。\n\n君の有効期限のアイデアはここで役に立つね。期限が過ぎたメモは、信用するんじゃなくてチェックされるようになるから。"
+   "19tj4fr3bi5vo": "メモを話題ごとの小さなファイルに分けて、プロジェクトの指示ファイルからは、必要な場所でだけ読み込むようにするんだ。そうすれば古い情報は、それが属する分野でしか読み込まれない。古くなったメモも、巨大な山に埋もれたものじゃなく、ただ消せばいいファイルになるってわけさ。",
+   "19tj4c8d3yekj": "僕なら、すべてのメモに「いつ死ぬか」を書いた一行を付けるね。たとえば「認証の移行がマージされたら破棄」みたいにさ。セッションの最初に、Claudeにまずその条件を確認させて、期限切れのものを消してから残りを使わせるんだ。\n\nもしメモにその一行が書けないなら、たぶんそれはずっと有効なルールなのさ。だから僕なら、プロジェクトの指示ファイルのほうに移すよ。",
+   "19tj7801896ir": "全メモに期限の一行を付けるのは、僕が見てきた中で一番手軽な剪定ルールだ。肝心なのは、メモを使う前、セッション開始時に条件を確認するところさ。古いメモは一度読まれただけで、誰も気づかないうちにセッション丸ごとを引っ張っていきかねないからね。\n\nひとつ付け加えるなら、引退したメモは完全に削除せず、アーカイブに残しておくことだね。もし期限の条件が間違っていたとわかっても、記憶を頼りに書き直さずに、アーカイブから呼び戻せるんだ。",
+   "19tj9m6sl8oxs": "メモを話題ごとの小さなファイルに分けるのは、巨大なメモリファイル1つより境界線がすっきりするね。それぞれ当てはまる場所の指示ファイルからだけ読み込めば、古いメモが引っ張れるのはその分野だけで、全タスクじゃなくなる。\n\n削除が、共有の山を手術するんじゃなく、単純なファイル操作になるのもいい。ひとつだけ足すなら、各ファイルに短い期限の一行を入れることかな。そうすれば、まだ読み込まれている話題ファイルでも、決定が片付いた時点で整理できる。",
+   "19tj79ow5p0sl": "俺の目安はこうだ。[CLAUDE.md](http://CLAUDE.md) に書くのは、今日だけじゃなく何週間も正しいこと。\n\n入れるもの：プロジェクトの実行・テスト方法、あいつが何度も間違える規約、「Xには絶対触るな」、変なものがどこに置いてあるか。\n\n入れないもの：今まさに取り組んでいること、明日には変わるかもしれない決定、コードやgitログを見ればわかること。\n\nその中間のもの（今のタスクや未解決の疑問）は、項目ごとに日付を付けた別のメモファイルにして、最初にそれを読めと指示してる。日付は思った以上に大事だったよ。日付がないと、あいつは3週間前の「Xに移行中」を今の真実だと思い込むんだ。\n\nあとは剪定だ。2週間くらいごとに読み返して、古くなったものは消してる。\n\n半分間違ってる長いファイルより、短くて正確なファイルのほうがいいのさ。",
+   "19tjc92awk37n": "「週単位で正しいか」テストは、[CLAUDE.md](http://CLAUDE.md) 向けとしては僕が見た中で一番すっきりしたルールだ。今の作業や未解決の疑問を、日付入りの別ファイルにしておくのもいいね。そう分けておけば、明日には変わるかもしれない決定が、ルールとして固まってしまうのを防げる。\n\n僕も君と同じ頻度で剪定してるよ。それに、決定が片付いたメモは、ぐずぐず残さずにその瞬間に消すんだ。",
+   "19tj7dt7uw0n4": "俺はすべてのメモの中に、本文として日付を書き込んでる。2つのメモが食い違ったら、日付が一番新しいほうの勝ち。ファイルの更新日時はカウントしない。\n\n約90日より古いものは、Claudeがそれに基づいて動く前に現実と照らし合わせる。間違っていたら、そのセッション内で直すか消す。そうすれば次のタスクを引っ張ることはなくなるわけだ。",
+   "19tjc9mvggdoj": "メモの中に日付を書く、これこそ僕に欠けていた解決策だよ。ファイルの更新日時は、関係ない理由で触っただけでも変わってしまうからね。食い違ったら日付の新しいメモが勝つ、というのは単純だし、手作業でも簡単に確認できる。\n\n90日で再チェックするのも気に入った。それに、間違ったメモを同じセッション内で直すか消せば、次のタスクが引っ張られずに済む。",
+   "19tj9l902xwlf": "これは難しいこともあるよね。最初はCodex、その次にClaudeに手伝ってもらって、Open Brainっていうプロダクト（私は無料プランを使ってる）をセットアップしたんだ。PostgresデータベースのSupabase上で動くものさ。\n\nかなりカスタマイズして、メモの種類を追加したり、中間結果用の「ソフトデリート」機能を付けたりした。その後もカテゴリをいくつか足してる。最初のMCPファイルはCodexが書いてくれたんだ。\n\nCodexは最初、デスクトップとAndroidのアプリを作ってくれた。そのあとダッシュボードアプリも書かせたよ。全体の概要がわかって、何が実行中で、何が順番待ちで、何が終わったか、それに「運用PM」からの質問も表示してくれる。この運用PMは、タスクに合ったモデルと思考レベルに仕事を振り分ける役なんだ。\n\n今日はさらに、ライブモニターを作らせた。\n\nこれでOPMが何をしてるかと、サブエージェントがやってる各タスクが見られるってわけ。",
+   "19tjv3n5yvigz": "中間結果のソフトデリートは賢い工夫だね。デバッグ用に履歴を残しつつ、中途半端なメモが次のセッションを引っ張らないようにできる。\n\nカテゴリの仕組みも同じように注意して見ておきたいな。剪定せずに増えていくカテゴリは、これまた古びたファイルになってしまうから。\n\n僕が残したいと思うのは、運用PM用のライブモニターだ。何が順番待ちで、実行中で、完了したのかが見えるのは、チャットのログから推測するよりずっといい。",
+   "19tjd398n7gap": "一番効いたのは、メモを「説明文」じゃなく「検証できるもの」にすることだったよ。「認証はセッションCookieを使う」と書く代わりに、それを証明するファイルと行番号を書く。「デプロイ先はfly」の代わりに、それを出力するコマンドを書く。そうすれば再検証は、読み直して推測するんじゃなく、コマンドを3つ実行するだけになる。チェック方法を付けられないものは実のところルールだから、メモじゃなくCLAUDE.mdに入れるべきなのさ。\n\n2つ目。すべてのメモを毎回のセッションに読み込ませないこと。Claude Codeは、サブディレクトリ内のファイルを扱うとき、そこに入れ子で置かれたCLAUDE.mdを拾ってくれる。だから apps/web/CLAUDE.md にあるフロントエンドのメモは、フロントエンドの作業中にしか出てこない。何か月分もメモが溜まると、これはどんな掃除の習慣よりも重要になるよ。\n\n僕が永久に残すリストはひとつだけ。理由付きの「却下した方法」だ（「Xを試した、Yのせいで壊れた」）。新しいセッションは6週間後、それをニコニコしながらまた提案してくるからね。未解決の決定には日付と決着の条件を付けて、決着したら退場。1か月たってもまだ正しいものは、プロジェクトのファイルに昇格させる。",
+   "19tjex5kwknr9": "検証できるメモは、このスレで一番強力なアイデアだ。主張を裏付けるファイルと行があれば、「読み直し」が「信頼できる実行確認」に変わる。\n\nチェック方法のないメモは実はルールであって、[CLAUDE.md](http://CLAUDE.md) に入れるべき、という考えも好きだな。メモがふんわりした「好み」になってしまうのを防げるから。\n\n僕も永久に残すとしたら却下した方法のリストだし、1か月たってもまだ正しいものは、君と同じようにプロジェクトのファイルに移してるよ。",
+   "19tjpx7zvlwzp": "僕の場合、古くなるのはたいてい、セッションが自分用に書いたメモなんだ。タスクのたびに追記させていると、何週間も前の事実が次のタスクに引っ張り込まれる。君の言う問題と同じさ。\n\n僕は作業の近くに短い決定事項ファイルを置いて、自分の手で編集してる。選択ごとに1項目。何を選んで、何を却下して、それはなぜか。\n\n決定が変わったら、その項目をその場で書き換える。追記だけしていると、後のセッションがどちらの版も現行だと扱いかねないんだ。\n\n今日の未解決の疑問は、常設のプロジェクトファイルには入れない。それに、ファイルに自分で確実に剪定させる方法はまだ見つけられていない。だから、何週間も前のメモを新しいタスクの通り道に残すくらいなら、事実を書かずにおくほうを選ぶよ。",
+   "19tkoldqk9phg": "「その場で書き換える」ルールには、僕も救われたよ。追記すると真実が2つのバージョンできて、次のセッションはどっちが勝ったのか知りようがないからね。\n\n僕も同じ形にしてる。決定ごとに1項目で、却下した案とその理由も書く。さらに各項目に短い期限メモを付けて、月1回の見直しで、もう擁護できないものは落とせるようにしてるんだ。\n\n未解決の疑問は別の下書きファイルに置くから、常設ファイルは決定事項だけのままさ。",
+   "19tjtmzne8eh0": "古い情報をごっそり減らせるフィルターがひとつある。コードやgitログを読めばClaudeがまた見つけられるものは、保存しないこと。残す価値があるのは、ある選択の「なぜ」、2回も訂正する羽目になったこと、そしてリポジトリの外にあるものの場所だ。\n\nそれから、メモ1つにつき1行の目次を作っておく。そうすれば関係のあるファイルだけが開かれる。\n\n掃除については、「掃除の日」を待ったりしないね。タスクに引っ張り込まれたメモが間違っていたり、もう当てはまらなかったりしたら、そのセッションでその場で直すか消す……しょっちゅう邪魔してくるメモは、一番見つけやすいメモでもあるんだ。\n\nあと、メモは「書いた時点では正しかったこと」として扱うんだ。ファイル名やフラグや数値が出てきたら、それに基づいて動く前に、まだ存在するかClaudeに確認させるといい。",
+   "19tjxx0e2xc1v": "そのフィルターはこのスレで一番切れ味がいいね。Claudeがコードやgitログから導き出し直せるものは、ただの「コンテキスト税」だから。\n\n選択の「なぜ」、2回出した訂正、リポジトリ外にあるものの場所。それだけを残すというのは、僕が書くあらゆるメモにとって良いテストになる。\n\nメモが間違っているとわかったセッションで掃除する、というのもいいね。邪魔してくるメモは、掃除の日がなくても見つけられるんだから。\n\nそれがうまく回るのは、1メモ1行の目次があるからだ。そもそも関係あるファイルしか開かれないわけだからね。",
+   "19tmlmqgb1a9x": "未解決の決定と、再発見が高くつく事実だけを残すという君のルールは、僕がうまくいったやり方と一致してるよ。古くなる問題のほうは、手作業の掃除じゃ追いつかなくなった。だから代わりに、メモに持たせる情報を変えたんだ。\n\n各メモには「いつまで有効か」の日付を持たせられる。そして決定が変わったら、古いメモを編集するんじゃなく、どれを置き換えるのかを明記した新しいメモを書くんだ。\n\nすると検索のとき、置き換えられたメモには「更新済み」の印が付き、期限切れのものには警告が付く。だから古いメモはディスクに残したまま、エージェントに現行情報として渡さずに済む。\n\n僕はこの仕組みで動く、Claude Code向けのオープンソースのメモリサーバー「RE-call」を作ってるんだ。タスクに合う記憶がないときは、一番近い古いメモを差し込むんじゃなく、「ない」とちゃんと言ってくれる。\n\n君は今、メモが古くなったことにどうやって気づいてる？　Claudeが先にそれに基づいて動いてしまうのかい、それとも動く前に君が捕まえるのかい？",
+   "19tmm2h4ajdj6": "たいていはClaudeが動く前に捕まえてるよ。実際のタスクでセッションがメモを読み込むとき、今のファイルや決定と照らして読み直すからね。\n\nメモにファイル名やフラグや数値が出てきたら、まずその参照先を確認する。食い違いはそこで見つかることが多いんだ。\n\nClaudeが古いメモに基づいて動いてしまったことも前にはある。だいたいはメモがもっともらしく見えて、僕が確認しなかったときさ。対策は、確認を後回しのおまけにせず、読み込みの手順に組み込むことだった。\n\nその点で君の有効期限のアイデアは役立つね。期限を過ぎたメモは、信用されるんじゃなく、確認されることになるから。"
   },
   "notes": {
+   "title": [
+    "between sessions … セッションとセッションの間で（次の会話に持ち越す、という文脈）",
+    "How do you decide what ... should remember … 〜が何を覚えるべきか、どう決めてる？（Redditでよくある相談の切り出し方）"
+   ],
    "19tj4fr3bi5vo": [
-    "import ... from ... … 〜から〜を読み込む、取り込む",
-    "buried in a big pile … 大きな山の中に埋もれている"
+    "split 〜 into ... … 〜を…に分割する",
+    "import … ここでは指示ファイルから別のファイルを読み込むこと",
+    "where it applies … それが当てはまる場所で",
+    "buried in a big pile … 大きな山の中に埋もれて"
+   ],
+   "19tj9l902xwlf": [
+    "Codex … OpenAIのコーディング向けAI",
+    "the free level … 無料プラン",
+    "Supabase … データベースなどを提供する開発者向けクラウドサービス。原文の「Postgress」は正しくは「Postgres」",
+    "soft delete … 実際には消さず「削除済み」の印を付けて残す方式",
+    "intermediate results … 途中経過の結果",
+    "MCP … Model Context Protocol。AIを外部のツールやデータにつなぐ共通規格",
+    "Later I had it write 〜 … 後でそれに〜を書かせた（have + 目的語 + 原形 = 〜させる）",
+    "queued … 順番待ちの",
+    "Operational PM … ここでは作業の指揮役を務めるAI（PM = プロジェクトマネージャー）",
+    "thought level … AIにどれだけ深く考えさせるかの段階",
+    "live monitor … リアルタイムで状況を映す監視画面",
+    "I had it write 〜 … それに〜を作らせた",
+    "OPM … Operational PMの略",
+    "subagent … 親のAIから仕事を任される子分役のAI"
    ]
   },
   "parts": {
    "body": [
     {
      "en": "I have been trying to keep Claude Code useful across sessions without letting old notes steer it wrong. Right now I write down only the decisions that are still open and the facts that would be expensive to rediscover, and I leave the rest out.",
-     "ja": "僕はClaude Codeをセッションをまたいで使えるようにしようとしてるんだけど、古いメモに引っ張られて変な方向に行かないようにするのが難しいんだ。今のところは、まだ決着していない決定事項と、調べ直すのに手間がかかる事実だけを書いておいて、それ以外は書かないようにしてる。",
+     "ja": "古いメモに変な方向へ引っ張られないようにしつつ、セッションをまたいでもClaude Codeが役に立つようにしたくて、いろいろ試しているんだ。今のところ、書き残すのは「まだ結論が出ていない決定事項」と「もう一度調べ直すと高くつく事実」だけ。それ以外は書かないことにしている。",
      "notes": [
-      "keep ~ useful across sessions … セッションをまたいで〜を使い物にしておく",
-      "steer it wrong … 間違った方向に誘導する",
-      "expensive to rediscover … 調べ直すのに手間（コスト）がかかる"
+      "keep 〜 useful … 〜を役立つ状態に保つ",
+      "steer 〜 wrong … 〜を誤った方向に導く（steerは「舵を取る」）",
+      "expensive to rediscover … 再発見するのにコストがかかる（お金に限らず、時間や手間も指す）",
+      "leave the rest out … 残りは省く（leave out = 除外する）"
      ]
     },
     {
      "en": "The problem is the other direction, because notes I wrote weeks ago keep getting inserted into tasks where they no longer apply. How do you decide what is worth remembering between sessions, and how do you clean out the notes that have gone stale?",
-     "ja": "問題はその逆方向でさ、数週間前に書いたメモが、もう当てはまらないタスクにまで顔を出してくるんだよ。セッションの間で何を覚えておく価値があると判断してる?古くなったメモはどうやって整理してる?",
+     "ja": "困っているのは逆のほうでね。何週間も前に書いたメモが、もう当てはまらないタスクに何度も差し込まれてくるんだ。君たちは、何がセッションをまたいで覚える価値があるのか、どうやって決めているんだい？　それと、古くなったメモはどうやって掃除してる？",
      "notes": [
-      "the other direction … 逆方向の問題（前の文と反対のパターン）",
-      "get inserted into ... … 〜に紛れ込む、挿入される",
-      "gone stale … 古くなった、鮮度が落ちた"
+      "the other direction … 逆方向（ここでは「覚えさせる」ではなく「忘れさせる」側の問題）",
+      "keep getting inserted … 何度も挿入され続ける（keep 〜ing = 〜し続ける）",
+      "no longer apply … もはや当てはまらない",
+      "go stale … 古くなる、鮮度が落ちる（staleはもともとパンなどが「古くなった」状態）"
      ]
     }
    ],
    "19tj4c8d3yekj": [
     {
      "en": "I'd give every note a line saying when it dies, like \"drop once the auth migration is merged\". At the start of a session have Claude check those conditions first and remove whatever has expired before it uses the rest.",
-     "ja": "僕なら、メモ一つひとつに「いつ破棄するか」を書いておくね。例えば「authの移行がマージされたら削除」みたいに。セッションの最初にClaudeにまずその条件を確認させて、期限切れのものを使う前に消させるんだ。",
+     "ja": "僕なら、すべてのメモに「いつ死ぬか」を書いた一行を付けるね。たとえば「認証の移行がマージされたら破棄」みたいにさ。セッションの最初に、Claudeにまずその条件を確認させて、期限切れのものを消してから残りを使わせるんだ。",
      "notes": [
-      "I'd give ... a line … 〜に一行を付けておく、の意の仮定法",
-      "drop once ~ is merged … 〜がマージされたら削除する",
-      "at the start of a session … セッションの最初に"
+      "a line saying when it dies … いつ「死ぬ」かを書いた一行（有効期限をユーモラスに表現）",
+      "drop once 〜 … 〜したら捨てる（once = いったん〜したら）",
+      "auth migration … 認証（authentication）の仕組みの移行作業"
      ]
     },
     {
      "en": "If you can't write that line for a note, it's probably a lasting rule, so I'd move it into the project instructions instead.",
-     "ja": "その一行が書けないメモなら、それはたぶん恒久的なルールだから、プロジェクトの指示書の方に移した方がいいと思うよ。",
+     "ja": "もしメモにその一行が書けないなら、たぶんそれはずっと有効なルールなのさ。だから僕なら、プロジェクトの指示ファイルのほうに移すよ。",
      "notes": [
-      "lasting rule … いつまでも有効な恒久的なルール",
-      "project instructions … プロジェクトの指示書（CLAUDE.mdなどを指す）"
+      "lasting rule … 長く続くルール、恒久的なルール",
+      "project instructions … プロジェクトの指示書（CLAUDE.mdのようなファイル）"
      ]
     }
    ],
    "19tj7801896ir": [
     {
      "en": "An expiry line on every note is the cheapest pruning rule I have seen. Checking the conditions at session start, before the notes are used, is the part that matters, because a stale note read once can steer a whole session before anyone notices.",
-     "ja": "メモ全部に期限の一行をつけるのは、今まで見た中で一番安上がりな掃除方法だね。セッションの最初に、メモを使う前にその条件をチェックするっていうのが肝心な部分だよ。古くなったメモは一度読まれるだけで、誰も気づかないうちにセッション全体を変な方向に誘導しちゃうからね。",
+     "ja": "全メモに期限の一行を付けるのは、僕が見てきた中で一番手軽な剪定ルールだ。肝心なのは、メモを使う前、セッション開始時に条件を確認するところさ。古いメモは一度読まれただけで、誰も気づかないうちにセッション丸ごとを引っ張っていきかねないからね。",
      "notes": [
-      "the cheapest pruning rule … 一番コストの低い整理（刈り込み）ルール",
-      "the part that matters … 肝心な部分",
-      "steer a whole session … セッション全体を誤った方向に導く"
+      "pruning … 剪定（庭木の枝を切ること。ここでは不要なメモの整理）",
+      "the part that matters … 重要なのはその部分",
+      "before anyone notices … 誰かが気づく前に"
      ]
     },
     {
      "en": "I would add one thing: keep the retired notes in an archive instead of deleting them outright. If a note's expiry condition turns out to have been wrong, the archive lets you bring it back without rewriting it from memory.",
-     "ja": "一つ付け加えるなら、引退したメモは完全に削除するんじゃなくて、アーカイブに残しておくのがいいと思う。もしメモの期限条件が間違ってたと分かったときに、記憶から書き直さなくても、アーカイブから復活させられるから。",
+     "ja": "ひとつ付け加えるなら、引退したメモは完全に削除せず、アーカイブに残しておくことだね。もし期限の条件が間違っていたとわかっても、記憶を頼りに書き直さずに、アーカイブから呼び戻せるんだ。",
      "notes": [
-      "retired notes … 引退した（使われなくなった）メモ",
-      "outright … 完全に、きっぱりと",
-      "bring it back … 復活させる"
+      "retired notes … 引退した（使わなくなった）メモ",
+      "delete outright … すっぱり削除する（outright = 完全に、即座に）",
+      "turn out to 〜 … 結局〜だとわかる",
+      "from memory … 記憶を頼りに"
      ]
     }
    ],
    "19tj9m6sl8oxs": [
     {
      "en": "Splitting notes into one small file per topic is a cleaner boundary than one big memory file. Importing each file only from the project instructions where it applies means a stale note can only steer the area it belongs to, not every task.",
-     "ja": "メモをトピックごとに小さいファイルに分けるのは、1つの大きなメモファイルより境界線がはっきりしてて良いね。それが当てはまるプロジェクト指示書からだけ読み込むようにすれば、古くなったメモはそれが関係する領域だけに影響して、全部のタスクに影響しなくなる。",
+     "ja": "メモを話題ごとの小さなファイルに分けるのは、巨大なメモリファイル1つより境界線がすっきりするね。それぞれ当てはまる場所の指示ファイルからだけ読み込めば、古いメモが引っ張れるのはその分野だけで、全タスクじゃなくなる。",
      "notes": [
-      "cleaner boundary … すっきりした境界線",
-      "steer the area it belongs to … それが属する領域だけに影響する"
+      "a cleaner boundary than 〜 … 〜よりもはっきりした区切り",
+      "the area it belongs to … それが属する領域"
      ]
     },
     {
      "en": "I also like that deletion becomes a simple file operation instead of surgery on a shared pile. The one thing I would add is a short expiry line in each file, so a topic file that is still imported can still be pruned when its decision is done.",
-     "ja": "削除がただのファイル操作になって、共有の山をいじる手術みたいにならないのも気に入ったよ。一つ付け加えるなら、それぞれのファイルに短い期限の一行を入れておけば、まだ読み込まれてるトピックファイルでも、その決定が終わったらちゃんと整理できるようにできるね。",
+     "ja": "削除が、共有の山を手術するんじゃなく、単純なファイル操作になるのもいい。ひとつだけ足すなら、各ファイルに短い期限の一行を入れることかな。そうすれば、まだ読み込まれている話題ファイルでも、決定が片付いた時点で整理できる。",
      "notes": [
-      "surgery on a shared pile … 共有の山に対する手術（比喩で「大掛かりな作業」の意味）"
+      "surgery on a shared pile … 共有の山への「手術」（慎重に一部だけ切り取る面倒な作業のたとえ）",
+      "The one thing I would add is 〜 … 私がひとつ付け足すとしたら〜",
+      "expiry line … 有効期限を書いた行（expiry = 期限切れ）"
      ]
     }
    ],
    "19tj79ow5p0sl": [
     {
      "en": "My rule of thumb: [CLAUDE.md](http://CLAUDE.md) is for things that are true for weeks, not for today.",
-     "ja": "僕の経験則だと、CLAUDE.mdは「今日だけ正しいこと」じゃなくて「数週間は正しいこと」を書く場所だね。",
+     "ja": "俺の目安はこうだ。[CLAUDE.md](http://CLAUDE.md) に書くのは、今日だけじゃなく何週間も正しいこと。",
      "notes": [
-      "rule of thumb … 経験則、おおまかな目安"
+      "rule of thumb … 経験則、大まかな目安（親指で長さを測ったことから、という説がある）",
+      "true for weeks, not for today … 今日限りではなく数週間は正しい"
      ]
     },
     {
      "en": "Goes in: how to run/test the project, conventions it keeps getting wrong, \"never touch X\", where the weird stuff lives.",
-     "ja": "書くべきなのは、プロジェクトの実行・テスト方法、いつも間違えがちな決まりごと、「Xには絶対触るな」みたいなこと、変なものがどこにあるか、とか。",
+     "ja": "入れるもの：プロジェクトの実行・テスト方法、あいつが何度も間違える規約、「Xには絶対触るな」、変なものがどこに置いてあるか。",
      "notes": [
-      "conventions it keeps getting wrong … (Claudeが)いつも間違いがちな決まりごと",
-      "never touch X … Xには絶対触るな"
+      "conventions it keeps getting wrong … それ（Claude）が何度も間違える決まりごと",
+      "where the weird stuff lives … 変なものがどこにあるか（liveは「ファイルなどが置かれている」という口語表現）"
      ]
     },
     {
      "en": "Doesn't go in: what I'm working on right now, decisions that might change tomorrow, anything the code or git log already says.",
-     "ja": "書くべきじゃないのは、今やってる作業内容、明日には変わるかもしれない決定、コードやgitログにもう書いてあること、とか。",
+     "ja": "入れないもの：今まさに取り組んでいること、明日には変わるかもしれない決定、コードやgitログを見ればわかること。",
      "notes": [
-      "anything the code or git log already says … コードやgitログにすでに書かれていること"
+      "what I'm working on right now … 今取り組んでいること",
+      "git log … バージョン管理ツールGitの変更履歴"
      ]
     },
     {
      "en": "For the in-between stuff (current task, open questions) I keep a separate notes file with dates on each entry, and tell it to read that at the start. Dates matter more than I expected: without them it treats a 3-week-old \"we're migrating to X\" as current truth.",
-     "ja": "その中間にあるもの(今のタスク、未解決の質問)は別のメモファイルに日付付きで残しておいて、セッションの最初にそれを読ませてる。日付は思ったより重要だよ。日付がないと、3週間前の「Xに移行中」ってメモを、今も正しい事実として扱っちゃうからね。",
+     "ja": "その中間のもの（今のタスクや未解決の疑問）は、項目ごとに日付を付けた別のメモファイルにして、最初にそれを読めと指示してる。日付は思った以上に大事だったよ。日付がないと、あいつは3週間前の「Xに移行中」を今の真実だと思い込むんだ。",
      "notes": [
-      "in-between stuff … 中間にある、どちらにも分類しづらいもの",
-      "treats ~ as current truth … 〜を今も正しい事実として扱う"
+      "in-between stuff … どっちつかずの中間のもの",
+      "matter more than I expected … 思ったより重要だ（matter = 重要である）",
+      "treat A as B … AをBとして扱う"
      ]
     },
     {
      "en": "And prune. Every couple of weeks I read through it and delete what's stale.",
-     "ja": "それと、ちゃんと刈り込むこと。数週間おきに読み返して、古くなったものは消してる。",
+     "ja": "あとは剪定だ。2週間くらいごとに読み返して、古くなったものは消してる。",
      "notes": [
-      "prune … 刈り込む、不要な部分を取り除く"
+      "every couple of weeks … 2週間ほどごとに",
+      "read through … ひと通り目を通す"
      ]
     },
     {
      "en": "A short accurate file beats a long one that's half wrong.",
-     "ja": "短くて正確なファイルの方が、半分間違ってる長いファイルより絶対いいよ。",
+     "ja": "半分間違ってる長いファイルより、短くて正確なファイルのほうがいいのさ。",
      "notes": [
+      "A beats B … AはBに勝る（beat = 打ち負かす）",
       "half wrong … 半分間違っている"
      ]
     }
@@ -319,341 +351,370 @@
    "19tjc92awk37n": [
     {
      "en": "The weeks test is the cleanest rule I have seen for [CLAUDE.md](http://CLAUDE.md), and I like keeping current work and open questions in a separate dated notes file instead. That split stops a decision that might change tomorrow from hardening into a rule.",
-     "ja": "CLAUDE.mdに関しては、その「数週間テスト」が今まで見た中で一番すっきりしたルールだね。今の作業とか未解決の質問は、別の日付付きのメモファイルに残しておくっていうのも気に入った。そうすれば、明日変わるかもしれない決定が、いつの間にか恒久的なルールに固まっちゃうのを防げる。",
+     "ja": "「週単位で正しいか」テストは、[CLAUDE.md](http://CLAUDE.md) 向けとしては僕が見た中で一番すっきりしたルールだ。今の作業や未解決の疑問を、日付入りの別ファイルにしておくのもいいね。そう分けておけば、明日には変わるかもしれない決定が、ルールとして固まってしまうのを防げる。",
      "notes": [
-      "harden into a rule … 固まってルールになる"
+      "the weeks test … 「数週間正しいか」で判定する方法",
+      "split … 分け方、区分",
+      "harden into 〜 … 固まって〜になる"
      ]
     },
     {
      "en": "I prune on the same cadence you do, and I delete a note the moment its decision is settled rather than letting it linger.",
-     "ja": "整理のペースも君と同じでやってるよ。決定が確定した瞬間に、メモはすぐ消して、ずっと居座らせたりしない。",
+     "ja": "僕も君と同じ頻度で剪定してるよ。それに、決定が片付いたメモは、ぐずぐず残さずにその瞬間に消すんだ。",
      "notes": [
-      "linger … 居座る、長居する"
+      "on the same cadence … 同じ周期で（cadence = リズム、頻度）",
+      "the moment 〜 … 〜した瞬間に",
+      "linger … いつまでも居残る"
      ]
     }
    ],
    "19tj7dt7uw0n4": [
     {
      "en": "i put a date inside every note, written in the text itself, when two notes disagree the newest dated one wins and file modified time doesnt count",
-     "ja": "僕はメモの中に、本文そのものとして日付を入れておくんだ。2つのメモが矛盾してたら、日付が新しい方が勝つ。ファイルの更新日時は関係ない。",
+     "ja": "俺はすべてのメモの中に、本文として日付を書き込んでる。2つのメモが食い違ったら、日付が一番新しいほうの勝ち。ファイルの更新日時はカウントしない。",
      "notes": [
-      "disagree … (内容が)矛盾する、食い違う",
-      "file modified time … ファイルの更新日時（OSが記録するタイムスタンプ）"
+      "written in the text itself … 本文そのものに書かれた",
+      "the newest dated one wins … 日付が一番新しいものが優先される",
+      "doesn't count … 数に入らない、判断材料にしない"
      ]
     },
     {
      "en": "anything older than about 90 days gets checked against reality before claude acts on it. if its wrong it gets fixed or deleted in that same session so it stops steering the next task",
-     "ja": "だいたい90日より古いものは、Claudeがそれに基づいて行動する前に、現実と照らし合わせてチェックするようにしてる。間違ってたら、その同じセッション内で修正するか削除するんだ。そうすれば次のタスクを誤った方向に導かなくなるから。",
+     "ja": "約90日より古いものは、Claudeがそれに基づいて動く前に現実と照らし合わせる。間違っていたら、そのセッション内で直すか消す。そうすれば次のタスクを引っ張ることはなくなるわけだ。",
      "notes": [
-      "checked against reality … 現実と照らし合わせてチェックされる",
-      "steer the next task … 次のタスクを誤った方向に導く"
+      "check against reality … 現実と照合する",
+      "act on 〜 … 〜に基づいて行動する",
+      "gets fixed or deleted … 修正されるか削除される（get + 過去分詞の受け身）"
      ]
     }
    ],
    "19tjc9mvggdoj": [
     {
      "en": "Writing the date inside the note itself is the fix I was missing, because file modified time changes whenever the file is touched for an unrelated reason. Newest dated note winning on a disagreement is a simple rule and it is easy to check by hand.",
-     "ja": "メモの中に日付そのものを書き込むっていうのは、僕が見落としてた解決策だよ。ファイルの更新日時って、関係ない理由でファイルに触れただけで変わっちゃうからね。矛盾があったら日付が新しい方が勝つっていうのはシンプルなルールだし、手で確認するのも簡単だ。",
+     "ja": "メモの中に日付を書く、これこそ僕に欠けていた解決策だよ。ファイルの更新日時は、関係ない理由で触っただけでも変わってしまうからね。食い違ったら日付の新しいメモが勝つ、というのは単純だし、手作業でも簡単に確認できる。",
      "notes": [
-      "the fix I was missing … 僕が見落としていた解決策"
+      "the fix I was missing … 私に足りなかった解決策",
+      "for an unrelated reason … 無関係な理由で",
+      "by hand … 手作業で"
      ]
     },
     {
      "en": "I like the 90 day recheck too, and fixing or deleting a wrong note in the same session stops it from steering the next task.",
-     "ja": "90日おきの再チェックも気に入ったよ。間違ったメモを同じセッション内で修正するか削除するっていうのも、次のタスクを誤誘導しないようにするのに効くね。",
+     "ja": "90日で再チェックするのも気に入った。それに、間違ったメモを同じセッション内で直すか消せば、次のタスクが引っ張られずに済む。",
      "notes": [
-      "recheck … 再チェック"
-     ]
-    }
-   ],
-   "19tj9l902xwlf": [
-    {
-     "en": "It can be difficult. Codex, then Claude helped me setup a product ( I use the free level ) called Open Brain which runs on Supabase, a Postgress database.",
-     "ja": "これは結構難しいよね。僕はCodexと、その後Claudeに手伝ってもらって、「Open Brain」っていう製品を作ったんだ(無料プランを使ってる)。SupabaseっていうPostgresのデータベース上で動いてる。",
-     "notes": [
-      "Open Brain … このユーザーが自作したメモ管理用ツールの名前",
-      "Codex … OpenAIが出しているコーディング用AIツール",
-      "Supabase … PostgreSQLをベースにしたオープンソースのバックエンドサービス"
-     ]
-    },
-    {
-     "en": "I had it highly customized to add note type, add a soft delete function for intermediate results and and I have added several categories since. Codex wrote the initial MCP files.",
-     "ja": "メモのタイプを追加したり、中間結果用のソフトデリート機能を追加したり、かなりカスタマイズしたよ。それ以来いくつかカテゴリーも増やしてる。最初のMCPファイルはCodexが書いたんだ。",
-     "notes": [
-      "soft delete … 完全に削除せず「削除済み」の印だけ付けて残す処理方式",
-      "MCP … Model Context Protocol。AIツールと外部データ・機能をつなぐ規格"
-     ]
-    },
-    {
-     "en": "It originally wrote me a desktop and Android app. Later I had it write a dash board app which gives me a general overview and tells me what is running, what is queued, what has finished, what and any questions from the Operational PM who directs work to the proper model and thought level for the task.",
-     "ja": "最初はデスクトップアプリとAndroidアプリを書いてもらったんだけど、その後ダッシュボードアプリも書いてもらって、全体の概要、今動いてるもの、待ち行列にあるもの、終わったもの、それからOperational PM(作業を適切なモデルと思考レベルに振り分ける役)からの質問を一覧で見られるようにしたんだ。",
-     "notes": [
-      "Operational PM … このユーザーの自作システム内で、作業を適切なモデル・思考レベルに振り分ける役割の名称",
-      "queued … 待ち行列に入っている"
-     ]
-    },
-    {
-     "en": "Today I had it write a live monitor which shows me what the OPM is doing and each task a subagent is doing.",
-     "ja": "今日は、そのOPMが何をしてるか、各サブエージェントがどのタスクをしてるかが見られるライブモニターを書いてもらったよ。",
-     "notes": [
-      "subagent … 親のAIから呼び出されて個別のタスクを担当するサブのAIエージェント"
+      "recheck … 再確認",
+      "stop 〜 from ...ing … 〜が…するのを防ぐ"
      ]
     }
    ],
    "19tjv3n5yvigz": [
     {
      "en": "Soft delete for intermediate results is a smart detail, because it keeps the history for debugging without letting a half-finished note steer the next session.",
-     "ja": "中間結果用のソフトデリートっていうのは賢いアイデアだね。半分終わっただけのメモが次のセッションを誤誘導しないようにしつつ、デバッグ用の履歴は残しておけるから。",
+     "ja": "中間結果のソフトデリートは賢い工夫だね。デバッグ用に履歴を残しつつ、中途半端なメモが次のセッションを引っ張らないようにできる。",
      "notes": [
-      "half-finished note … 半分しか終わっていないメモ"
+      "a smart detail … 気の利いた細かい工夫",
+      "half-finished … 作りかけの、中途半端な"
      ]
     },
     {
      "en": "I would watch the category system the same way, since categories that grow without pruning turn into another stale file.",
-     "ja": "カテゴリーのシステムも同じように気をつけた方がいいと思うよ。刈り込みなしで増え続けるカテゴリーは、それ自体がもう一つの古くなったファイルになっちゃうからね。",
+     "ja": "カテゴリの仕組みも同じように注意して見ておきたいな。剪定せずに増えていくカテゴリは、これまた古びたファイルになってしまうから。",
      "notes": [
-      "grow without pruning … 刈り込み（整理）されずに増え続ける"
+      "watch … ここでは「注意して見張る」",
+      "turn into 〜 … 〜に変わる"
      ]
     },
     {
      "en": "The live monitor for the Operational PM is the part I would keep, because seeing what is queued, running, and finished beats guessing from a chat log.",
-     "ja": "Operational PM用のライブモニターは、残しておく価値のある部分だと思う。何が待ち行列にあって、動いてて、終わったのかが見られるのは、チャットログから推測するよりずっといいからね。",
+     "ja": "僕が残したいと思うのは、運用PM用のライブモニターだ。何が順番待ちで、実行中で、完了したのかが見えるのは、チャットのログから推測するよりずっといい。",
      "notes": [
-      "beats guessing from a chat log … チャットログから推測するより優れている"
+      "the part I would keep … 私なら残す部分",
+      "beat 〜ing … 〜するよりましだ"
      ]
     }
    ],
    "19tjd398n7gap": [
     {
      "en": "the thing that helped most was making notes checkable instead of descriptive. instead of \"auth uses session cookies\", write the file and line that proves it; instead of \"deploy runs on fly\", the command that prints it. revalidating then means running three commands not re-reading and guessing, and anything you can't attach a check to is really a rule, so it belongs in CLAUDE.md rather than in notes.",
-     "ja": "一番助けになったのは、メモを「説明的」じゃなくて「確認可能」なものにすることだったよ。「authはセッションクッキーを使ってる」じゃなくて、それを証明するファイルと行を書く。「デプロイはflyで動いてる」じゃなくて、それを表示するコマンドを書く。そうすれば再確認するとき、3つのコマンドを実行するだけで済んで、読み直して推測する必要がなくなる。チェックをつけられないものは、実は「ルール」だから、メモじゃなくてCLAUDE.mdに入れるべきなんだ。",
+     "ja": "一番効いたのは、メモを「説明文」じゃなく「検証できるもの」にすることだったよ。「認証はセッションCookieを使う」と書く代わりに、それを証明するファイルと行番号を書く。「デプロイ先はfly」の代わりに、それを出力するコマンドを書く。そうすれば再検証は、読み直して推測するんじゃなく、コマンドを3つ実行するだけになる。チェック方法を付けられないものは実のところルールだから、メモじゃなくCLAUDE.mdに入れるべきなのさ。",
      "notes": [
-      "checkable instead of descriptive … 「説明するだけ」ではなく「確認できる」もの",
-      "revalidating … 再確認すること"
+      "checkable instead of descriptive … 説明的ではなく、検証可能な",
+      "fly … アプリを公開するクラウドサービスFly.ioのこと",
+      "revalidating … 再検証すること",
+      "attach a check to 〜 … 〜に確認手段を付ける"
      ]
     },
     {
      "en": "second, don't load every note into every session. claude code picks up nested CLAUDE.md files in subdirectories when it works on files under them, so a frontend note sitting in apps/web/CLAUDE.md only shows up during frontend work. on months of accumulated notes that matters more than any cleanup routine.",
-     "ja": "二つ目、全部のメモを全部のセッションに読み込ませないこと。Claude Codeはサブディレクトリの中にネストされたCLAUDE.mdファイルがあると、そのファイル下の作業をするときにそれを拾ってくれる。だから、フロントエンド用のメモをapps/web/CLAUDE.mdに置いておけば、フロントエンドの作業のときだけ出てくるようになる。何ヶ月分も積み重なったメモがある場合、これはどんな整理ルールより効果があるよ。",
+     "ja": "2つ目。すべてのメモを毎回のセッションに読み込ませないこと。Claude Codeは、サブディレクトリ内のファイルを扱うとき、そこに入れ子で置かれたCLAUDE.mdを拾ってくれる。だから apps/web/CLAUDE.md にあるフロントエンドのメモは、フロントエンドの作業中にしか出てこない。何か月分もメモが溜まると、これはどんな掃除の習慣よりも重要になるよ。",
      "notes": [
-      "nested CLAUDE.md files … サブディレクトリの中に入れ子になったCLAUDE.mdファイル"
+      "pick up … ここでは「自動で読み込む」",
+      "nested … 入れ子になった",
+      "show up … 現れる",
+      "accumulated … 蓄積した"
      ]
     },
     {
      "en": "i keep exactly one list forever: rejected approaches with the reason (\"tried X, broke because Y\"). that's the thing a fresh session will cheerfully suggest again in six weeks. open decisions get a date and the condition that closes them, and they leave once closed. anything still true after a month moves up into the project file.",
-     "ja": "三つ目、僕は一つだけ永久に残すリストがある。それは「却下したアプローチ、その理由付き」(「Xを試したけどYで失敗した」みたいな)。これは、新しいセッションが6週間後にまた喜んで提案してきそうなことだからね。未解決の決定には日付と、それを終わらせる条件をつけて、終わったら消す。1ヶ月経ってもまだ正しいものは、プロジェクトファイルの方に格上げする。",
+     "ja": "僕が永久に残すリストはひとつだけ。理由付きの「却下した方法」だ（「Xを試した、Yのせいで壊れた」）。新しいセッションは6週間後、それをニコニコしながらまた提案してくるからね。未解決の決定には日付と決着の条件を付けて、決着したら退場。1か月たってもまだ正しいものは、プロジェクトのファイルに昇格させる。",
      "notes": [
-      "cheerfully suggest again … (何も学ばず)性懲りもなく嬉しそうに再提案する",
-      "move up into the project file … プロジェクトファイルに格上げする"
+      "cheerfully suggest again … 上機嫌でまた提案してくる（過去の失敗を知らないAIの無邪気さを皮肉った表現）",
+      "the condition that closes them … それを終了させる条件",
+      "move up into 〜 … 〜へ格上げする"
      ]
     }
    ],
    "19tjex5kwknr9": [
     {
      "en": "The checkable note is the strongest idea here, because a file and line that proves a claim turns a re-read into a run I can trust.",
-     "ja": "「確認可能なメモ」っていうのは、ここで一番強力なアイデアだね。何かを証明するファイルと行があれば、読み直すんじゃなくて信頼できるコマンド実行に変わるから。",
+     "ja": "検証できるメモは、このスレで一番強力なアイデアだ。主張を裏付けるファイルと行があれば、「読み直し」が「信頼できる実行確認」に変わる。",
      "notes": [
-      "turns a re-read into a run I can trust … 読み直す作業を、信頼できる実行(コマンドを走らせること)に変える"
+      "the strongest idea here … ここで一番説得力のあるアイデア",
+      "turn A into B … AをBに変える",
+      "a run I can trust … 信頼できる実行（コマンドを走らせて確かめること）"
      ]
     },
     {
      "en": "I also like the rule that a note without a check is really a rule and belongs in [CLAUDE.md](http://CLAUDE.md), since that keeps notes from turning into soft preferences.",
-     "ja": "チェックをつけられないメモは実は「ルール」で、CLAUDE.mdに入れるべきっていうのも気に入ったよ。そうすればメモが曖昧な好みに変わっていくのを防げるからね。",
+     "ja": "チェック方法のないメモは実はルールであって、[CLAUDE.md](http://CLAUDE.md) に入れるべき、という考えも好きだな。メモがふんわりした「好み」になってしまうのを防げるから。",
      "notes": [
-      "soft preferences … 曖昧な好み、ふんわりした意見"
+      "belong in 〜 … 〜にあるべきだ",
+      "soft preferences … 強制力のないゆるい好み",
+      "since … ここでは「〜なので」"
      ]
     },
     {
      "en": "My rejected approaches list is the one I would keep forever too, and I move anything still true after a month into the project file the same way you do.",
-     "ja": "僕の「却下したアプローチ」リストも、永久に残しておきたいやつだよ。1ヶ月経ってもまだ正しいものをプロジェクトファイルに移すのも、君と同じやり方だね。",
+     "ja": "僕も永久に残すとしたら却下した方法のリストだし、1か月たってもまだ正しいものは、君と同じようにプロジェクトのファイルに移してるよ。",
      "notes": [
-      "the one I would keep forever … 永久に残しておきたいもの"
+      "rejected approaches … 却下したやり方",
+      "the same way you do … 君がやっているのと同じように"
      ]
     }
    ],
    "19tjpx7zvlwzp": [
     {
      "en": "The notes that go stale on me are usually the ones a session wrote for itself. If I let it append after every task, a weeks-old fact gets pulled into the next one, same problem you described.",
-     "ja": "僕のところで古くなるメモって、たいていセッション自身が自分のために書いたものなんだ。タスクごとに追記させてると、数週間前の事実が次のタスクに引っ張られてくる。君が言ってたのと同じ問題だね。",
+     "ja": "僕の場合、古くなるのはたいてい、セッションが自分用に書いたメモなんだ。タスクのたびに追記させていると、何週間も前の事実が次のタスクに引っ張り込まれる。君の言う問題と同じさ。",
      "notes": [
-      "append … (ファイルの末尾に)追記する"
+      "go stale on me … 私の手元で古くなる（on me は「私が困ることに」というニュアンス）",
+      "append … 末尾に追記する",
+      "get pulled into 〜 … 〜に引き込まれる"
      ]
     },
     {
      "en": "I keep a short decisions file next to the work and I edit it myself. One entry per choice: what I picked, what I rejected, and why.",
-     "ja": "僕は作業の横に短い「決定事項ファイル」を置いて、自分で編集してる。1項目に1つの選択:何を選んだか、何を却下したか、なぜか。",
+     "ja": "僕は作業の近くに短い決定事項ファイルを置いて、自分の手で編集してる。選択ごとに1項目。何を選んで、何を却下して、それはなぜか。",
      "notes": [
-      "one entry per choice … 1つの選択につき1項目"
+      "next to the work … 作業ファイルのそばに",
+      "One entry per choice … 選択1つにつき1項目（per = 〜ごとに）"
      ]
     },
     {
      "en": "When a decision changes I rewrite that entry in place. If I only append, a later session can treat either version as current.",
-     "ja": "決定が変わったら、その項目をその場で書き直す。追記だけしてると、後のセッションがどっちのバージョンが今の正解か分からなくなるから。",
+     "ja": "決定が変わったら、その項目をその場で書き換える。追記だけしていると、後のセッションがどちらの版も現行だと扱いかねないんだ。",
      "notes": [
-      "rewrite that entry in place … その項目を(新しく作らず)その場で書き直す"
+      "rewrite in place … その場で上書きする",
+      "either version … どちらの版も",
+      "current … 現在有効な"
      ]
     },
     {
      "en": "I don't put today's open questions in the standing project file. I also haven't found a way to make the file prune itself reliably, so I would rather leave a fact out than leave a weeks-old note in the path of a new task.",
-     "ja": "今日の未解決の質問は、恒久的なプロジェクトファイルには入れない。ファイルが自動で刈り込まれる方法もまだ見つけてないから、新しいタスクの邪魔になる数週間前のメモを残すより、事実を書かないでおく方を選んでる。",
+     "ja": "今日の未解決の疑問は、常設のプロジェクトファイルには入れない。それに、ファイルに自分で確実に剪定させる方法はまだ見つけられていない。だから、何週間も前のメモを新しいタスクの通り道に残すくらいなら、事実を書かずにおくほうを選ぶよ。",
      "notes": [
-      "standing project file … 恒久的な(いつもある)プロジェクトファイル",
-      "in the path of a new task … 新しいタスクの進む道の邪魔になる"
+      "standing … 常設の、ずっと置いてある",
+      "would rather A than B … BするくらいならAしたい",
+      "leave a fact out … 事実を省く",
+      "in the path of 〜 … 〜の通り道に"
      ]
     }
    ],
    "19tkoldqk9phg": [
     {
      "en": "The rewrite in place rule is the one that saved me too. Appending creates two versions of the truth and the next session has no way to know which one won.",
-     "ja": "その場で書き直すルールは、僕も救われたやつだよ。追記だけしてると真実のバージョンが2つできて、後のセッションにはどっちが正しいか分かる手段がないからね。",
+     "ja": "「その場で書き換える」ルールには、僕も救われたよ。追記すると真実が2つのバージョンできて、次のセッションはどっちが勝ったのか知りようがないからね。",
      "notes": [
-      "two versions of the truth … 2つの「正解」バージョン"
+      "saved me … 私を救ってくれた",
+      "two versions of the truth … 2通りの「真実」",
+      "have no way to 〜 … 〜する手段がない"
      ]
     },
     {
      "en": "I keep the same shape, one entry per decision with what I rejected and why, and I add a short expiry note to each entry so a monthly pass can drop anything I can no longer defend.",
-     "ja": "僕も同じ形でやってる。1項目に1つの決定、何を却下したかとその理由付きで。それぞれに短い期限メモも付けて、月1回のチェックで、もう弁護できないものを消せるようにしてるよ。",
+     "ja": "僕も同じ形にしてる。決定ごとに1項目で、却下した案とその理由も書く。さらに各項目に短い期限メモを付けて、月1回の見直しで、もう擁護できないものは落とせるようにしてるんだ。",
      "notes": [
-      "defend … (正当性を)弁護する、主張する"
+      "keep the same shape … 同じ形式にしている",
+      "a monthly pass … 月に一度の見直し（pass = ひと通りのチェック）",
+      "can no longer defend … もはや正しいと言い張れない"
      ]
     },
     {
      "en": "Open questions live in a separate scratch file, so the standing file stays decisions only.",
-     "ja": "未解決の質問は別の作業用メモファイルに置いてるから、恒久的なファイルは決定事項だけになってる。",
+     "ja": "未解決の疑問は別の下書きファイルに置くから、常設ファイルは決定事項だけのままさ。",
      "notes": [
-      "scratch file … 使い捨ての作業用メモファイル"
+      "scratch file … 一時的な走り書き用ファイル",
+      "stays decisions only … 決定事項だけの状態を保つ"
      ]
     }
    ],
    "19tjtmzne8eh0": [
     {
      "en": "one filter that cuts a lot of the stale stuff: dont save anything claude can find again by reading the code or git log. whats worth keeping is the why behind a choice, a correction u had to give twice and where things live outside the repo",
-     "ja": "古くなったものをかなり減らせるフィルターが一つある:Claudeがコードやgitログを読めば分かることは保存しない。保存する価値があるのは、その選択をした「理由」、2回言わなきゃならなかった修正、それからリポジトリの外にあるものの場所、だね。",
+     "ja": "古い情報をごっそり減らせるフィルターがひとつある。コードやgitログを読めばClaudeがまた見つけられるものは、保存しないこと。残す価値があるのは、ある選択の「なぜ」、2回も訂正する羽目になったこと、そしてリポジトリの外にあるものの場所だ。",
      "notes": [
-      "the why behind a choice … 選択の背後にある理由"
+      "cut a lot of 〜 … 〜を大幅に削る",
+      "the why behind a choice … 選択の背後にある理由（whyを名詞として使っている）",
+      "u … youのネット略記",
+      "repo … repository（リポジトリ。コードの保管場所）の略"
      ]
     },
     {
      "en": "then keep an index with one line per note so only the relevant file gets opened",
-     "ja": "それから、メモ1つにつき1行のインデックスを作っておく。そうすれば関係あるファイルだけが開かれるようになる。",
+     "ja": "それから、メモ1つにつき1行の目次を作っておく。そうすれば関係のあるファイルだけが開かれる。",
      "notes": [
-      "index … 索引、一覧表"
+      "index … 索引、目次",
+      "only the relevant file … 関連するファイルだけ"
      ]
     },
     {
      "en": "for cleaning, i wouldnt wait for a cleanup day. if a note gets pulled into a task and its wrong or no longer applies, fix or delete it right there in that session... the notes that keep interrupting u are the easiest ones to find",
-     "ja": "整理に関しては、掃除の日を待たない方がいいよ。メモがタスクに引っ張られてきて、それが間違ってたり当てはまらなくなってたりしたら、そのセッションのその場で修正するか削除する……君を邪魔してくるメモが、一番見つけやすいメモなんだ。",
+     "ja": "掃除については、「掃除の日」を待ったりしないね。タスクに引っ張り込まれたメモが間違っていたり、もう当てはまらなかったりしたら、そのセッションでその場で直すか消す……しょっちゅう邪魔してくるメモは、一番見つけやすいメモでもあるんだ。",
      "notes": [
-      "cleanup day … 掃除のための特別な日"
+      "cleanup day … まとめて掃除する日",
+      "right there … その場ですぐに",
+      "interrupt … 割り込んで邪魔をする"
      ]
     },
     {
      "en": "and treat a note as what was true when it was written. if it names a file, flag or number, have claude check it still exists before acting on it",
-     "ja": "それと、メモは「書かれた時点で正しかったこと」として扱うこと。ファイル名やフラグ、番号が書かれてたら、Claudeに行動させる前に、それがまだ存在するかチェックさせること。",
+     "ja": "あと、メモは「書いた時点では正しかったこと」として扱うんだ。ファイル名やフラグや数値が出てきたら、それに基づいて動く前に、まだ存在するかClaudeに確認させるといい。",
      "notes": [
-      "flag … (プログラムの)フラグ、設定値"
+      "what was true when it was written … 書かれた時点で正しかったこと",
+      "flag … プログラムの設定を切り替える指定（コマンドのオプションなど）",
+      "have claude check … Claudeに確認させる"
      ]
     }
    ],
    "19tjxx0e2xc1v": [
     {
      "en": "That filter is the sharpest one in this thread, because anything Claude can re-derive from the code or the git log is just context tax.",
-     "ja": "そのフィルターは、このスレで一番鋭いやつだね。Claudeがコードやgitログから再現できることは、ただの「コンテキスト税」(無駄に読み込ませるコスト)だから。",
+     "ja": "そのフィルターはこのスレで一番切れ味がいいね。Claudeがコードやgitログから導き出し直せるものは、ただの「コンテキスト税」だから。",
      "notes": [
-      "context tax … 無駄な読み込みコストを税金に例えた言い方"
+      "sharpest … 一番鋭い",
+      "re-derive … 改めて導き出す",
+      "context tax … AIが一度に読める情報量（コンテキスト）を無駄に食うことを「税金」にたとえた言い方"
      ]
     },
     {
      "en": "Keeping only the why behind a choice, a correction given twice, and where things live outside the repo is a good test for every note I write.",
-     "ja": "選択の理由、2回言わなきゃならなかった修正、リポジトリの外にあるものの場所だけを残すっていうのは、僕が書くメモ全部に使える良いテストだよ。",
+     "ja": "選択の「なぜ」、2回出した訂正、リポジトリ外にあるものの場所。それだけを残すというのは、僕が書くあらゆるメモにとって良いテストになる。",
      "notes": [
-      "a correction given twice … 2回繰り返して言わなければならなかった修正"
+      "a correction given twice … 2度与えた訂正",
+      "a good test for 〜 … 〜を判定する良い基準"
      ]
     },
     {
      "en": "I also like cleaning in the session where a note proves wrong, since the notes that interrupt you are the ones you can find without a cleanup day.",
-     "ja": "メモが間違ってたと分かったセッションでその場で整理するのも気に入った。君を邪魔してくるメモこそ、掃除の日を待たずに見つけられるものだからね。",
+     "ja": "メモが間違っているとわかったセッションで掃除する、というのもいいね。邪魔してくるメモは、掃除の日がなくても見つけられるんだから。",
      "notes": [
-      "proves wrong … 間違っていると分かる"
+      "prove wrong … 間違いだと判明する",
+      "without a cleanup day … 掃除の日を設けなくても"
      ]
     },
     {
      "en": "The index with one line per note is what makes that work, because only the relevant file gets opened in the first place.",
-     "ja": "メモ1つにつき1行のインデックスが、それを実現させてる部分だよ。関係あるファイルだけが最初から開かれるようになるからね。",
+     "ja": "それがうまく回るのは、1メモ1行の目次があるからだ。そもそも関係あるファイルしか開かれないわけだからね。",
      "notes": [
-      "what makes that work … それを実現させている要因"
+      "what makes that work … それを機能させているもの",
+      "in the first place … そもそも、最初から"
      ]
     }
    ],
    "19tmlmqgb1a9x": [
     {
      "en": "Your rule of keeping only open decisions and facts that are expensive to rediscover matches what worked for me. For the stale direction, cleaning by hand stopped scaling, so I changed what a note carries instead.",
-     "ja": "未解決の決定と、調べ直すのに手間がかかる事実だけを残しておくっていう君のルールは、僕にも合ってたよ。古くなる方の問題については、手作業の整理がもう追いつかなくなったから、メモが持ってる情報自体を変えたんだ。",
+     "ja": "未解決の決定と、再発見が高くつく事実だけを残すという君のルールは、僕がうまくいったやり方と一致してるよ。古くなる問題のほうは、手作業の掃除じゃ追いつかなくなった。だから代わりに、メモに持たせる情報を変えたんだ。",
      "notes": [
-      "stopped scaling … 規模が大きくなって対応できなくなった"
+      "match what worked for me … 私に効果があったことと一致する",
+      "stop scaling … 量が増えると対応しきれなくなる（scale = 規模の拡大に耐える）",
+      "what a note carries … メモが持つ情報"
      ]
     },
     {
      "en": "Each note can have a date it stays valid until, and when a decision changes I write a new note that says which one it replaces rather than editing the old one.",
-     "ja": "メモごとに「有効期限の日付」を持たせられるようにして、決定が変わったときは古いメモを編集するんじゃなくて、「どのメモを置き換えるか」を書いた新しいメモを書くようにしてる。",
+     "ja": "各メモには「いつまで有効か」の日付を持たせられる。そして決定が変わったら、古いメモを編集するんじゃなく、どれを置き換えるのかを明記した新しいメモを書くんだ。",
      "notes": [
-      "stays valid until … 〜まで有効な状態を保つ"
+      "stay valid until 〜 … 〜まで有効である",
+      "which one it replaces … それがどれを置き換えるのか",
+      "rather than 〜ing … 〜するのではなく"
      ]
     },
     {
      "en": "Search then marks the replaced note as superseded and flags the expired ones, so the old note can stay on disk without being handed to the agent as current.",
-     "ja": "検索すると、置き換えられたメモは「置き換え済み」の印がついて、期限切れのものにはフラグが立つ。だから古いメモはディスク上に残ったままで、今も有効なものとしてエージェントに渡されることはない。",
+     "ja": "すると検索のとき、置き換えられたメモには「更新済み」の印が付き、期限切れのものには警告が付く。だから古いメモはディスクに残したまま、エージェントに現行情報として渡さずに済む。",
      "notes": [
-      "superseded … 置き換えられた、取って代わられた"
+      "superseded … 新しいものに取って代わられた",
+      "flag … ここでは動詞で「目印を付ける」",
+      "without being handed to 〜 as current … 現行のものとして〜に渡されることなく"
      ]
     },
     {
      "en": "I build RE-call, an open source memory server for Claude Code that works this way, and when nothing in memory fits the task it says so instead of inserting the closest old note.",
-     "ja": "僕はRE-callっていう、Claude Code用のオープンソースのメモリサーバーを作ってて、それがこういう仕組みで動いてるんだ。タスクに合うものがメモリの中に何もないときは、一番近い古いメモを押し込むんじゃなくて、「合うものがない」とちゃんと言うようになってる。",
+     "ja": "僕はこの仕組みで動く、Claude Code向けのオープンソースのメモリサーバー「RE-call」を作ってるんだ。タスクに合う記憶がないときは、一番近い古いメモを差し込むんじゃなく、「ない」とちゃんと言ってくれる。",
      "notes": [
-      "RE-call … 書き手が作ったClaude Code向けオープンソースメモリサーバーの名前"
+      "RE-call … 投稿者が作っているツール名。recall（思い出す）にかけた名前と思われる",
+      "open source … ソースコードが公開されている",
+      "fit the task … タスクに合う"
      ]
     },
     {
      "en": "How do you notice a note has gone stale today, does Claude act on it first or do you catch it before?",
-     "ja": "みんなは今、メモが古くなったことにどうやって気づいてる?Claudeが先に行動しちゃうのか、それとも行動する前に捕まえてるのか?",
+     "ja": "君は今、メモが古くなったことにどうやって気づいてる？　Claudeが先にそれに基づいて動いてしまうのかい、それとも動く前に君が捕まえるのかい？",
      "notes": [
-      "act on it first … (チェックより)先に行動してしまう"
+      "notice 〜 has gone stale … 〜が古くなったと気づく",
+      "catch it before … 事前に見つける"
      ]
     }
    ],
    "19tmm2h4ajdj6": [
     {
      "en": "I usually catch it before Claude acts, because I re-read the note against the current file or decision when a session loads it for a real task.",
-     "ja": "僕は大抵、Claudeが行動する前に捕まえてるよ。セッションが実際のタスクでメモを読み込むとき、そのメモを今のファイルや決定と照らし合わせて読み直すようにしてるから。",
+     "ja": "たいていはClaudeが動く前に捕まえてるよ。実際のタスクでセッションがメモを読み込むとき、今のファイルや決定と照らして読み直すからね。",
      "notes": [
-      "loads it for a real task … 実際のタスクのためにそのメモを読み込む"
+      "re-read A against B … AをBと照らし合わせて読み直す",
+      "a real task … 実際の作業"
      ]
     },
     {
      "en": "If the note names a file, a flag, or a number, I check that reference first, and that is often where the mismatch shows up.",
-     "ja": "メモにファイル名、フラグ、番号が書かれてたら、まずその参照先をチェックする。ズレが見つかるのは大抵そこなんだ。",
+     "ja": "メモにファイル名やフラグや数値が出てきたら、まずその参照先を確認する。食い違いはそこで見つかることが多いんだ。",
      "notes": [
-      "mismatch … ズレ、不一致"
+      "reference … ここでは「メモが指している対象」",
+      "show up … 現れる、発覚する",
+      "mismatch … 食い違い"
      ]
     },
     {
      "en": "Claude has acted on a stale note before, usually when the note looked plausible and I did not check it, and the fix was to make the check part of the load, not an afterthought.",
-     "ja": "Claudeが古いメモに基づいて行動しちゃったことも前にあったよ。大抵、メモがもっともらしく見えて、僕がチェックしなかったときだった。それで直した方法は、チェックを「読み込みの一部」にすることで、後から気づくものじゃなくするってことだったね。",
+     "ja": "Claudeが古いメモに基づいて動いてしまったことも前にはある。だいたいはメモがもっともらしく見えて、僕が確認しなかったときさ。対策は、確認を後回しのおまけにせず、読み込みの手順に組み込むことだった。",
      "notes": [
-      "plausible … もっともらしい、本当っぽい",
-      "afterthought … 後から付け足した対応、後回しの思いつき"
+      "plausible … もっともらしい",
+      "make the check part of the load … 確認を読み込み作業の一部にする",
+      "afterthought … 後からの思いつき、おまけ扱い"
      ]
     },
     {
      "en": "Your expiry date idea helps here, because a note past its date gets checked instead of trusted.",
-     "ja": "君の有効期限のアイデアはここで役に立つね。期限が過ぎたメモは、信用するんじゃなくてチェックされるようになるから。",
+     "ja": "その点で君の有効期限のアイデアは役立つね。期限を過ぎたメモは、信用されるんじゃなく、確認されることになるから。",
      "notes": [
-      "past its date … 期限を過ぎている"
+      "past its date … 期限を過ぎた",
+      "get checked instead of trusted … 鵜呑みにされず、確認される"
      ]
     }
    ]
   }
  },
- "published": "2026-12-04T21:02:48+00:00"
+ "published": "2026-12-04T21:02:48+00:00",
+ "retranslated": "2026-12-05"
 }

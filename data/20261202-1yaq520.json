@@ -2,50 +2,1128 @@
  "id": "1yaq520",
  "subreddit": "StableDiffusion",
  "title": "Local AI News You Missed - November 2026",
- "selftext": "Here's what you probably missed in November 2026:\n\n**🧠 LLMs**\n\n1. [**Ternary-Bonsai-2.5-27B-Uncensored-GGUF**](https://huggingface.co/AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF) - An uncensored language model that refuses less.\n2. [**GigaChat4-708B-A41B**](https://huggingface.co/ai-sage/GigaChat4-708B-A41B) - A large model that handles both quick answers and reasoning.\n3. [**Inkling-2-Mini-GSQ-RCO-GGUF**](https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF) - A compressed 26B model that fits in 12 GB.\n4. [**Memorilla-Gemma4**](https://github.com/DataBassGit/Memorilla-Gemma4-StrixHalo) - Adds memory to a frozen Gemma 4 model.\n5. [**Raon-1-mini**](https://huggingface.co/KRAFTON/Raon-1-mini) - A Korean agentic model trained from scratch.\n6. [**LuceLoop-26B-Fast-GGUF**](https://huggingface.co/Lucebox/LuceLoop-26B-Fast-GGUF) - Speeds up the Inkling 2 Mini model by 2x.\n7. [**MemT-1.0-Pro**](https://huggingface.co/MemTensor/MemT-1.0-Pro) - Gives AI agents a fixed-size memory.\n8. [**ERNIE-5.5-Flash-Preview**](https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview) - Turns a 280B model into a coder.\n9. [**Kolibri-1.1**](https://huggingface.co/Aleph-Alpha/Kolibri-1.1) - Cuts serving costs for German and English AI.\n10. [**LingSante-3.1-flash**](https://huggingface.co/inclusionAI/LingSante-3.1-flash) - Adds medical reasoning to a 560B model.\n11. [**OCRia-nano-1**](https://huggingface.co/llamaindex/OCRia-nano-1) - Parses documents on CPU with only 8.1M parameters.\n12. [**Ternary-Bonsai-2.5-27B-GGUF**](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) - Packs agent tool calls into 5.93 GB.\n13. [**NVIDIA-Nemotron-3.5-Bolt-E4B-4GB**](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB) - Fits an assistant in four gigabytes.\n14. [**Sage-S2.1-Flash**](https://huggingface.co/internlm/Sage-S2.1-Flash) - Turns scientific data into multi-step research.\n15. [**Qwen-concept-27b**](https://huggingface.co/ConceptCountry/qwen-concept-27b) - Rewrites weights to think less and score higher.\n16. [**Qwen3.8-40B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-GGUF**](https://huggingface.co/DavidAU/Qwen3.8-40B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-GGUF) - An uncensored model that trims thinking.\n17. [**Qwen3.6-35B-A3B-MACaQ-R**](https://github.com/huawei-csl/MACaQ) - Refines a GGUF for local inference.\n18. [**Nace KQuant Pack**](https://github.com/nace-ai/kapitsa) - Brings Qwen3.8-27B-MLX to Apple Silicon Macs.\n19. [**GLM-5.3-SLIM-GGUF**](https://huggingface.co/Scantist/GLM-5.3-SLIM-GGUF) - Squeezes a 192-expert model onto one B200.\n20. [**Qwen3.8-27B-DSpine-B16**](https://huggingface.co/tencent/Qwen3.8-27B-DSpine-b16) - Seeds faster speculative decoding.\n21. [**Gemma-4-31B-it-ARA-heretic-GGUF**](https://huggingface.co/mradermacher/gemma-4-31B-it-ARA-heretic-GGUF) - Ships eleven local quants.\n22. [**Dale**](https://github.com/manuelgscom/dale) - Turns plain English into safe Linux commands offline.\n23. [**ERNIE-5",
+ "selftext": "Here's what you probably missed in November 2026:\n\n**🧠 LLMs**\n\n1. [**Ternary-Bonsai-2.5-27B-Uncensored-GGUF**](https://huggingface.co/AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF) - An uncensored language model that refuses less.\n2. [**GigaChat4-708B-A41B**](https://huggingface.co/ai-sage/GigaChat4-708B-A41B) - A large model that handles both quick answers and reasoning.\n3. [**Inkling-2-Mini-GSQ-RCO-GGUF**](https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF) - A compressed 26B model that fits in 12 GB.\n4. [**Memorilla-Gemma4**](https://github.com/DataBassGit/Memorilla-Gemma4-StrixHalo) - Adds memory to a frozen Gemma 4 model.\n5. [**Raon-1-mini**](https://huggingface.co/KRAFTON/Raon-1-mini) - A Korean agentic model trained from scratch.\n6. [**LuceLoop-26B-Fast-GGUF**](https://huggingface.co/Lucebox/LuceLoop-26B-Fast-GGUF) - Speeds up the Inkling 2 Mini model by 2x.\n7. [**MemT-1.0-Pro**](https://huggingface.co/MemTensor/MemT-1.0-Pro) - Gives AI agents a fixed-size memory.\n8. [**ERNIE-5.5-Flash-Preview**](https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview) - Turns a 280B model into a coder.\n9. [**Kolibri-1.1**](https://huggingface.co/Aleph-Alpha/Kolibri-1.1) - Cuts serving costs for German and English AI.\n10. [**LingSante-3.1-flash**](https://huggingface.co/inclusionAI/LingSante-3.1-flash) - Adds medical reasoning to a 560B model.\n11. [**OCRia-nano-1**](https://huggingface.co/llamaindex/OCRia-nano-1) - Parses documents on CPU with only 8.1M parameters.\n12. [**Ternary-Bonsai-2.5-27B-GGUF**](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) - Packs agent tool calls into 5.93 GB.\n13. [**NVIDIA-Nemotron-3.5-Bolt-E4B-4GB**](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB) - Fits an assistant in four gigabytes.\n14. [**Sage-S2.1-Flash**](https://huggingface.co/internlm/Sage-S2.1-Flash) - Turns scientific data into multi-step research.\n15. [**Qwen-concept-27b**](https://huggingface.co/ConceptCountry/qwen-concept-27b) - Rewrites weights to think less and score higher.\n16. [**Qwen3.8-40B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-GGUF**](https://huggingface.co/DavidAU/Qwen3.8-40B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-GGUF) - An uncensored model that trims thinking.\n17. [**Qwen3.6-35B-A3B-MACaQ-R**](https://github.com/huawei-csl/MACaQ) - Refines a GGUF for local inference.\n18. [**Nace KQuant Pack**](https://github.com/nace-ai/kapitsa) - Brings Qwen3.8-27B-MLX to Apple Silicon Macs.\n19. [**GLM-5.3-SLIM-GGUF**](https://huggingface.co/Scantist/GLM-5.3-SLIM-GGUF) - Squeezes a 192-expert model onto one B200.\n20. [**Qwen3.8-27B-DSpine-B16**](https://huggingface.co/tencent/Qwen3.8-27B-DSpine-b16) - Seeds faster speculative decoding.\n21. [**Gemma-4-31B-it-ARA-heretic-GGUF**](https://huggingface.co/mradermacher/gemma-4-31B-it-ARA-heretic-GGUF) - Ships eleven local quants.\n22. [**Dale**](https://github.com/manuelgscom/dale) - Turns plain English into safe Linux commands offline.\n23. [**ERNIE-5.5-Flash-Base**](https://huggingface.co/baidu/ERNIE-5.5-Flash-Base) - Ships a 280B model checkpoint.\n24. [**DeepSeek-V4.1-Flash-1017-GSQ-RCO-Coder-GGUF**](https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-Coder-GGUF) - Shrinks a 763B model.\n25. [**Qwen3.5-4B-GLB-3D-Coder**](https://huggingface.co/ccore/Qwen3.5-4B-GLB-3D-Coder) - Turns text into GLB game assets.\n26. [**Arete-27B**](https://huggingface.co/NousResearch/Arete-27B) - Retrains Qwen values and cuts propaganda answers.\n27. [**Ripple-65B-Preview**](https://huggingface.co/ricursiveAI/Ripple-65B-Preview) - Fits a frontier agent on one machine.\n28. [**DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic**](https://huggingface.co/xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic) - An uncensored model that cuts refusals.\n29. [**OBLITERATUS DeepSeek-V4.1-Flash-1017-obliterated**](https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1017-obliterated) - Cuts refusals from a DeepSeek model.\n30. [**DiffuSpace Clover-35B-A3B-Preview**](https://huggingface.co/Diffuspace/Clover-35B-A3B-Preview) - Speeds up text generation.\n31. [**AtomicChat DeepSeek-V4.1-Flash-1017 Uncensored**](https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF) - Runs an uncensored model on 12 GB.\n32. [**Qwen3.5-4B-3D-Coder**](https://huggingface.co/ccore/Qwen3.5-4B-3D-Coder) - Builds interactive Three.js scenes locally.\n33. [**LFM3-1.7B**](https://huggingface.co/LiquidAI/LFM3-1.7B) - Packs agentic text smarts into a local edge model.\n34. [**Hy-SimulMT-30B-A3B**](https://github.com/Tencent-Hunyuan/Hy-SimulMT) - Translates speech live while keeping the voice.\n35. [**AtomicChat LFM3-1.7B-Uncensored-GGUF**](https://huggingface.co/AtomicChat/LFM3-1.7B-Uncensored-GGUF) - Drops refusals locally.\n\n**🔀 Multimodal**\n\n1. [**Ling-3.2-air-abliterated**](https://huggingface.co/mrfakename/Ling-3.2-air-abliterated) - Drops refusals to three in 100.\n2. [**LingSante-3.1-air-VL**](https://huggingface.co/inclusionAI/LingSante-3.1-air-VL) - Brings medical vision to a 124B model.\n3. [**TML-d24-varloop-research**](https://huggingface.co/thinkingmachines/TML-d24-varloop-research) - Lets you vary the loop count.\n4. [**Inkling-2-Mini-abliterated-GGUF**](https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF) - Ships uncensored 12 GB builds.\n5. [**Inkling-2-Mini-Strata**](https://huggingface.co/strata-engine/Inkling-2-Mini-Strata) - Packs a 26B multimodal model into 12 GB cards.\n6. [**DaisyRose-27B**](https://huggingface.co/RadixArk/DaisyRose-27B) - Trains Qwen3.8-27B agents with reward-based training only.\n7. [**Qwen3.8-27B-NariQ-GGUF**](https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF) - Matches full-precision agents at 10 GB.\n8. [**Ling-3.2-air**](https://huggingface.co/inclusionAI/Ling-3.2-air) - Lifts AutomationBench from 15.7 to 61 percent.\n9. [**Inkling-2-Mini-Uncensored-GGUF**](https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF) - Unlocks refusals for an uncensored model.\n10. [**Inkling-2-Mini**](https://huggingface.co/thinkingmachines/Inkling-2-Mini) - Brings a 20GB multimodal model to a single device.\n11. [**KORMo-Web-11B**](https://huggingface.co/KORMo-VL/KORMo-Web-11B) - Runs language, vision, and browser control in one model.\n12. [**SenseNova-Loop-9B**](https://huggingface.co/sensenova/SenseNova-Loop-9B) - Reuses its own layers to think deeper.\n13. [**Hy4-flash**](https://huggingface.co/tencent/Hy4-flash) - Runs a 220B multimodal model on 12B active.\n14. [**LongCat-2.5**](https://huggingface.co/meituan-longcat/LongCat-2.5) - Packs 1.6T parameters for agentic coding.\n15. [**Inkling-2-Small**](https://huggingface.co/thinkingmachines/Inkling-2-Small) - Puts a 594B sparse model in open weights.\n16. [**Kimi-K3.1-Pro**](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) - Packs a 1M token context and 2.8T model.\n17. [**Liquid AI d1-2B**](https://huggingface.co/LiquidAI/d1-2B) - Decides on text, pictures, and video in one pass.\n18. [**Xiaomi-OCR-0**](https://huggingface.co/xiaomi-research/Xiaomi-OCR-0) - Parses hard documents with just 0.8B parameters.\n19. [**SenseNova-Loop-9B-Preview**](https://huggingface.co/sensenova/SenseNova-Loop-9B-Preview) - Loops its decoder for long tasks.\n20. [**Liquid AI LFM3-VL-2B**](https://huggingface.co/LiquidAI/LFM3-VL-2B) - Reads images and video on device.\n21. [**Liquid AI LFM3-Omni-2B**](https://huggingface.co/LiquidAI/LFM3-Omni-2B) - Sees, hears, and speaks on device.\n22. [**Baidu Unlimited-OCR-2**](https://huggingface.co/baidu/Unlimited-OCR-2) - Reads documents of any length.\n23. [**Mistral-Large-4-1T-A52B**](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B) - Mistral's biggest open multimodal model.\n\n**🖼️ Image**\n\n1. [**Nemotron-Labs-Image-30B-A3B**](https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B) - Generates pictures from text.\n2. [**Kandinsky-ImageSR-2.0-Prune-2.7B**](https://huggingface.co/lvladikov/Kandinsky-ImageSR-2.0-Prune-2.7B) - Halves upscaler memory.\n3. [**Ming-Image-0.2-Design**](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design) - Drafts UI and posters with text.\n4. [**Moss-Frame**](https://huggingface.co/JCMODEL/Moss-Frame) - Generates photos and anime in 4 steps.\n5. [**DyLoMo-DiT-T2I-Preview**](https://huggingface.co/OneCreamBox/DyLoMo-DiT-T2I-Preview) - Loops layers to cut image compute.\n6. [**Anima-Role-Ref-KV**](https://huggingface.co/AnticPan/Anima-Role-Ref-KV) - Poses characters without training.\n7. [**Kandinsky-ImageSR-2.0**](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0) - Upscales images and adds detail.\n8. [**Localsr-Models**](https://github.com/HerRei/local-upscale) - Adds two 4x upscalers for the Neural Engine.\n9. [**Rd-flow-64**](https://github.com/Retro-Diffusion/rd-flow-64) - Draws true pixel art in a 542 MB model.\n10. [**Steppe-Flux.2**](https://github.com/tensorforger/ComfyUI-Steppe) - Upscales FLUX.2 images in one latent step.\n11. [**Apple DepthPro2**](https://huggingface.co/apple/DepthPro2) - Reads metric depth from photo, video, and live feed.\n12. [**RMBG-3.0**](https://huggingface.co/briaai/RMBG-3.0) - Turns background removal into a four-step editing task.\n13. [**Qwen-Image-2.1-Uncensored-Omni-Quantized**](https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized) - Ships every local format.\n14. [**P2Echo**](https://github.com/moeinheidari7829/P2Echo) - Segments four heart views with one text-prompted model.\n15. [**MiniMax-H3-Image**](https://huggingface.co/MiniMaxAI/MiniMax-H3-Image) - Generates 16MP pictures in six steps.\n16. [**Speridlabs Iris-Z**](https://huggingface.co/speridlabs/iris-z) - Generates images and depth from one model.\n17. [**P-H3-Image**](https://huggingface.co/PrunaAI/P-H3-Image) - Renders 8 MP pictures in 8 steps without a guidance setting.\n\n**🎬 Video**\n\n1. [**Ampixa-talkinghead**](https://huggingface.co/ampixa/talkinghead) - Makes a face talk in real time.\n2. [**Pi-H3**](https://huggingface.co/Lakonik/pi-H3) - Makes MiniMax H3 videos in 2 to 4 steps.\n3. [**Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion**](https://huggingface.co/OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion) - Merges three MiniMax H3 video models.\n4. [**H3-VAE-MT**](https://huggingface.co/lovartai/H3-VAE-MT) - Steadies MiniMax H3 video and audio rebuilds.\n5. [**Sulphur-3**](https://huggingface.co/SulphurAI/Sulphur-3) - An uncensored video model on MiniMax H3.\n6. [**LongCat-Video-Avatar-1.6**](https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.6) - Keeps talking heads steady for ten minutes.\n7. [**FastFrames-L**](https://huggingface.co/apple/FastFrames-L) - Pushes two-step video generation to interactive speed.\n8. [**HyperFlow-H3-Flash**](https://huggingface.co/VideoRebirthAI/hyperflow-h3-flash) - Cuts MiniMax H3 to a few fast steps.\n9. [**Open-H3-Regenerate-2K**](https://huggingface.co/Efficient-Large-Model/Open-H3-Regenerate-2K) - Refines video drafts to 2560x1440.\n10. [**Pika-H3-Flex**](https://huggingface.co/Pika-Labs/Pika-H3-Flex) - Generates video with sound in six steps.\n\n**🎧 Audio**\n\n1. [**GigaAM-v4**](https://huggingface.co/ai-sage/GigaAM-v4) - Transcribes Russian speech and extracts features.\n2. [**Inworld voice-isolator**](https://huggingface.co/inworld/voice-isolator) - Pulls clean speech out of noisy recordings.\n3. [**Tiny-voca**](https://huggingface.co/n4ze3m/tiny-voca) - Packs a two-voice text to speech model into 4.5M parameters.\n4. [**Sophon-Realtime-v1**](https://huggingface.co/adventists-ai/Sophon-Realtime-v1) - Hears tone and answers with one.\n5. [**Haru-4B**](https://huggingface.co/higurashi-ai/Haru-4B) - Listens and speaks at the same time.\n6. [**Owensong Inflect v3**](https://github.com/owenawsong/Inflect) - Shrinks local text-to-speech into three cores.\n7. [**Underdog-Woof**](https://huggingface.co/ConwayResearch/Underdog-Woof) - Puts two voices in a 40 MB speech model.\n8. [**ZONOS3-Mini**](https://huggingface.co/Zyphra/ZONOS3-Mini) - Clones voices in 43 languages on a phone.\n9. [**Liquid AI LFM3-Audio-2B**](https://huggingface.co/LiquidAI/LFM3-Audio-2B) - Brings voice control to edge devices.\n10. [**Edge0 Audio8-TTS-Realistic-Air**](https://huggingface.co/Edge0/Audio8-TTS-Realistic-Air) - Speaks 23 languages.\n11. [**NVIDIA-Nemotron-3.5-Transcribe-30B-A4B**](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B) - Turns an hour of speech into text.\n\n**🤖 Agents**\n\n1. [**Pine**](https://github.com/pmndre/pine) - Wakes AI agents on files, mail, and webhooks.\n\n**🎲 3D**\n\n1. [**Idol**](https://huggingface.co/speridlabs/idol) - Turns a single image into up to a million 3D Gaussians.\n\n**⚡ LoRA**\n\n1. [**CodecOPSD-H3-Image**](https://huggingface.co/HikariDawn/CodecOPSD-H3-Image) - Cuts reference data for faster generations.\n2. [**Minimax-H3-Turbo-Fusion**](https://huggingface.co/lightx2v/Minimax-H3-Turbo-Fusion) - Fuses three speed-up models into one.\n3. [**Qwen3.8-27B-pi-adapted**](https://huggingface.co/harness-hub/Qwen3.8-27B-pi-adapted) - Trains a coding agent without thinking.\n4. [**P-Q-Image-2.1-Remove-Object**](https://huggingface.co/PrunaAI/P-Q-Image-2.1-Remove-Object) - Deletes items from Qwen photos.\n5. [**Minimax-H3-Image-Pdmd-2step**](https://huggingface.co/akhaliq/minimax-h3-image-pdmd-2step) - Cuts renders to two steps.\n6. [**Viggle-Remake**](https://huggingface.co/Viggle/Viggle-Remake) - Recuts video with character and scene swaps.\n7. [**MOSS-Image-Edit-HQ**](https://huggingface.co/akhaliq/MOSS-Image-Edit-HQ) - Builds an open image editing add-on.\n8. [**MOSS-Manga-Alpha-Image-LoRA**](https://huggingface.co/paralaif/MOSS-Manga-Alpha-Image-LoRA) - Outputs transparent manga art locally.\n9. [**MOSS-Sharpness-Slider**](https://huggingface.co/aoleg/MOSS-Sharpness-Slider) - Moves MOSS-Image between sharp and blurry.\n10. [**Qwen-Image-2.1-Uncensored-Omni-LoRA-v0.1**](https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-LoRA-v0.1) - Unlocks local image editing with an add-on.\n\n**🏋️ Training**\n\n1. [**Perf_kit**](https://github.com/logolabs/perf_kit) - Trains local add-on models 1.58x faster on a GH200.\n\n**📊 Datasets**\n\n1. [**CCORE-Web-Designs**](https://huggingface.co/datasets/ccore/CCORE-Web-Designs) - Ships 3,500 briefs for web design AI.\n\n**☰ UI**\n\n1. [**LilyCut**](https://github.com/Ckuf111/LilyCut) - Builds music videos from a song and a cast.\n2. [**Shuttrr**](https://github.com/sarthakrawool/shuttrr) - Runs big video models in 14 GB on a Mac.\n3. [**Pxc**](https://github.com/phil-haderer/pxc) - Brings Photoshop-style generative AI to PhotoCraft.\n4. [**Latentroom**](https://github.com/SamueleBassoli/latentroom) - Runs Qwen-Image 2.1 on your NVIDIA card.\n5. [**Hatchlight**](https://github.com/hatchlight/hatchlight) - Compares many AI image and video models side by side.\n6. [**Helmstudio**](https://github.com/janishar/helmstudio) - Turns local models into a film studio.\n7. [**Fooocus_Advanced**](https://github.com/micha42-dot/Fooocus_Advanced) - Keeps the SDXL editor alive with modern features.\n8. [**YEDP-Action-Director**](https://github.com/yedp123/YEDP-Action-Director) - Becomes a standalone 3D animation tool.\n9. [**TRELLIS-Studio**](https://github.com/yoslo59/TRELLIS-Studio) - Builds rigged 3D assets locally from one image.\n10. [**Remiqora-Video**](https://github.com/inikolax/remiqora-video) - Turns one idea into a whole film with sound.\n11. [**Kinoloom**](https://github.com/harlixay7/Kinoloom) - Builds local AI films on an 8 GB graphics card.\n12. [**MarcoStudio**](https://github.com/NeoMarcoPolo/marcostudio) - Puts 13 image and video tools on your ComfyUI.\n13. [**Kubrick-Space**](https://github.com/elcejo/Kubrick-Space) - Turns a script into a film on your own PC.\n14. [**LayerShop 0.19.0**](https://github.com/SlavomirDurej/layershop) - Puts local AI image editing inside a familiar editor.\n15. [**SwarmUI-LayoutEditor**](https://github.com/jambavant/SwarmUI-LayoutEditor) - Draws JSON layout prompts on a canvas.\n16. [**Sonora Studio**](https://github.com/barbarabax/sonora-studio) - Composes local music with ACE-Step 1.5.\n\n**💻 Hardware**\n\n1. [**Tuxedo Nano Pro Gen15**](https://www.techpowerup.com/354362/tuxedo-nano-pro-gen15-mini-pc-launches-with-intel-core-ultra-x7-358h-and-linux-preinstalled) - Packs Panther Lake into a Linux mini PC.\n\n**🛠️ Other Tools**\n\n1. [**JUltraLLM**](https://github.com/aayes89/jUltraLLM) - Trains a small Java model on an Alpaca chat corpus.\n2. [**LLM_Tails**](https://github.com/savadks95/LLM_Tails) - Installs a disciplined coding mode into AI agents.\n3. [**OpenFill**](https://github.com/beckettharriman/openfill) - Adds local generative fill to GIMP 3 and PhotoCraft.\n\n## ComfyUI Custom Nodes & Tools\n\n**Video, Film & Shot Fixes**\n\n1. [**Ainvfx-Paintaplate**](https://github.com/AInVFX/ainvfx-paintaplate) - Paint on one frame and it fixes that spot across the whole shot.\n2. [**Openjutsu**](https://github.com/D3voz/openjutsu) - Swaps characters in local video using open weights.\n3. [**ComfyUI-H3-SemanticTimeline**](https://github.com/Mikubs99/ComfyUI-H3-SemanticTimeline) - Splits long prompts across H3 windows so longer clips stay on track.\n4. [**Geiru Context Suite**](https://github.com/roycho87/geiru_context_suite) - Stops MiniMax H3 clips from falling apart over a long run.\n5. [**ComfyUI-Storyboard-Generator**](https://github.com/impacifist/ComfyUI-Storyboard-Generator) - Turns a video idea into a set of clip prompts.\n6. [**Comfyui-call-sheet**](https://github.com/HyperFabrications/comfyui-call-sheet) - Builds Krea 2 shots inside ComfyUI with a shot-list style setup.\n\n**Faces & People**\n\n1. [**ComfyUI-Yedp-Face3D**](https://github.com/yedp123/ComfyUI-Yedp-Face3D) - Rebuilds a face from an image and feeds it back in as 3D guidance.\n2. [**SameFace**](https://github.com/fixed-42/comfyui-sameface) - Measures how far an image edit actually moved a face.\n3. [**ComfyUI-Comfy-Pro-Alpha-Generator**](https://github.com/rik-python/ComfyUI-Comfy-Pro-Alpha-Generator) - One click and it cuts out a person with a clean matte.\n\n**Workflow, Setup & Quality of Life**\n\n1. [**Comfyui-prSubgraph**](https://github.com/pravbk100/Comfyui-prSubgraph) - Reorders subgraph inputs and outputs without rebuilding the node.\n2. [**Comfyui_Workflow_Reader**](https://github.com/dchatel/comfyui_workflow_reader) - Opens and reads workflow files without launching ComfyUI.\n3. [**ComfyUI-From-Your-Phone**](https://github.com/the-aSak/ComfyUI-from-your-Phone) - Runs your workflows from your phone or any other device.\n4. [**ComfyUI-Readable-Node**](https://github.com/nomadoor/comfyui-readable-node) - Rebuilds messy, tangled workflows into clean graphs.\n5. [**ComfyUI-Civitai-Browser**](https://github.com/fth1905-bot/ComfyUI-Civitai-Browser) - Puts Civitai workflows one click away inside ComfyUI.\n6. [**ComfyUI-Batch-Image-Timer**](https://github.com/hermankwan/ComfyUI-Batch-Image-Timer) - Adds a live LED clock to batch jobs so you can see how long they've been running.\n\n**Models, Sampling & Media**\n\n1. [**ComfyUI-GGUF-Next**](https://github.com/Zrn59/ComfyUI-GGUF-Next) - Loads every GGML quant type in torch, so more GGUF models just work.\n2. [**ComfyUI-SPEED-Sampler**](https://github.com/StanLukuvka/ComfyUI-SPEED-Sampler) - Brings staged sampling to both image and video models.\n3. [**ComfyUI-Moss-Image-Edit**](https://github.com/Chenkin-x/ComfyUI-Moss-Image-Edit) - Adds instruction editing to ComfyUI — just type what you want changed.\n4. [**ComfyUI-YuE2-Auto-Vocal-PRO-v2**](https://github.com/whitedragon0000/ComfyUI-YuE2-Auto-Vocal-PRO-v2) - Adds a reference voice to songs you generate locally.\n5. [**ComfyUI-LATO2**](https://github.com/sakalond/ComfyUI-LATO2) - Turns dense, heavy meshes into clean low-poly models.\n\n**Need to go further back?** Check out [**October's post**](https://www.reddit.com/r/StableDiffusion/comments/1xlwezy/local_ai_news_you_missed_october_2026/) or the full archive at [**LocalAI News**](https://localainews.co/news/news-you-missed/). If there's anything wrong, let me know in the comments and I'll see you in the next one!\n",
  "author": "vramkickedin",
- "score": 53,
- "num_comments": 2,
+ "score": 163,
+ "num_comments": 8,
  "created_utc": 1796188887,
  "image": "",
  "over_18": false,
+ "media": [],
  "video": false,
  "link": "",
  "permalink": "https://www.reddit.com/r/StableDiffusion/comments/1yaq520/",
  "comments": [
   {
+   "id": "19ti98o3zucoz",
+   "author": "Comfortable_Green786",
+   "score": 4,
+   "is_op": false,
+   "body": "That Ternary-Bonsai GGUF looks like a beast for local inference. I've been running Gemma 4 on my RTX 5070 lately and it handles the 12GB VRAM limit surprisingly well, especially with those compressed versions.",
+   "replies": []
+  },
+  {
+   "id": "19tidmow096te",
+   "author": "LunarLooming_wes",
+   "score": 2,
+   "is_op": false,
+   "body": "Thanks for the roundup. Bookmarking NariQ. ",
+   "replies": []
+  },
+  {
+   "id": "19tibaqomvw77",
+   "author": "Kettuklaani",
+   "score": 1,
+   "is_op": false,
+   "body": "Как всегда, спасибо за подборку! Жду её каждый месяц ^=^",
+   "replies": []
+  },
+  {
+   "id": "19til4mz0ils3",
+   "author": "NoBuy444",
+   "score": 1,
+   "is_op": false,
+   "body": "Thanks !! A what a list... and so few time in a 24h day 🥹",
+   "replies": []
+  },
+  {
+   "id": "19tirw9qcbmio",
+   "author": "MortgageOptimal5157",
+   "score": 1,
+   "is_op": false,
+   "body": "Un mes más, muchas gracias por tu esfuerzo, ayuda a ver si un \"algo\" se nos pasó por alto.",
+   "replies": []
+  },
+  {
    "id": "19ti4fi2slghw",
    "author": "InkGhost",
-   "score": 1,
+   "score": -12,
    "is_op": false,
    "body": "\\> 1.\t⁠Nemotron-Labs-Image-30B-A3B - Generates pictures from text\n\nWow, finally I can generate images from text. What a value anemic slop post. ",
    "replies": []
   }
  ],
  "ja": {
-  "title": "見逃したかもしれないローカルAIニュース・2026年11月まとめ",
-  "context": "「ローカルAI」とは、ChatGPTのようにクラウドのAPIを使うのではなく、自分のPCやMac上で動かすオープンウェイトの言語モデルのことです。ここで出てくる「GGUF」は、そうしたモデルを低スペックな環境でも動かせるように圧縮(量子化)したファイル形式。投稿先のr/StableDiffusionは本来画像生成系のサブですが、ローカルAI全般のニュースをまとめる月例の人気スレになっています。",
+  "title": "見逃したかもしれないローカルAIニュースまとめ - 2026年11月",
+  "context": "「ローカルAI」とは、クラウドのサービスを使わず、自分のPCやスマホで動かすAIのこと。このスレは画像生成AIを扱う掲示板 r/StableDiffusion に投稿された、1か月分の新モデルや新ツールのまとめ。",
   "tags": [
-   "テック",
-   "ニュース"
+   "テック"
   ],
-  "body": "2026年11月に見逃していたかもしれないニュースはこちら:\n\n**🧠 LLM**\n\n1. [**Ternary-Bonsai-2.5-27B-Uncensored-GGUF**](https://huggingface.co/AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF) - 拒否応答が少ない無検閲(アンセンサード)言語モデル。\n2. [**GigaChat4-708B-A41B**](https://huggingface.co/ai-sage/GigaChat4-708B-A41B) - 即答モードとじっくり推論モードの両方をこなす大型モデル。\n3. [**Inkling-2-Mini-GSQ-RCO-GGUF**](https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF) - 12GBに収まる圧縮版26Bモデル。\n4. [**Memorilla-Gemma4**](https://github.com/DataBassGit/Memorilla-Gemma4-StrixHalo) - 固定済み(フリーズ)のGemma 4モデルに記憶機能を追加。\n5. [**Raon-1-mini**](https://huggingface.co/KRAFTON/Raon-1-mini) - ゼロから学習された韓国製のエージェント型モデル。\n6. [**LuceLoop-26B-Fast-GGUF**](https://huggingface.co/Lucebox/LuceLoop-26B-Fast-GGUF) - Inkling 2 Miniを2倍速くする版。\n7. [**MemT-1.0-Pro**](https://huggingface.co/MemTensor/MemT-1.0-Pro) - AIエージェントに固定サイズのメモリを持たせる仕組み。\n8. [**ERNIE-5.5-Flash-Preview**](https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview) - 280Bモデルをコーディング特化に変換。\n9. [**Kolibri-1.1**](https://huggingface.co/Aleph-Alpha/Kolibri-1.1) - ドイツ語・英語AIの運用コストを削減。\n10. [**LingSante-3.1-flash**](https://huggingface.co/inclusionAI/LingSante-3.1-flash) - 560Bモデルに医療系の推論能力を追加。\n11. [**OCRia-nano-1**](https://huggingface.co/llamaindex/OCRia-nano-1) - わずか810万パラメータでCPUだけで文書を解析。\n12. [**Ternary-Bonsai-2.5-27B-GGUF**](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) - エージェントのツール呼び出し機能を5.93GBに圧縮。\n13. [**NVIDIA-Nemotron-3.5-Bolt-E4B-4GB**](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB) - アシスタントをたった4GBに収める。\n14. [**Sage-S2.1-Flash**](https://huggingface.co/internlm/Sage-S2.1-Flash) - 科学データを多段階のリサーチに変換。\n15. [**Qwen-concept-27b**](https://huggingface.co/ConceptCountry/qwen-concept-27b) - 重みを書き換えて「考える量」を減らしつつスコアを上げる。\n16. [**Qwen3.8-40B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-GGUF**](https://huggingface.co/DavidAU/Qwen3.8-40B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-GGUF) - 推論過程を短縮した無検閲モデル。\n17. [**Qwen3.6-35B-A3B-MACaQ-R**](https://github.com/huawei-csl/MACaQ) - GGUFをローカル推論向けに磨き込む。\n18. [**Nace KQuant Pack**](https://github.com/nace-ai/kapitsa) - Qwen3.8-27B-MLXをApple Silicon Mac向けに提供。\n19. [**GLM-5.3-SLIM-GGUF**](https://huggingface.co/Scantist/GLM-5.3-SLIM-GGUF) - 192エキスパートのモデルを1枚のB200 GPUに押し込む。\n20. [**Qwen3.8-27B-DSpine-B16**](https://huggingface.co/tencent/Qwen3.8-27B-DSpine-b16) - より速い投機的デコーディングの種になる。\n21. [**Gemma-4-31B-it-ARA-heretic-GGUF**](https://huggingface.co/mradermacher/gemma-4-31B-it-ARA-heretic-GGUF) - ローカル向け量子化版を11種類も用意。\n22. [**Dale**](https://github.com/manuelgscom/dale) - オフラインで平易な英語を安全なLinuxコマンドに変換。\n23. ERNIE-5(ここで本文が途切れています)",
+  "body": "2026年11月、君がたぶん見逃していたのはこれだ：\n\n**🧠 LLM（大規模言語モデル）**\n\n1. [**Ternary-Bonsai-2.5-27B-Uncensored-GGUF**](https://huggingface.co/AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF) - 回答拒否が少なめの、検閲なし言語モデル。\n\n2. [**GigaChat4-708B-A41B**](https://huggingface.co/ai-sage/GigaChat4-708B-A41B) - 即答もじっくり推論もこなす大型モデル。\n\n3. [**Inkling-2-Mini-GSQ-RCO-GGUF**](https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF) - 12GBに収まる、圧縮版の26Bモデル。\n\n4. [**Memorilla-Gemma4**](https://github.com/DataBassGit/Memorilla-Gemma4-StrixHalo) - 重みを固定した Gemma 4 に記憶機能を追加。\n5. [**Raon-1-mini**](https://huggingface.co/KRAFTON/Raon-1-mini) - ゼロから学習させた韓国のエージェント型モデル。\n\n6. [**LuceLoop-26B-Fast-GGUF**](https://huggingface.co/Lucebox/LuceLoop-26B-Fast-GGUF) - Inkling 2 Mini を2倍速にする。\n7. [**MemT-1.0-Pro**](https://huggingface.co/MemTensor/MemT-1.0-Pro) - AIエージェントに固定サイズの記憶を与える。\n\n8. [**ERNIE-5.5-Flash-Preview**](https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview) - 280Bのモデルをコーダーに変身させる。\n9. [**Kolibri-1.1**](https://huggingface.co/Aleph-Alpha/Kolibri-1.1) - ドイツ語と英語のAIの運用コストを削減。\n\n10. [**LingSante-3.1-flash**](https://huggingface.co/inclusionAI/LingSante-3.1-flash) - 560Bのモデルに医療向けの推論力を追加。\n11. [**OCRia-nano-1**](https://huggingface.co/llamaindex/OCRia-nano-1) - たった810万パラメータで、CPUで文書を解析。\n\n12. [**Ternary-Bonsai-2.5-27B-GGUF**](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) - エージェントのツール呼び出し機能を5.93GBに詰め込んだ。\n\n13. [**NVIDIA-Nemotron-3.5-Bolt-E4B-4GB**](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB) - アシスタントを4GBに収めた。\n\n14. [**Sage-S2.1-Flash**](https://huggingface.co/internlm/Sage-S2.1-Flash) - 科学データを何段階にもわたる研究につなげる。\n15. [**Qwen-concept-27b**](https://huggingface.co/ConceptCountry/qwen-concept-27b) - 重みを書き換えて、考える量を減らしつつ点数アップ。\n\n16. [**Qwen3.8-40B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-GGUF**](https://huggingface.co/DavidAU/Qwen3.8-40B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-GGUF) - 思考を短く刈り込んだ検閲なしモデル。\n\n17. [**Qwen3.6-35B-A3B-MACaQ-R**](https://github.com/huawei-csl/MACaQ) - ローカル推論向けにGGUFを改良。\n18. [**Nace KQuant Pack**](https://github.com/nace-ai/kapitsa) - Qwen3.8-27B-MLX を Apple Silicon 搭載の Mac へ。\n\n19. [**GLM-5.3-SLIM-GGUF**](https://huggingface.co/Scantist/GLM-5.3-SLIM-GGUF) - 192エキスパートのモデルを B200 1枚に押し込む。\n20. [**Qwen3.8-27B-DSpine-B16**](https://huggingface.co/tencent/Qwen3.8-27B-DSpine-b16) - 投機的デコードを速くするための土台になる。\n\n21. [**Gemma-4-31B-it-ARA-heretic-GGUF**](https://huggingface.co/mradermacher/gemma-4-31B-it-ARA-heretic-GGUF) - ローカル向けの量子化版を11種類用意。\n22. [**Dale**](https://github.com/manuelgscom/dale) - 普通の英語を、オフラインで安全な Linux コマンドに変換。\n\n23. [**ERNIE-5.5-Flash-Base**](https://huggingface.co/baidu/ERNIE-5.5-Flash-Base) - 280Bモデルのチェックポイントを公開。\n\n24. [**DeepSeek-V4.1-Flash-1017-GSQ-RCO-Coder-GGUF**](https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-Coder-GGUF) - 763Bのモデルを小型化。\n\n25. [**Qwen3.5-4B-GLB-3D-Coder**](https://huggingface.co/ccore/Qwen3.5-4B-GLB-3D-Coder) - 文章からGLB形式のゲーム素材を作る。\n26. [**Arete-27B**](https://huggingface.co/NousResearch/Arete-27B) - Qwen の価値観を再学習させ、プロパガンダ的な回答を減らす。\n\n27. [**Ripple-65B-Preview**](https://huggingface.co/ricursiveAI/Ripple-65B-Preview) - 最先端級のエージェントを1台のマシンに収める。\n\n28. [**DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic**](https://huggingface.co/xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic) - 回答拒否を減らした検閲なしモデル。\n\n29. [**OBLITERATUS DeepSeek-V4.1-Flash-1017-obliterated**](https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1017-obliterated) - DeepSeek のモデルから回答拒否を削る。\n\n30. [**DiffuSpace Clover-35B-A3B-Preview**](https://huggingface.co/Diffuspace/Clover-35B-A3B-Preview) - 文章生成を高速化。\n\n31. [**AtomicChat DeepSeek-V4.1-Flash-1017 Uncensored**](https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF) - 検閲なしモデルを12GBで動かす。\n\n32. [**Qwen3.5-4B-3D-Coder**](https://huggingface.co/ccore/Qwen3.5-4B-3D-Coder) - 操作できる Three.js のシーンをローカルで作成。\n33. [**LFM3-1.7B**](https://huggingface.co/LiquidAI/LFM3-1.7B) - エージェント向きの文章処理の賢さを、端末で動く小型モデルに凝縮。\n\n34. [**Hy-SimulMT-30B-A3B**](https://github.com/Tencent-Hunyuan/Hy-SimulMT) - 声をそのまま保ちながら、話し言葉をリアルタイム翻訳。\n35. [**AtomicChat LFM3-1.7B-Uncensored-GGUF**](https://huggingface.co/AtomicChat/LFM3-1.7B-Uncensored-GGUF) - ローカルで回答拒否をなくす。\n\n**🔀 マルチモーダル**\n\n1. [**Ling-3.2-air-abliterated**](https://huggingface.co/mrfakename/Ling-3.2-air-abliterated) - 回答拒否を100回中3回まで減らす。\n2. [**LingSante-3.1-air-VL**](https://huggingface.co/inclusionAI/LingSante-3.1-air-VL) - 124Bのモデルに医療向けの画像認識を追加。\n\n3. [**TML-d24-varloop-research**](https://huggingface.co/thinkingmachines/TML-d24-varloop-research) - ループ回数を変えられる。\n\n4. [**Inkling-2-Mini-abliterated-GGUF**](https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF) - 検閲なしの12GB版を提供。\n\n5. [**Inkling-2-Mini-Strata**](https://huggingface.co/strata-engine/Inkling-2-Mini-Strata) - 26Bのマルチモーダルモデルを12GBのグラボに詰め込む。\n\n6. [**DaisyRose-27B**](https://huggingface.co/RadixArk/DaisyRose-27B) - Qwen3.8-27B のエージェントを、報酬ベースの学習だけで訓練。\n7. [**Qwen3.8-27B-NariQ-GGUF**](https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF) - 10GBでフル精度版に並ぶエージェント性能。\n\n8. [**Ling-3.2-air**](https://huggingface.co/inclusionAI/Ling-3.2-air) - AutomationBench のスコアを15.7%から61%に引き上げ。\n\n9. [**Inkling-2-Mini-Uncensored-GGUF**](https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF) - 回答拒否の制限を外した検閲なしモデル。\n\n10. [**Inkling-2-Mini**](https://huggingface.co/thinkingmachines/Inkling-2-Mini) - 20GBのマルチモーダルモデルを1台の端末で。\n\n11. [**KORMo-Web-11B**](https://huggingface.co/KORMo-VL/KORMo-Web-11B) - 言語・画像認識・ブラウザ操作を1つのモデルで。\n12. [**SenseNova-Loop-9B**](https://huggingface.co/sensenova/SenseNova-Loop-9B) - 自分の層を再利用して、より深く考える。\n\n13. [**Hy4-flash**](https://huggingface.co/tencent/Hy4-flash) - 220Bのマルチモーダルモデルを、稼働12Bで動かす。\n14. [**LongCat-2.5**](https://huggingface.co/meituan-longcat/LongCat-2.5) - エージェント型コーディング向けに1.6兆パラメータを搭載。\n\n15. [**Inkling-2-Small**](https://huggingface.co/thinkingmachines/Inkling-2-Small) - 594Bのスパースモデルを重み公開。\n16. [**Kimi-K3.1-Pro**](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) - 100万トークンの文脈長を持つ2.8兆の巨大モデル。\n\n17. [**Liquid AI d1-2B**](https://huggingface.co/LiquidAI/d1-2B) - 文章・画像・動画を1回の処理で判断。\n18. [**Xiaomi-OCR-0**](https://huggingface.co/xiaomi-research/Xiaomi-OCR-0) - わずか8億パラメータで難しい文書を解析。\n\n19. [**SenseNova-Loop-9B-Preview**](https://huggingface.co/sensenova/SenseNova-Loop-9B-Preview) - 長いタスク向けにデコーダーをループさせる。\n20. [**Liquid AI LFM3-VL-2B**](https://huggingface.co/LiquidAI/LFM3-VL-2B) - 端末上で画像と動画を読み取る。\n\n21. [**Liquid AI LFM3-Omni-2B**](https://huggingface.co/LiquidAI/LFM3-Omni-2B) - 端末上で見て、聞いて、話す。\n22. [**Baidu Unlimited-OCR-2**](https://huggingface.co/baidu/Unlimited-OCR-2) - どんな長さの文書でも読み取る。\n\n23. [**Mistral-Large-4-1T-A52B**](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B) - Mistral 史上最大のオープンなマルチモーダルモデル。\n\n**🖼️ 画像**\n\n1. [**Nemotron-Labs-Image-30B-A3B**](https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B) - 文章から画像を生成。\n\n2. [**Kandinsky-ImageSR-2.0-Prune-2.7B**](https://huggingface.co/lvladikov/Kandinsky-ImageSR-2.0-Prune-2.7B) - 高解像度化ツールのメモリ使用量を半分に。\n3. [**Ming-Image-0.2-Design**](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design) - 文字入りのUIやポスターの下書きを作る。\n\n4. [**Moss-Frame**](https://huggingface.co/JCMODEL/Moss-Frame) - 写真やアニメ絵を4ステップで生成。\n5. [**DyLoMo-DiT-T2I-Preview**](https://huggingface.co/OneCreamBox/DyLoMo-DiT-T2I-Preview) - 層をループさせて画像生成の計算量を削減。\n\n6. [**Anima-Role-Ref-KV**](https://huggingface.co/AnticPan/Anima-Role-Ref-KV) - 追加学習なしでキャラにポーズを取らせる。\n7. [**Kandinsky-ImageSR-2.0**](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0) - 画像を高解像度化してディテールを追加。\n\n8. [**Localsr-Models**](https://github.com/HerRei/local-upscale) - Neural Engine 向けの4倍アップスケーラーを2つ追加。\n9. [**Rd-flow-64**](https://github.com/Retro-Diffusion/rd-flow-64) - 542MBのモデルで本物のドット絵を描く。\n\n10. [**Steppe-Flux.2**](https://github.com/tensorforger/ComfyUI-Steppe) - FLUX.2 の画像を潜在空間の1ステップで高解像度化。\n11. [**Apple DepthPro2**](https://huggingface.co/apple/DepthPro2) - 写真・動画・ライブ映像から実寸の奥行きを読み取る。\n\n12. [**RMBG-3.0**](https://huggingface.co/briaai/RMBG-3.0) - 背景除去を4ステップの編集タスクに変える。\n\n13. [**Qwen-Image-2.1-Uncensored-Omni-Quantized**](https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized) - ローカル向けのあらゆる形式を用意。\n\n14. [**P2Echo**](https://github.com/moeinheidari7829/P2Echo) - 文章で指示できる1つのモデルで、心臓の4つの断面像を領域分けする。\n15. [**MiniMax-H3-Image**](https://huggingface.co/MiniMaxAI/MiniMax-H3-Image) - 16MPの画像を6ステップで生成。\n\n16. [**Speridlabs Iris-Z**](https://huggingface.co/speridlabs/iris-z) - 1つのモデルで画像も奥行きも生成。\n17. [**P-H3-Image**](https://huggingface.co/PrunaAI/P-H3-Image) - ガイダンス設定なしで、8MPの画像を8ステップで描き出す。\n\n**🎬 動画**\n\n1. [**Ampixa-talkinghead**](https://huggingface.co/ampixa/talkinghead) - 顔をリアルタイムでしゃべらせる。\n2. [**Pi-H3**](https://huggingface.co/Lakonik/pi-H3) - MiniMax H3 の動画を2〜4ステップで作成。\n\n3. [**Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion**](https://huggingface.co/OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion) - MiniMax H3 系の動画モデル3つを合体。\n\n4. [**H3-VAE-MT**](https://huggingface.co/lovartai/H3-VAE-MT) - MiniMax H3 の映像と音声の復元を安定させる。\n5. [**Sulphur-3**](https://huggingface.co/SulphurAI/Sulphur-3) - MiniMax H3 ベースの検閲なし動画モデル。\n\n6. [**LongCat-Video-Avatar-1.6**](https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.6) - しゃべる人物の映像を10分間安定させる。\n\n7. [**FastFrames-L**](https://huggingface.co/apple/FastFrames-L) - 2ステップの動画生成を、対話的に使える速さまで押し上げる。\n8. [**HyperFlow-H3-Flash**](https://huggingface.co/VideoRebirthAI/hyperflow-h3-flash) - MiniMax H3 を少ないステップで高速化。\n\n9. [**Open-H3-Regenerate-2K**](https://huggingface.co/Efficient-Large-Model/Open-H3-Regenerate-2K) - 下書き動画を2560x1440に仕上げる。\n10. [**Pika-H3-Flex**](https://huggingface.co/Pika-Labs/Pika-H3-Flex) - 音声付き動画を6ステップで生成。\n\n**🎧 音声**\n\n1. [**GigaAM-v4**](https://huggingface.co/ai-sage/GigaAM-v4) - ロシア語の音声を書き起こし、特徴も抽出。\n2. [**Inworld voice-isolator**](https://huggingface.co/inworld/voice-isolator) - 雑音だらけの録音からクリアな声を取り出す。\n\n3. [**Tiny-voca**](https://huggingface.co/n4ze3m/tiny-voca) - 2種類の声を持つ読み上げモデルを450万パラメータに凝縮。\n4. [**Sophon-Realtime-v1**](https://huggingface.co/adventists-ai/Sophon-Realtime-v1) - 声の調子を聞き取り、調子をつけて返事する。\n\n5. [**Haru-4B**](https://huggingface.co/higurashi-ai/Haru-4B) - 聞くのと話すのを同時にこなす。\n6. [**Owensong Inflect v3**](https://github.com/owenawsong/Inflect) - ローカルの読み上げを3コアに収まるまで小型化。\n\n7. [**Underdog-Woof**](https://huggingface.co/ConwayResearch/Underdog-Woof) - 40MBの音声モデルに2種類の声を搭載。\n8. [**ZONOS3-Mini**](https://huggingface.co/Zyphra/ZONOS3-Mini) - スマホで43言語の声のクローンを作る。\n\n9. [**Liquid AI LFM3-Audio-2B**](https://huggingface.co/LiquidAI/LFM3-Audio-2B) - 手元の端末に音声操作をもたらす。\n10. [**Edge0 Audio8-TTS-Realistic-Air**](https://huggingface.co/Edge0/Audio8-TTS-Realistic-Air) - 23言語を話す。\n\n11. [**NVIDIA-Nemotron-3.5-Transcribe-30B-A4B**](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B) - 1時間分の話し声を文字に起こす。\n\n**🤖 エージェント**\n\n1. [**Pine**](https://github.com/pmndre/pine) - ファイル、メール、Webhook をきっかけにAIエージェントを起こす。\n\n**🎲 3D**\n\n1. [**Idol**](https://huggingface.co/speridlabs/idol) - 1枚の画像を最大100万個の3Dガウシアンに変換。\n\n**⚡ LoRA**\n\n1. [**CodecOPSD-H3-Image**](https://huggingface.co/HikariDawn/CodecOPSD-H3-Image) - 参照データを減らして生成を高速化。\n2. [**Minimax-H3-Turbo-Fusion**](https://huggingface.co/lightx2v/Minimax-H3-Turbo-Fusion) - 3つの高速化モデルを1つに融合。\n\n3. [**Qwen3.8-27B-pi-adapted**](https://huggingface.co/harness-hub/Qwen3.8-27B-pi-adapted) - 思考モードなしでコーディングエージェントを訓練。\n\n4. [**P-Q-Image-2.1-Remove-Object**](https://huggingface.co/PrunaAI/P-Q-Image-2.1-Remove-Object) - Qwen で扱う写真から物を消す。\n5. [**Minimax-H3-Image-Pdmd-2step**](https://huggingface.co/akhaliq/minimax-h3-image-pdmd-2step) - 画像の描き出しを2ステップに短縮。\n\n6. [**Viggle-Remake**](https://huggingface.co/Viggle/Viggle-Remake) - キャラやシーンを差し替えて動画を作り直す。\n7. [**MOSS-Image-Edit-HQ**](https://huggingface.co/akhaliq/MOSS-Image-Edit-HQ) - オープンな画像編集アドオンを構築。\n\n8. [**MOSS-Manga-Alpha-Image-LoRA**](https://huggingface.co/paralaif/MOSS-Manga-Alpha-Image-LoRA) - 背景が透明な漫画イラストをローカルで出力。\n\n9. [**MOSS-Sharpness-Slider**](https://huggingface.co/aoleg/MOSS-Sharpness-Slider) - MOSS-Image の仕上がりを、くっきりとぼんやりの間で調整。\n\n10. [**Qwen-Image-2.1-Uncensored-Omni-LoRA-v0.1**](https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-LoRA-v0.1) - アドオンでローカル画像編集の制限を解除。\n\n**🏋️ 学習（トレーニング）**\n\n1. [**Perf_kit**](https://github.com/logolabs/perf_kit) - GH200 で、ローカル用追加モデルの学習が1.58倍速に。\n\n**📊 データセット**\n\n1. [**CCORE-Web-Designs**](https://huggingface.co/datasets/ccore/CCORE-Web-Designs) - WebデザインAI向けの依頼書3,500件を提供。\n\n**☰ UI（操作画面）**\n\n1. [**LilyCut**](https://github.com/Ckuf111/LilyCut) - 曲と出演キャラからミュージックビデオを作る。\n2. [**Shuttrr**](https://github.com/sarthakrawool/shuttrr) - Mac の14GBで大型動画モデルを動かす。\n\n3. [**Pxc**](https://github.com/phil-haderer/pxc) - PhotoCraft に Photoshop 風の生成AIを追加。\n4. [**Latentroom**](https://github.com/SamueleBassoli/latentroom) - 手持ちの NVIDIA グラボで Qwen-Image 2.1 を動かす。\n\n5. [**Hatchlight**](https://github.com/hatchlight/hatchlight) - たくさんの画像・動画AIモデルを横に並べて比較。\n6. [**Helmstudio**](https://github.com/janishar/helmstudio) - ローカルモデルを映画スタジオに変える。\n\n7. [**Fooocus_Advanced**](https://github.com/micha42-dot/Fooocus_Advanced) - SDXL 向けエディタに今どきの機能を足して延命。\n8. [**YEDP-Action-Director**](https://github.com/yedp123/YEDP-Action-Director) - 単体で動く3Dアニメーションツールに進化。\n\n9. [**TRELLIS-Studio**](https://github.com/yoslo59/TRELLIS-Studio) - 1枚の画像から、骨組み入りの3D素材をローカルで作る。\n10. [**Remiqora-Video**](https://github.com/inikolax/remiqora-video) - 1つのアイデアを音付きの映画まるごと1本に。\n\n11. [**Kinoloom**](https://github.com/harlixay7/Kinoloom) - 8GBのグラボでローカルAI映画を制作。\n12. [**MarcoStudio**](https://github.com/NeoMarcoPolo/marcostudio) - 画像・動画用の13個のツールを ComfyUI に追加。\n\n13. [**Kubrick-Space**](https://github.com/elcejo/Kubrick-Space) - 台本を自分のPCで映画にする。\n14. [**LayerShop 0.19.0**](https://github.com/SlavomirDurej/layershop) - ローカルAI画像編集を、なじみのある感じのエディタに組み込む。\n\n15. [**SwarmUI-LayoutEditor**](https://github.com/jambavant/SwarmUI-LayoutEditor) - JSON形式のレイアウト指示をキャンバス上で描いて作る。\n16. [**Sonora Studio**](https://github.com/barbarabax/sonora-studio) - ACE-Step 1.5 でローカル作曲。\n\n**💻 ハードウェア**\n\n1. [**Tuxedo Nano Pro Gen15**](https://www.techpowerup.com/354362/tuxedo-nano-pro-gen15-mini-pc-launches-with-intel-core-ultra-x7-358h-and-linux-preinstalled) - Linux ミニPCに Panther Lake を詰め込んだ。\n\n**🛠️ その他のツール**\n\n1. [**JUltraLLM**](https://github.com/aayes89/jUltraLLM) - Alpaca のチャットデータで、Java製の小型モデルを学習させる。\n2. [**LLM_Tails**](https://github.com/savadks95/LLM_Tails) - AIエージェントに規律あるコーディングモードを導入。\n\n3. [**OpenFill**](https://github.com/beckettharriman/openfill) - GIMP 3 と PhotoCraft にローカルの生成塗りつぶしを追加。\n\n## ComfyUI のカスタムノードとツール\n\n**動画・映像・ショット修正**\n\n1. [**Ainvfx-Paintaplate**](https://github.com/AInVFX/ainvfx-paintaplate) - 1コマに描き込むと、ショット全体の同じ箇所が直る。\n2. [**Openjutsu**](https://github.com/D3voz/openjutsu) - 公開モデルを使い、ローカル動画の登場キャラを入れ替える。\n\n3. [**ComfyUI-H3-SemanticTimeline**](https://github.com/Mikubs99/ComfyUI-H3-SemanticTimeline) - 長い指示文を H3 の区間ごとに分け、長めの動画でも脱線させない。\n\n4. [**Geiru Context Suite**](https://github.com/roycho87/geiru_context_suite) - MiniMax H3 の動画が、長く生成するうちに崩れていくのを防ぐ。\n\n5. [**ComfyUI-Storyboard-Generator**](https://github.com/impacifist/ComfyUI-Storyboard-Generator) - 動画のアイデアを、クリップ用の指示文一式にする。\n\n6. [**Comfyui-call-sheet**](https://github.com/HyperFabrications/comfyui-call-sheet) - 撮影リスト風の設定で、ComfyUI 内で Krea 2 のショットを組み立てる。\n\n**顔と人物**\n\n1. [**ComfyUI-Yedp-Face3D**](https://github.com/yedp123/ComfyUI-Yedp-Face3D) - 画像から顔を立体で再現し、3Dの手がかりとして生成に戻す。\n\n2. [**SameFace**](https://github.com/fixed-42/comfyui-sameface) - 画像編集で顔が実際どれだけ変わったかを測る。\n\n3. [**ComfyUI-Comfy-Pro-Alpha-Generator**](https://github.com/rik-python/ComfyUI-Comfy-Pro-Alpha-Generator) - ワンクリックで、きれいなマット付きに人物を切り抜く。\n\n**ワークフロー・セットアップ・便利機能**\n\n1. [**Comfyui-prSubgraph**](https://github.com/pravbk100/Comfyui-prSubgraph) - ノードを作り直さずに、サブグラフの入出力を並べ替える。\n\n2. [**Comfyui_Workflow_Reader**](https://github.com/dchatel/comfyui_workflow_reader) - ComfyUI を起動せずにワークフローのファイルを開いて読める。\n\n3. [**ComfyUI-From-Your-Phone**](https://github.com/the-aSak/ComfyUI-from-your-Phone) - スマホなど別の端末から自分のワークフローを実行。\n\n4. [**ComfyUI-Readable-Node**](https://github.com/nomadoor/comfyui-readable-node) - ごちゃごちゃに絡まったワークフローを、すっきりした図に組み直す。\n\n5. [**ComfyUI-Civitai-Browser**](https://github.com/fth1905-bot/ComfyUI-Civitai-Browser) - Civitai のワークフローに、ComfyUI 内からワンクリックで届く。\n\n6. [**ComfyUI-Batch-Image-Timer**](https://github.com/hermankwan/ComfyUI-Batch-Image-Timer) - 一括処理にLED風のリアルタイム時計を追加して、どれだけ走っているか見えるようにする。\n\n**モデル・サンプリング・メディア**\n\n1. [**ComfyUI-GGUF-Next**](https://github.com/Zrn59/ComfyUI-GGUF-Next) - GGML のあらゆる量子化形式を torch で読み込めるので、より多くの GGUF モデルがすんなり動く。\n\n2. [**ComfyUI-SPEED-Sampler**](https://github.com/StanLukuvka/ComfyUI-SPEED-Sampler) - 段階的なサンプリングを、画像と動画の両モデルに導入。\n\n3. [**ComfyUI-Moss-Image-Edit**](https://github.com/Chenkin-x/ComfyUI-Moss-Image-Edit) - ComfyUI に指示で編集する機能を追加。変えたいところを打ち込むだけ。\n\n4. [**ComfyUI-YuE2-Auto-Vocal-PRO-v2**](https://github.com/whitedragon0000/ComfyUI-YuE2-Auto-Vocal-PRO-v2) - ローカルで生成する曲に、参考にした声を乗せる。\n\n5. [**ComfyUI-LATO2**](https://github.com/sakalond/ComfyUI-LATO2) - 密で重いメッシュを、すっきりした低ポリゴンモデルに変換。\n\n**もっと前の分も追いたい？** それなら[**10月のまとめ投稿**](https://www.reddit.com/r/StableDiffusion/comments/1xlwezy/local_ai_news_you_missed_october_2026/)か、[**LocalAI News**](https://localainews.co/news/news-you-missed/) の全アーカイブをチェックしてくれ。\n\n何か間違いがあったらコメントで教えてくれ。それじゃ、また次回で会おう！",
   "comments": {
-   "19ti4fi2slghw": "「> 1. Nemotron-Labs-Image-30B-A3B - テキストから画像を生成」\n\nへえ、ついにテキストから画像を生成できるようになったわけか。なんて内容の薄い、量産型の記事なんだ。"
+   "19ti98o3zucoz": "あの Ternary-Bonsai の GGUF は、ローカル推論の怪物になりそうだね。最近は RTX 5070 で Gemma 4 を動かしてるんだ。VRAM 12GB の制限の中でも驚くほどうまくこなしてくれるよ。特に圧縮版だとね。",
+   "19tidmow096te": "まとめをありがとう。NariQ はブックマークしておくよ。",
+   "19tibaqomvw77": "いつもながら、まとめをありがとう！毎月楽しみに待ってるんだ ^=^",
+   "19til4mz0ils3": "ありがとう！！なんてすごいリストなんだ…なのに1日24時間じゃ時間が全然足りないよ 🥹",
+   "19tirw9qcbmio": "今月もまた、君の努力に本当に感謝するよ。何か「これ」というものを見落としていなかったか確認するのに役立つんだ。",
+   "19ti4fi2slghw": "\\> 1. ⁠Nemotron-Labs-Image-30B-A3B - 文章から画像を生成\n\nうわあ、ついに文章から画像が作れるのか。なんとも中身の薄っぺらい、AI丸投げの粗製投稿だな。"
   },
   "notes": {
-   "title": [
-    "GGUF … ローカル環境でLLMを動かすための軽量な量子化(圧縮)ファイル形式",
-    "Uncensored / Heretic … 開発者が検閲フィルターを取り除いた「無検閲」モデルを指すスラング。名前にユーモラスに付けられることが多い",
-    "投機的デコーディング(speculative decoding) … 小さいモデルで下書きを作り、大きいモデルがそれを検証することで生成を高速化する手法",
-    "B200 … NVIDIAの最新データセンター向けGPU"
+   "19ti98o3zucoz": [
+    "looks like a beast … 怪物級にすごそう（beast は性能がずば抜けたものへのほめ言葉）",
+    "I've been running … lately … 最近ずっと動かしている",
+    "handle the limit … 制限にうまく対処する",
+    "surprisingly well … 意外なほどうまく",
+    "VRAM … グラフィックボードに載っているメモリ"
+   ],
+   "19tidmow096te": [
+    "roundup … 情報のまとめ",
+    "Thanks for 〜 … 〜をありがとう",
+    "bookmark … ブックマークする、あとで見るために保存する"
+   ],
+   "19tibaqomvw77": [
+    "Как всегда … ロシア語で「いつものように」",
+    "спасибо за подборку … 「まとめ（セレクション）をありがとう」",
+    "Жду её каждый месяц … 「毎月これを待っています」",
+    "^=^ … にっこりした顔の顔文字"
+   ],
+   "19til4mz0ils3": [
+    "A what a list … 「なんてリストだ」。冒頭の A は打ち間違いか、「Ah」のつもりと思われる",
+    "so few time … 「時間が少なすぎる」。正しくは so little time（time は数えられないので few は使わない）",
+    "a 24h day … 24時間しかない1日",
+    "🥹 … 涙をこらえて目をうるませた絵文字"
+   ],
+   "19tirw9qcbmio": [
+    "Un mes más … スペイン語で「また1か月」「今月もまた」",
+    "muchas gracias por tu esfuerzo … 「君の努力に大感謝」",
+    "ver si un \"algo\" se nos pasó por alto … 「何か見落としがなかったか確かめる」",
+    "pasar por alto … 見落とす（熟語）"
    ],
    "19ti4fi2slghw": [
-    "slop … 「AIスロップ」のこと。中身が薄く量産されたAI生成コンテンツを指すネットスラング。この書き手は、投稿そのものを「どれも同じような説明しか書いていない量産記事」だと皮肉っている",
-    "value anemic … 直訳すると「価値が貧血気味」。「中身が空っぽ」を少し気取って言う皮肉な表現"
+    "\\> … Reddit で引用を表す記号。ここでは本文の一行を抜き出している",
+    "Wow, finally … 皮肉。文章からの画像生成は以前から当たり前なので、「ついにできるのか」とわざと驚いてみせ、説明に新しい情報が何もないとからかっている",
+    "value anemic … 価値が貧血状態、つまり中身がスカスカ（anemic は「貧血の、弱々しい」）",
+    "slop … もとは残飯や泥状のもの。ネットではAIが量産した質の低いコンテンツを指すスラング",
+    "What a 〜 … なんて〜なんだ（ここでは嫌味）"
+   ]
+  },
+  "parts": {
+   "body": [
+    {
+     "en": "Here's what you probably missed in November 2026:",
+     "ja": "2026年11月、君がたぶん見逃していたのはこれだ：",
+     "notes": [
+      "Here's what you probably missed … 君がたぶん見逃したものはこれ（まとめ記事の定番の書き出し）",
+      "miss … ここでは「見逃す」。「恋しく思う」ではない"
+     ]
+    },
+    {
+     "en": "**🧠 LLMs**",
+     "ja": "**🧠 LLM（大規模言語モデル）**",
+     "notes": [
+      "LLM … Large Language Model の略。文章を扱うAIの中核となるモデル"
+     ]
+    },
+    {
+     "en": "1. [**Ternary-Bonsai-2.5-27B-Uncensored-GGUF**](https://huggingface.co/AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF) - An uncensored language model that refuses less.",
+     "ja": "1. [**Ternary-Bonsai-2.5-27B-Uncensored-GGUF**](https://huggingface.co/AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF) - 回答拒否が少なめの、検閲なし言語モデル。",
+     "notes": [
+      "uncensored … 検閲なしの。AIが安全上の理由で断る動きを弱めたモデルを指す",
+      "refuses less … 拒否することが減る",
+      "ternary … 3値の。重みを3種類の値で表してサイズを小さくする方式"
+     ]
+    },
+    {
+     "en": "2. [**GigaChat4-708B-A41B**](https://huggingface.co/ai-sage/GigaChat4-708B-A41B) - A large model that handles both quick answers and reasoning.",
+     "ja": "2. [**GigaChat4-708B-A41B**](https://huggingface.co/ai-sage/GigaChat4-708B-A41B) - 即答もじっくり推論もこなす大型モデル。",
+     "notes": [
+      "handle … こなす、対応する",
+      "reasoning … 推論。答える前に段階を追って考えること",
+      "708B-A41B … 一般に「総パラメータ7080億、一度に働くのは410億」という表記（B = billion、A = active）"
+     ]
+    },
+    {
+     "en": "3. [**Inkling-2-Mini-GSQ-RCO-GGUF**](https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF) - A compressed 26B model that fits in 12 GB.",
+     "ja": "3. [**Inkling-2-Mini-GSQ-RCO-GGUF**](https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF) - 12GBに収まる、圧縮版の26Bモデル。",
+     "notes": [
+      "fit in … 〜に収まる",
+      "compressed … 圧縮された",
+      "GGUF … ローカル実行でよく使われるモデルのファイル形式"
+     ]
+    },
+    {
+     "en": "4. [**Memorilla-Gemma4**](https://github.com/DataBassGit/Memorilla-Gemma4-StrixHalo) - Adds memory to a frozen Gemma 4 model.\n5. [**Raon-1-mini**](https://huggingface.co/KRAFTON/Raon-1-mini) - A Korean agentic model trained from scratch.",
+     "ja": "4. [**Memorilla-Gemma4**](https://github.com/DataBassGit/Memorilla-Gemma4-StrixHalo) - 重みを固定した Gemma 4 に記憶機能を追加。\n5. [**Raon-1-mini**](https://huggingface.co/KRAFTON/Raon-1-mini) - ゼロから学習させた韓国のエージェント型モデル。",
+     "notes": [
+      "frozen … 凍結された。ここではモデル本体の重みを変えないこと",
+      "from scratch … ゼロから、一から",
+      "agentic … エージェント型の。自分で手順を組んで作業を進めるタイプ"
+     ]
+    },
+    {
+     "en": "6. [**LuceLoop-26B-Fast-GGUF**](https://huggingface.co/Lucebox/LuceLoop-26B-Fast-GGUF) - Speeds up the Inkling 2 Mini model by 2x.\n7. [**MemT-1.0-Pro**](https://huggingface.co/MemTensor/MemT-1.0-Pro) - Gives AI agents a fixed-size memory.",
+     "ja": "6. [**LuceLoop-26B-Fast-GGUF**](https://huggingface.co/Lucebox/LuceLoop-26B-Fast-GGUF) - Inkling 2 Mini を2倍速にする。\n7. [**MemT-1.0-Pro**](https://huggingface.co/MemTensor/MemT-1.0-Pro) - AIエージェントに固定サイズの記憶を与える。",
+     "notes": [
+      "speed up … 高速化する",
+      "by 2x … 2倍に（x は「倍」）",
+      "fixed-size … 大きさが固定の"
+     ]
+    },
+    {
+     "en": "8. [**ERNIE-5.5-Flash-Preview**](https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview) - Turns a 280B model into a coder.\n9. [**Kolibri-1.1**](https://huggingface.co/Aleph-Alpha/Kolibri-1.1) - Cuts serving costs for German and English AI.",
+     "ja": "8. [**ERNIE-5.5-Flash-Preview**](https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview) - 280Bのモデルをコーダーに変身させる。\n9. [**Kolibri-1.1**](https://huggingface.co/Aleph-Alpha/Kolibri-1.1) - ドイツ語と英語のAIの運用コストを削減。",
+     "notes": [
+      "turn A into B … AをBに変える",
+      "serving costs … モデルを動かして利用者に提供するための費用",
+      "cut … 削減する"
+     ]
+    },
+    {
+     "en": "10. [**LingSante-3.1-flash**](https://huggingface.co/inclusionAI/LingSante-3.1-flash) - Adds medical reasoning to a 560B model.\n11. [**OCRia-nano-1**](https://huggingface.co/llamaindex/OCRia-nano-1) - Parses documents on CPU with only 8.1M parameters.",
+     "ja": "10. [**LingSante-3.1-flash**](https://huggingface.co/inclusionAI/LingSante-3.1-flash) - 560Bのモデルに医療向けの推論力を追加。\n11. [**OCRia-nano-1**](https://huggingface.co/llamaindex/OCRia-nano-1) - たった810万パラメータで、CPUで文書を解析。",
+     "notes": [
+      "parse … 解析する。文書の構造や文字を読み取ること",
+      "8.1M … 810万（M = million）",
+      "OCR … 画像から文字を読み取る技術"
+     ]
+    },
+    {
+     "en": "12. [**Ternary-Bonsai-2.5-27B-GGUF**](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) - Packs agent tool calls into 5.93 GB.",
+     "ja": "12. [**Ternary-Bonsai-2.5-27B-GGUF**](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) - エージェントのツール呼び出し機能を5.93GBに詰め込んだ。",
+     "notes": [
+      "pack A into B … AをBに詰め込む",
+      "tool calls … AIが外部の機能（検索やプログラムなど）を呼び出すこと"
+     ]
+    },
+    {
+     "en": "13. [**NVIDIA-Nemotron-3.5-Bolt-E4B-4GB**](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB) - Fits an assistant in four gigabytes.",
+     "ja": "13. [**NVIDIA-Nemotron-3.5-Bolt-E4B-4GB**](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB) - アシスタントを4GBに収めた。",
+     "notes": [
+      "fit A in B … AをBに収める",
+      "assistant … ここでは質問に答えたり手伝ったりするAI"
+     ]
+    },
+    {
+     "en": "14. [**Sage-S2.1-Flash**](https://huggingface.co/internlm/Sage-S2.1-Flash) - Turns scientific data into multi-step research.\n15. [**Qwen-concept-27b**](https://huggingface.co/ConceptCountry/qwen-concept-27b) - Rewrites weights to think less and score higher.",
+     "ja": "14. [**Sage-S2.1-Flash**](https://huggingface.co/internlm/Sage-S2.1-Flash) - 科学データを何段階にもわたる研究につなげる。\n15. [**Qwen-concept-27b**](https://huggingface.co/ConceptCountry/qwen-concept-27b) - 重みを書き換えて、考える量を減らしつつ点数アップ。",
+     "notes": [
+      "multi-step … 複数の段階を踏む",
+      "weights … 重み。学習で決まるモデル内部の数値",
+      "score higher … より高い点を取る（性能テストの話）"
+     ]
+    },
+    {
+     "en": "16. [**Qwen3.8-40B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-GGUF**](https://huggingface.co/DavidAU/Qwen3.8-40B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-GGUF) - An uncensored model that trims thinking.",
+     "ja": "16. [**Qwen3.8-40B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-GGUF**](https://huggingface.co/DavidAU/Qwen3.8-40B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-GGUF) - 思考を短く刈り込んだ検閲なしモデル。",
+     "notes": [
+      "trim … 刈り込む、削る",
+      "heretic … 本来は「異端者」。モデルの拒否反応を取り除くツールの名前としても使われる",
+      "Ultimate / Turbo / AGI … 「究極」「ターボ」「汎用人工知能」。派手な単語を盛りに盛ったモデル名になっている"
+     ]
+    },
+    {
+     "en": "17. [**Qwen3.6-35B-A3B-MACaQ-R**](https://github.com/huawei-csl/MACaQ) - Refines a GGUF for local inference.\n18. [**Nace KQuant Pack**](https://github.com/nace-ai/kapitsa) - Brings Qwen3.8-27B-MLX to Apple Silicon Macs.",
+     "ja": "17. [**Qwen3.6-35B-A3B-MACaQ-R**](https://github.com/huawei-csl/MACaQ) - ローカル推論向けにGGUFを改良。\n18. [**Nace KQuant Pack**](https://github.com/nace-ai/kapitsa) - Qwen3.8-27B-MLX を Apple Silicon 搭載の Mac へ。",
+     "notes": [
+      "refine … 磨きをかける、改良する",
+      "inference … 推論。学習済みモデルを実際に動かすこと",
+      "Apple Silicon … Appleが自社設計したMac向けなどのチップ"
+     ]
+    },
+    {
+     "en": "19. [**GLM-5.3-SLIM-GGUF**](https://huggingface.co/Scantist/GLM-5.3-SLIM-GGUF) - Squeezes a 192-expert model onto one B200.\n20. [**Qwen3.8-27B-DSpine-B16**](https://huggingface.co/tencent/Qwen3.8-27B-DSpine-b16) - Seeds faster speculative decoding.",
+     "ja": "19. [**GLM-5.3-SLIM-GGUF**](https://huggingface.co/Scantist/GLM-5.3-SLIM-GGUF) - 192エキスパートのモデルを B200 1枚に押し込む。\n20. [**Qwen3.8-27B-DSpine-B16**](https://huggingface.co/tencent/Qwen3.8-27B-DSpine-b16) - 投機的デコードを速くするための土台になる。",
+     "notes": [
+      "squeeze A onto B … AをBにぎゅっと押し込む",
+      "B200 … NVIDIAのデータセンター向けGPU",
+      "speculative decoding … 投機的デコード。先に候補を予測してから確認することで生成を速くする手法"
+     ]
+    },
+    {
+     "en": "21. [**Gemma-4-31B-it-ARA-heretic-GGUF**](https://huggingface.co/mradermacher/gemma-4-31B-it-ARA-heretic-GGUF) - Ships eleven local quants.\n22. [**Dale**](https://github.com/manuelgscom/dale) - Turns plain English into safe Linux commands offline.",
+     "ja": "21. [**Gemma-4-31B-it-ARA-heretic-GGUF**](https://huggingface.co/mradermacher/gemma-4-31B-it-ARA-heretic-GGUF) - ローカル向けの量子化版を11種類用意。\n22. [**Dale**](https://github.com/manuelgscom/dale) - 普通の英語を、オフラインで安全な Linux コマンドに変換。",
+     "notes": [
+      "ship … ここでは「提供する、同梱して出す」",
+      "quants … quantization（量子化）版の略。精度を落としてサイズを小さくしたもの",
+      "plain English … 専門用語や記号を使わない普通の英語"
+     ]
+    },
+    {
+     "en": "23. [**ERNIE-5.5-Flash-Base**](https://huggingface.co/baidu/ERNIE-5.5-Flash-Base) - Ships a 280B model checkpoint.",
+     "ja": "23. [**ERNIE-5.5-Flash-Base**](https://huggingface.co/baidu/ERNIE-5.5-Flash-Base) - 280Bモデルのチェックポイントを公開。",
+     "notes": [
+      "checkpoint … 学習済みの重みを保存したもの",
+      "Base … 指示に従う調整をする前の土台モデル"
+     ]
+    },
+    {
+     "en": "24. [**DeepSeek-V4.1-Flash-1017-GSQ-RCO-Coder-GGUF**](https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-Coder-GGUF) - Shrinks a 763B model.",
+     "ja": "24. [**DeepSeek-V4.1-Flash-1017-GSQ-RCO-Coder-GGUF**](https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-Coder-GGUF) - 763Bのモデルを小型化。",
+     "notes": [
+      "shrink … 縮める、小さくする",
+      "763B … 7630億パラメータ"
+     ]
+    },
+    {
+     "en": "25. [**Qwen3.5-4B-GLB-3D-Coder**](https://huggingface.co/ccore/Qwen3.5-4B-GLB-3D-Coder) - Turns text into GLB game assets.\n26. [**Arete-27B**](https://huggingface.co/NousResearch/Arete-27B) - Retrains Qwen values and cuts propaganda answers.",
+     "ja": "25. [**Qwen3.5-4B-GLB-3D-Coder**](https://huggingface.co/ccore/Qwen3.5-4B-GLB-3D-Coder) - 文章からGLB形式のゲーム素材を作る。\n26. [**Arete-27B**](https://huggingface.co/NousResearch/Arete-27B) - Qwen の価値観を再学習させ、プロパガンダ的な回答を減らす。",
+     "notes": [
+      "GLB … 3Dモデルのファイル形式の一つ",
+      "assets … ゲームなどで使う素材",
+      "values … ここでは「価値観」。数値の意味ではない"
+     ]
+    },
+    {
+     "en": "27. [**Ripple-65B-Preview**](https://huggingface.co/ricursiveAI/Ripple-65B-Preview) - Fits a frontier agent on one machine.",
+     "ja": "27. [**Ripple-65B-Preview**](https://huggingface.co/ricursiveAI/Ripple-65B-Preview) - 最先端級のエージェントを1台のマシンに収める。",
+     "notes": [
+      "frontier … 最先端の。トップクラスの性能のAIを指す"
+     ]
+    },
+    {
+     "en": "28. [**DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic**](https://huggingface.co/xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic) - An uncensored model that cuts refusals.",
+     "ja": "28. [**DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic**](https://huggingface.co/xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic) - 回答拒否を減らした検閲なしモデル。",
+     "notes": [
+      "refusals … 拒否（AIが「それはできません」と断ること）"
+     ]
+    },
+    {
+     "en": "29. [**OBLITERATUS DeepSeek-V4.1-Flash-1017-obliterated**](https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1017-obliterated) - Cuts refusals from a DeepSeek model.",
+     "ja": "29. [**OBLITERATUS DeepSeek-V4.1-Flash-1017-obliterated**](https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1017-obliterated) - DeepSeek のモデルから回答拒否を削る。",
+     "notes": [
+      "obliterated … 跡形もなく消された。拒否反応を除去したことを強く言った表現",
+      "cut A from B … BからAを削る"
+     ]
+    },
+    {
+     "en": "30. [**DiffuSpace Clover-35B-A3B-Preview**](https://huggingface.co/Diffuspace/Clover-35B-A3B-Preview) - Speeds up text generation.",
+     "ja": "30. [**DiffuSpace Clover-35B-A3B-Preview**](https://huggingface.co/Diffuspace/Clover-35B-A3B-Preview) - 文章生成を高速化。",
+     "notes": [
+      "text generation … 文章生成",
+      "speed up … 速くする"
+     ]
+    },
+    {
+     "en": "31. [**AtomicChat DeepSeek-V4.1-Flash-1017 Uncensored**](https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF) - Runs an uncensored model on 12 GB.",
+     "ja": "31. [**AtomicChat DeepSeek-V4.1-Flash-1017 Uncensored**](https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF) - 検閲なしモデルを12GBで動かす。",
+     "notes": [
+      "run … ここでは「（モデルを）動かす」",
+      "on 12 GB … 12GBのメモリで"
+     ]
+    },
+    {
+     "en": "32. [**Qwen3.5-4B-3D-Coder**](https://huggingface.co/ccore/Qwen3.5-4B-3D-Coder) - Builds interactive Three.js scenes locally.\n33. [**LFM3-1.7B**](https://huggingface.co/LiquidAI/LFM3-1.7B) - Packs agentic text smarts into a local edge model.",
+     "ja": "32. [**Qwen3.5-4B-3D-Coder**](https://huggingface.co/ccore/Qwen3.5-4B-3D-Coder) - 操作できる Three.js のシーンをローカルで作成。\n33. [**LFM3-1.7B**](https://huggingface.co/LiquidAI/LFM3-1.7B) - エージェント向きの文章処理の賢さを、端末で動く小型モデルに凝縮。",
+     "notes": [
+      "Three.js … ブラウザで3D表示をするためのJavaScriptライブラリ",
+      "smarts … 賢さ、頭の良さ（くだけた言い方）",
+      "edge model … クラウドではなく手元の端末側で動かすモデル"
+     ]
+    },
+    {
+     "en": "34. [**Hy-SimulMT-30B-A3B**](https://github.com/Tencent-Hunyuan/Hy-SimulMT) - Translates speech live while keeping the voice.\n35. [**AtomicChat LFM3-1.7B-Uncensored-GGUF**](https://huggingface.co/AtomicChat/LFM3-1.7B-Uncensored-GGUF) - Drops refusals locally.",
+     "ja": "34. [**Hy-SimulMT-30B-A3B**](https://github.com/Tencent-Hunyuan/Hy-SimulMT) - 声をそのまま保ちながら、話し言葉をリアルタイム翻訳。\n35. [**AtomicChat LFM3-1.7B-Uncensored-GGUF**](https://huggingface.co/AtomicChat/LFM3-1.7B-Uncensored-GGUF) - ローカルで回答拒否をなくす。",
+     "notes": [
+      "live … ここでは「リアルタイムで」",
+      "keep the voice … 声の特徴を保つ",
+      "drop … ここでは「やめる、なくす」"
+     ]
+    },
+    {
+     "en": "**🔀 Multimodal**",
+     "ja": "**🔀 マルチモーダル**",
+     "notes": [
+      "multimodal … 文章だけでなく画像や音声など複数の種類の情報を扱えること"
+     ]
+    },
+    {
+     "en": "1. [**Ling-3.2-air-abliterated**](https://huggingface.co/mrfakename/Ling-3.2-air-abliterated) - Drops refusals to three in 100.\n2. [**LingSante-3.1-air-VL**](https://huggingface.co/inclusionAI/LingSante-3.1-air-VL) - Brings medical vision to a 124B model.",
+     "ja": "1. [**Ling-3.2-air-abliterated**](https://huggingface.co/mrfakename/Ling-3.2-air-abliterated) - 回答拒否を100回中3回まで減らす。\n2. [**LingSante-3.1-air-VL**](https://huggingface.co/inclusionAI/LingSante-3.1-air-VL) - 124Bのモデルに医療向けの画像認識を追加。",
+     "notes": [
+      "abliterated … ablate（切除する）と obliterate（消し去る）を合わせた造語。拒否反応を取り除いたモデル",
+      "three in 100 … 100回中3回",
+      "VL … Vision-Language（画像と言語）の略"
+     ]
+    },
+    {
+     "en": "3. [**TML-d24-varloop-research**](https://huggingface.co/thinkingmachines/TML-d24-varloop-research) - Lets you vary the loop count.",
+     "ja": "3. [**TML-d24-varloop-research**](https://huggingface.co/thinkingmachines/TML-d24-varloop-research) - ループ回数を変えられる。",
+     "notes": [
+      "let you 〜 … 〜できるようにする",
+      "vary … 変化させる"
+     ]
+    },
+    {
+     "en": "4. [**Inkling-2-Mini-abliterated-GGUF**](https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF) - Ships uncensored 12 GB builds.",
+     "ja": "4. [**Inkling-2-Mini-abliterated-GGUF**](https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF) - 検閲なしの12GB版を提供。",
+     "notes": [
+      "build … ここでは「ビルド版、配布用に作られたファイル」"
+     ]
+    },
+    {
+     "en": "5. [**Inkling-2-Mini-Strata**](https://huggingface.co/strata-engine/Inkling-2-Mini-Strata) - Packs a 26B multimodal model into 12 GB cards.",
+     "ja": "5. [**Inkling-2-Mini-Strata**](https://huggingface.co/strata-engine/Inkling-2-Mini-Strata) - 26Bのマルチモーダルモデルを12GBのグラボに詰め込む。",
+     "notes": [
+      "card … ここではグラフィックボード（graphics card）のこと"
+     ]
+    },
+    {
+     "en": "6. [**DaisyRose-27B**](https://huggingface.co/RadixArk/DaisyRose-27B) - Trains Qwen3.8-27B agents with reward-based training only.\n7. [**Qwen3.8-27B-NariQ-GGUF**](https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF) - Matches full-precision agents at 10 GB.",
+     "ja": "6. [**DaisyRose-27B**](https://huggingface.co/RadixArk/DaisyRose-27B) - Qwen3.8-27B のエージェントを、報酬ベースの学習だけで訓練。\n7. [**Qwen3.8-27B-NariQ-GGUF**](https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF) - 10GBでフル精度版に並ぶエージェント性能。",
+     "notes": [
+      "reward-based training … 良い結果に「報酬」を与えて学ばせる訓練",
+      "match … 〜に匹敵する",
+      "full-precision … 圧縮していない本来の精度の"
+     ]
+    },
+    {
+     "en": "8. [**Ling-3.2-air**](https://huggingface.co/inclusionAI/Ling-3.2-air) - Lifts AutomationBench from 15.7 to 61 percent.",
+     "ja": "8. [**Ling-3.2-air**](https://huggingface.co/inclusionAI/Ling-3.2-air) - AutomationBench のスコアを15.7%から61%に引き上げ。",
+     "notes": [
+      "lift A from B to C … AをBからCに引き上げる",
+      "Bench … benchmark（性能テスト）の略"
+     ]
+    },
+    {
+     "en": "9. [**Inkling-2-Mini-Uncensored-GGUF**](https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF) - Unlocks refusals for an uncensored model.",
+     "ja": "9. [**Inkling-2-Mini-Uncensored-GGUF**](https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF) - 回答拒否の制限を外した検閲なしモデル。",
+     "notes": [
+      "unlock … 制限を解除する。原文の「Unlocks refusals」は、文脈から「拒否の制限を外す」という意味"
+     ]
+    },
+    {
+     "en": "10. [**Inkling-2-Mini**](https://huggingface.co/thinkingmachines/Inkling-2-Mini) - Brings a 20GB multimodal model to a single device.",
+     "ja": "10. [**Inkling-2-Mini**](https://huggingface.co/thinkingmachines/Inkling-2-Mini) - 20GBのマルチモーダルモデルを1台の端末で。",
+     "notes": [
+      "bring A to B … AをBで使えるようにする",
+      "single device … 1台の機器"
+     ]
+    },
+    {
+     "en": "11. [**KORMo-Web-11B**](https://huggingface.co/KORMo-VL/KORMo-Web-11B) - Runs language, vision, and browser control in one model.\n12. [**SenseNova-Loop-9B**](https://huggingface.co/sensenova/SenseNova-Loop-9B) - Reuses its own layers to think deeper.",
+     "ja": "11. [**KORMo-Web-11B**](https://huggingface.co/KORMo-VL/KORMo-Web-11B) - 言語・画像認識・ブラウザ操作を1つのモデルで。\n12. [**SenseNova-Loop-9B**](https://huggingface.co/sensenova/SenseNova-Loop-9B) - 自分の層を再利用して、より深く考える。",
+     "notes": [
+      "vision … AIの文脈では「画像を認識する能力」",
+      "layers … 層。ニューラルネットワークを構成する段"
+     ]
+    },
+    {
+     "en": "13. [**Hy4-flash**](https://huggingface.co/tencent/Hy4-flash) - Runs a 220B multimodal model on 12B active.\n14. [**LongCat-2.5**](https://huggingface.co/meituan-longcat/LongCat-2.5) - Packs 1.6T parameters for agentic coding.",
+     "ja": "13. [**Hy4-flash**](https://huggingface.co/tencent/Hy4-flash) - 220Bのマルチモーダルモデルを、稼働12Bで動かす。\n14. [**LongCat-2.5**](https://huggingface.co/meituan-longcat/LongCat-2.5) - エージェント型コーディング向けに1.6兆パラメータを搭載。",
+     "notes": [
+      "active … 一度の処理で実際に働くパラメータ",
+      "1.6T … 1.6兆（T = trillion）"
+     ]
+    },
+    {
+     "en": "15. [**Inkling-2-Small**](https://huggingface.co/thinkingmachines/Inkling-2-Small) - Puts a 594B sparse model in open weights.\n16. [**Kimi-K3.1-Pro**](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) - Packs a 1M token context and 2.8T model.",
+     "ja": "15. [**Inkling-2-Small**](https://huggingface.co/thinkingmachines/Inkling-2-Small) - 594Bのスパースモデルを重み公開。\n16. [**Kimi-K3.1-Pro**](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) - 100万トークンの文脈長を持つ2.8兆の巨大モデル。",
+     "notes": [
+      "open weights … 重みを公開して誰でもダウンロードできるようにすること",
+      "sparse model … 一部の部品だけを働かせて計算を節約するモデル",
+      "context … 一度に読み込める文章の長さ"
+     ]
+    },
+    {
+     "en": "17. [**Liquid AI d1-2B**](https://huggingface.co/LiquidAI/d1-2B) - Decides on text, pictures, and video in one pass.\n18. [**Xiaomi-OCR-0**](https://huggingface.co/xiaomi-research/Xiaomi-OCR-0) - Parses hard documents with just 0.8B parameters.",
+     "ja": "17. [**Liquid AI d1-2B**](https://huggingface.co/LiquidAI/d1-2B) - 文章・画像・動画を1回の処理で判断。\n18. [**Xiaomi-OCR-0**](https://huggingface.co/xiaomi-research/Xiaomi-OCR-0) - わずか8億パラメータで難しい文書を解析。",
+     "notes": [
+      "in one pass … 1回の処理で、一度で",
+      "just … ここでは「たった」"
+     ]
+    },
+    {
+     "en": "19. [**SenseNova-Loop-9B-Preview**](https://huggingface.co/sensenova/SenseNova-Loop-9B-Preview) - Loops its decoder for long tasks.\n20. [**Liquid AI LFM3-VL-2B**](https://huggingface.co/LiquidAI/LFM3-VL-2B) - Reads images and video on device.",
+     "ja": "19. [**SenseNova-Loop-9B-Preview**](https://huggingface.co/sensenova/SenseNova-Loop-9B-Preview) - 長いタスク向けにデコーダーをループさせる。\n20. [**Liquid AI LFM3-VL-2B**](https://huggingface.co/LiquidAI/LFM3-VL-2B) - 端末上で画像と動画を読み取る。",
+     "notes": [
+      "decoder … 出力を生成する側の部品",
+      "on device … クラウドに送らず端末内で"
+     ]
+    },
+    {
+     "en": "21. [**Liquid AI LFM3-Omni-2B**](https://huggingface.co/LiquidAI/LFM3-Omni-2B) - Sees, hears, and speaks on device.\n22. [**Baidu Unlimited-OCR-2**](https://huggingface.co/baidu/Unlimited-OCR-2) - Reads documents of any length.",
+     "ja": "21. [**Liquid AI LFM3-Omni-2B**](https://huggingface.co/LiquidAI/LFM3-Omni-2B) - 端末上で見て、聞いて、話す。\n22. [**Baidu Unlimited-OCR-2**](https://huggingface.co/baidu/Unlimited-OCR-2) - どんな長さの文書でも読み取る。",
+     "notes": [
+      "omni … 「すべての」を意味する接頭辞。何でもこなすモデル名によく使う",
+      "of any length … どんな長さの〜でも"
+     ]
+    },
+    {
+     "en": "23. [**Mistral-Large-4-1T-A52B**](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B) - Mistral's biggest open multimodal model.",
+     "ja": "23. [**Mistral-Large-4-1T-A52B**](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B) - Mistral 史上最大のオープンなマルチモーダルモデル。",
+     "notes": [
+      "Mistral … フランスのAI企業",
+      "biggest open … 公開モデルの中で最大の"
+     ]
+    },
+    {
+     "en": "**🖼️ Image**",
+     "ja": "**🖼️ 画像**",
+     "notes": [
+      "Image … ここでは画像の生成や加工をするAIの分類"
+     ]
+    },
+    {
+     "en": "1. [**Nemotron-Labs-Image-30B-A3B**](https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B) - Generates pictures from text.",
+     "ja": "1. [**Nemotron-Labs-Image-30B-A3B**](https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B) - 文章から画像を生成。",
+     "notes": [
+      "generate A from B … BからAを生成する"
+     ]
+    },
+    {
+     "en": "2. [**Kandinsky-ImageSR-2.0-Prune-2.7B**](https://huggingface.co/lvladikov/Kandinsky-ImageSR-2.0-Prune-2.7B) - Halves upscaler memory.\n3. [**Ming-Image-0.2-Design**](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design) - Drafts UI and posters with text.",
+     "ja": "2. [**Kandinsky-ImageSR-2.0-Prune-2.7B**](https://huggingface.co/lvladikov/Kandinsky-ImageSR-2.0-Prune-2.7B) - 高解像度化ツールのメモリ使用量を半分に。\n3. [**Ming-Image-0.2-Design**](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design) - 文字入りのUIやポスターの下書きを作る。",
+     "notes": [
+      "halve … 半分にする",
+      "upscaler … 画像の解像度を上げるツール",
+      "draft … 下書きする、たたき台を作る"
+     ]
+    },
+    {
+     "en": "4. [**Moss-Frame**](https://huggingface.co/JCMODEL/Moss-Frame) - Generates photos and anime in 4 steps.\n5. [**DyLoMo-DiT-T2I-Preview**](https://huggingface.co/OneCreamBox/DyLoMo-DiT-T2I-Preview) - Loops layers to cut image compute.",
+     "ja": "4. [**Moss-Frame**](https://huggingface.co/JCMODEL/Moss-Frame) - 写真やアニメ絵を4ステップで生成。\n5. [**DyLoMo-DiT-T2I-Preview**](https://huggingface.co/OneCreamBox/DyLoMo-DiT-T2I-Preview) - 層をループさせて画像生成の計算量を削減。",
+     "notes": [
+      "step … 画像を少しずつ仕上げる処理の回数。少ないほど速い",
+      "compute … 名詞で「計算量、計算資源」",
+      "T2I … Text-to-Image（文章から画像）の略"
+     ]
+    },
+    {
+     "en": "6. [**Anima-Role-Ref-KV**](https://huggingface.co/AnticPan/Anima-Role-Ref-KV) - Poses characters without training.\n7. [**Kandinsky-ImageSR-2.0**](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0) - Upscales images and adds detail.",
+     "ja": "6. [**Anima-Role-Ref-KV**](https://huggingface.co/AnticPan/Anima-Role-Ref-KV) - 追加学習なしでキャラにポーズを取らせる。\n7. [**Kandinsky-ImageSR-2.0**](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0) - 画像を高解像度化してディテールを追加。",
+     "notes": [
+      "pose … 動詞で「ポーズを取らせる」",
+      "without training … 学習させる手間なしで",
+      "upscale … 解像度を上げる"
+     ]
+    },
+    {
+     "en": "8. [**Localsr-Models**](https://github.com/HerRei/local-upscale) - Adds two 4x upscalers for the Neural Engine.\n9. [**Rd-flow-64**](https://github.com/Retro-Diffusion/rd-flow-64) - Draws true pixel art in a 542 MB model.",
+     "ja": "8. [**Localsr-Models**](https://github.com/HerRei/local-upscale) - Neural Engine 向けの4倍アップスケーラーを2つ追加。\n9. [**Rd-flow-64**](https://github.com/Retro-Diffusion/rd-flow-64) - 542MBのモデルで本物のドット絵を描く。",
+     "notes": [
+      "Neural Engine … Appleのチップに入っているAI処理専用の回路",
+      "true pixel art … ドット絵「風」ではなく、ちゃんとしたドット絵"
+     ]
+    },
+    {
+     "en": "10. [**Steppe-Flux.2**](https://github.com/tensorforger/ComfyUI-Steppe) - Upscales FLUX.2 images in one latent step.\n11. [**Apple DepthPro2**](https://huggingface.co/apple/DepthPro2) - Reads metric depth from photo, video, and live feed.",
+     "ja": "10. [**Steppe-Flux.2**](https://github.com/tensorforger/ComfyUI-Steppe) - FLUX.2 の画像を潜在空間の1ステップで高解像度化。\n11. [**Apple DepthPro2**](https://huggingface.co/apple/DepthPro2) - 写真・動画・ライブ映像から実寸の奥行きを読み取る。",
+     "notes": [
+      "latent … 潜在空間の。画像を圧縮した内部表現のこと",
+      "metric depth … メートルなど実際の単位で表した奥行き",
+      "live feed … 生中継の映像、リアルタイム映像"
+     ]
+    },
+    {
+     "en": "12. [**RMBG-3.0**](https://huggingface.co/briaai/RMBG-3.0) - Turns background removal into a four-step editing task.",
+     "ja": "12. [**RMBG-3.0**](https://huggingface.co/briaai/RMBG-3.0) - 背景除去を4ステップの編集タスクに変える。",
+     "notes": [
+      "RMBG … remove background（背景を消す）の略",
+      "background removal … 背景除去、切り抜き"
+     ]
+    },
+    {
+     "en": "13. [**Qwen-Image-2.1-Uncensored-Omni-Quantized**](https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized) - Ships every local format.",
+     "ja": "13. [**Qwen-Image-2.1-Uncensored-Omni-Quantized**](https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized) - ローカル向けのあらゆる形式を用意。",
+     "notes": [
+      "every local format … ローカル実行向けの全形式",
+      "quantized … 量子化された（軽量化された）"
+     ]
+    },
+    {
+     "en": "14. [**P2Echo**](https://github.com/moeinheidari7829/P2Echo) - Segments four heart views with one text-prompted model.\n15. [**MiniMax-H3-Image**](https://huggingface.co/MiniMaxAI/MiniMax-H3-Image) - Generates 16MP pictures in six steps.",
+     "ja": "14. [**P2Echo**](https://github.com/moeinheidari7829/P2Echo) - 文章で指示できる1つのモデルで、心臓の4つの断面像を領域分けする。\n15. [**MiniMax-H3-Image**](https://huggingface.co/MiniMaxAI/MiniMax-H3-Image) - 16MPの画像を6ステップで生成。",
+     "notes": [
+      "segment … 画像を領域ごとに切り分ける",
+      "heart views … 心臓の超音波検査などで撮る、見る角度ごとの映像",
+      "16MP … 1600万画素（MP = megapixel）"
+     ]
+    },
+    {
+     "en": "16. [**Speridlabs Iris-Z**](https://huggingface.co/speridlabs/iris-z) - Generates images and depth from one model.\n17. [**P-H3-Image**](https://huggingface.co/PrunaAI/P-H3-Image) - Renders 8 MP pictures in 8 steps without a guidance setting.",
+     "ja": "16. [**Speridlabs Iris-Z**](https://huggingface.co/speridlabs/iris-z) - 1つのモデルで画像も奥行きも生成。\n17. [**P-H3-Image**](https://huggingface.co/PrunaAI/P-H3-Image) - ガイダンス設定なしで、8MPの画像を8ステップで描き出す。",
+     "notes": [
+      "render … 画像を描き出す",
+      "guidance setting … 生成が指示文にどれだけ忠実に従うかを調整する設定"
+     ]
+    },
+    {
+     "en": "**🎬 Video**",
+     "ja": "**🎬 動画**",
+     "notes": [
+      "Video … 動画の生成や加工をするAIの分類"
+     ]
+    },
+    {
+     "en": "1. [**Ampixa-talkinghead**](https://huggingface.co/ampixa/talkinghead) - Makes a face talk in real time.\n2. [**Pi-H3**](https://huggingface.co/Lakonik/pi-H3) - Makes MiniMax H3 videos in 2 to 4 steps.",
+     "ja": "1. [**Ampixa-talkinghead**](https://huggingface.co/ampixa/talkinghead) - 顔をリアルタイムでしゃべらせる。\n2. [**Pi-H3**](https://huggingface.co/Lakonik/pi-H3) - MiniMax H3 の動画を2〜4ステップで作成。",
+     "notes": [
+      "make A 〜 … Aに〜させる",
+      "talking head … 顔や上半身が映ってしゃべっている映像",
+      "in real time … リアルタイムで"
+     ]
+    },
+    {
+     "en": "3. [**Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion**](https://huggingface.co/OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion) - Merges three MiniMax H3 video models.",
+     "ja": "3. [**Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion**](https://huggingface.co/OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion) - MiniMax H3 系の動画モデル3つを合体。",
+     "notes": [
+      "merge … 複数のモデルを混ぜ合わせて1つにする",
+      "Fusion … 融合。名前が長いのは、混ぜた要素の名前などを並べているためと思われる"
+     ]
+    },
+    {
+     "en": "4. [**H3-VAE-MT**](https://huggingface.co/lovartai/H3-VAE-MT) - Steadies MiniMax H3 video and audio rebuilds.\n5. [**Sulphur-3**](https://huggingface.co/SulphurAI/Sulphur-3) - An uncensored video model on MiniMax H3.",
+     "ja": "4. [**H3-VAE-MT**](https://huggingface.co/lovartai/H3-VAE-MT) - MiniMax H3 の映像と音声の復元を安定させる。\n5. [**Sulphur-3**](https://huggingface.co/SulphurAI/Sulphur-3) - MiniMax H3 ベースの検閲なし動画モデル。",
+     "notes": [
+      "steady … 動詞で「安定させる」",
+      "rebuild … 再構成、復元",
+      "VAE … 映像などを圧縮したり元に戻したりする部品"
+     ]
+    },
+    {
+     "en": "6. [**LongCat-Video-Avatar-1.6**](https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.6) - Keeps talking heads steady for ten minutes.",
+     "ja": "6. [**LongCat-Video-Avatar-1.6**](https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.6) - しゃべる人物の映像を10分間安定させる。",
+     "notes": [
+      "keep A steady … Aを安定した状態に保つ",
+      "avatar … 画面上で人の代わりにしゃべるキャラクター"
+     ]
+    },
+    {
+     "en": "7. [**FastFrames-L**](https://huggingface.co/apple/FastFrames-L) - Pushes two-step video generation to interactive speed.\n8. [**HyperFlow-H3-Flash**](https://huggingface.co/VideoRebirthAI/hyperflow-h3-flash) - Cuts MiniMax H3 to a few fast steps.",
+     "ja": "7. [**FastFrames-L**](https://huggingface.co/apple/FastFrames-L) - 2ステップの動画生成を、対話的に使える速さまで押し上げる。\n8. [**HyperFlow-H3-Flash**](https://huggingface.co/VideoRebirthAI/hyperflow-h3-flash) - MiniMax H3 を少ないステップで高速化。",
+     "notes": [
+      "push A to B … AをBの水準まで押し上げる",
+      "interactive speed … 操作にすぐ反応が返るくらいの速さ",
+      "cut A to B … AをBまで削る"
+     ]
+    },
+    {
+     "en": "9. [**Open-H3-Regenerate-2K**](https://huggingface.co/Efficient-Large-Model/Open-H3-Regenerate-2K) - Refines video drafts to 2560x1440.\n10. [**Pika-H3-Flex**](https://huggingface.co/Pika-Labs/Pika-H3-Flex) - Generates video with sound in six steps.",
+     "ja": "9. [**Open-H3-Regenerate-2K**](https://huggingface.co/Efficient-Large-Model/Open-H3-Regenerate-2K) - 下書き動画を2560x1440に仕上げる。\n10. [**Pika-H3-Flex**](https://huggingface.co/Pika-Labs/Pika-H3-Flex) - 音声付き動画を6ステップで生成。",
+     "notes": [
+      "draft … 下書き、仮の出来のもの",
+      "refine A to B … Aを磨いてBに仕上げる",
+      "with sound … 音付きの"
+     ]
+    },
+    {
+     "en": "**🎧 Audio**",
+     "ja": "**🎧 音声**",
+     "notes": [
+      "Audio … 音声や音楽を扱うAIの分類"
+     ]
+    },
+    {
+     "en": "1. [**GigaAM-v4**](https://huggingface.co/ai-sage/GigaAM-v4) - Transcribes Russian speech and extracts features.\n2. [**Inworld voice-isolator**](https://huggingface.co/inworld/voice-isolator) - Pulls clean speech out of noisy recordings.",
+     "ja": "1. [**GigaAM-v4**](https://huggingface.co/ai-sage/GigaAM-v4) - ロシア語の音声を書き起こし、特徴も抽出。\n2. [**Inworld voice-isolator**](https://huggingface.co/inworld/voice-isolator) - 雑音だらけの録音からクリアな声を取り出す。",
+     "notes": [
+      "transcribe … 書き起こす",
+      "pull A out of B … BからAを引き出す、取り出す",
+      "isolator … 分離する装置・ツール"
+     ]
+    },
+    {
+     "en": "3. [**Tiny-voca**](https://huggingface.co/n4ze3m/tiny-voca) - Packs a two-voice text to speech model into 4.5M parameters.\n4. [**Sophon-Realtime-v1**](https://huggingface.co/adventists-ai/Sophon-Realtime-v1) - Hears tone and answers with one.",
+     "ja": "3. [**Tiny-voca**](https://huggingface.co/n4ze3m/tiny-voca) - 2種類の声を持つ読み上げモデルを450万パラメータに凝縮。\n4. [**Sophon-Realtime-v1**](https://huggingface.co/adventists-ai/Sophon-Realtime-v1) - 声の調子を聞き取り、調子をつけて返事する。",
+     "notes": [
+      "text to speech … 文章の読み上げ（TTS）",
+      "tone … 声の調子、口ぶり",
+      "answers with one … one は tone のこと。「調子を聞き取り、調子をもって答える」という対になった言い回し"
+     ]
+    },
+    {
+     "en": "5. [**Haru-4B**](https://huggingface.co/higurashi-ai/Haru-4B) - Listens and speaks at the same time.\n6. [**Owensong Inflect v3**](https://github.com/owenawsong/Inflect) - Shrinks local text-to-speech into three cores.",
+     "ja": "5. [**Haru-4B**](https://huggingface.co/higurashi-ai/Haru-4B) - 聞くのと話すのを同時にこなす。\n6. [**Owensong Inflect v3**](https://github.com/owenawsong/Inflect) - ローカルの読み上げを3コアに収まるまで小型化。",
+     "notes": [
+      "at the same time … 同時に",
+      "inflect … 声に抑揚をつける",
+      "shrink A into B … Aを縮めてBに収める"
+     ]
+    },
+    {
+     "en": "7. [**Underdog-Woof**](https://huggingface.co/ConwayResearch/Underdog-Woof) - Puts two voices in a 40 MB speech model.\n8. [**ZONOS3-Mini**](https://huggingface.co/Zyphra/ZONOS3-Mini) - Clones voices in 43 languages on a phone.",
+     "ja": "7. [**Underdog-Woof**](https://huggingface.co/ConwayResearch/Underdog-Woof) - 40MBの音声モデルに2種類の声を搭載。\n8. [**ZONOS3-Mini**](https://huggingface.co/Zyphra/ZONOS3-Mini) - スマホで43言語の声のクローンを作る。",
+     "notes": [
+      "underdog … 勝ち目が薄いとされる側。名前の Woof は犬の鳴き声「ワン」で、dog にかけた遊びと思われる",
+      "clone voices … 特定の人の声をまねて再現する"
+     ]
+    },
+    {
+     "en": "9. [**Liquid AI LFM3-Audio-2B**](https://huggingface.co/LiquidAI/LFM3-Audio-2B) - Brings voice control to edge devices.\n10. [**Edge0 Audio8-TTS-Realistic-Air**](https://huggingface.co/Edge0/Audio8-TTS-Realistic-Air) - Speaks 23 languages.",
+     "ja": "9. [**Liquid AI LFM3-Audio-2B**](https://huggingface.co/LiquidAI/LFM3-Audio-2B) - 手元の端末に音声操作をもたらす。\n10. [**Edge0 Audio8-TTS-Realistic-Air**](https://huggingface.co/Edge0/Audio8-TTS-Realistic-Air) - 23言語を話す。",
+     "notes": [
+      "edge devices … スマホや家電など、利用者の手元にある端末",
+      "voice control … 声による操作"
+     ]
+    },
+    {
+     "en": "11. [**NVIDIA-Nemotron-3.5-Transcribe-30B-A4B**](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B) - Turns an hour of speech into text.",
+     "ja": "11. [**NVIDIA-Nemotron-3.5-Transcribe-30B-A4B**](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B) - 1時間分の話し声を文字に起こす。",
+     "notes": [
+      "an hour of speech … 1時間分の発話",
+      "turn A into text … Aを文字にする"
+     ]
+    },
+    {
+     "en": "**🤖 Agents**",
+     "ja": "**🤖 エージェント**",
+     "notes": [
+      "agent … 指示を受けて自分で作業を進めるAI"
+     ]
+    },
+    {
+     "en": "1. [**Pine**](https://github.com/pmndre/pine) - Wakes AI agents on files, mail, and webhooks.",
+     "ja": "1. [**Pine**](https://github.com/pmndre/pine) - ファイル、メール、Webhook をきっかけにAIエージェントを起こす。",
+     "notes": [
+      "wake A on B … Bをきっかけに Aを起動する",
+      "webhook … 何かが起きたときに別のサービスへ自動で通知を送る仕組み"
+     ]
+    },
+    {
+     "en": "**🎲 3D**",
+     "ja": "**🎲 3D**",
+     "notes": [
+      "3D … 立体データを作るAIの分類"
+     ]
+    },
+    {
+     "en": "1. [**Idol**](https://huggingface.co/speridlabs/idol) - Turns a single image into up to a million 3D Gaussians.",
+     "ja": "1. [**Idol**](https://huggingface.co/speridlabs/idol) - 1枚の画像を最大100万個の3Dガウシアンに変換。",
+     "notes": [
+      "up to … 最大で〜",
+      "3D Gaussians … 3D Gaussian Splatting という手法で使う、ぼんやりした点の集まり。これで立体の見た目を表現する"
+     ]
+    },
+    {
+     "en": "**⚡ LoRA**",
+     "ja": "**⚡ LoRA**",
+     "notes": [
+      "LoRA … 大きなモデルに小さな追加データを足して、画風や機能を調整する手法"
+     ]
+    },
+    {
+     "en": "1. [**CodecOPSD-H3-Image**](https://huggingface.co/HikariDawn/CodecOPSD-H3-Image) - Cuts reference data for faster generations.\n2. [**Minimax-H3-Turbo-Fusion**](https://huggingface.co/lightx2v/Minimax-H3-Turbo-Fusion) - Fuses three speed-up models into one.",
+     "ja": "1. [**CodecOPSD-H3-Image**](https://huggingface.co/HikariDawn/CodecOPSD-H3-Image) - 参照データを減らして生成を高速化。\n2. [**Minimax-H3-Turbo-Fusion**](https://huggingface.co/lightx2v/Minimax-H3-Turbo-Fusion) - 3つの高速化モデルを1つに融合。",
+     "notes": [
+      "reference data … 生成時に手本にするデータ",
+      "speed-up … 高速化（の）",
+      "fuse A into one … Aを1つに融合する"
+     ]
+    },
+    {
+     "en": "3. [**Qwen3.8-27B-pi-adapted**](https://huggingface.co/harness-hub/Qwen3.8-27B-pi-adapted) - Trains a coding agent without thinking.",
+     "ja": "3. [**Qwen3.8-27B-pi-adapted**](https://huggingface.co/harness-hub/Qwen3.8-27B-pi-adapted) - 思考モードなしでコーディングエージェントを訓練。",
+     "notes": [
+      "without thinking … ここでは「思考（thinking）機能を使わずに」。日常会話なら「何も考えずに」",
+      "adapted … 特定の用途に合わせて調整した"
+     ]
+    },
+    {
+     "en": "4. [**P-Q-Image-2.1-Remove-Object**](https://huggingface.co/PrunaAI/P-Q-Image-2.1-Remove-Object) - Deletes items from Qwen photos.\n5. [**Minimax-H3-Image-Pdmd-2step**](https://huggingface.co/akhaliq/minimax-h3-image-pdmd-2step) - Cuts renders to two steps.",
+     "ja": "4. [**P-Q-Image-2.1-Remove-Object**](https://huggingface.co/PrunaAI/P-Q-Image-2.1-Remove-Object) - Qwen で扱う写真から物を消す。\n5. [**Minimax-H3-Image-Pdmd-2step**](https://huggingface.co/akhaliq/minimax-h3-image-pdmd-2step) - 画像の描き出しを2ステップに短縮。",
+     "notes": [
+      "delete A from B … BからAを削除する",
+      "renders … 描き出し処理"
+     ]
+    },
+    {
+     "en": "6. [**Viggle-Remake**](https://huggingface.co/Viggle/Viggle-Remake) - Recuts video with character and scene swaps.\n7. [**MOSS-Image-Edit-HQ**](https://huggingface.co/akhaliq/MOSS-Image-Edit-HQ) - Builds an open image editing add-on.",
+     "ja": "6. [**Viggle-Remake**](https://huggingface.co/Viggle/Viggle-Remake) - キャラやシーンを差し替えて動画を作り直す。\n7. [**MOSS-Image-Edit-HQ**](https://huggingface.co/akhaliq/MOSS-Image-Edit-HQ) - オープンな画像編集アドオンを構築。",
+     "notes": [
+      "recut … 編集し直す",
+      "swap … 入れ替え、差し替え",
+      "add-on … 追加機能"
+     ]
+    },
+    {
+     "en": "8. [**MOSS-Manga-Alpha-Image-LoRA**](https://huggingface.co/paralaif/MOSS-Manga-Alpha-Image-LoRA) - Outputs transparent manga art locally.",
+     "ja": "8. [**MOSS-Manga-Alpha-Image-LoRA**](https://huggingface.co/paralaif/MOSS-Manga-Alpha-Image-LoRA) - 背景が透明な漫画イラストをローカルで出力。",
+     "notes": [
+      "transparent … 透明な。名前の Alpha は透明度を表すアルファチャンネルのこと"
+     ]
+    },
+    {
+     "en": "9. [**MOSS-Sharpness-Slider**](https://huggingface.co/aoleg/MOSS-Sharpness-Slider) - Moves MOSS-Image between sharp and blurry.",
+     "ja": "9. [**MOSS-Sharpness-Slider**](https://huggingface.co/aoleg/MOSS-Sharpness-Slider) - MOSS-Image の仕上がりを、くっきりとぼんやりの間で調整。",
+     "notes": [
+      "slider … つまみを左右に動かすように強さを調整するもの",
+      "sharp / blurry … くっきりした／ぼやけた"
+     ]
+    },
+    {
+     "en": "10. [**Qwen-Image-2.1-Uncensored-Omni-LoRA-v0.1**](https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-LoRA-v0.1) - Unlocks local image editing with an add-on.",
+     "ja": "10. [**Qwen-Image-2.1-Uncensored-Omni-LoRA-v0.1**](https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-LoRA-v0.1) - アドオンでローカル画像編集の制限を解除。",
+     "notes": [
+      "unlock … 制限を解いて使えるようにする"
+     ]
+    },
+    {
+     "en": "**🏋️ Training**",
+     "ja": "**🏋️ 学習（トレーニング）**",
+     "notes": [
+      "Training … AIに学習させること。🏋️ の筋トレ絵文字は training にかけたもの"
+     ]
+    },
+    {
+     "en": "1. [**Perf_kit**](https://github.com/logolabs/perf_kit) - Trains local add-on models 1.58x faster on a GH200.",
+     "ja": "1. [**Perf_kit**](https://github.com/logolabs/perf_kit) - GH200 で、ローカル用追加モデルの学習が1.58倍速に。",
+     "notes": [
+      "1.58x faster … 1.58倍速い",
+      "GH200 … NVIDIAのAI計算向けチップ",
+      "perf … performance（性能）の略"
+     ]
+    },
+    {
+     "en": "**📊 Datasets**",
+     "ja": "**📊 データセット**",
+     "notes": [
+      "dataset … AIの学習などに使うデータの集まり"
+     ]
+    },
+    {
+     "en": "1. [**CCORE-Web-Designs**](https://huggingface.co/datasets/ccore/CCORE-Web-Designs) - Ships 3,500 briefs for web design AI.",
+     "ja": "1. [**CCORE-Web-Designs**](https://huggingface.co/datasets/ccore/CCORE-Web-Designs) - WebデザインAI向けの依頼書3,500件を提供。",
+     "notes": [
+      "brief … ここでは「制作依頼の要件をまとめた指示書」。「短い」ではない"
+     ]
+    },
+    {
+     "en": "**☰ UI**",
+     "ja": "**☰ UI（操作画面）**",
+     "notes": [
+      "UI … User Interface の略。ここでは操作画面を備えたアプリ類"
+     ]
+    },
+    {
+     "en": "1. [**LilyCut**](https://github.com/Ckuf111/LilyCut) - Builds music videos from a song and a cast.\n2. [**Shuttrr**](https://github.com/sarthakrawool/shuttrr) - Runs big video models in 14 GB on a Mac.",
+     "ja": "1. [**LilyCut**](https://github.com/Ckuf111/LilyCut) - 曲と出演キャラからミュージックビデオを作る。\n2. [**Shuttrr**](https://github.com/sarthakrawool/shuttrr) - Mac の14GBで大型動画モデルを動かす。",
+     "notes": [
+      "cast … 出演者の顔ぶれ",
+      "build A from B … BからAを組み立てる"
+     ]
+    },
+    {
+     "en": "3. [**Pxc**](https://github.com/phil-haderer/pxc) - Brings Photoshop-style generative AI to PhotoCraft.\n4. [**Latentroom**](https://github.com/SamueleBassoli/latentroom) - Runs Qwen-Image 2.1 on your NVIDIA card.",
+     "ja": "3. [**Pxc**](https://github.com/phil-haderer/pxc) - PhotoCraft に Photoshop 風の生成AIを追加。\n4. [**Latentroom**](https://github.com/SamueleBassoli/latentroom) - 手持ちの NVIDIA グラボで Qwen-Image 2.1 を動かす。",
+     "notes": [
+      "Photoshop-style … Photoshop のような",
+      "Latentroom … 写真ソフト Lightroom をもじった名前と思われる（latent は「潜在空間」）"
+     ]
+    },
+    {
+     "en": "5. [**Hatchlight**](https://github.com/hatchlight/hatchlight) - Compares many AI image and video models side by side.\n6. [**Helmstudio**](https://github.com/janishar/helmstudio) - Turns local models into a film studio.",
+     "ja": "5. [**Hatchlight**](https://github.com/hatchlight/hatchlight) - たくさんの画像・動画AIモデルを横に並べて比較。\n6. [**Helmstudio**](https://github.com/janishar/helmstudio) - ローカルモデルを映画スタジオに変える。",
+     "notes": [
+      "side by side … 横に並べて",
+      "helm … 船の舵。「指揮を執る」というイメージの言葉"
+     ]
+    },
+    {
+     "en": "7. [**Fooocus_Advanced**](https://github.com/micha42-dot/Fooocus_Advanced) - Keeps the SDXL editor alive with modern features.\n8. [**YEDP-Action-Director**](https://github.com/yedp123/YEDP-Action-Director) - Becomes a standalone 3D animation tool.",
+     "ja": "7. [**Fooocus_Advanced**](https://github.com/micha42-dot/Fooocus_Advanced) - SDXL 向けエディタに今どきの機能を足して延命。\n8. [**YEDP-Action-Director**](https://github.com/yedp123/YEDP-Action-Director) - 単体で動く3Dアニメーションツールに進化。",
+     "notes": [
+      "keep A alive … Aを生かし続ける、使えるように保つ",
+      "standalone … 単独で動く",
+      "Fooocus … 手軽さで知られる画像生成ツール。o が3つなのは正式な綴り"
+     ]
+    },
+    {
+     "en": "9. [**TRELLIS-Studio**](https://github.com/yoslo59/TRELLIS-Studio) - Builds rigged 3D assets locally from one image.\n10. [**Remiqora-Video**](https://github.com/inikolax/remiqora-video) - Turns one idea into a whole film with sound.",
+     "ja": "9. [**TRELLIS-Studio**](https://github.com/yoslo59/TRELLIS-Studio) - 1枚の画像から、骨組み入りの3D素材をローカルで作る。\n10. [**Remiqora-Video**](https://github.com/inikolax/remiqora-video) - 1つのアイデアを音付きの映画まるごと1本に。",
+     "notes": [
+      "rigged … 3Dモデルに動かすための骨組み（リグ）が入っている",
+      "a whole film … 映画まるごと1本"
+     ]
+    },
+    {
+     "en": "11. [**Kinoloom**](https://github.com/harlixay7/Kinoloom) - Builds local AI films on an 8 GB graphics card.\n12. [**MarcoStudio**](https://github.com/NeoMarcoPolo/marcostudio) - Puts 13 image and video tools on your ComfyUI.",
+     "ja": "11. [**Kinoloom**](https://github.com/harlixay7/Kinoloom) - 8GBのグラボでローカルAI映画を制作。\n12. [**MarcoStudio**](https://github.com/NeoMarcoPolo/marcostudio) - 画像・動画用の13個のツールを ComfyUI に追加。",
+     "notes": [
+      "graphics card … グラフィックボード",
+      "ComfyUI … 部品（ノード）を線でつないで生成の手順を組む、人気の画像生成ツール",
+      "loom … 織機。Kino はドイツ語などで「映画（館）」"
+     ]
+    },
+    {
+     "en": "13. [**Kubrick-Space**](https://github.com/elcejo/Kubrick-Space) - Turns a script into a film on your own PC.\n14. [**LayerShop 0.19.0**](https://github.com/SlavomirDurej/layershop) - Puts local AI image editing inside a familiar editor.",
+     "ja": "13. [**Kubrick-Space**](https://github.com/elcejo/Kubrick-Space) - 台本を自分のPCで映画にする。\n14. [**LayerShop 0.19.0**](https://github.com/SlavomirDurej/layershop) - ローカルAI画像編集を、なじみのある感じのエディタに組み込む。",
+     "notes": [
+      "Kubrick … 『2001年宇宙の旅』などで知られる映画監督スタンリー・キューブリックにちなむ名前と思われる",
+      "familiar … なじみのある",
+      "turn a script into a film … 脚本を映画にする"
+     ]
+    },
+    {
+     "en": "15. [**SwarmUI-LayoutEditor**](https://github.com/jambavant/SwarmUI-LayoutEditor) - Draws JSON layout prompts on a canvas.\n16. [**Sonora Studio**](https://github.com/barbarabax/sonora-studio) - Composes local music with ACE-Step 1.5.",
+     "ja": "15. [**SwarmUI-LayoutEditor**](https://github.com/jambavant/SwarmUI-LayoutEditor) - JSON形式のレイアウト指示をキャンバス上で描いて作る。\n16. [**Sonora Studio**](https://github.com/barbarabax/sonora-studio) - ACE-Step 1.5 でローカル作曲。",
+     "notes": [
+      "layout prompt … 配置を指定する指示文",
+      "compose … 作曲する"
+     ]
+    },
+    {
+     "en": "**💻 Hardware**",
+     "ja": "**💻 ハードウェア**",
+     "notes": [
+      "Hardware … パソコン本体や部品などの機器"
+     ]
+    },
+    {
+     "en": "1. [**Tuxedo Nano Pro Gen15**](https://www.techpowerup.com/354362/tuxedo-nano-pro-gen15-mini-pc-launches-with-intel-core-ultra-x7-358h-and-linux-preinstalled) - Packs Panther Lake into a Linux mini PC.",
+     "ja": "1. [**Tuxedo Nano Pro Gen15**](https://www.techpowerup.com/354362/tuxedo-nano-pro-gen15-mini-pc-launches-with-intel-core-ultra-x7-358h-and-linux-preinstalled) - Linux ミニPCに Panther Lake を詰め込んだ。",
+     "notes": [
+      "Panther Lake … Intelのプロセッサーの開発コードネーム",
+      "Tuxedo … ドイツの Linux PCメーカー。英単語としては「タキシード」"
+     ]
+    },
+    {
+     "en": "**🛠️ Other Tools**",
+     "ja": "**🛠️ その他のツール**",
+     "notes": [
+      "Other … その他の"
+     ]
+    },
+    {
+     "en": "1. [**JUltraLLM**](https://github.com/aayes89/jUltraLLM) - Trains a small Java model on an Alpaca chat corpus.\n2. [**LLM_Tails**](https://github.com/savadks95/LLM_Tails) - Installs a disciplined coding mode into AI agents.",
+     "ja": "1. [**JUltraLLM**](https://github.com/aayes89/jUltraLLM) - Alpaca のチャットデータで、Java製の小型モデルを学習させる。\n2. [**LLM_Tails**](https://github.com/savadks95/LLM_Tails) - AIエージェントに規律あるコーディングモードを導入。",
+     "notes": [
+      "corpus … 学習用に集めた大量の文章データ",
+      "Alpaca … 指示と回答の形式で知られる学習データの名前",
+      "disciplined … 規律正しい、行儀のよい"
+     ]
+    },
+    {
+     "en": "3. [**OpenFill**](https://github.com/beckettharriman/openfill) - Adds local generative fill to GIMP 3 and PhotoCraft.",
+     "ja": "3. [**OpenFill**](https://github.com/beckettharriman/openfill) - GIMP 3 と PhotoCraft にローカルの生成塗りつぶしを追加。",
+     "notes": [
+      "generative fill … 選んだ範囲をAIが描いて埋める機能",
+      "GIMP … 無料の画像編集ソフト"
+     ]
+    },
+    {
+     "en": "## ComfyUI Custom Nodes & Tools",
+     "ja": "## ComfyUI のカスタムノードとツール",
+     "notes": [
+      "custom node … 利用者が自作して ComfyUI に追加する機能部品"
+     ]
+    },
+    {
+     "en": "**Video, Film & Shot Fixes**",
+     "ja": "**動画・映像・ショット修正**",
+     "notes": [
+      "shot … 映像のひと続きのカット",
+      "fix … 修正"
+     ]
+    },
+    {
+     "en": "1. [**Ainvfx-Paintaplate**](https://github.com/AInVFX/ainvfx-paintaplate) - Paint on one frame and it fixes that spot across the whole shot.\n2. [**Openjutsu**](https://github.com/D3voz/openjutsu) - Swaps characters in local video using open weights.",
+     "ja": "1. [**Ainvfx-Paintaplate**](https://github.com/AInVFX/ainvfx-paintaplate) - 1コマに描き込むと、ショット全体の同じ箇所が直る。\n2. [**Openjutsu**](https://github.com/D3voz/openjutsu) - 公開モデルを使い、ローカル動画の登場キャラを入れ替える。",
+     "notes": [
+      "frame … 動画の1コマ",
+      "across the whole shot … ショット全体にわたって",
+      "jutsu … 日本語の「術」。漫画『NARUTO』などを通じて英語圏でも知られる言葉"
+     ]
+    },
+    {
+     "en": "3. [**ComfyUI-H3-SemanticTimeline**](https://github.com/Mikubs99/ComfyUI-H3-SemanticTimeline) - Splits long prompts across H3 windows so longer clips stay on track.",
+     "ja": "3. [**ComfyUI-H3-SemanticTimeline**](https://github.com/Mikubs99/ComfyUI-H3-SemanticTimeline) - 長い指示文を H3 の区間ごとに分け、長めの動画でも脱線させない。",
+     "notes": [
+      "stay on track … 本筋から外れない",
+      "split A across B … AをBに分けて割り振る",
+      "window … ここでは一度に処理する区間"
+     ]
+    },
+    {
+     "en": "4. [**Geiru Context Suite**](https://github.com/roycho87/geiru_context_suite) - Stops MiniMax H3 clips from falling apart over a long run.",
+     "ja": "4. [**Geiru Context Suite**](https://github.com/roycho87/geiru_context_suite) - MiniMax H3 の動画が、長く生成するうちに崩れていくのを防ぐ。",
+     "notes": [
+      "fall apart … バラバラになる、崩壊する",
+      "over a long run … 長時間続けるうちに",
+      "stop A from 〜ing … Aが〜するのを防ぐ"
+     ]
+    },
+    {
+     "en": "5. [**ComfyUI-Storyboard-Generator**](https://github.com/impacifist/ComfyUI-Storyboard-Generator) - Turns a video idea into a set of clip prompts.",
+     "ja": "5. [**ComfyUI-Storyboard-Generator**](https://github.com/impacifist/ComfyUI-Storyboard-Generator) - 動画のアイデアを、クリップ用の指示文一式にする。",
+     "notes": [
+      "storyboard … 絵コンテ",
+      "a set of … 一式の、ひとそろいの"
+     ]
+    },
+    {
+     "en": "6. [**Comfyui-call-sheet**](https://github.com/HyperFabrications/comfyui-call-sheet) - Builds Krea 2 shots inside ComfyUI with a shot-list style setup.",
+     "ja": "6. [**Comfyui-call-sheet**](https://github.com/HyperFabrications/comfyui-call-sheet) - 撮影リスト風の設定で、ComfyUI 内で Krea 2 のショットを組み立てる。",
+     "notes": [
+      "call sheet … 撮影現場で配る、その日の予定や出演者をまとめた香盤表",
+      "shot list … 撮るカットの一覧"
+     ]
+    },
+    {
+     "en": "**Faces & People**",
+     "ja": "**顔と人物**",
+     "notes": [
+      "Faces & People … 顔や人物を扱うツールの分類"
+     ]
+    },
+    {
+     "en": "1. [**ComfyUI-Yedp-Face3D**](https://github.com/yedp123/ComfyUI-Yedp-Face3D) - Rebuilds a face from an image and feeds it back in as 3D guidance.",
+     "ja": "1. [**ComfyUI-Yedp-Face3D**](https://github.com/yedp123/ComfyUI-Yedp-Face3D) - 画像から顔を立体で再現し、3Dの手がかりとして生成に戻す。",
+     "notes": [
+      "feed A back in … Aをもう一度入力として戻す",
+      "guidance … 生成を導くための手がかり"
+     ]
+    },
+    {
+     "en": "2. [**SameFace**](https://github.com/fixed-42/comfyui-sameface) - Measures how far an image edit actually moved a face.",
+     "ja": "2. [**SameFace**](https://github.com/fixed-42/comfyui-sameface) - 画像編集で顔が実際どれだけ変わったかを測る。",
+     "notes": [
+      "how far … どの程度",
+      "move a face … ここでは顔を元の状態から変化させること"
+     ]
+    },
+    {
+     "en": "3. [**ComfyUI-Comfy-Pro-Alpha-Generator**](https://github.com/rik-python/ComfyUI-Comfy-Pro-Alpha-Generator) - One click and it cuts out a person with a clean matte.",
+     "ja": "3. [**ComfyUI-Comfy-Pro-Alpha-Generator**](https://github.com/rik-python/ComfyUI-Comfy-Pro-Alpha-Generator) - ワンクリックで、きれいなマット付きに人物を切り抜く。",
+     "notes": [
+      "cut out … 切り抜く",
+      "matte … マット。切り抜く範囲を示すマスク"
+     ]
+    },
+    {
+     "en": "**Workflow, Setup & Quality of Life**",
+     "ja": "**ワークフロー・セットアップ・便利機能**",
+     "notes": [
+      "Quality of Life … ゲームやソフトの話では「地味だけど使い勝手を良くする改善」。QoL と略す",
+      "workflow … ここではノードをつないだ作業手順"
+     ]
+    },
+    {
+     "en": "1. [**Comfyui-prSubgraph**](https://github.com/pravbk100/Comfyui-prSubgraph) - Reorders subgraph inputs and outputs without rebuilding the node.",
+     "ja": "1. [**Comfyui-prSubgraph**](https://github.com/pravbk100/Comfyui-prSubgraph) - ノードを作り直さずに、サブグラフの入出力を並べ替える。",
+     "notes": [
+      "reorder … 順番を並べ替える",
+      "without 〜ing … 〜せずに",
+      "subgraph … 複数のノードをまとめて1つにしたもの"
+     ]
+    },
+    {
+     "en": "2. [**Comfyui_Workflow_Reader**](https://github.com/dchatel/comfyui_workflow_reader) - Opens and reads workflow files without launching ComfyUI.",
+     "ja": "2. [**Comfyui_Workflow_Reader**](https://github.com/dchatel/comfyui_workflow_reader) - ComfyUI を起動せずにワークフローのファイルを開いて読める。",
+     "notes": [
+      "launch … （アプリを）起動する"
+     ]
+    },
+    {
+     "en": "3. [**ComfyUI-From-Your-Phone**](https://github.com/the-aSak/ComfyUI-from-your-Phone) - Runs your workflows from your phone or any other device.",
+     "ja": "3. [**ComfyUI-From-Your-Phone**](https://github.com/the-aSak/ComfyUI-from-your-Phone) - スマホなど別の端末から自分のワークフローを実行。",
+     "notes": [
+      "any other device … ほかのどんな端末でも"
+     ]
+    },
+    {
+     "en": "4. [**ComfyUI-Readable-Node**](https://github.com/nomadoor/comfyui-readable-node) - Rebuilds messy, tangled workflows into clean graphs.",
+     "ja": "4. [**ComfyUI-Readable-Node**](https://github.com/nomadoor/comfyui-readable-node) - ごちゃごちゃに絡まったワークフローを、すっきりした図に組み直す。",
+     "notes": [
+      "messy … 散らかった",
+      "tangled … 絡まった。ノードの配線がスパゲッティ状になった様子",
+      "clean … すっきり整った"
+     ]
+    },
+    {
+     "en": "5. [**ComfyUI-Civitai-Browser**](https://github.com/fth1905-bot/ComfyUI-Civitai-Browser) - Puts Civitai workflows one click away inside ComfyUI.",
+     "ja": "5. [**ComfyUI-Civitai-Browser**](https://github.com/fth1905-bot/ComfyUI-Civitai-Browser) - Civitai のワークフローに、ComfyUI 内からワンクリックで届く。",
+     "notes": [
+      "one click away … ワンクリックで手が届く",
+      "Civitai … 画像生成用のモデルなどを共有する有名サイト"
+     ]
+    },
+    {
+     "en": "6. [**ComfyUI-Batch-Image-Timer**](https://github.com/hermankwan/ComfyUI-Batch-Image-Timer) - Adds a live LED clock to batch jobs so you can see how long they've been running.",
+     "ja": "6. [**ComfyUI-Batch-Image-Timer**](https://github.com/hermankwan/ComfyUI-Batch-Image-Timer) - 一括処理にLED風のリアルタイム時計を追加して、どれだけ走っているか見えるようにする。",
+     "notes": [
+      "batch job … まとめて処理する作業",
+      "how long they've been running … どのくらいの時間動き続けているか"
+     ]
+    },
+    {
+     "en": "**Models, Sampling & Media**",
+     "ja": "**モデル・サンプリング・メディア**",
+     "notes": [
+      "sampling … 画像生成で、ノイズから少しずつ絵を作っていく計算の工程"
+     ]
+    },
+    {
+     "en": "1. [**ComfyUI-GGUF-Next**](https://github.com/Zrn59/ComfyUI-GGUF-Next) - Loads every GGML quant type in torch, so more GGUF models just work.",
+     "ja": "1. [**ComfyUI-GGUF-Next**](https://github.com/Zrn59/ComfyUI-GGUF-Next) - GGML のあらゆる量子化形式を torch で読み込めるので、より多くの GGUF モデルがすんなり動く。",
+     "notes": [
+      "just work … 面倒な設定なしにすんなり動く",
+      "quant type … 量子化の方式",
+      "torch … AI開発でよく使われるライブラリ PyTorch のこと"
+     ]
+    },
+    {
+     "en": "2. [**ComfyUI-SPEED-Sampler**](https://github.com/StanLukuvka/ComfyUI-SPEED-Sampler) - Brings staged sampling to both image and video models.",
+     "ja": "2. [**ComfyUI-SPEED-Sampler**](https://github.com/StanLukuvka/ComfyUI-SPEED-Sampler) - 段階的なサンプリングを、画像と動画の両モデルに導入。",
+     "notes": [
+      "staged … 段階を分けた",
+      "both A and B … AとBの両方"
+     ]
+    },
+    {
+     "en": "3. [**ComfyUI-Moss-Image-Edit**](https://github.com/Chenkin-x/ComfyUI-Moss-Image-Edit) - Adds instruction editing to ComfyUI — just type what you want changed.",
+     "ja": "3. [**ComfyUI-Moss-Image-Edit**](https://github.com/Chenkin-x/ComfyUI-Moss-Image-Edit) - ComfyUI に指示で編集する機能を追加。変えたいところを打ち込むだけ。",
+     "notes": [
+      "just type … 打ち込むだけでいい",
+      "instruction editing … 言葉で指示して画像を編集すること"
+     ]
+    },
+    {
+     "en": "4. [**ComfyUI-YuE2-Auto-Vocal-PRO-v2**](https://github.com/whitedragon0000/ComfyUI-YuE2-Auto-Vocal-PRO-v2) - Adds a reference voice to songs you generate locally.",
+     "ja": "4. [**ComfyUI-YuE2-Auto-Vocal-PRO-v2**](https://github.com/whitedragon0000/ComfyUI-YuE2-Auto-Vocal-PRO-v2) - ローカルで生成する曲に、参考にした声を乗せる。",
+     "notes": [
+      "reference voice … 手本として与える声",
+      "vocal … ボーカル、歌声"
+     ]
+    },
+    {
+     "en": "5. [**ComfyUI-LATO2**](https://github.com/sakalond/ComfyUI-LATO2) - Turns dense, heavy meshes into clean low-poly models.",
+     "ja": "5. [**ComfyUI-LATO2**](https://github.com/sakalond/ComfyUI-LATO2) - 密で重いメッシュを、すっきりした低ポリゴンモデルに変換。",
+     "notes": [
+      "mesh … 3Dモデルの表面を作る網目",
+      "low-poly … ポリゴン（面）の数が少ない",
+      "dense … 密度が高い"
+     ]
+    },
+    {
+     "en": "**Need to go further back?** Check out [**October's post**](https://www.reddit.com/r/StableDiffusion/comments/1xlwezy/local_ai_news_you_missed_october_2026/) or the full archive at [**LocalAI News**](https://localainews.co/news/news-you-missed/).",
+     "ja": "**もっと前の分も追いたい？** それなら[**10月のまとめ投稿**](https://www.reddit.com/r/StableDiffusion/comments/1xlwezy/local_ai_news_you_missed_october_2026/)か、[**LocalAI News**](https://localainews.co/news/news-you-missed/) の全アーカイブをチェックしてくれ。",
+     "notes": [
+      "go further back … さらに過去にさかのぼる",
+      "check out … チェックする、見てみる",
+      "archive … 過去記事の保管庫"
+     ]
+    },
+    {
+     "en": "If there's anything wrong, let me know in the comments and I'll see you in the next one!",
+     "ja": "何か間違いがあったらコメントで教えてくれ。それじゃ、また次回で会おう！",
+     "notes": [
+      "let me know … 知らせてね",
+      "I'll see you in the next one … また次回で会おう（動画や連載の締めの定番。one は次の投稿のこと）"
+     ]
+    }
    ]
   }
  },
  "published": "2026-12-02T08:52:04+00:00",
- "media": []
+ "retranslated": "2026-12-05"
 }
