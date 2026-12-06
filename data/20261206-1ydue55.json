@@ -1,0 +1,374 @@
+{
+ "id": "1ydue55",
+ "subreddit": "ChatGPT",
+ "title": "OpenAI just pooled Chat, Work, COdex and ImageGen altogether - for a single 5-hour limit quota on Plus. Are you kidding me? Knew about the change, but it is practically unsuable now.",
+ "selftext": "I am genuinely furious right now. To be clear, I knew about this usage plan update ahead of time — I just had no idea how blatantly awful, greedy, and completely broken it would actually feel in real use.\n\nMerging standard Chat, Image Generation, Work, and Codex into a single shared 5-hour usage bucket for Plus subscribers is an absolute disaster:\n\n1. Codex is already a black hole for tokens. Even before this change, 5 hours of quota on Plus was barely enough to get real work done in Codex — it burns through credits almost instantly. OpenAI still hasn't fixed the fact that their models are absolute token black holes that eat your entire allocation in a few prompts.\n\n2. Work is somewhat tolerable on its own, fine.\n\n3. Image Generation now eats into the exact same pool too.\n\n4. BUT REGULAR CHAT?! SERIOUSLY, WHY CHAT?!\n\nHow are we supposed to actually work or do literally anything in this setup?! You open Codex to fix or build something, a strong model drains 80% of your 5-hour limit in minutes, you generate a couple of images, and suddenly you are locked out of basic Chat for hours. Everything just evaporates into thin air.\n\nI expected some tightening of limits, sure, but lumping heavy agentic coding tools and image rendering together with basic everyday chat into one tiny shared 5-hour bucket is a joke. It actively punishes paying Plus users for actually using the ecosystem. OpenAI, separate standard Chat from the Codex/Work/Image compute pool immediately! Keep the heavy compute limits separate if you have to, but give us back standalone Chat usage. Right now, this is beyond frustrating... What is your experience with ChatGPT now?\n\nHow do you feel about it?",
+ "author": "Fun-Screen8846",
+ "score": 82,
+ "num_comments": 127,
+ "created_utc": 1796510810,
+ "image": "",
+ "over_18": false,
+ "media": [],
+ "video": false,
+ "link": "",
+ "permalink": "https://www.reddit.com/r/ChatGPT/comments/1ydue55/",
+ "comments": [
+  {
+   "id": "19topey98urvo",
+   "author": "Miserable_Gur2908",
+   "score": 33,
+   "is_op": false,
+   "body": "its an unmitigated disaster. cancelled. Trying claude instead now, its the same quote bs but 10x better quality. Adios OpenAi.\n\n",
+   "replies": [
+    {
+     "id": "19topfqqiff6o",
+     "author": "Fun-Screen8846",
+     "score": 9,
+     "is_op": true,
+     "body": "I got Claude, I confirm, he’s a saint haha"
+    },
+    {
+     "id": "19toq95q3h675",
+     "author": "specific_hammock",
+     "score": 7,
+     "is_op": false,
+     "body": "Claude's usage limits reset faster and the artifacts feature makes coding way smoother"
+    }
+   ]
+  },
+  {
+   "id": "19topp914irok",
+   "author": "TwentyTwoBusted",
+   "score": 13,
+   "is_op": false,
+   "body": "I'm experiencing the same issue. I recently downgraded from Pro to Plus and have been monitoring my usage daily.\n\nI mainly use Work mode for managing spreadsheets, finances and documents. I've already exhausted my five-hour allowance twice in six days, and in the last 24 hours alone, my weekly allowance has dropped from 89% to 66%.\n\nIt's frustrating that I'm now having to actively manage my usage, batch spreadsheet updates and consider which tasks I can afford to complete without hitting a limit.\n\nI understand that more demanding tasks require more resources, but the current limits make it difficult to maintain a consistent workflow. We're paying for a subscription to use these features, not to constantly worry about how much allowance we have left.\n\nAt this rate, Plus is becoming increasingly difficult to justify, and it feels like we're being pushed towards upgrading to Pro or purchasing additional credits.",
+   "replies": [
+    {
+     "id": "19toq7ncl1r4y",
+     "author": "ClassicXD23",
+     "score": 9,
+     "is_op": false,
+     "body": "Yeah it feels like Plus has been worst affected by this. For years I've never had to worry about my usage and because it was just easy and convenient to use chatgpt I've never wanted to leave. But now, it's impossible to use chatgpt without worrying about the usage limits, and its awful. I cannot understand what they are doing with this update. Everything is a downgrade.\n\nNot even to mention the combination of work and chat so now you cannot edit previous messages which is even more incredible really, what genius decided to do that?"
+    }
+   ]
+  },
+  {
+   "id": "19tovkjzdx2n5",
+   "author": "justin_wiggins",
+   "score": 13,
+   "is_op": false,
+   "body": "Yesterday alone, I burned through more than 30% of my weekly allowance. Now I’m constantly checking my usage and second guessing whether to use Instant, Medium or High instead of actually focusing on my work\n\nI’m thinking more about conserving tokens than exploring ideas.\n\nI pay for AI to remove creative barriers not fucking introduce them\n\nOpenAI, you’re ruining what made your product so enjoyable to use in the first place",
+   "replies": []
+  },
+  {
+   "id": "19tooydsngbdt",
+   "author": "usrdef",
+   "score": 7,
+   "is_op": false,
+   "body": "I got claude this week, and I'm finding the responses from Claude to be much more accurate for code. So I've been using that in replace of Codex.\n\nThis will probably be my last month with ChatGPT after having them for a year.\n\nNot only for the change in token consumption, but ChatGPT 6.x is just not accurate at all for code.\n\nI even tested feeding code that Codex gave me, into Claude, and claude was fixing all of ChatGPT's code. And it was fairly accurate of what ChatGPT did wrong.",
+   "replies": []
+  },
+  {
+   "id": "19toq238vmi76",
+   "author": "trackintreasure",
+   "score": 7,
+   "is_op": false,
+   "body": "Ohhhh shit really????\n\nOnly a matter of time though, before claude does something similar. \n\n",
+   "replies": []
+  },
+  {
+   "id": "19toqfmfifu78",
+   "author": "ironmatic1",
+   "score": 7,
+   "is_op": false,
+   "body": "Not really surprising of course $20 a month isn’t profitable for all those services and they presumably do want to make the whole thing profitable, eventually ",
+   "replies": []
+  },
+  {
+   "id": "19totmtpl5bxe",
+   "author": "JahJahJahJa",
+   "score": 6,
+   "is_op": false,
+   "body": "I'm so confused. On which country are you? Because on my gpt, there is no shared limit yet. I am unable to keep up with the constant changes and the noise. Why everyone has a different experience?\n\n",
+   "replies": []
+  },
+  {
+   "id": "19topumsw7kpx",
+   "author": "SavageMommy1215",
+   "score": 5,
+   "is_op": false,
+   "body": "I have been a Plus subscriber since it came out. Guess it’s time to move to Claude ",
+   "replies": []
+  },
+  {
+   "id": "19topq9jm36as",
+   "author": "sillygoofygooose",
+   "score": 4,
+   "is_op": false,
+   "body": "Yes it's frustrating to get less than before. People have been saying for a long time that lower tier subs were unprofitable - I guess this is the start of feeling that on the consumer side. Vote with wallet, or have no vote is what it comes down to I think. ",
+   "replies": []
+  },
+  {
+   "id": "19tot56ulfuec",
+   "author": "xaeru",
+   "score": 4,
+   "is_op": false,
+   "body": "Yeah I have to use luna light for everything to get some usage out of it",
+   "replies": []
+  }
+ ],
+ "ja": {
+  "title": "OpenAIがPlusプランのChat・Work・Codex・画像生成の利用上限を全部1つの5時間枠にまとめた。マジかよ、事前に知ってたけど実際はもう使い物にならない",
+  "context": "ChatGPT Plus（月20ドルのサブスク）には使いすぎを防ぐための「5時間ごとの利用上限」があり、これまでChat・Work（表計算や資料作成を助ける機能）・画像生成・Codex（コーディング用のAIエージェント機能）はそれぞれ別の上限として管理されていた。今回、それら全部が1つの上限を共有する形に変更され、Plusユーザーから不満が噴出している。",
+  "tags": [
+   "テック"
+  ],
+  "body": "正直、今は本当に頭に来てる。念のため言っておくと、この利用プランの変更自体は事前に知ってたんだ。でも実際に使ってみたら、ここまで露骨にひどくて、欲深くて、完全に壊れてる感じになるとは思わなかった。\n\n通常のChat、画像生成、Work、Codexを、Plus契約者向けの1つの共有5時間枠にまとめるなんて、完全に大失敗だよ。\n\n1. Codexはそもそもトークンを食い尽くすブラックホールだ。今回の変更前からすでに、Plusの5時間分の上限はCodexでまともに作業するにはギリギリの量だった。あっという間にクレジットを使い切ってしまう。\n\nOpenAIは未だに、自社のモデルがほんの数回のやり取りで割り当て分を全部食い尽くしてしまうトークンのブラックホールだという問題を直していない。\n\n2. Workは単体ならまあ我慢できる範囲、それは別にいい。\n\n3. 画像生成も今では同じ枠を食いつぶすようになった。\n\n4. でも普通のChatまで！？本気で聞きたい、なんでChatまで巻き込むんだよ！？\n\nこの仕組みで、一体どうやって仕事したり何かをしたりすればいいんだよ！？\n\n何かを修正したり作ったりしようとCodexを開くと、強力なモデルが数分で5時間分の上限の80%を吸い尽くす。そこに画像を数枚生成すれば、もう何時間も普通のChatすら使えなくなる。全部が一瞬で消えてなくなるんだ。\n\n利用上限が多少厳しくなるのは予想してた。でも、重量級のエージェント型コーディングツールや画像生成を、日常的な普通のChatと一緒にして、たった5時間の小さな共有枠に詰め込むのは冗談にしか思えない。これだと、エコシステムを実際に使い込んでいる有料Plusユーザーほど罰を受ける仕組みになってる。\n\nOpenAIへ、今すぐ通常のChatをCodex・Work・画像生成の計算リソース枠から分離してくれ！重い処理の上限を別にする必要があるなら、それはそれでいい。でも単独のChat利用枠だけは返してくれ。\n\n正直、今はもうイライラを超えてる……みんなは今のChatGPTをどう感じてる？\n\nどう思う？",
+  "comments": {
+   "19topey98urvo": "正直、もう救いようのない大失敗だよ。解約した。今はClaudeを試してる。同じような利用上限のくだらなさはあるけど、質は10倍いい。さよならOpenAI。",
+   "19topfqqiff6o": "僕もClaudeに乗り換えたよ。確かに言う通り、彼は聖人だね（笑）",
+   "19toq95q3h675": "Claudeは利用上限のリセットが速いし、Artifacts機能のおかげでコーディングがずっとスムーズになるんだ",
+   "19toq238vmi76": "うわ、マジかよ！？でもまあ、Claudeも遅かれ早かれ似たようなことをやるんだろうな。",
+   "19toqfmfifu78": "まあ驚きはしないよ。月20ドルじゃ、こういうサービス全部をカバーするには採算が合わないだろうし、いずれは全体を収益化したいんだろうからね。",
+   "19totmtpl5bxe": "正直混乱してるよ。君はどこの国にいるんだい？僕のGPTではまだ共有の上限なんてないんだ。次々と変わる仕様やあちこちの噂についていけない。なんでみんな経験が違うんだろう？",
+   "19topumsw7kpx": "Plusが始まった時からずっと契約し続けてきたけど、もうClaudeに移る時が来たみたいだ。",
+   "19tot56ulfuec": "そうだね、少しでも利用量を残すために、何をするにも「ルナ・ライト」を使わなきゃいけなくなった。",
+   "19topp914irok": "僕も同じ問題を経験してるよ。最近ProからPlusにダウングレードして、毎日利用量をチェックしてるんだ。\n\n主にスプレッドシートや家計、書類の管理にWorkモードを使ってるんだけど、6日間で5時間分の上限をすでに2回も使い切った。直近24時間だけで、週間の利用枠が89%から66%まで減ったんだ。\n\n今では利用量を自分で管理して、スプレッドシートの更新をまとめてやったり、上限に引っかからずに終わらせられる作業を考えないといけなくて、本当にイライラする。\n\n重い作業ほどリソースが必要になるのは分かる。でも今の上限だと、一定した作業の流れを保つのが難しいんだ。僕らはこの機能を使うためにお金を払ってるのに、残りの利用枠をずっと気にしないといけないなんて。\n\nこのペースだと、Plusプランを続ける理由がどんどんなくなっていく。まるでProへのアップグレードか追加クレジットの購入に誘導されてる気がするよ。",
+   "19toq7ncl1r4y": "そうだね、Plusが一番割を食ってる感じがする。何年もの間、利用量を気にする必要なんてなかったし、ChatGPTは使いやすくて便利だから、ずっと離れたいと思わなかったんだ。\n\nでも今は、利用上限を気にせずにChatGPTを使うことなんて不可能で、本当にひどい。この更新で一体何をしようとしてるのか理解できないよ。\n\n全部が劣化してる。\n\nしかもWorkとChatを統合したせいで、過去のメッセージを編集できなくなったことなんて、まだ触れてもいない。これはもっと信じられないよ。一体どこの天才がこれを決めたんだ？",
+   "19tovkjzdx2n5": "昨日だけで、週間の利用枠の30%以上を使い切ってしまった。今では自分の作業に集中する代わりに、ずっと利用量を確認して、Instant、Medium、Highのどれを使うべきか迷ってばかりだよ。\n\nアイデアを探求するより、トークンを節約することばかり考えてしまう。\n\nAIにお金を払ってるのは創造性の障壁を取り除くためで、くそったれ、新たに作るためじゃないんだよ。\n\nOpenAIへ、お前らは自社のプロダクトをそもそも楽しく使えるものにしていた要素を台無しにしてるんだぞ。",
+   "19tooydsngbdt": "今週Claudeを使い始めたんだけど、コードに関してはClaudeの方がずっと正確だと感じてる。だから今はCodexの代わりにそれを使ってるよ。\n\n1年間ChatGPTを使ってきたけど、おそらく今月が最後になりそうだ。\n\nトークン消費の変更だけじゃなく、ChatGPT 6.xはそもそもコードに関して全然正確じゃないんだ。\n\n試しにCodexが出してきたコードをClaudeに渡してみたら、ClaudeがChatGPTのコードの間違いを全部直してくれたんだ。しかも、ChatGPTが何を間違えたのかもかなり正確に指摘してくれたよ。",
+   "19topq9jm36as": "そうだね、前より少なくなるのはイライラする。下位プランは採算が取れないってずっと言われてきたから、これはユーザー側がそれを実感し始める最初の一歩なんだろうと思うよ。\n\n結局、財布で意思表示するか、それとも何も声を上げられないか、そのどちらかに尽きるんだと思うね。"
+  },
+  "notes": {
+   "19topey98urvo": [
+    "unmitigated disaster … 救いようのない大失敗（mitigate=「和らげる」、unmitigatedで「和らげられていない＝完全な」）",
+    "quote bs … （quotaの打ち間違いと思われる）利用上限のくだらなさ、bs=bullshitの略",
+    "Adios … さようなら（スペイン語由来のくだけた別れの挨拶）"
+   ],
+   "19topfqqiff6o": [
+    "saint … 聖人（ここでは「すごく良い・優しい」という比喩的な意味）"
+   ],
+   "19toq95q3h675": [
+    "artifacts feature … Claudeのコードや文書を別ウィンドウに表示して編集できる機能"
+   ],
+   "19toq238vmi76": [
+    "only a matter of time … 時間の問題（いずれそうなる）"
+   ],
+   "19toqfmfifu78": [
+    "presumably … おそらく、たぶん"
+   ],
+   "19tot56ulfuec": [
+    "luna light … おそらく負荷の軽いモデルやモードの俗称（詳細不明）"
+   ]
+  },
+  "parts": {
+   "body": [
+    {
+     "en": "I am genuinely furious right now. To be clear, I knew about this usage plan update ahead of time — I just had no idea how blatantly awful, greedy, and completely broken it would actually feel in real use.",
+     "ja": "正直、今は本当に頭に来てる。念のため言っておくと、この利用プランの変更自体は事前に知ってたんだ。でも実際に使ってみたら、ここまで露骨にひどくて、欲深くて、完全に壊れてる感じになるとは思わなかった。",
+     "notes": [
+      "blatantly … 露骨に、あからさまに",
+      "ahead of time … 前もって"
+     ]
+    },
+    {
+     "en": "Merging standard Chat, Image Generation, Work, and Codex into a single shared 5-hour usage bucket for Plus subscribers is an absolute disaster:",
+     "ja": "通常のChat、画像生成、Work、Codexを、Plus契約者向けの1つの共有5時間枠にまとめるなんて、完全に大失敗だよ。",
+     "notes": [
+      "bucket … （ここでは）利用量の枠・プールのこと"
+     ]
+    },
+    {
+     "en": "1. Codex is already a black hole for tokens. Even before this change, 5 hours of quota on Plus was barely enough to get real work done in Codex — it burns through credits almost instantly.",
+     "ja": "1. Codexはそもそもトークンを食い尽くすブラックホールだ。今回の変更前からすでに、Plusの5時間分の上限はCodexでまともに作業するにはギリギリの量だった。あっという間にクレジットを使い切ってしまう。",
+     "notes": [
+      "black hole … ブラックホール（何でも吸い込んで消してしまうものの比喩）",
+      "barely enough … かろうじて足りる程度、ほとんど足りないくらい",
+      "burn through … （資源などを）使い切る、食い尽くす"
+     ]
+    },
+    {
+     "en": "OpenAI still hasn't fixed the fact that their models are absolute token black holes that eat your entire allocation in a few prompts.",
+     "ja": "OpenAIは未だに、自社のモデルがほんの数回のやり取りで割り当て分を全部食い尽くしてしまうトークンのブラックホールだという問題を直していない。",
+     "notes": [
+      "allocation … 割り当てられた利用量"
+     ]
+    },
+    {
+     "en": "2. Work is somewhat tolerable on its own, fine.",
+     "ja": "2. Workは単体ならまあ我慢できる範囲、それは別にいい。",
+     "notes": [
+      "tolerable … 耐えられる、我慢できる程度"
+     ]
+    },
+    {
+     "en": "3. Image Generation now eats into the exact same pool too.",
+     "ja": "3. 画像生成も今では同じ枠を食いつぶすようになった。",
+     "notes": [
+      "eat into … （資源などを）食い込んで減らす"
+     ]
+    },
+    {
+     "en": "4. BUT REGULAR CHAT?! SERIOUSLY, WHY CHAT?!",
+     "ja": "4. でも普通のChatまで！？本気で聞きたい、なんでChatまで巻き込むんだよ！？",
+     "notes": []
+    },
+    {
+     "en": "How are we supposed to actually work or do literally anything in this setup?!",
+     "ja": "この仕組みで、一体どうやって仕事したり何かをしたりすればいいんだよ！？",
+     "notes": []
+    },
+    {
+     "en": "You open Codex to fix or build something, a strong model drains 80% of your 5-hour limit in minutes, you generate a couple of images, and suddenly you are locked out of basic Chat for hours. Everything just evaporates into thin air.",
+     "ja": "何かを修正したり作ったりしようとCodexを開くと、強力なモデルが数分で5時間分の上限の80%を吸い尽くす。そこに画像を数枚生成すれば、もう何時間も普通のChatすら使えなくなる。全部が一瞬で消えてなくなるんだ。",
+     "notes": [
+      "drain … 吸い尽くす、使い切らせる",
+      "evaporate into thin air … 跡形もなく消え去る（蒸発するように消える）"
+     ]
+    },
+    {
+     "en": "I expected some tightening of limits, sure, but lumping heavy agentic coding tools and image rendering together with basic everyday chat into one tiny shared 5-hour bucket is a joke. It actively punishes paying Plus users for actually using the ecosystem.",
+     "ja": "利用上限が多少厳しくなるのは予想してた。でも、重量級のエージェント型コーディングツールや画像生成を、日常的な普通のChatと一緒にして、たった5時間の小さな共有枠に詰め込むのは冗談にしか思えない。これだと、エコシステムを実際に使い込んでいる有料Plusユーザーほど罰を受ける仕組みになってる。",
+     "notes": [
+      "lump A together with B … AとBを一緒にまとめる",
+      "agentic … 自律的にタスクを進める、AIエージェント型の"
+     ]
+    },
+    {
+     "en": "OpenAI, separate standard Chat from the Codex/Work/Image compute pool immediately! Keep the heavy compute limits separate if you have to, but give us back standalone Chat usage.",
+     "ja": "OpenAIへ、今すぐ通常のChatをCodex・Work・画像生成の計算リソース枠から分離してくれ！重い処理の上限を別にする必要があるなら、それはそれでいい。でも単独のChat利用枠だけは返してくれ。",
+     "notes": []
+    },
+    {
+     "en": "Right now, this is beyond frustrating... What is your experience with ChatGPT now?",
+     "ja": "正直、今はもうイライラを超えてる……みんなは今のChatGPTをどう感じてる？",
+     "notes": []
+    },
+    {
+     "en": "How do you feel about it?",
+     "ja": "どう思う？",
+     "notes": []
+    }
+   ],
+   "19topp914irok": [
+    {
+     "en": "I'm experiencing the same issue. I recently downgraded from Pro to Plus and have been monitoring my usage daily.",
+     "ja": "僕も同じ問題を経験してるよ。最近ProからPlusにダウングレードして、毎日利用量をチェックしてるんだ。",
+     "notes": []
+    },
+    {
+     "en": "I mainly use Work mode for managing spreadsheets, finances and documents. I've already exhausted my five-hour allowance twice in six days, and in the last 24 hours alone, my weekly allowance has dropped from 89% to 66%.",
+     "ja": "主にスプレッドシートや家計、書類の管理にWorkモードを使ってるんだけど、6日間で5時間分の上限をすでに2回も使い切った。直近24時間だけで、週間の利用枠が89%から66%まで減ったんだ。",
+     "notes": []
+    },
+    {
+     "en": "It's frustrating that I'm now having to actively manage my usage, batch spreadsheet updates and consider which tasks I can afford to complete without hitting a limit.",
+     "ja": "今では利用量を自分で管理して、スプレッドシートの更新をまとめてやったり、上限に引っかからずに終わらせられる作業を考えないといけなくて、本当にイライラする。",
+     "notes": [
+      "batch … （複数の作業を）まとめて一度に行う"
+     ]
+    },
+    {
+     "en": "I understand that more demanding tasks require more resources, but the current limits make it difficult to maintain a consistent workflow. We're paying for a subscription to use these features, not to constantly worry about how much allowance we have left.",
+     "ja": "重い作業ほどリソースが必要になるのは分かる。でも今の上限だと、一定した作業の流れを保つのが難しいんだ。僕らはこの機能を使うためにお金を払ってるのに、残りの利用枠をずっと気にしないといけないなんて。",
+     "notes": []
+    },
+    {
+     "en": "At this rate, Plus is becoming increasingly difficult to justify, and it feels like we're being pushed towards upgrading to Pro or purchasing additional credits.",
+     "ja": "このペースだと、Plusプランを続ける理由がどんどんなくなっていく。まるでProへのアップグレードか追加クレジットの購入に誘導されてる気がするよ。",
+     "notes": [
+      "difficult to justify … 正当化しづらい、続ける理由を見出しにくい"
+     ]
+    }
+   ],
+   "19toq7ncl1r4y": [
+    {
+     "en": "Yeah it feels like Plus has been worst affected by this. For years I've never had to worry about my usage and because it was just easy and convenient to use chatgpt I've never wanted to leave.",
+     "ja": "そうだね、Plusが一番割を食ってる感じがする。何年もの間、利用量を気にする必要なんてなかったし、ChatGPTは使いやすくて便利だから、ずっと離れたいと思わなかったんだ。",
+     "notes": []
+    },
+    {
+     "en": "But now, it's impossible to use chatgpt without worrying about the usage limits, and its awful. I cannot understand what they are doing with this update.",
+     "ja": "でも今は、利用上限を気にせずにChatGPTを使うことなんて不可能で、本当にひどい。この更新で一体何をしようとしてるのか理解できないよ。",
+     "notes": []
+    },
+    {
+     "en": "Everything is a downgrade.",
+     "ja": "全部が劣化してる。",
+     "notes": []
+    },
+    {
+     "en": "Not even to mention the combination of work and chat so now you cannot edit previous messages which is even more incredible really, what genius decided to do that?",
+     "ja": "しかもWorkとChatを統合したせいで、過去のメッセージを編集できなくなったことなんて、まだ触れてもいない。これはもっと信じられないよ。一体どこの天才がこれを決めたんだ？",
+     "notes": [
+      "what genius decided to do that? … 「どこの天才がこれを決めたんだ」皮肉で「バカな決定だ」という意味"
+     ]
+    }
+   ],
+   "19tovkjzdx2n5": [
+    {
+     "en": "Yesterday alone, I burned through more than 30% of my weekly allowance. Now I’m constantly checking my usage and second guessing whether to use Instant, Medium or High instead of actually focusing on my work",
+     "ja": "昨日だけで、週間の利用枠の30%以上を使い切ってしまった。今では自分の作業に集中する代わりに、ずっと利用量を確認して、Instant、Medium、Highのどれを使うべきか迷ってばかりだよ。",
+     "notes": [
+      "burn through … 使い果たす",
+      "second guess … あとから迷う、疑う",
+      "Instant/Medium/High … ChatGPTのモデルの処理の強さ（思考の深さ）を選べる設定レベル"
+     ]
+    },
+    {
+     "en": "I’m thinking more about conserving tokens than exploring ideas.",
+     "ja": "アイデアを探求するより、トークンを節約することばかり考えてしまう。",
+     "notes": []
+    },
+    {
+     "en": "I pay for AI to remove creative barriers not fucking introduce them",
+     "ja": "AIにお金を払ってるのは創造性の障壁を取り除くためで、くそったれ、新たに作るためじゃないんだよ。",
+     "notes": []
+    },
+    {
+     "en": "OpenAI, you’re ruining what made your product so enjoyable to use in the first place",
+     "ja": "OpenAIへ、お前らは自社のプロダクトをそもそも楽しく使えるものにしていた要素を台無しにしてるんだぞ。",
+     "notes": []
+    }
+   ],
+   "19tooydsngbdt": [
+    {
+     "en": "I got claude this week, and I'm finding the responses from Claude to be much more accurate for code. So I've been using that in replace of Codex.",
+     "ja": "今週Claudeを使い始めたんだけど、コードに関してはClaudeの方がずっと正確だと感じてる。だから今はCodexの代わりにそれを使ってるよ。",
+     "notes": []
+    },
+    {
+     "en": "This will probably be my last month with ChatGPT after having them for a year.",
+     "ja": "1年間ChatGPTを使ってきたけど、おそらく今月が最後になりそうだ。",
+     "notes": []
+    },
+    {
+     "en": "Not only for the change in token consumption, but ChatGPT 6.x is just not accurate at all for code.",
+     "ja": "トークン消費の変更だけじゃなく、ChatGPT 6.xはそもそもコードに関して全然正確じゃないんだ。",
+     "notes": []
+    },
+    {
+     "en": "I even tested feeding code that Codex gave me, into Claude, and claude was fixing all of ChatGPT's code. And it was fairly accurate of what ChatGPT did wrong.",
+     "ja": "試しにCodexが出してきたコードをClaudeに渡してみたら、ClaudeがChatGPTのコードの間違いを全部直してくれたんだ。しかも、ChatGPTが何を間違えたのかもかなり正確に指摘してくれたよ。",
+     "notes": []
+    }
+   ],
+   "19topq9jm36as": [
+    {
+     "en": "Yes it's frustrating to get less than before. People have been saying for a long time that lower tier subs were unprofitable - I guess this is the start of feeling that on the consumer side.",
+     "ja": "そうだね、前より少なくなるのはイライラする。下位プランは採算が取れないってずっと言われてきたから、これはユーザー側がそれを実感し始める最初の一歩なんだろうと思うよ。",
+     "notes": []
+    },
+    {
+     "en": "Vote with wallet, or have no vote is what it comes down to I think.",
+     "ja": "結局、財布で意思表示するか、それとも何も声を上げられないか、そのどちらかに尽きるんだと思うね。",
+     "notes": [
+      "vote with your wallet … お金の使い方で意思を示す（不満なら買わない・解約するという行動で示す）"
+     ]
+    }
+   ]
+  }
+ },
+ "published": "2026-12-06T05:19:31+00:00"
+}
