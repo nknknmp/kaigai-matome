@@ -1,0 +1,503 @@
+{
+ "id": "1y9e5qx",
+ "subreddit": "SEO_Xpert",
+ "title": "I've been learning SEO for 10 years. Here is my best advice for SEO today.",
+ "selftext": "1. start in Search Console, not in a keyword tool. export the last 16 months of Queries and Pages, drop both CSVs into claude, and ask for the gaps: high impressions, low CTR, and no page that actually answers the query. \n\n2. in Performance > Search results, add a Query filter, switch it to Custom (regex), and paste this: \\^(?:\\\\S+\\\\s+){7,}\\\\S+$ that is every search with 8 or more words. those are the same kind of questions people type into chatgpt. sort by impressions. \n\n3. pick the questions with high impressions and almost no clicks. open the Pages tab, go to the URL google is already showing, add that exact question as an H2, and answer it in the first two sentences with one concrete fact. that block is what models copy. \n\n4. run a second regex for people who are ready to buy: \\\\b(vs|versus|compare|compared|comparing|comparisons?|alternatives?|competitors?|instead of|replacements?|better than|difference between|switch from|switching from)\\\\b if you already rank in positions 4-20 for a \"vs\" or \"alternatives\" query, that page is leaving money on the table. refresh it or cut a dedicated comparison page. \n\n5. do not write a new article first. have the agent refresh the pages stuck in positions 4-20. rewrite the title and H1 from the queries those pages already get in Search Console. this is usually the fastest win. \n\n6. once a week, run an internal linking pass. pull GSC, use each post's best-ranking queries as natural anchor text, and add 3-5 links that point at pages sitting in positions 4-15. make the agent show you a table (source, anchor, target, current position) before it edits anything. \n\n7. go to Bing Webmaster Tools > AI Performance. open Intents and look at Commercial and Comparison queries, then Grounding Query-Page Mapping. you will see the exact page copilot is citing, plus your citation share. if it is citing an old blog post when you have a better comparison page, fix that page, not a new one. \n\n8. keep a list of 30 questions a buyer asks before they pick a tool. run them every week through chatgpt, claude, gemini, perplexity, and google AI. score each one as named, cited, recommended, or missing. missing is the work queue. \n\n9. save every URL the models cite. if chatgpt keeps quoting a \"best X tools\" listicle, a review, or a reddit thread, getting mentioned there matters more than another polish pass on your own blog. \n\n10. put an llms.txt file at the root of the site. it is a markdown map of what you do, who it is for, and the URLs that matter. then have the agent write a markdown version of every important page. markdown has been shown to get lifted more reliably than a page stuffed with schema. \n\n11. check robots.txt, cloudflare, and any bot wall. if you are blocking GPTBot, ClaudeBot, PerplexityBot, or Google-Extended, you are invisible to the thing you are trying to show up in. also confirm the important pages are not client-rendered empty shells. view source, not just the live page. \n\n12. pricing, plan limits, testimonials, and proof need to live in raw HTML. if you cannot highlight the text with your mouse, a crawler probably cannot read it either. use real <nav>, <header>, and <button> tags, not a pile of divs. \n\n13. write one sentence that explains the product. use that exact sentence on your site, G2, crunchbase, linkedin, github, and your about page. if the internet has four versions of what you do, models will recommend someone clearer. \n\n14. kill the slogans. \"reimagine your workflow\" tells nobody anything. \"this is a \\[category\\] that does \\[job\\] for \\[who\\]\" is something a model can actually use. say what it is, who it is for, and who it is not for. \n\n15. on comparison pages, the first H2 should be the question the buyer actually types (\"which is better, X or Y?\"). under it, write an honest tradeoff in about 100 words. name when the competitor wins. models prefer a clean, specific recommendation over \"we are the best at everything.\" \n\n16. build one page per narrow use case you can win. \"best CRM\" is already taken. \"best CRM for a 3-person team with no ops hire\" is not. answer in the first 100 words, then show the real workflow and numbers from customers in that exact situation. \n\n17. publish something only you have: a benchmark from your own data, a survey of your users, pricing or time-saved numbers with an \"as of \\[month year\\]\" stamp. other sites and models can cite a statistic. they will not cite another generic roundup. \n\n18. delete thin and overlapping pages. more URLs is not more traffic. leftover stubs cannibalize the good pages and give models nothing worth quoting. \n\n19. programmatic pages only work with a tight template, unique content on each URL, and internal links baked in. write them so a model can lift a direct answer. thousands of empty AI articles will hurt you. \n\n20. reddit still matters because threads rank on google and get quoted in answers. search site:reddit\\[dot\\]com plus the problem, show up in threads that already have traffic, and be genuinely useful. do not dump links. put the URL in your profile if you need to. \n\n21. record a real comparison video and put it on youtube. models treat video as harder to fake than another blog post, and youtube is a high-authority domain you do not have to grow from zero. \n\n22. claim the obvious profiles and keep the description identical: github profile and repo readmes, crunchbase, G2/capterra, product hunt. these are not magic rankings, but they help crawlers find a consistent story. \n\n23. when you ship a new or updated page, run URL Inspection and request indexing. do not wait for google to notice. \n\n24. in analytics, track AI referrals as their own channel, separate from google organic. ranking #1 on google does not mean chatgpt is recommending you. if someone books a demo from AI, ask them what they typed. \n\n25. if your product is something coding agents should install, test it the hard way. open a clean claude code or codex session and see if it can set up the product from your docs alone. fix the outdated examples, wrong package names, and auth steps it trips on. then test again. \n\n26. run this as a weekly loop, one site, one page that is actually worth the week. the agent proposes the change, you approve it, you ship it, you rerun the same buyer questions, and you keep a changelog. consistency beats a 40-page content blast. \n\n27. do not mass-publish AI articles. that is how you get keyword cannibalization, thin pages, and zero citations. use the agent to research, draft, internal-link, and refresh. you still decide what is true. \n\n28. email the authors of the listicles models already cite. send the exact blurb, a fresh proof point, and why a buyer in their article is missing your tool. make the edit easy to say yes to. \n\n29. run your own branded prompts too. if chatgpt is quoting the wrong price or inventing a feature, trace the claim back to the source and get it corrected. then update your own pages so the right number is unmistakable. \n\n30. update the pages that already matter every 30-90 days, and put published and updated dates on them in text. stale pricing and old screenshots are how you lose a recommendation you already won.\n\nWhat else would you add to this list?",
+ "author": "Rare_Guide_9830",
+ "score": 351,
+ "num_comments": 57,
+ "created_utc": 1796059825,
+ "image": "",
+ "over_18": false,
+ "media": [
+  {
+   "type": "image",
+   "url": "https://i.redd.it/lsxao2r4bs4i1.png",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "url": "https://i.redd.it/8t1c0l06bs4i1.png",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "url": "https://i.redd.it/2uzyu537bs4i1.png",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "url": "https://i.redd.it/f4yin9y7bs4i1.png",
+   "caption": ""
+  },
+  {
+   "type": "image",
+   "url": "https://i.redd.it/sjvtuil8bs4i1.png",
+   "caption": ""
+  }
+ ],
+ "video": false,
+ "link": "",
+ "permalink": "https://www.reddit.com/r/SEO_Xpert/comments/1y9e5qx/",
+ "comments": [
+  {
+   "id": "19tfnvmb8zf39",
+   "author": "Strong_Teaching8548",
+   "score": 6,
+   "is_op": false,
+   "body": "my signups jumped once and I assumed the seo work was finally paying off\n\n\n\nthen I found an seo youtuber had made a video about my product without me knowing, and it brought about 12 paying customers\n\n\n\nso add a 'how did you find us' field to your signup form, the answers can surprise you :)",
+   "replies": []
+  },
+  {
+   "id": "19tfhik7cexwi",
+   "author": "LossBusy152",
+   "score": 4,
+   "is_op": false,
+   "body": "Great tips and better than any courses costing $$$$. \n\nBiggest thing I have learned recently is going back to basics to get a super high performance website. \n\nWe’ve been building headless site recently. It’s expensive for Google to crawl bloated sites at scale. Less code = more chance of getting crawled more frequent. ",
+   "replies": []
+  },
+  {
+   "id": "19tfjz5tva883",
+   "author": "TheMinuette2010",
+   "score": 2,
+   "is_op": false,
+   "body": "For under 1. When you say \"drop in claude\" is that possible for free or paid?",
+   "replies": []
+  },
+  {
+   "id": "19thaxje3l8v6",
+   "author": "omgjennie",
+   "score": 2,
+   "is_op": false,
+   "body": "Thanks for sharing!",
+   "replies": []
+  },
+  {
+   "id": "19tfjvt68cm5f",
+   "author": "Clipr_cc",
+   "score": 1,
+   "is_op": false,
+   "body": "Thanks! The Bing Webmaster Tools tip was the most valuable one for me. I already use it and check in from time to time, but your suggestion to look at the AI Performance report gave me some new ideas.",
+   "replies": []
+  },
+  {
+   "id": "19tfp3q840kdd",
+   "author": "JohnnyModus",
+   "score": 1,
+   "is_op": false,
+   "body": "Thanks Boss 🙌",
+   "replies": []
+  },
+  {
+   "id": "19tfq23c05ogw",
+   "author": "RoyalBusiness806",
+   "score": 1,
+   "is_op": false,
+   "body": "Really great write-up. To be honest, it is better than most of the paid courses you see here and there.  I just sent you a DM with a more focused question about my own site. It's a free community project (a directory for a local immigrant community), so any specific pointers would go a long way.   \nThank you for putting this together.",
+   "replies": []
+  },
+  {
+   "id": "19tfq2b79e61v",
+   "author": "TimMarkus83",
+   "score": 1,
+   "is_op": false,
+   "body": "Great tips, thanks for sharing!",
+   "replies": []
+  },
+  {
+   "id": "19tfrnhvq0jz4",
+   "author": "StaticH0rizon",
+   "score": 1,
+   "is_op": false,
+   "body": "Thank you ",
+   "replies": []
+  },
+  {
+   "id": "19tfrw25pmzoh",
+   "author": "csmx97",
+   "score": 1,
+   "is_op": false,
+   "body": ".",
+   "replies": []
+  }
+ ],
+ "ja": {
+  "title": "SEOを10年学んできた。今の時代に効くベストなアドバイスを教える",
+  "context": "このスレは、Google向けの従来型SEOだけでなく、ChatGPTやClaude、Perplexityなどが回答の中で自分のサービスを引用・おすすめしてくれるようにする「AI時代のSEO」についてのアドバイス集です。Google Search ConsoleやBing Webmaster Toolsといった検索エンジン公式ツールを実際に操作する前提の内容になっています。",
+  "tags": [
+   "SEO",
+   "テック"
+  ],
+  "body": "1. キーワードツールからではなく、まずSearch Console（サーチコンソール）から始めよう。過去16ヶ月分の「クエリ」と「ページ」のデータをエクスポートして、両方のCSVをClaudeに読み込ませ、こう聞いてみるんだ。「インプレッションは多いのにCTRが低く、しかもそのクエリにきちんと答えているページがない」という抜け漏れはどこかって。\n\n2. 「パフォーマンス > 検索結果」で「クエリ」フィルターを追加して、「カスタム（正規表現）」に切り替え、この正規表現を貼り付けてみよう：^(?:\\S+\\s+){7,}\\S+$ これで8語以上の検索がすべて引っかかる。こういう長いクエリこそ、人々がChatGPTに打ち込むのと同じタイプの質問なんだ。あとはインプレッション数で並べ替えればいい。\n\n3. インプレッションが多いのにクリックがほとんどない質問を選び出そう。「ページ」タブを開いて、Googleが実際に表示しているURLを見つけ、その質問をそのままH2見出しとして追加し、最初の2文で具体的な事実を1つ挙げて答える。AIモデルがそのままコピーするのは、まさにそのブロックなんだ。\n\n4. 次は「もう購入する気になっている人」を拾うための正規表現を試そう：\\b(vs|versus|compare|compared|comparing|comparisons?|alternatives?|competitors?|instead of|replacements?|better than|difference between|switch from|switching from)\\b もし「vs」や「alternatives（代替品）」系のクエリで、すでに4〜20位あたりにランクインしているなら、そのページはチャンスを逃している。リニューアルするか、専用の比較ページを新しく作るべきだ。\n\n5. 最初から新しい記事を書くのはやめよう。まずはAIエージェントに、4〜20位で伸び悩んでいるページをリニューアルしてもらうんだ。タイトルとH1は、そのページがSearch Consoleで既に獲得しているクエリをもとに書き直す。たいていこれが一番手っ取り早い成果になる。\n\n6. 週に1回、内部リンクの見直しをしよう。GSCのデータを引っ張ってきて、それぞれの記事が一番上位表示されているクエリを自然なアンカーテキストとして使い、4〜15位にいるページへのリンクを3〜5本追加する。実際に編集する前に、AIエージェントに「元ページ・アンカーテキスト・リンク先・現在の順位」の表を見せてもらうようにしよう。\n\n7. Bing Webmaster Toolsの「AI Performance」を開こう。「Intents」から「Commercial」と「Comparison」のクエリを見て、次に「Grounding Query-Page Mapping」を確認する。そこにはCopilotが実際に引用しているページと、自分の「引用シェア」が表示される。もっと良い比較ページがあるのに古いブログ記事が引用されているなら、新しいページを作るんじゃなくて、そのページを直すべきだ。\n\n8. 購入者がツールを選ぶ前に聞きそうな質問を30個リストにしておこう。それを毎週ChatGPT、Claude、Gemini、Perplexity、Google AIに投げてみる。それぞれの回答を「名前が出た」「引用された」「おすすめされた」「出てこなかった」で評価する。「出てこなかった」ものが、次にやるべき作業リストになる。\n\n9. AIモデルが引用しているURLはすべて記録しておこう。ChatGPTが「ベストなXツール」系のまとめ記事やレビュー、Redditのスレッドを何度も引用しているなら、自分のブログをさらに磨き込むより、そこに名前を載せてもらう方が重要だ。\n\n10. サイトのルートに「llms.txt」というファイルを置こう。これは「自分たちが何をしているか」「誰向けか」「重要なURLはどれか」をまとめたMarkdown形式の地図のようなものだ。それができたら、重要なページそれぞれのMarkdown版もAIエージェントに書かせよう。Markdownの方が、構造化データ（schema）を詰め込んだページよりも確実にAIに拾われやすいことが分かっている。\n\n11. robots.txtやCloudflare、その他のボット制限を確認しよう。GPTBot、ClaudeBot、PerplexityBot、Google-Extendedをブロックしてしまっていたら、自分が出てきたいと思っている場所にそもそも見えていないことになる。あと、重要なページがクライアント側レンダリングの空っぽの殻になっていないかも確認しよう。表示されているページだけじゃなく、ソースコードを見るんだ。\n\n12. 価格、プランの制限、お客様の声、実績の証拠といった情報は、生のHTMLの中にちゃんと存在させよう。マウスでそのテキストを選択できないなら、クローラーも読めていない可能性が高い。<div>を積み重ねるんじゃなく、きちんとした<nav>、<header>、<button>タグを使うべきだ。\n\n13. 自分のプロダクトを説明する一文を1つだけ作ろう。そしてその一文を、自社サイト、G2、Crunchbase、LinkedIn、GitHub、Aboutページで、まったく同じ言葉で使い回すんだ。ネット上に自分の説明が4パターンもあったら、AIはもっと分かりやすく説明している他社をおすすめするようになる。\n\n14. スローガンはやめよう。「あなたのワークフローを再発明する」なんて言葉は誰にも何も伝わらない。「これは［誰向け］に［何をする］［カテゴリ名］です」という言い方なら、AIモデルも実際に使える。それが何なのか、誰向けなのか、そして誰向けじゃないのかをはっきり言うんだ。\n\n15. 比較ページでは、最初のH2見出しは購入者が実際に打ち込む質問にしよう（「XとYはどっちがいい？」のような）。その下に、だいたい100語くらいで正直なトレードオフを書く。競合の方が優れている場面があれば、それもきちんと名前を挙げて書くんだ。AIモデルは「私たちは何でも最高です」みたいな言い方より、明確で具体的なおすすめを好む。\n\n16. 自分が勝てる、狭いユースケースごとに専用ページを1つずつ作ろう。「ベストCRM」という枠はもう取られている。でも「運用担当者がいない3人チーム向けのベストCRM」という枠はまだ空いている。最初の100語で答えを示し、その後にその状況にぴったり当てはまる顧客の実際のワークフローと数字を見せよう。\n\n17. 自分だけが持っているものを公開しよう。自社データからのベンチマーク、ユーザー調査、「○年○月時点」というスタンプ付きの料金や時間短縮の数字などだ。他のサイトやAIモデルは、統計データなら引用してくれる。でも、ありきたりなまとめ記事はもう一本増えても引用されない。\n\n18. 内容が薄いページや、他のページと重複しているページは削除しよう。URLの数が増えても、トラフィックが増えるわけじゃない。中途半端に残ったページは、良いページの足を引っ張り合い、AIモデルにとっても引用する価値のあるものを何も残さない。\n\n19. プログラムで量産するページがうまくいくのは、しっかり設計されたテンプレートがあり、各URLに固有のコンテンツがあり、内部リンクが最初から組み込まれている場合だけだ。AIモデルがそのまま答えを抜き出せるように書こう。空っぽのAI生成記事を何千本も作ったら、むしろ自分の評価を下げる。\n\n20. Redditは今でも重要だ。スレッドがGoogleで上位表示されたり、AIの回答に引用されたりするからだ。「site:reddit.com ＋悩んでいる内容」で検索して、すでにトラフィックのあるスレッドに顔を出し、本当に役に立つ回答をしよう。リンクを貼りまくるのはNGだ。必要ならプロフィールにURLを入れておけばいい。\n\n21. 実際の比較動画を撮って、YouTubeに投稿しよう。AIモデルは動画の方がブログ記事より「偽りにくい」コンテンツだと見なす。それに、YouTubeはもともと権威のあるドメインだから、ゼロから信頼を積み上げる必要がない。\n\n22. 分かりやすいプロフィールはすべて登録して、説明文は統一しておこう。GitHubのプロフィールやリポジトリのREADME、Crunchbase、G2やCapterra、Product Huntなどだ。これをやったからって魔法のように順位が上がるわけじゃないけど、クローラーが一貫した「物語」を見つけやすくなる。\n\n23. 新しいページを公開したり、ページを更新したりしたら、「URL検査」を実行してインデックス登録をリクエストしよう。Googleが自然に気づくのを待つ必要はない。\n\n24. アナリティクスでは、AI経由の流入をGoogleの自然検索とは別の、独立したチャネルとして追跡しよう。Googleで1位を取っていることと、ChatGPTがおすすめしてくれることは別の話だ。もしAI経由でデモの予約が入ったら、その人に「何て入力したのか」を聞いてみよう。\n\n25. 自分のプロダクトがコーディングエージェントにインストールされるようなものなら、地道にテストしよう。まっさらな状態のClaude CodeやCodexのセッションを開いて、自分のドキュメントだけを見てセットアップできるかどうかを確かめるんだ。古くなった例、間違ったパッケージ名、引っかかりやすい認証手順を直したら、もう一度テストしよう。\n\n26. これを週次のループとして回そう。1つのサイトにつき、その週に本当にやる価値のあるページを1つだけ選ぶ。AIエージェントが変更案を出し、自分がそれを承認し、公開し、同じ購入者の質問をもう一度試し、変更履歴を記録する。一度に40ページ公開するより、こうした一貫性の方が勝つんだ。\n\n27. AI生成記事を大量公開するのはやめよう。それはキーワードの食い合い、薄いページ、引用ゼロへの道だ。AIエージェントはリサーチ、下書き、内部リンク、更新作業に使えばいい。でも、何が正しいかを決めるのは、あくまで自分自身だ。\n\n28. AIモデルが既に引用しているまとめ記事の著者にメールを送ろう。例の統一した短い説明文、新しい実績データ、そしてその記事を読んでいる購入者が自分のツールを見逃している理由を伝えるんだ。相手が「はい」と言いやすい、簡単な修正依頼にしよう。\n\n29. 自分のブランド名を使ったプロンプトも試してみよう。ChatGPTが間違った価格を挙げていたり、存在しない機能をでっち上げていたりしたら、その情報の出どころをたどって訂正してもらう。そして、正しい数字が誰の目にも明らかになるよう、自分のページも更新しよう。\n\n30. すでに重要なページは30〜90日ごとに更新して、公開日と更新日をテキストとして明記しよう。古い価格情報や古いスクリーンショットのせいで、せっかく勝ち取ったおすすめの座を失うことになる。\n\nこのリストに他に付け加えるとしたら、何がある？",
+  "comments": {
+   "19tfjz5tva883": "1番のところについてだけど、「Claudeに放り込む」って、無料プランでもできるのかい？それとも有料プランが必要？",
+   "19thaxje3l8v6": "シェアしてくれてありがとう！",
+   "19tfjvt68cm5f": "ありがとう！僕にとって一番役に立ったのはBing Webmaster Toolsのアドバイスだったよ。もともと使っていて、時々チェックはしていたんだけど、「AI Performanceレポートを見てみろ」っていう提案で、新しいアイデアが色々湧いてきたんだ。",
+   "19tfp3q840kdd": "ありがとう、ボス🙌",
+   "19tfq2b79e61v": "いいアドバイスだね、シェアしてくれてありがとう！",
+   "19tfrnhvq0jz4": "ありがとう。",
+   "19tfrw25pmzoh": "（本文なし）",
+   "19tfnvmb8zf39": "ある時、サインアップ数が急に増えたんだ。てっきりSEOの取り組みがついに花開いたんだと思ったよ。\n\nでも調べてみたら、あるSEO系YouTuberが僕の知らないうちに僕のプロダクトについて動画を作っていたんだ。それがきっかけで、有料ユーザーが12人も増えた。\n\nだから、サインアップフォームに「どこで僕らを知りましたか？」って項目を加えておくといいよ。その答えにはびっくりすることがあるからね（笑）",
+   "19tfhik7cexwi": "素晴らしいアドバイスだね。高い金を払うどんな講座よりもいいよ。\n\n最近学んだ一番大きなことは、超高速なウェブサイトを作るには基本に戻ることだってことさ。\n\n僕らは最近ヘッドレスサイトを作っているんだ。肥大化したサイトを大規模にクロールするのは、Googleにとってもコストがかかるからね。\n\nコードが少なければ少ないほど、クロールされる頻度も上がるってわけさ。",
+   "19tfq23c05ogw": "本当に素晴らしい投稿だよ。正直に言うと、あちこちで見かける有料講座のほとんどより良い出来だね。\n\n自分のサイトについて、もう少し具体的な質問をDMで送らせてもらったよ。地元の移民コミュニティ向けのディレクトリを作る、無料のコミュニティプロジェクトなんだ。具体的なアドバイスをもらえたら本当に助かる。\n\nこれをまとめてくれてありがとう。"
+  },
+  "notes": {
+   "19tfjz5tva883": [
+    "drop in … 放り込む、入れる（カジュアルな表現）",
+    "free or paid … 無料か有料か"
+   ],
+   "19tfjvt68cm5f": [
+    "check in … （定期的に）確認する、様子を見る",
+    "from time to time … 時々"
+   ],
+   "19tfp3q840kdd": [
+    "Boss … ここでは「師匠」「頭」のような、敬意を込めた軽い呼びかけ"
+   ]
+  },
+  "parts": {
+   "body": [
+    {
+     "en": "1. start in Search Console, not in a keyword tool. export the last 16 months of Queries and Pages, drop both CSVs into claude, and ask for the gaps: high impressions, low CTR, and no page that actually answers the query.",
+     "ja": "1. キーワードツールからではなく、まずSearch Console（サーチコンソール）から始めよう。過去16ヶ月分の「クエリ」と「ページ」のデータをエクスポートして、両方のCSVをClaudeに読み込ませ、こう聞いてみるんだ。「インプレッションは多いのにCTRが低く、しかもそのクエリにきちんと答えているページがない」という抜け漏れはどこかって。",
+     "notes": [
+      "Search Console … Googleが提供する無料のサイト分析ツール（通称GSC）",
+      "Queries / Pages … GSCのレポート項目。「どんな検索語で表示されたか」と「どのページが表示されたか」",
+      "impressions … 検索結果に表示された回数",
+      "CTR (click-through rate) … クリック率",
+      "drop ... into … 〜に放り込む、入れる（カジュアルな言い方）"
+     ]
+    },
+    {
+     "en": "2. in Performance > Search results, add a Query filter, switch it to Custom (regex), and paste this: \\^(?:\\\\S+\\\\s+){7,}\\\\S+$ that is every search with 8 or more words. those are the same kind of questions people type into chatgpt. sort by impressions.",
+     "ja": "2. 「パフォーマンス > 検索結果」で「クエリ」フィルターを追加して、「カスタム（正規表現）」に切り替え、この正規表現を貼り付けてみよう：^(?:\\S+\\s+){7,}\\S+$ これで8語以上の検索がすべて引っかかる。こういう長いクエリこそ、人々がChatGPTに打ち込むのと同じタイプの質問なんだ。あとはインプレッション数で並べ替えればいい。",
+     "notes": [
+      "regex (regular expression) … 正規表現。文字列のパターンを指定する記法",
+      "sort by … 〜で並べ替える"
+     ]
+    },
+    {
+     "en": "3. pick the questions with high impressions and almost no clicks. open the Pages tab, go to the URL google is already showing, add that exact question as an H2, and answer it in the first two sentences with one concrete fact. that block is what models copy.",
+     "ja": "3. インプレッションが多いのにクリックがほとんどない質問を選び出そう。「ページ」タブを開いて、Googleが実際に表示しているURLを見つけ、その質問をそのままH2見出しとして追加し、最初の2文で具体的な事実を1つ挙げて答える。AIモデルがそのままコピーするのは、まさにそのブロックなんだ。",
+     "notes": [
+      "H2 … HTMLの見出しタグ（<h2>）。記事内の中見出し",
+      "block … ここでは記事中の「見出し＋短い回答」のまとまりを指す",
+      "models … ChatGPTなどのAI（大規模言語モデル）を指す"
+     ]
+    },
+    {
+     "en": "4. run a second regex for people who are ready to buy: \\\\b(vs|versus|compare|compared|comparing|comparisons?|alternatives?|competitors?|instead of|replacements?|better than|difference between|switch from|switching from)\\\\b if you already rank in positions 4-20 for a \"vs\" or \"alternatives\" query, that page is leaving money on the table. refresh it or cut a dedicated comparison page.",
+     "ja": "4. 次は「もう購入する気になっている人」を拾うための正規表現を試そう：\\b(vs|versus|compare|compared|comparing|comparisons?|alternatives?|competitors?|instead of|replacements?|better than|difference between|switch from|switching from)\\b もし「vs」や「alternatives（代替品）」系のクエリで、すでに4〜20位あたりにランクインしているなら、そのページはチャンスを逃している。リニューアルするか、専用の比較ページを新しく作るべきだ。",
+     "notes": [
+      "leave money on the table … 得られるはずの利益を取り逃す（ビジネス表現）",
+      "cut a page … ここでは「ページを新しく作る」という意味のカジュアルな言い方"
+     ]
+    },
+    {
+     "en": "5. do not write a new article first. have the agent refresh the pages stuck in positions 4-20. rewrite the title and H1 from the queries those pages already get in Search Console. this is usually the fastest win.",
+     "ja": "5. 最初から新しい記事を書くのはやめよう。まずはAIエージェントに、4〜20位で伸び悩んでいるページをリニューアルしてもらうんだ。タイトルとH1は、そのページがSearch Consoleで既に獲得しているクエリをもとに書き直す。たいていこれが一番手っ取り早い成果になる。",
+     "notes": [
+      "stuck in … 〜で停滞している、動けなくなっている",
+      "fastest win … 一番手早く得られる成果"
+     ]
+    },
+    {
+     "en": "6. once a week, run an internal linking pass. pull GSC, use each post's best-ranking queries as natural anchor text, and add 3-5 links that point at pages sitting in positions 4-15. make the agent show you a table (source, anchor, target, current position) before it edits anything.",
+     "ja": "6. 週に1回、内部リンクの見直しをしよう。GSCのデータを引っ張ってきて、それぞれの記事が一番上位表示されているクエリを自然なアンカーテキストとして使い、4〜15位にいるページへのリンクを3〜5本追加する。実際に編集する前に、AIエージェントに「元ページ・アンカーテキスト・リンク先・現在の順位」の表を見せてもらうようにしよう。",
+     "notes": [
+      "internal linking … サイト内の別記事同士をリンクでつなぐこと（SEOの基本手法）",
+      "anchor text … リンクが貼られている文字部分（リンクテキスト）",
+      "pull … （データを）引っ張ってくる、取得する"
+     ]
+    },
+    {
+     "en": "7. go to Bing Webmaster Tools > AI Performance. open Intents and look at Commercial and Comparison queries, then Grounding Query-Page Mapping. you will see the exact page copilot is citing, plus your citation share. if it is citing an old blog post when you have a better comparison page, fix that page, not a new one.",
+     "ja": "7. Bing Webmaster Toolsの「AI Performance」を開こう。「Intents」から「Commercial」と「Comparison」のクエリを見て、次に「Grounding Query-Page Mapping」を確認する。そこにはCopilotが実際に引用しているページと、自分の「引用シェア」が表示される。もっと良い比較ページがあるのに古いブログ記事が引用されているなら、新しいページを作るんじゃなくて、そのページを直すべきだ。",
+     "notes": [
+      "Bing Webmaster Tools … Bing（Microsoftの検索エンジン）が提供するサイト管理者向け分析ツール",
+      "Copilot … MicrosoftのAIアシスタント。Bingの検索結果にAI回答を表示する",
+      "citation share … AIの回答の中で自分のページがどれだけ引用されているかの割合",
+      "grounding … AIが回答の根拠として参照する情報・ソースのこと"
+     ]
+    },
+    {
+     "en": "8. keep a list of 30 questions a buyer asks before they pick a tool. run them every week through chatgpt, claude, gemini, perplexity, and google AI. score each one as named, cited, recommended, or missing. missing is the work queue.",
+     "ja": "8. 購入者がツールを選ぶ前に聞きそうな質問を30個リストにしておこう。それを毎週ChatGPT、Claude、Gemini、Perplexity、Google AIに投げてみる。それぞれの回答を「名前が出た」「引用された」「おすすめされた」「出てこなかった」で評価する。「出てこなかった」ものが、次にやるべき作業リストになる。",
+     "notes": [
+      "work queue … 対応すべき作業の待ち行列、やることリスト"
+     ]
+    },
+    {
+     "en": "9. save every URL the models cite. if chatgpt keeps quoting a \"best X tools\" listicle, a review, or a reddit thread, getting mentioned there matters more than another polish pass on your own blog.",
+     "ja": "9. AIモデルが引用しているURLはすべて記録しておこう。ChatGPTが「ベストなXツール」系のまとめ記事やレビュー、Redditのスレッドを何度も引用しているなら、自分のブログをさらに磨き込むより、そこに名前を載せてもらう方が重要だ。",
+     "notes": [
+      "listicle … 「〜選」「ベスト〜」のようなリスト形式の記事（listとarticleの合成語）",
+      "polish pass … 仕上げの手直し、磨き込み作業"
+     ]
+    },
+    {
+     "en": "10. put an llms.txt file at the root of the site. it is a markdown map of what you do, who it is for, and the URLs that matter. then have the agent write a markdown version of every important page. markdown has been shown to get lifted more reliably than a page stuffed with schema.",
+     "ja": "10. サイトのルートに「llms.txt」というファイルを置こう。これは「自分たちが何をしているか」「誰向けか」「重要なURLはどれか」をまとめたMarkdown形式の地図のようなものだ。それができたら、重要なページそれぞれのMarkdown版もAIエージェントに書かせよう。Markdownの方が、構造化データ（schema）を詰め込んだページよりも確実にAIに拾われやすいことが分かっている。",
+     "notes": [
+      "llms.txt … AIクローラー向けにサイトの情報をまとめる、新しく提案されているテキストファイルの規格",
+      "Markdown … 見出しや強調などを簡単な記号で書けるテキスト記法",
+      "get lifted … （AIなどに）引用・抽出される、取り上げられる",
+      "schema … ここでは「構造化データ（schema.org）」のことで、検索エンジンにページ内容を伝えるためのマークアップ"
+     ]
+    },
+    {
+     "en": "11. check robots.txt, cloudflare, and any bot wall. if you are blocking GPTBot, ClaudeBot, PerplexityBot, or Google-Extended, you are invisible to the thing you are trying to show up in. also confirm the important pages are not client-rendered empty shells. view source, not just the live page.",
+     "ja": "11. robots.txtやCloudflare、その他のボット制限を確認しよう。GPTBot、ClaudeBot、PerplexityBot、Google-Extendedをブロックしてしまっていたら、自分が出てきたいと思っている場所にそもそも見えていないことになる。あと、重要なページがクライアント側レンダリングの空っぽの殻になっていないかも確認しよう。表示されているページだけじゃなく、ソースコードを見るんだ。",
+     "notes": [
+      "robots.txt … クローラー（ロボット）にサイトのどこを読んでいいか指定するファイル",
+      "GPTBot / ClaudeBot / PerplexityBot … それぞれOpenAI、Anthropic、PerplexityのAIが使うクローラー（巡回ロボット）の名前",
+      "Google-Extended … GoogleのAI学習用クローラーを制御するためのタグ",
+      "client-rendered … JavaScriptでブラウザ側がページ内容を生成する仕組み。クローラーがうまく読めない場合がある"
+     ]
+    },
+    {
+     "en": "12. pricing, plan limits, testimonials, and proof need to live in raw HTML. if you cannot highlight the text with your mouse, a crawler probably cannot read it either. use real <nav>, <header>, and <button> tags, not a pile of divs.",
+     "ja": "12. 価格、プランの制限、お客様の声、実績の証拠といった情報は、生のHTMLの中にちゃんと存在させよう。マウスでそのテキストを選択できないなら、クローラーも読めていない可能性が高い。<div>を積み重ねるんじゃなく、きちんとした<nav>、<header>、<button>タグを使うべきだ。",
+     "notes": [
+      "raw HTML … 画像や動画に変換されていない、生のテキストとしてのHTML",
+      "a pile of divs … <div>タグを何重にも重ねただけの、意味を持たないHTML構造（SEO的に良くないとされる）"
+     ]
+    },
+    {
+     "en": "13. write one sentence that explains the product. use that exact sentence on your site, G2, crunchbase, linkedin, github, and your about page. if the internet has four versions of what you do, models will recommend someone clearer.",
+     "ja": "13. 自分のプロダクトを説明する一文を1つだけ作ろう。そしてその一文を、自社サイト、G2、Crunchbase、LinkedIn、GitHub、Aboutページで、まったく同じ言葉で使い回すんだ。ネット上に自分の説明が4パターンもあったら、AIはもっと分かりやすく説明している他社をおすすめするようになる。",
+     "notes": [
+      "G2 / Crunchbase … ともにBtoBソフトウェアや企業情報をまとめるレビュー・データベースサイト"
+     ]
+    },
+    {
+     "en": "14. kill the slogans. \"reimagine your workflow\" tells nobody anything. \"this is a \\[category\\] that does \\[job\\] for \\[who\\]\" is something a model can actually use. say what it is, who it is for, and who it is not for.",
+     "ja": "14. スローガンはやめよう。「あなたのワークフローを再発明する」なんて言葉は誰にも何も伝わらない。「これは［誰向け］に［何をする］［カテゴリ名］です」という言い方なら、AIモデルも実際に使える。それが何なのか、誰向けなのか、そして誰向けじゃないのかをはっきり言うんだ。",
+     "notes": [
+      "slogan … 宣伝文句、キャッチコピー",
+      "reimagine … 〜を再構想する、新しい形で考え直す（マーケティング用語によく使われる大げさな言葉）"
+     ]
+    },
+    {
+     "en": "15. on comparison pages, the first H2 should be the question the buyer actually types (\"which is better, X or Y?\"). under it, write an honest tradeoff in about 100 words. name when the competitor wins. models prefer a clean, specific recommendation over \"we are the best at everything.\"",
+     "ja": "15. 比較ページでは、最初のH2見出しは購入者が実際に打ち込む質問にしよう（「XとYはどっちがいい？」のような）。その下に、だいたい100語くらいで正直なトレードオフを書く。競合の方が優れている場面があれば、それもきちんと名前を挙げて書くんだ。AIモデルは「私たちは何でも最高です」みたいな言い方より、明確で具体的なおすすめを好む。",
+     "notes": [
+      "tradeoff … 何かを得れば何かを失う、という取捨選択・比較のバランス"
+     ]
+    },
+    {
+     "en": "16. build one page per narrow use case you can win. \"best CRM\" is already taken. \"best CRM for a 3-person team with no ops hire\" is not. answer in the first 100 words, then show the real workflow and numbers from customers in that exact situation.",
+     "ja": "16. 自分が勝てる、狭いユースケースごとに専用ページを1つずつ作ろう。「ベストCRM」という枠はもう取られている。でも「運用担当者がいない3人チーム向けのベストCRM」という枠はまだ空いている。最初の100語で答えを示し、その後にその状況にぴったり当てはまる顧客の実際のワークフローと数字を見せよう。",
+     "notes": [
+      "use case … 利用シーン、具体的な使われ方",
+      "CRM … 顧客関係管理（Customer Relationship Management）ツールのこと",
+      "taken … すでに取られている、埋まっている"
+     ]
+    },
+    {
+     "en": "17. publish something only you have: a benchmark from your own data, a survey of your users, pricing or time-saved numbers with an \"as of \\[month year\\]\" stamp. other sites and models can cite a statistic. they will not cite another generic roundup.",
+     "ja": "17. 自分だけが持っているものを公開しよう。自社データからのベンチマーク、ユーザー調査、「○年○月時点」というスタンプ付きの料金や時間短縮の数字などだ。他のサイトやAIモデルは、統計データなら引用してくれる。でも、ありきたりなまとめ記事はもう一本増えても引用されない。",
+     "notes": [
+      "benchmark … 性能や成果を測るための基準・比較データ",
+      "stamp … ここでは「日付の刻印」。データがいつの時点のものかを明記すること",
+      "generic roundup … 代わり映えのしない、よくある「まとめ記事」"
+     ]
+    },
+    {
+     "en": "18. delete thin and overlapping pages. more URLs is not more traffic. leftover stubs cannibalize the good pages and give models nothing worth quoting.",
+     "ja": "18. 内容が薄いページや、他のページと重複しているページは削除しよう。URLの数が増えても、トラフィックが増えるわけじゃない。中途半端に残ったページは、良いページの足を引っ張り合い、AIモデルにとっても引用する価値のあるものを何も残さない。",
+     "notes": [
+      "thin page … 内容が薄い、情報量の少ないページ",
+      "stub … 中身がほとんどない未完成のページ",
+      "cannibalize … （同じサイト内の他のページから）需要・成果を食い合う、競合してしまう"
+     ]
+    },
+    {
+     "en": "19. programmatic pages only work with a tight template, unique content on each URL, and internal links baked in. write them so a model can lift a direct answer. thousands of empty AI articles will hurt you.",
+     "ja": "19. プログラムで量産するページがうまくいくのは、しっかり設計されたテンプレートがあり、各URLに固有のコンテンツがあり、内部リンクが最初から組み込まれている場合だけだ。AIモデルがそのまま答えを抜き出せるように書こう。空っぽのAI生成記事を何千本も作ったら、むしろ自分の評価を下げる。",
+     "notes": [
+      "programmatic pages … テンプレートとデータを組み合わせて、プログラムで自動生成する大量のページ（プログラマティックSEOという手法）",
+      "baked in … 最初から組み込まれている、仕込まれている",
+      "lift … （情報を）そのまま抜き取る、引き出す"
+     ]
+    },
+    {
+     "en": "20. reddit still matters because threads rank on google and get quoted in answers. search site:reddit\\[dot\\]com plus the problem, show up in threads that already have traffic, and be genuinely useful. do not dump links. put the URL in your profile if you need to.",
+     "ja": "20. Redditは今でも重要だ。スレッドがGoogleで上位表示されたり、AIの回答に引用されたりするからだ。「site:reddit.com ＋悩んでいる内容」で検索して、すでにトラフィックのあるスレッドに顔を出し、本当に役に立つ回答をしよう。リンクを貼りまくるのはNGだ。必要ならプロフィールにURLを入れておけばいい。",
+     "notes": [
+      "site:reddit.com … 検索エンジンでドメインを指定して検索するための演算子",
+      "dump links … リンクを無差別に貼りまくる（スパム的な行為を指す）"
+     ]
+    },
+    {
+     "en": "21. record a real comparison video and put it on youtube. models treat video as harder to fake than another blog post, and youtube is a high-authority domain you do not have to grow from zero.",
+     "ja": "21. 実際の比較動画を撮って、YouTubeに投稿しよう。AIモデルは動画の方がブログ記事より「偽りにくい」コンテンツだと見なす。それに、YouTubeはもともと権威のあるドメインだから、ゼロから信頼を積み上げる必要がない。",
+     "notes": [
+      "high-authority domain … 検索エンジンから高い信頼・評価を得ているドメイン（サイト）"
+     ]
+    },
+    {
+     "en": "22. claim the obvious profiles and keep the description identical: github profile and repo readmes, crunchbase, G2/capterra, product hunt. these are not magic rankings, but they help crawlers find a consistent story.",
+     "ja": "22. 分かりやすいプロフィールはすべて登録して、説明文は統一しておこう。GitHubのプロフィールやリポジトリのREADME、Crunchbase、G2やCapterra、Product Huntなどだ。これをやったからって魔法のように順位が上がるわけじゃないけど、クローラーが一貫した「物語」を見つけやすくなる。",
+     "notes": [
+      "claim a profile … （そのサービス上の自分のプロフィールを）登録・確保する",
+      "Capterra / Product Hunt … ソフトウェアのレビューサイトや新製品紹介サイト"
+     ]
+    },
+    {
+     "en": "23. when you ship a new or updated page, run URL Inspection and request indexing. do not wait for google to notice.",
+     "ja": "23. 新しいページを公開したり、ページを更新したりしたら、「URL検査」を実行してインデックス登録をリクエストしよう。Googleが自然に気づくのを待つ必要はない。",
+     "notes": [
+      "ship … （機能やページを）公開する、リリースする（エンジニア用語）",
+      "URL Inspection … Search Consoleの機能で、特定のURLの登録状況を確認・リクエストできる"
+     ]
+    },
+    {
+     "en": "24. in analytics, track AI referrals as their own channel, separate from google organic. ranking #1 on google does not mean chatgpt is recommending you. if someone books a demo from AI, ask them what they typed.",
+     "ja": "24. アナリティクスでは、AI経由の流入をGoogleの自然検索とは別の、独立したチャネルとして追跡しよう。Googleで1位を取っていることと、ChatGPTがおすすめしてくれることは別の話だ。もしAI経由でデモの予約が入ったら、その人に「何て入力したのか」を聞いてみよう。",
+     "notes": [
+      "referral … 外部サイトやサービスからの流入、参照",
+      "organic (search) … 広告ではない、自然検索による流入"
+     ]
+    },
+    {
+     "en": "25. if your product is something coding agents should install, test it the hard way. open a clean claude code or codex session and see if it can set up the product from your docs alone. fix the outdated examples, wrong package names, and auth steps it trips on. then test again.",
+     "ja": "25. 自分のプロダクトがコーディングエージェントにインストールされるようなものなら、地道にテストしよう。まっさらな状態のClaude CodeやCodexのセッションを開いて、自分のドキュメントだけを見てセットアップできるかどうかを確かめるんだ。古くなった例、間違ったパッケージ名、引っかかりやすい認証手順を直したら、もう一度テストしよう。",
+     "notes": [
+      "the hard way … 地道な、楽をしない方法で",
+      "Claude Code / Codex … それぞれAnthropicとOpenAIが提供する、コードを書けるAIエージェントツール",
+      "trip on … 〜に引っかかる、つまずく"
+     ]
+    },
+    {
+     "en": "26. run this as a weekly loop, one site, one page that is actually worth the week. the agent proposes the change, you approve it, you ship it, you rerun the same buyer questions, and you keep a changelog. consistency beats a 40-page content blast.",
+     "ja": "26. これを週次のループとして回そう。1つのサイトにつき、その週に本当にやる価値のあるページを1つだけ選ぶ。AIエージェントが変更案を出し、自分がそれを承認し、公開し、同じ購入者の質問をもう一度試し、変更履歴を記録する。一度に40ページ公開するより、こうした一貫性の方が勝つんだ。",
+     "notes": [
+      "changelog … 変更履歴、更新記録",
+      "content blast … 一気に大量のコンテンツを公開すること",
+      "consistency beats X … 「一貫性はXに勝る」という、継続性を重視する言い回し"
+     ]
+    },
+    {
+     "en": "27. do not mass-publish AI articles. that is how you get keyword cannibalization, thin pages, and zero citations. use the agent to research, draft, internal-link, and refresh. you still decide what is true.",
+     "ja": "27. AI生成記事を大量公開するのはやめよう。それはキーワードの食い合い、薄いページ、引用ゼロへの道だ。AIエージェントはリサーチ、下書き、内部リンク、更新作業に使えばいい。でも、何が正しいかを決めるのは、あくまで自分自身だ。",
+     "notes": [
+      "keyword cannibalization … 同じキーワードで複数の自社ページが競合し合ってしまう現象"
+     ]
+    },
+    {
+     "en": "28. email the authors of the listicles models already cite. send the exact blurb, a fresh proof point, and why a buyer in their article is missing your tool. make the edit easy to say yes to.",
+     "ja": "28. AIモデルが既に引用しているまとめ記事の著者にメールを送ろう。例の統一した短い説明文、新しい実績データ、そしてその記事を読んでいる購入者が自分のツールを見逃している理由を伝えるんだ。相手が「はい」と言いやすい、簡単な修正依頼にしよう。",
+     "notes": [
+      "blurb … 短い紹介文、宣伝用の簡潔な説明",
+      "proof point … 主張を裏付ける具体的な根拠・実績"
+     ]
+    },
+    {
+     "en": "29. run your own branded prompts too. if chatgpt is quoting the wrong price or inventing a feature, trace the claim back to the source and get it corrected. then update your own pages so the right number is unmistakable.",
+     "ja": "29. 自分のブランド名を使ったプロンプトも試してみよう。ChatGPTが間違った価格を挙げていたり、存在しない機能をでっち上げていたりしたら、その情報の出どころをたどって訂正してもらう。そして、正しい数字が誰の目にも明らかになるよう、自分のページも更新しよう。",
+     "notes": [
+      "branded prompt … 自社の名前やブランドを含んだ検索・質問文",
+      "trace back … 〜までたどる、遡る",
+      "unmistakable … 見間違えようのない、誤解の余地がない"
+     ]
+    },
+    {
+     "en": "30. update the pages that already matter every 30-90 days, and put published and updated dates on them in text. stale pricing and old screenshots are how you lose a recommendation you already won.",
+     "ja": "30. すでに重要なページは30〜90日ごとに更新して、公開日と更新日をテキストとして明記しよう。古い価格情報や古いスクリーンショットのせいで、せっかく勝ち取ったおすすめの座を失うことになる。",
+     "notes": [
+      "stale … 古くなった、鮮度を失った",
+      "lose a recommendation … おすすめされる立場・評価を失う"
+     ]
+    },
+    {
+     "en": "What else would you add to this list?",
+     "ja": "このリストに他に付け加えるとしたら、何がある？",
+     "notes": []
+    }
+   ],
+   "19tfnvmb8zf39": [
+    {
+     "en": "my signups jumped once and I assumed the seo work was finally paying off",
+     "ja": "ある時、サインアップ数が急に増えたんだ。てっきりSEOの取り組みがついに花開いたんだと思ったよ。",
+     "notes": [
+      "signups … 新規登録者数、サインアップ数",
+      "pay off … （努力などが）成果を出す、報われる"
+     ]
+    },
+    {
+     "en": "then I found an seo youtuber had made a video about my product without me knowing, and it brought about 12 paying customers",
+     "ja": "でも調べてみたら、あるSEO系YouTuberが僕の知らないうちに僕のプロダクトについて動画を作っていたんだ。それがきっかけで、有料ユーザーが12人も増えた。",
+     "notes": [
+      "without me knowing … 僕が知らないうちに",
+      "bring … （結果として）もたらす"
+     ]
+    },
+    {
+     "en": "so add a 'how did you find us' field to your signup form, the answers can surprise you :)",
+     "ja": "だから、サインアップフォームに「どこで僕らを知りましたか？」って項目を加えておくといいよ。その答えにはびっくりすることがあるからね（笑）",
+     "notes": [
+      ":) … 顔文字（スマイル）。ここでは軽い茶目っ気を表す"
+     ]
+    }
+   ],
+   "19tfhik7cexwi": [
+    {
+     "en": "Great tips and better than any courses costing $$$$.",
+     "ja": "素晴らしいアドバイスだね。高い金を払うどんな講座よりもいいよ。",
+     "notes": [
+      "$$$$ … お金（ドル記号を重ねて「高額」を表す書き方）"
+     ]
+    },
+    {
+     "en": "Biggest thing I have learned recently is going back to basics to get a super high performance website.",
+     "ja": "最近学んだ一番大きなことは、超高速なウェブサイトを作るには基本に戻ることだってことさ。",
+     "notes": [
+      "go back to basics … 基本に立ち返る",
+      "super high performance … 非常に高速・高性能な"
+     ]
+    },
+    {
+     "en": "We’ve been building headless site recently. It’s expensive for Google to crawl bloated sites at scale.",
+     "ja": "僕らは最近ヘッドレスサイトを作っているんだ。肥大化したサイトを大規模にクロールするのは、Googleにとってもコストがかかるからね。",
+     "notes": [
+      "headless site … フロントエンドとバックエンドを分離して構築するウェブサイトの形式（ヘッドレスCMS構成）",
+      "bloated … 肥大化した、無駄が多い",
+      "at scale … 大規模に"
+     ]
+    },
+    {
+     "en": "Less code = more chance of getting crawled more frequent.",
+     "ja": "コードが少なければ少ないほど、クロールされる頻度も上がるってわけさ。",
+     "notes": [
+      "crawled … （検索エンジンのクローラーに）巡回される"
+     ]
+    }
+   ],
+   "19tfq23c05ogw": [
+    {
+     "en": "Really great write-up. To be honest, it is better than most of the paid courses you see here and there.",
+     "ja": "本当に素晴らしい投稿だよ。正直に言うと、あちこちで見かける有料講座のほとんどより良い出来だね。",
+     "notes": [
+      "write-up … まとめ記事、報告文",
+      "to be honest … 正直に言うと",
+      "here and there … あちこちで"
+     ]
+    },
+    {
+     "en": "I just sent you a DM with a more focused question about my own site. It's a free community project (a directory for a local immigrant community), so any specific pointers would go a long way.",
+     "ja": "自分のサイトについて、もう少し具体的な質問をDMで送らせてもらったよ。地元の移民コミュニティ向けのディレクトリを作る、無料のコミュニティプロジェクトなんだ。具体的なアドバイスをもらえたら本当に助かる。",
+     "notes": [
+      "DM (direct message) … 個人宛のメッセージ",
+      "go a long way … 大いに役立つ、大きな助けになる"
+     ]
+    },
+    {
+     "en": "Thank you for putting this together.",
+     "ja": "これをまとめてくれてありがとう。",
+     "notes": []
+    }
+   ]
+  }
+ },
+ "published": "2026-12-06T09:43:07+00:00"
+}
