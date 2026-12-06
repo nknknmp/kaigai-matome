@@ -1,0 +1,345 @@
+{
+ "id": "1y9x1rw",
+ "subreddit": "mcp",
+ "title": "What are the most useful MCPs you're using?",
+ "selftext": "I recently connected bitwig studio mcp to make it easier to make music & was blown away. Which made me curious, what kind of MCPs are y'all using?",
+ "author": "ostrichonspeed",
+ "score": 70,
+ "num_comments": 56,
+ "created_utc": 1796110014,
+ "image": "",
+ "over_18": false,
+ "media": [],
+ "video": false,
+ "link": "",
+ "permalink": "https://www.reddit.com/r/mcp/comments/1y9x1rw/",
+ "comments": [
+  {
+   "id": "19tgkika7rqo0",
+   "author": "unclaimed_luggage",
+   "score": 17,
+   "is_op": false,
+   "body": "The rule that pruned 90 percent of my MCP config was deleting anything that just wraps a stateless CLI or REST API. Servers for GitHub, Postgres, or Docker burn 15k schema tokens to do worse what gh, psql, and jq already handle in one shell pipe. An MCP server only earns its slot when it bridges a live, stateful process that a one-shot command cannot reach. That is why a DAW bridge like Bitwig feels so immediate, with transport, device parameters, and MIDI clips sitting open in memory.\n\nFor engineering work, my heaviest daily driver is chrome-devtools-mcp pointed via --browserUrl at a persistent Chrome instance running with --remote-debugging-port and a dedicated --user-data-dir. Standard Playwright setups launch cold browser contexts or burn thousands of vision tokens shipping base64 screenshots after every click. Attaching over CDP to an already logged-in tab lets the agent pull compact accessibility-tree UIDs via take\\_snapshot, inspect computed layout values with get\\_css\\_styles, and read failed XHRs or console traces through list\\_network\\_requests and list\\_console\\_messages in milliseconds.\n\nThe single exception I keep for a cloud API is Cloudflare's Code Mode server (mcp.cloudflare.com/mcp), because it refuses to expose endpoints as individual tools. Mapping all 2,500 Cloudflare routes natively would dump over a million schema tokens into context upfront. Instead it exposes just two primitives, search and execute: the agent queries a server-side OpenAPI index, then runs a short JavaScript snippet in a sandboxed V8 isolate to chain pagination and filtering in around 1,000 tokens.",
+   "replies": []
+  },
+  {
+   "id": "19tghtpfslght",
+   "author": "builditwithgk",
+   "score": 8,
+   "is_op": false,
+   "body": "I used following MCPs  \n[https://github.com/oraios/serena](https://github.com/oraios/serena)\n\n[https://github.com/Graphify-Labs/graphify-mcp](https://github.com/Graphify-Labs/graphify-mcp)\n\n[https://github.com/builditwithgk/agent-firebreak](https://github.com/builditwithgk/agent-firebreak)",
+   "replies": []
+  },
+  {
+   "id": "19tgfy0z629j9",
+   "author": "kantorcodes1",
+   "score": 3,
+   "is_op": false,
+   "body": "The ones that stick are usually tied to an app you already live in, like your Bitwig one. A server that gives the agent hands inside a tool you open every day gets used. The general purpose ones tend to get tried once and then dropped.\n\nI look through the HOL Plugins Registry when I want to see what else is out there, https://hol.org/plugins. I work on HOL Guard, part of the team at HOL that runs it. Each listing carries a trust score from our scan, which helps when two servers do much the same thing.",
+   "replies": []
+  },
+  {
+   "id": "19tgpu883sibl",
+   "author": "WillowFar6967",
+   "score": 2,
+   "is_op": false,
+   "body": "The Webflow one gets the most use from me, mostly bulk CMS work like cleaning up hundreds of items or fixing fields after an import. One thing to watch, items it creates can land as drafts, so check they actually got published before you assume it worked.",
+   "replies": []
+  },
+  {
+   "id": "19thchcqon9a8",
+   "author": "Pascal-Couturier",
+   "score": 2,
+   "is_op": false,
+   "body": "Designer here, so my list is different from the dev crowd. Figma is the one I use most: the assistant reads the actual frames, spacing and variables instead of guessing from a screenshot, which makes \"build this section\" requests way more accurate.   \n  \nGoogle Search Console is the second, being able to ask \"which pages got impressions but no clicks this month\" in plain language beats clicking through the GSC interface.   \n  \nUnsplash is small but handy for pulling placeholder photos into mockups without leaving the chat. I agree with the comment above about stateful tools: the ones I keep are the ones that reach into an app or an account I'd otherwise have to open and click through.",
+   "replies": []
+  },
+  {
+   "id": "19thhq94fczpf",
+   "author": "Careless-Pay9337",
+   "score": 2,
+   "is_op": false,
+   "body": "Firecrawl MCP if you're using cloud agents!",
+   "replies": []
+  },
+  {
+   "id": "19tgizfjjg5hc",
+   "author": "Agent360dk",
+   "score": 1,
+   "is_op": false,
+   "body": "Playwright MCP for testing my own web stuff, Context7 for current library docs, and GitHub. The one I use most for everyday stuff is a browser MCP that drives my real Chrome instead of a fresh headless one, since half the things I want automated sit behind logins (dashboards, admin panels) and re-authing in a clean profile is a pain. I use Browser MCP for that, https://browsermcp.dev (I maintain it), it works through an extension so the agent uses the tabs and sessions you already have.",
+   "replies": []
+  },
+  {
+   "id": "19tgjfseg843l",
+   "author": "Matt_NZ",
+   "score": 1,
+   "is_op": false,
+   "body": "Tbh, I mostly use Claude for home projects. I use HA-MCP (Home Assistant) and a local NZ tool called Akuha-MCP that lets Claude have read access to my bank accounts through NZ's open banking system so I can give me insights on my account when I want them.",
+   "replies": []
+  },
+  {
+   "id": "19tgjp5ph49mq",
+   "author": "Junior_Bee7274",
+   "score": 1,
+   "is_op": false,
+   "body": "Same thing happened to me with a browser one that lets me stay logged in. The generic tools are cool but the ones that live in your actual tools hit different.",
+   "replies": []
+  },
+  {
+   "id": "19tgk9tgdqfnm",
+   "author": "_Affan_",
+   "score": 1,
+   "is_op": false,
+   "body": "Unity MCP  \nPlaywright MCP\n\nfor coding and security checks I use skills in Claude.",
+   "replies": []
+  }
+ ],
+ "ja": {
+  "title": "一番便利だと思うMCPって何を使ってる？",
+  "context": "MCP（Model Context Protocol）は、ClaudeなどのAIエージェントが外部のツールやアプリに接続できるようにする規格。本文に出てくるBitwig Studioは音楽制作用のDAW（Digital Audio Workstation）ソフト。",
+  "tags": [
+   "テック",
+   "雑学"
+  ],
+  "body": "最近Bitwig StudioのMCPを繋いで曲作りが楽になったんだけど、これがめちゃくちゃ良くてびっくりした。それで気になったんだけど、みんなはどんなMCPを使ってる？",
+  "comments": {
+   "19tgpu883sibl": "俺が一番よく使っているのはWebflow用のやつだね。主にCMSの大量作業で、何百件ものアイテムを整理したり、インポート後にフィールドを直したりする時に使うよ。一つ注意点としては、そのMCPが作るアイテムは下書き（draft）のまま作成されることがあるから、「ちゃんと動いた」と思い込む前に、実際に公開（publish）されているかどうか確認した方がいいね。",
+   "19thhq94fczpf": "クラウドエージェントを使ってるなら、Firecrawl MCPがいいよ！",
+   "19tgjfseg843l": "正直なところ、俺は家の個人プロジェクトでClaudeを使うことが多いんだ。HA-MCP（Home Assistant用）と、Akuha-MCPっていうニュージーランドのローカルなツールを使っていて、これはニュージーランドのオープンバンキング制度を通じてClaudeに俺の銀行口座への読み取りアクセス権を与えてくれるものなんだ。そうすれば、見たい時に自分の口座についての分析をもらえるからね。",
+   "19tgjp5ph49mq": "俺にも同じようなことが起きたよ、ログイン状態を保ったままにしてくれるブラウザ系のやつでね。汎用的なツールもいいんだけど、自分が実際に使っているツールの中に入り込んでいるやつは、やっぱり別格なんだ。",
+   "19tgk9tgdqfnm": "Unity MCP\nPlaywright MCP\n\nコーディングとセキュリティチェックには、Claudeの「スキル」機能を使ってるよ。",
+   "19tgkika7rqo0": "俺のMCP設定の9割を削るきっかけになったルールは、「ただステートレスなCLIやREST APIをラップしただけのもの」を全部消すことだった。GitHubやPostgres、Docker用のサーバーは、1本のシェルパイプでgh・psql・jqがすでにやっていることを、劣化版で、しかも1万5000トークンものスキーマを食って再現するだけなんだ。\n\nMCPサーバーが使う価値があるのは、一回きりのコマンドでは届かない「動いている状態を持つプロセス」を橋渡ししてくれる時だけなんだ。だからBitwigみたいなDAW向けのブリッジはすごく直感的に感じる。再生位置やデバイスのパラメータ、MIDIクリップがメモリ上にそのまま開いた状態になっているからね。\n\nエンジニアリングの作業だと、俺が一番よく使っているのはchrome-devtools-mcpだね。--browserUrlで、--remote-debugging-portと専用の--user-data-dirを付けて起動しっぱなしのChromeインスタンスを指定して使うんだ。\n\n普通のPlaywrightのセットアップだと、まっさらな（ログインしていない）ブラウザコンテキストを立ち上げるか、クリックのたびにbase64形式のスクリーンショットを送って何千トークンもの「視覚トークン」を消費することになる。\n\nCDP経由でログイン済みのタブにそのまま接続すれば、エージェントはtake_snapshotでコンパクトなアクセシビリティツリーのUIDを取得したり、get_css_stylesで計算済みのレイアウト値を調べたり、list_network_requestsとlist_console_messagesで失敗したXHRやコンソールのログをミリ秒単位で読み取ったりできるんだ。\n\nクラウドAPI系で俺が唯一残しているのが、CloudflareのCode Modeサーバー（mcp.cloudflare.com/mcp）だ。これは各エンドポイントを個別のツールとして公開することを、あえてしない作りになっているからね。\n\nCloudflareの2500個のルート全部をそのままツールとして並べたら、最初から100万トークン以上のスキーマがコンテキストに流れ込んでしまう。\n\nその代わりに、searchとexecuteというたった2つの基本機能だけを公開しているんだ。エージェントはまずサーバー側のOpenAPIインデックスに問い合わせて、それから短いJavaScriptのコードをサンドボックス化されたV8のisolate内で実行する。ページネーションやフィルタリングをつなげて、だいたい1000トークンくらいで済ませられるんだよ。",
+   "19tghtpfslght": "俺は次のMCPを使っているよ\nhttps://github.com/oraios/serena\n\nhttps://github.com/Graphify-Labs/graphify-mcp\n\nhttps://github.com/builditwithgk/agent-firebreak",
+   "19tgfy0z629j9": "定着するMCPって大抵、君のBitwigみたいに、普段から入り浸っているアプリに結びついているものなんだよね。毎日開いているツールの中でエージェントに「手」を与えてくれるサーバーは、実際に使われ続けるんだ。\n\n汎用的なやつは、だいたい一回試されて、そのまま使われなくなる傾向があるね。\n\n他に何があるか見てみたい時は、HOL Plugins Registry（https://hol.org/plugins）をよく見てるよ。俺はHOL Guardの開発をしていて、このレジストリを運営しているHOLのチームの一員なんだ。\n\nそれぞれの掲載には俺たちのスキャンによる信頼スコアがついていて、似たようなことをする2つのサーバーのどちらを選ぶか迷った時に助けになるんだ。",
+   "19thchcqon9a8": "私はデザイナーだから、リストは開発者の皆とは違うの。一番使っているのはFigma用のやつ。アシスタントがスクリーンショットから推測するんじゃなくて、実際のフレームや余白、変数(variables)を読み取ってくれるから、「このセクションを作って」っていう指示の精度がぐっと上がるのよ。\n\n二番目によく使うのはGoogle Search Console。「今月、表示回数(impression)はあったけどクリックされなかったページはどれ？」って普通の言葉で聞けるのが、GSCの画面をあちこちクリックして探すよりずっと楽なの。\n\nUnsplashは小さいけど便利で、チャットから離れずにモックアップ用の仮の写真(プレースホルダー画像)を持ってこられるの。\n\n上のコメントの「ステートフルなツール」についての意見には同意するわ。私が結局使い続けているのは、普段なら自分で開いてクリックして回らないといけないアプリやアカウントに、代わりに入り込んでくれるようなものなの。",
+   "19tgizfjjg5hc": "自分のWebサイトのテストにはPlaywright MCP、最新のライブラリのドキュメント用にはContext7、それからGitHubも使ってるよ。\n\n日常的に一番使っているのは、まっさらなヘッドレスブラウザじゃなくて、俺の実際のChromeを動かすタイプのブラウザMCPだね。自動化したいことの半分くらいはログインの裏側（ダッシュボードや管理画面）にあって、きれいなプロファイルでログインし直すのが面倒だからなんだ。\n\nそのために使っているのがBrowser MCP（https://browsermcp.dev、俺が開発・保守しているやつ）だよ。拡張機能(extension)を通して動くから、エージェントは君がすでに持っているタブやセッションをそのまま使えるんだ。"
+  },
+  "notes": {
+   "title": [
+    "MCP … Model Context Protocolの略。AIエージェントと外部ツールをつなぐ規格",
+    "DAW … Digital Audio Workstation。音楽制作用ソフトの総称",
+    "Bitwig Studio … ドイツ製の音楽制作DAWソフトの名前"
+   ],
+   "19tgpu883sibl": [
+    "CMS … Content Management System。Webサイトの内容を管理する仕組み",
+    "land as drafts … 下書き状態として作成される（landは「〜の状態に落ち着く」という意味）",
+    "one thing to watch … 一つ注意すべき点として"
+   ],
+   "19thhq94fczpf": [
+    "Firecrawl … Webページをスクレイピング（情報取得）するためのツール名",
+    "cloud agents … クラウド上で動作するAIエージェント"
+   ],
+   "19tgjfseg843l": [
+    "Tbh … to be honestの略で「正直言うと」",
+    "Home Assistant … 家電を一括管理するオープンソースの自動化プラットフォーム",
+    "NZ … New Zealand（ニュージーランド）の略",
+    "open banking … 銀行口座データを第三者サービスと連携できる仕組み",
+    "read access … 読み取り専用のアクセス権限"
+   ],
+   "19tgjp5ph49mq": [
+    "stay logged in … ログイン状態を保ち続ける",
+    "hit different … 一味違う、特別な感じがする（今どきの口語表現）"
+   ],
+   "19tgk9tgdqfnm": [
+    "Unity … ゲーム開発エンジンの名前",
+    "skills … Claudeに特定の作業手順を覚えさせる機能の名称"
+   ]
+  },
+  "parts": {
+   "19tgkika7rqo0": [
+    {
+     "en": "The rule that pruned 90 percent of my MCP config was deleting anything that just wraps a stateless CLI or REST API. Servers for GitHub, Postgres, or Docker burn 15k schema tokens to do worse what gh, psql, and jq already handle in one shell pipe.",
+     "ja": "俺のMCP設定の9割を削るきっかけになったルールは、「ただステートレスなCLIやREST APIをラップしただけのもの」を全部消すことだった。GitHubやPostgres、Docker用のサーバーは、1本のシェルパイプでgh・psql・jqがすでにやっていることを、劣化版で、しかも1万5000トークンものスキーマを食って再現するだけなんだ。",
+     "notes": [
+      "stateless … 状態を持たない、1回のやり取りで完結する処理方式",
+      "wrap … 既存の仕組みを覆って別の形で提供すること",
+      "schema tokens … AIに渡すツールの説明文（スキーマ）が消費するトークン数",
+      "gh / psql / jq … GitHub・PostgreSQL・JSON処理のコマンドラインツール名",
+      "burn … （ここでは）トークンを無駄に消費する"
+     ]
+    },
+    {
+     "en": "An MCP server only earns its slot when it bridges a live, stateful process that a one-shot command cannot reach. That is why a DAW bridge like Bitwig feels so immediate, with transport, device parameters, and MIDI clips sitting open in memory.",
+     "ja": "MCPサーバーが使う価値があるのは、一回きりのコマンドでは届かない「動いている状態を持つプロセス」を橋渡ししてくれる時だけなんだ。だからBitwigみたいなDAW向けのブリッジはすごく直感的に感じる。再生位置やデバイスのパラメータ、MIDIクリップがメモリ上にそのまま開いた状態になっているからね。",
+     "notes": [
+      "earn its slot … （ここでは）存在する価値を持つ、使われるに値する",
+      "one-shot command … 一回実行したら終わりのコマンド",
+      "transport … DAWの再生・録音・停止などの操作部分",
+      "MIDIクリップ … 音符データをまとめた断片（DAW用語）"
+     ]
+    },
+    {
+     "en": "For engineering work, my heaviest daily driver is chrome-devtools-mcp pointed via --browserUrl at a persistent Chrome instance running with --remote-debugging-port and a dedicated --user-data-dir.",
+     "ja": "エンジニアリングの作業だと、俺が一番よく使っているのはchrome-devtools-mcpだね。--browserUrlで、--remote-debugging-portと専用の--user-data-dirを付けて起動しっぱなしのChromeインスタンスを指定して使うんだ。",
+     "notes": [
+      "heaviest daily driver … 最もよく使う主力ツール（daily driverは「毎日使う物」を指す口語表現）",
+      "remote-debugging-port … Chromeを外部から操作するためのデバッグ用ポート指定",
+      "user-data-dir … Chromeのプロファイル（ログイン情報など）を保存するフォルダ指定"
+     ]
+    },
+    {
+     "en": "Standard Playwright setups launch cold browser contexts or burn thousands of vision tokens shipping base64 screenshots after every click.",
+     "ja": "普通のPlaywrightのセットアップだと、まっさらな（ログインしていない）ブラウザコンテキストを立ち上げるか、クリックのたびにbase64形式のスクリーンショットを送って何千トークンもの「視覚トークン」を消費することになる。",
+     "notes": [
+      "cold browser context … ログインも履歴もない、まっさらな状態のブラウザ環境",
+      "base64 … 画像データを文字列として表す形式",
+      "vision tokens … 画像をAIに読ませる際に消費されるトークン"
+     ]
+    },
+    {
+     "en": "Attaching over CDP to an already logged-in tab lets the agent pull compact accessibility-tree UIDs via take\\_snapshot, inspect computed layout values with get\\_css\\_styles, and read failed XHRs or console traces through list\\_network\\_requests and list\\_console\\_messages in milliseconds.",
+     "ja": "CDP経由でログイン済みのタブにそのまま接続すれば、エージェントはtake_snapshotでコンパクトなアクセシビリティツリーのUIDを取得したり、get_css_stylesで計算済みのレイアウト値を調べたり、list_network_requestsとlist_console_messagesで失敗したXHRやコンソールのログをミリ秒単位で読み取ったりできるんだ。",
+     "notes": [
+      "CDP … Chrome DevTools Protocol。Chromeを外部から制御するための仕組み",
+      "accessibility tree … 画面の構造を表すデータ（スクリーンリーダー等が使う）",
+      "XHR … ブラウザがバックグラウンドで送る通信リクエスト（XMLHttpRequest）"
+     ]
+    },
+    {
+     "en": "The single exception I keep for a cloud API is Cloudflare's Code Mode server (mcp.cloudflare.com/mcp), because it refuses to expose endpoints as individual tools.",
+     "ja": "クラウドAPI系で俺が唯一残しているのが、CloudflareのCode Modeサーバー（mcp.cloudflare.com/mcp）だ。これは各エンドポイントを個別のツールとして公開することを、あえてしない作りになっているからね。",
+     "notes": [
+      "endpoint … APIの個々の呼び出し先（窓口）",
+      "refuses to expose … あえて公開しない、公開することを拒んでいる（意図的な設計という含み）"
+     ]
+    },
+    {
+     "en": "Mapping all 2,500 Cloudflare routes natively would dump over a million schema tokens into context upfront.",
+     "ja": "Cloudflareの2500個のルート全部をそのままツールとして並べたら、最初から100万トークン以上のスキーマがコンテキストに流れ込んでしまう。",
+     "notes": [
+      "natively … そのまま、加工せずに",
+      "context … AIに渡される入力全体（文脈）",
+      "upfront … 最初の時点で、事前に"
+     ]
+    },
+    {
+     "en": "Instead it exposes just two primitives, search and execute: the agent queries a server-side OpenAPI index, then runs a short JavaScript snippet in a sandboxed V8 isolate to chain pagination and filtering in around 1,000 tokens.",
+     "ja": "その代わりに、searchとexecuteというたった2つの基本機能だけを公開しているんだ。エージェントはまずサーバー側のOpenAPIインデックスに問い合わせて、それから短いJavaScriptのコードをサンドボックス化されたV8のisolate内で実行する。ページネーションやフィルタリングをつなげて、だいたい1000トークンくらいで済ませられるんだよ。",
+     "notes": [
+      "primitives … 基本となる最小単位の機能",
+      "OpenAPI index … APIの仕様を検索可能な形でまとめたもの",
+      "sandboxed V8 isolate … 隔離された安全な環境で動くJavaScriptの実行単位（V8はChromeのJSエンジン）",
+      "pagination … 大量データを分割して取得する処理"
+     ]
+    }
+   ],
+   "19tghtpfslght": [
+    {
+     "en": "I used following MCPs\n[https://github.com/oraios/serena](https://github.com/oraios/serena)",
+     "ja": "俺は次のMCPを使っているよ\nhttps://github.com/oraios/serena",
+     "notes": []
+    },
+    {
+     "en": "[https://github.com/Graphify-Labs/graphify-mcp](https://github.com/Graphify-Labs/graphify-mcp)",
+     "ja": "https://github.com/Graphify-Labs/graphify-mcp",
+     "notes": []
+    },
+    {
+     "en": "[https://github.com/builditwithgk/agent-firebreak](https://github.com/builditwithgk/agent-firebreak)",
+     "ja": "https://github.com/builditwithgk/agent-firebreak",
+     "notes": []
+    }
+   ],
+   "19tgfy0z629j9": [
+    {
+     "en": "The ones that stick are usually tied to an app you already live in, like your Bitwig one. A server that gives the agent hands inside a tool you open every day gets used.",
+     "ja": "定着するMCPって大抵、君のBitwigみたいに、普段から入り浸っているアプリに結びついているものなんだよね。毎日開いているツールの中でエージェントに「手」を与えてくれるサーバーは、実際に使われ続けるんだ。",
+     "notes": [
+      "stick … （ここでは）定着する、使われ続ける",
+      "live in … 入り浸っている、常用している"
+     ]
+    },
+    {
+     "en": "The general purpose ones tend to get tried once and then dropped.",
+     "ja": "汎用的なやつは、だいたい一回試されて、そのまま使われなくなる傾向があるね。",
+     "notes": [
+      "general purpose … 特定の用途に縛られない、汎用的な",
+      "tried once and then dropped … 一度試されて、その後は使われなくなる"
+     ]
+    },
+    {
+     "en": "I look through the HOL Plugins Registry when I want to see what else is out there, https://hol.org/plugins. I work on HOL Guard, part of the team at HOL that runs it.",
+     "ja": "他に何があるか見てみたい時は、HOL Plugins Registry（https://hol.org/plugins）をよく見てるよ。俺はHOL Guardの開発をしていて、このレジストリを運営しているHOLのチームの一員なんだ。",
+     "notes": []
+    },
+    {
+     "en": "Each listing carries a trust score from our scan, which helps when two servers do much the same thing.",
+     "ja": "それぞれの掲載には俺たちのスキャンによる信頼スコアがついていて、似たようなことをする2つのサーバーのどちらを選ぶか迷った時に助けになるんだ。",
+     "notes": [
+      "trust score … 信頼度を数値化した評価スコア",
+      "listing … （レジストリなどへの）掲載項目"
+     ]
+    }
+   ],
+   "19thchcqon9a8": [
+    {
+     "en": "Designer here, so my list is different from the dev crowd. Figma is the one I use most: the assistant reads the actual frames, spacing and variables instead of guessing from a screenshot, which makes \"build this section\" requests way more accurate.",
+     "ja": "私はデザイナーだから、リストは開発者の皆とは違うの。一番使っているのはFigma用のやつ。アシスタントがスクリーンショットから推測するんじゃなくて、実際のフレームや余白、変数(variables)を読み取ってくれるから、「このセクションを作って」っていう指示の精度がぐっと上がるのよ。",
+     "notes": [
+      "dev crowd … 開発者たちの集団、プログラマー勢",
+      "frame … Figmaにおけるデザインの区切り単位",
+      "variables … Figmaの、色や数値を一括管理できる機能",
+      "way more accurate … ずっと正確（wayは「かなり、断然」という強調表現）"
+     ]
+    },
+    {
+     "en": "Google Search Console is the second, being able to ask \"which pages got impressions but no clicks this month\" in plain language beats clicking through the GSC interface.",
+     "ja": "二番目によく使うのはGoogle Search Console。「今月、表示回数(impression)はあったけどクリックされなかったページはどれ？」って普通の言葉で聞けるのが、GSCの画面をあちこちクリックして探すよりずっと楽なの。",
+     "notes": [
+      "Google Search Console(GSC) … Googleが提供する検索パフォーマンス分析ツール",
+      "impressions … 検索結果に表示された回数",
+      "beats … 〜より優れている、〜に勝る",
+      "in plain language … 普通の言葉で、専門用語なしで"
+     ]
+    },
+    {
+     "en": "Unsplash is small but handy for pulling placeholder photos into mockups without leaving the chat.",
+     "ja": "Unsplashは小さいけど便利で、チャットから離れずにモックアップ用の仮の写真(プレースホルダー画像)を持ってこられるの。",
+     "notes": [
+      "Unsplash … 無料で使える写真素材サイトの名前",
+      "placeholder photos … 仮置き用の写真（本番素材が決まるまでの代用品）",
+      "mockup … デザインの試作、見た目の下書き"
+     ]
+    },
+    {
+     "en": "I agree with the comment above about stateful tools: the ones I keep are the ones that reach into an app or an account I'd otherwise have to open and click through.",
+     "ja": "上のコメントの「ステートフルなツール」についての意見には同意するわ。私が結局使い続けているのは、普段なら自分で開いてクリックして回らないといけないアプリやアカウントに、代わりに入り込んでくれるようなものなの。",
+     "notes": [
+      "stateful … 状態（ログイン状況やデータなど）を保持している",
+      "click through … 画面を次々クリックして操作していくこと"
+     ]
+    }
+   ],
+   "19tgizfjjg5hc": [
+    {
+     "en": "Playwright MCP for testing my own web stuff, Context7 for current library docs, and GitHub.",
+     "ja": "自分のWebサイトのテストにはPlaywright MCP、最新のライブラリのドキュメント用にはContext7、それからGitHubも使ってるよ。",
+     "notes": [
+      "Context7 … 最新のライブラリ・フレームワークのドキュメントをAIに取得させるためのMCPツール名"
+     ]
+    },
+    {
+     "en": "The one I use most for everyday stuff is a browser MCP that drives my real Chrome instead of a fresh headless one, since half the things I want automated sit behind logins (dashboards, admin panels) and re-authing in a clean profile is a pain.",
+     "ja": "日常的に一番使っているのは、まっさらなヘッドレスブラウザじゃなくて、俺の実際のChromeを動かすタイプのブラウザMCPだね。自動化したいことの半分くらいはログインの裏側（ダッシュボードや管理画面）にあって、きれいなプロファイルでログインし直すのが面倒だからなんだ。",
+     "notes": [
+      "headless browser … 画面を表示せずに動く、まっさらなブラウザ",
+      "sit behind logins … ログインしないと辿り着けない場所にある",
+      "re-auth … 再度ログイン（認証）し直すこと",
+      "a pain … 面倒なもの、厄介なこと"
+     ]
+    },
+    {
+     "en": "I use Browser MCP for that, https://browsermcp.dev (I maintain it), it works through an extension so the agent uses the tabs and sessions you already have.",
+     "ja": "そのために使っているのがBrowser MCP（https://browsermcp.dev、俺が開発・保守しているやつ）だよ。拡張機能(extension)を通して動くから、エージェントは君がすでに持っているタブやセッションをそのまま使えるんだ。",
+     "notes": [
+      "maintain … （ソフトウェアを）開発・保守する",
+      "extension … ブラウザの拡張機能",
+      "sessions … ログイン状態などを保持する接続情報"
+     ]
+    }
+   ]
+  }
+ },
+ "published": "2026-12-06T09:48:27+00:00"
+}
