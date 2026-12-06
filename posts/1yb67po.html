@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>KenshiとRimworldを足したような中世サンドボックスRPGを作っている</title>
+<link rel="alternate" type="application/atom+xml" title="海外まとめフィード" href="../feed.xml">
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--text:#222;--sub:#777;--line:#e2e0da;--accent:#c0392b;--name:#2e7d32;--quote:#f0eee8;--op:#1565c0}
+@media (prefers-color-scheme:dark){:root{--bg:#17171a;--card:#202024;--text:#e6e6e6;--sub:#9a9a9a;--line:#33333a;--accent:#ff7a6b;--name:#7bc67e;--quote:#2a2a30;--op:#7ab4ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif;line-height:1.75}
+a{color:inherit}
+header.site{background:var(--card);border-bottom:1px solid var(--line);padding:14px 16px}
+header.site a{text-decoration:none;font-weight:700;font-size:1.25rem}
+header.site p{margin:2px 0 0;color:var(--sub);font-size:.85rem}
+main{max-width:760px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin-bottom:12px}
+.card h2{font-size:1.05rem;margin:0 0 6px;line-height:1.5}
+.card h2 a{text-decoration:none}
+.card h2 a:hover{color:var(--accent)}
+.meta{color:var(--sub);font-size:.8rem}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:0 8px;margin-right:4px;font-size:.75rem}
+article h1{font-size:1.3rem;line-height:1.5;margin:4px 0 8px}
+.context{background:var(--quote);border-radius:6px;padding:8px 12px;font-size:.9rem;margin:12px 0}
+.res{margin:18px 0}
+.res .head{font-size:.85rem;color:var(--sub)}
+.res .head b{color:var(--name)}
+.res .head .op{color:#fff;background:var(--op);font-weight:700;font-size:.7rem;border-radius:4px;padding:0 5px;margin-left:4px}
+.res .body{margin:2px 0 0 1em;font-size:1rem}
+.res.post{border-bottom:1px solid var(--line);padding-bottom:14px}
+.res .en{margin:4px 0 0 1em;font-size:.85rem;color:var(--sub);font-family:system-ui,"Segoe UI",sans-serif;line-height:1.55;border-left:3px solid var(--line);padding-left:8px}
+.res ul.notes{margin:6px 0 0 1em;padding:6px 10px 6px 1.6em;background:var(--quote);border-radius:6px;font-size:.85rem;line-height:1.6}
+.res ul.notes li::marker{content:"📘 "}
+.reply{margin-left:1.6em;border-left:2px solid var(--line);padding-left:10px}
+img.post{max-width:100%;border-radius:6px;margin:8px 0}
+figure.media{margin:10px 0}
+figure.media img.post,figure.media video.post{display:block;max-width:100%;max-height:80vh;margin:0 auto;border-radius:6px;background:#000}
+figure.media img.post{background:none}
+iframe.embed{display:block;width:100%;max-height:80vh;border:0;border-radius:6px;background:#000}
+.cap{font-size:.8rem;color:var(--sub);margin-top:4px}
+.res .cimg{margin:6px 0 0 1em}
+.res .cimg img{max-width:100%;max-height:320px;border-radius:6px}
+img.thumb{max-width:100%;max-height:240px;border-radius:6px;border:1px solid var(--line)}
+.src{margin-top:24px;font-size:.85rem}
+.srctop{margin:6px 0 10px;font-size:.9rem}
+.res .en+.body,.res ul.notes+.body{margin-top:12px}
+.pager{text-align:center;color:var(--sub);font-size:.85rem}
+</style></head><body>
+<header class="site"><a href="../index.html">海外まとめフィード</a><p>英語圏の Reddit で話題になったスレを、原文と英語メモ付きの日本語で</p></header>
+<main><article class="card"><h1>KenshiとRimworldを足したような中世サンドボックスRPGを作っている</h1><div class="meta"><span class="tag">ゲーム</span><span class="tag">テック</span> r/ClaudeGameDev ・ ⬆126 ・ 2026/12/06 19:25</div><p class="srctop">🔗 元スレ: <a href="https://www.reddit.com/r/ClaudeGameDev/comments/1yb67po/" rel="noopener">r/ClaudeGameDev で開く</a></p>
+<p class="context">💡 「Kenshi」「Rimworld」はどちらも自由度の高い“サンドボックス型”のシミュレーションRPGで、広い世界を自分なりに生き延びながら探索・育成していくタイプのゲーム。文中の「Opus」「Fable」はAnthropic社のAIモデル「Claude」のシリーズ名で、投稿者はこれらをプログラミングを自動で行うAIエージェントとして使い、ゲーム開発を進めている。</p>
+<figure class="media"><video class="post" controls playsinline preload="none" poster="https://external-preview.redd.it/a3JrbjRscDh1NjVpMdCmFYypdS2MN0ScAqW5TzZX6kN6tPXSUTWlyL9hcsgV.png?auto=webp&amp;s=ea18301fe028c1d03f631ec5dcf36fb06678b63f" src="https://v.redd.it/3xmjhfr8u65i1/CMAF_1080.mp4?source=fallback" data-hls="https://v.redd.it/3xmjhfr8u65i1/HLSPlaylist.m3u8"></video></figure>
+<div class="res post"><div class="head"><b>u/2nd_breakfastt</b> <span class="op">OP</span> ・ ⬆126</div><div class="body">KenshiとRimworldを足したような中世サンドボックスRPGを作っている</div><div class="en" lang="en">Building a Kenshi + Rimworld Medieval Sandbox RPG</div><div class="body">やあみんな、僕は一人でKenshiやRimworldみたいなゲームに触発された中世サンドボックスRPGを作っている、Opus 5.5とFable 5.2を使ってね。</div><div class="en" lang="en">Hey guys I’m a solo dev building a medieval sandbox RPG inspired by games like Kenshi and Rimworld with Opus 5.5 and Fable 5.2</div><ul class="notes"><li>solo dev … 一人で開発しているインディー開発者</li><li>inspired by … 〜に触発されて、〜からインスピレーションを得て</li></ul><div class="body">最新のプレイ可能版では、美しくて危険で、とてつもなく大きな世界に囲まれて、プレイヤーが「とんでもなく小さい」と感じられるようにすることに力を入れたんだ。</div><div class="en" lang="en">With the latest playable version, my focus was to make the players feel ridiculously small in a beautiful, dangerous, colossal world that surrounds them</div><ul class="notes"><li>ridiculously small … 「馬鹿げたほど小さい」というくらい強調した言い方</li><li>colossal … 巨大な、とてつもない規模の</li></ul><div class="body">最新アップデートの内容は以下の通り：<br>・11種類の異なる地域環境タイプ</div><div class="en" lang="en">Latest update includes:<br>\- 11 distinct regional environment types</div><div class="body">・とてつもなく巨大な古代の木々<br>・忘れ去られた文明の遺跡</div><div class="en" lang="en">\- Colossal ancient trees<br>\- The remnants of forgotten civilizations</div><ul class="notes"><li>remnants of forgotten civilizations … 忘れられた文明の「残されたもの（遺跡・痕跡）」</li></ul><div class="body">・古代生物の巨大な骨の残骸<br>・凍てついた荒野とそびえ立つ氷河</div><div class="en" lang="en">\- Enormous skeletal remains of ancient creatures<br>\- Frozen wilderness and towering glaciers</div><ul class="notes"><li>skeletal remains … 骨だけになった残骸、骸骨</li><li>towering … そびえ立つほど高い</li></ul><div class="body">・火山地帯や砂漠地域<br>・地面のテクスチャ、植物、環境の多様性を改善</div><div class="en" lang="en">\- Volcanic landscapes and desert regions<br>\- Improved ground textures, vegetation and environmental diversity</div><div class="body">僕はOpus 5.2とFable 5.2を、ローカルのファイルやターミナルにアクセスできる自律型コーディングエージェントとして使って、GodotとBlenderの中で直接「Valdmark」の実装・テスト・改良を行ったんだ。</div><div class="en" lang="en">I used Opus 5.2 and Fable 5.2 as autonomous coding agents with local file and terminal access to implement, test, and iterate on Valdmark directly in Godot and Blender</div><ul class="notes"><li>autonomous coding agents … 人の指示なしに自分で作業を進めるAIのコーディング役</li><li>Godot … 無料で使える人気のゲームエンジン</li><li>Blender … 3Dモデリングで広く使われる無料ソフト</li></ul><div class="body">itchではもっと詳しいゲームの機能や開発日記(devlog)もチェックできるよ。</div><div class="en" lang="en">Check out more game features and the devlogs on itch</div><ul class="notes"><li>devlog … 開発の進捗を記録したブログ（development logの略）</li></ul><div class="body"><a href="https://ynotved.itch.io/valdmark" rel="noopener">https://ynotved.itch.io/valdmark</a></div><div class="body">特定のシナリオをプレイしてもらったり、感想や提案を通じて今後の開発を手伝ってくれるプレイテスターも探しているよ。</div><div class="en" lang="en">Also looking for play testers to help play specific scenarios/help with future development through feedback/suggestions</div><div class="body"><a href="https://discord.gg/mEAsmKTMF" rel="noopener">https://discord.gg/mEAsmKTMF</a></div></div>
+<div class="res "><div class="head"><b>u/inr222</b> ・ ⬆7</div><div class="body">グラフィックが結構好きだな。どうやって作ったのか、もう少し教えてくれないか？</div><div class="en" lang="en">I quite like the graphics, can you share more about how you made them?</div></div>
+<div class="res "><div class="head"><b>u/collettiquette</b> ・ ⬆6</div><div class="body">僕も実はKenshiみたいなゲームを作りかけてたんだ。君がこれからどうなるか、興味深く見守らせてもらうよ。</div><div class="en" lang="en">Almost started on a Kenshi-like myself, will watch your career with great interest</div><ul class="notes"><li>almost started on … 〜を始めかけていた、もう少しで着手するところだった</li><li>watch your career with great interest … 「君の今後の活動を大いに興味を持って見守る」という決まり文句</li></ul></div>
+<div class="res "><div class="head"><b>u/BornYogurt1016</b> ・ ⬆5</div><div class="body">これは大きなプロジェクトだね！僕も一人で、ドラゴンが出てくるSFベースのMMORPGを作ってるんだ！</div><div class="en" lang="en">this is a big project! Im also solo developing a science based mmorpg with dragons!</div><ul class="notes"><li>science based … 科学・SF設定をベースにした</li><li>solo developing … 一人で開発している</li></ul></div>
+<div class="res "><div class="head"><b>u/GreenLabowski</b> ・ ⬆4</div><div class="body">やあ、2つ質問があるんだ。どのエンジンを選んだんだい？それと、このグラフィックスタイルはどうやって決めたの？あと、テクスチャはどうやって作ったんだい？まさか手作業じゃないよね？</div><div class="en" lang="en">Hey man 2 question here, which engine you choose? And how did you choose which graphich style you wanna make? And how did you make textures? Its not hand crafted right?</div><ul class="notes"><li>graphic style … 画のテイスト、見た目のスタイル</li><li>hand crafted … 手作業で作られた（AIや自動生成ではなく）</li></ul></div>
+<div class="res "><div class="head"><b>u/Artistic-Major9709</b> ・ ⬆4</div><div class="body">いいね、俺はアイソメトリック視点のゲームが大好きなんだ…</div><div class="en" lang="en">nice, I live game isometric...</div><ul class="notes"><li>isometric … 斜め上から見下ろす視点（RPGやシム系ゲームでよく使われる画面構成）。原文の「live」は「love」の誤字とみられる。</li></ul></div>
+<div class="res "><div class="head"><b>u/SnooApples8541</b> ・ ⬆3</div><div class="body">いいね、気に入ったよ。僕は他の人のゲーム作りを手伝いながら、自分のゲームも作ってるんだ。外部の視点から答えられる質問があれば、遠慮なく聞いてくれよ。</div><div class="en" lang="en">I like it. I’m working on supporting others’ games and working on my own. Let me know if you have any questions I can answer from the outside looking in</div><ul class="notes"><li>from the outside looking in … 「外から内を見る」立場、つまり当事者ではなく第三者の視点からのアドバイス</li></ul></div>
+<div class="res "><div class="head"><b>u/Efficient_Raise7695</b> ・ ⬆3</div><div class="body">すごく面白そうだね！</div><div class="en" lang="en">Looks super interesting!</div></div>
+<div class="res "><div class="head"><b>u/curcumin1</b> ・ ⬆2</div><div class="body">あの巨大な木、最高だね。</div><div class="en" lang="en">Giant tree is awesome. </div></div>
+<div class="res "><div class="head"><b>u/Practical-Put-332</b> ・ ⬆2</div><div class="body">これは本当に良さそうだ。プレイテストにも興味があるね。君のサイトにダウンロード版があるのを見たんだけど、そのバージョンをテストしてほしいのかい？それとも特定の状況やシナリオ別に？それとも単に全体的な感想が欲しいだけ？</div><div class="en" lang="en">This looks really nice, and am interested in play testing. I see there are downloads available on your site. Are you looking for those versions to be play tested? Different situations/scenarios? Just general feedback?</div><ul class="notes"><li>general feedback … 細かい指定なしの全体的な感想・意見</li></ul></div>
+<div class="res "><div class="head"><b>u/elgiga</b> ・ ⬆2</div><div class="body">なあ、俺はずっと前からこういうゲームを作りたいと思っていたんだ。Claudeをいじって、どこまでいけるか試してみようと思ってたところさ。こういうゲームに夢中なのが俺だけじゃないと分かって嬉しいよ😀</div><div class="en" lang="en">dude I&#x27;ve been thinking about making a game like this for ages, and was going to start meddling with claude to see how far could I go. It&#x27;s great to see I&#x27;m not the only one that&#x27;s crazy for these games 😀 </div><ul class="notes"><li>for ages … ずっと長い間（長期間を強調するくだけた言い方）</li><li>meddling with … いじり回す、手を出してみる</li><li>crazy for … 〜に夢中になっている</li></ul></div>
+<p class="src">元スレ: <a href="https://www.reddit.com/r/ClaudeGameDev/comments/1yb67po/" rel="noopener">r/ClaudeGameDev</a>（⬆126 ・ 💬26）</p></article><p class="pager"><a href="../index.html">← 記事一覧へ</a></p></main><script src="https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.13/hls.min.js"></script>
+<script>
+document.querySelectorAll('video[data-hls]').forEach(function (v) {
+  var src = v.getAttribute('data-hls'), mp4 = v.getAttribute('src');
+  // hls.js を先に使う（Edge は「HLS をそのまま再生できるかも」と答えるのに実際は再生できなかった。2026-12-05 確認）
+  if (window.Hls && Hls.isSupported()) {
+    var hls = new Hls();
+    hls.on(Hls.Events.ERROR, function (e, d) { if (d.fatal) { hls.destroy(); v.src = mp4; } });
+    hls.loadSource(src); hls.attachMedia(v);
+  } else if (v.canPlayType('application/vnd.apple.mpegurl')) {
+    v.src = src;
+    v.addEventListener('error', function () { if (v.src !== mp4) v.src = mp4; }, { once: true });
+  }
+});
+</script></body></html>

@@ -1,0 +1,234 @@
+{
+ "id": "1yb67po",
+ "subreddit": "ClaudeGameDev",
+ "title": "Building a Kenshi + Rimworld Medieval Sandbox RPG",
+ "selftext": "Hey guys I’m a solo dev building a medieval sandbox RPG inspired by games like Kenshi and Rimworld with Opus 5.5 and Fable 5.2\n\nWith the latest playable version, my focus was to make the players feel ridiculously small in a beautiful, dangerous, colossal world that surrounds them\n\nLatest update includes:  \n\\- 11 distinct regional environment types  \n\\- Colossal ancient trees  \n\\- The remnants of forgotten civilizations   \n\\- Enormous skeletal remains of ancient creatures  \n\\- Frozen wilderness and towering glaciers  \n\\- Volcanic landscapes and desert regions  \n\\- Improved ground textures, vegetation and environmental diversity\n\nI used Opus 5.2 and Fable 5.2 as autonomous coding agents with local file and terminal access to implement, test, and iterate on Valdmark directly in Godot and Blender\n\nCheck out more game features and the devlogs on itch\n\nhttps://ynotved.itch.io/valdmark\n\nAlso looking for play testers to help play specific scenarios/help with future development through feedback/suggestions \n\nhttps://discord.gg/mEAsmKTMF",
+ "author": "2nd_breakfastt",
+ "score": 126,
+ "num_comments": 26,
+ "created_utc": 1796235534,
+ "image": "",
+ "over_18": false,
+ "media": [
+  {
+   "type": "reddit_video",
+   "hls": "https://v.redd.it/3xmjhfr8u65i1/HLSPlaylist.m3u8",
+   "mp4": "https://v.redd.it/3xmjhfr8u65i1/CMAF_1080.mp4?source=fallback",
+   "poster": "https://external-preview.redd.it/a3JrbjRscDh1NjVpMdCmFYypdS2MN0ScAqW5TzZX6kN6tPXSUTWlyL9hcsgV.png?auto=webp&s=ea18301fe028c1d03f631ec5dcf36fb06678b63f",
+   "gif": false,
+   "w": 1080,
+   "h": 1920
+  }
+ ],
+ "video": true,
+ "link": "",
+ "permalink": "https://www.reddit.com/r/ClaudeGameDev/comments/1yb67po/",
+ "comments": [
+  {
+   "id": "19tjrrgyb9e76",
+   "author": "inr222",
+   "score": 7,
+   "is_op": false,
+   "body": "I quite like the graphics, can you share more about how you made them?",
+   "replies": []
+  },
+  {
+   "id": "19tji3peyu5ut",
+   "author": "collettiquette",
+   "score": 6,
+   "is_op": false,
+   "body": "Almost started on a Kenshi-like myself, will watch your career with great interest",
+   "replies": []
+  },
+  {
+   "id": "19tj6z89m37l1",
+   "author": "BornYogurt1016",
+   "score": 5,
+   "is_op": false,
+   "body": "this is a big project! Im also solo developing a science based mmorpg with dragons!",
+   "replies": []
+  },
+  {
+   "id": "19tj6wnu33n6t",
+   "author": "GreenLabowski",
+   "score": 4,
+   "is_op": false,
+   "body": "Hey man 2 question here, which engine you choose? And how did you choose which graphich style you wanna make? And how did you make textures? Its not hand crafted right?",
+   "replies": []
+  },
+  {
+   "id": "19tjk5fnnxd0i",
+   "author": "Artistic-Major9709",
+   "score": 4,
+   "is_op": false,
+   "body": "nice, I live game isometric...",
+   "replies": []
+  },
+  {
+   "id": "19tj0zpms5sf4",
+   "author": "SnooApples8541",
+   "score": 3,
+   "is_op": false,
+   "body": "I like it. I’m working on supporting others’ games and working on my own. Let me know if you have any questions I can answer from the outside looking in",
+   "replies": []
+  },
+  {
+   "id": "19tl21w35i0bk",
+   "author": "Efficient_Raise7695",
+   "score": 3,
+   "is_op": false,
+   "body": "Looks super interesting!",
+   "replies": []
+  },
+  {
+   "id": "19tj2nrnnsso5",
+   "author": "curcumin1",
+   "score": 2,
+   "is_op": false,
+   "body": "Giant tree is awesome. ",
+   "replies": []
+  },
+  {
+   "id": "19tj40t3ajtpc",
+   "author": "Practical-Put-332",
+   "score": 2,
+   "is_op": false,
+   "body": "This looks really nice, and am interested in play testing. I see there are downloads available on your site. Are you looking for those versions to be play tested? Different situations/scenarios? Just general feedback?",
+   "replies": []
+  },
+  {
+   "id": "19tkwx50u0zs5",
+   "author": "elgiga",
+   "score": 2,
+   "is_op": false,
+   "body": "dude I've been thinking about making a game like this for ages, and was going to start meddling with claude to see how far could I go. It's great to see I'm not the only one that's crazy for these games 😀 ",
+   "replies": []
+  }
+ ],
+ "ja": {
+  "title": "KenshiとRimworldを足したような中世サンドボックスRPGを作っている",
+  "context": "「Kenshi」「Rimworld」はどちらも自由度の高い“サンドボックス型”のシミュレーションRPGで、広い世界を自分なりに生き延びながら探索・育成していくタイプのゲーム。文中の「Opus」「Fable」はAnthropic社のAIモデル「Claude」のシリーズ名で、投稿者はこれらをプログラミングを自動で行うAIエージェントとして使い、ゲーム開発を進めている。",
+  "tags": [
+   "ゲーム",
+   "テック"
+  ],
+  "body": "やあみんな、僕は一人でKenshiやRimworldみたいなゲームに触発された中世サンドボックスRPGを作っている、Opus 5.5とFable 5.2を使ってね。\n\n最新のプレイ可能版では、美しくて危険で、とてつもなく大きな世界に囲まれて、プレイヤーが「とんでもなく小さい」と感じられるようにすることに力を入れたんだ。\n\n最新アップデートの内容は以下の通り：\n・11種類の異なる地域環境タイプ\n\n・とてつもなく巨大な古代の木々\n・忘れ去られた文明の遺跡\n\n・古代生物の巨大な骨の残骸\n・凍てついた荒野とそびえ立つ氷河\n\n・火山地帯や砂漠地域\n・地面のテクスチャ、植物、環境の多様性を改善\n\n僕はOpus 5.2とFable 5.2を、ローカルのファイルやターミナルにアクセスできる自律型コーディングエージェントとして使って、GodotとBlenderの中で直接「Valdmark」の実装・テスト・改良を行ったんだ。\n\nitchではもっと詳しいゲームの機能や開発日記(devlog)もチェックできるよ。\n\nhttps://ynotved.itch.io/valdmark\n\n特定のシナリオをプレイしてもらったり、感想や提案を通じて今後の開発を手伝ってくれるプレイテスターも探しているよ。\n\nhttps://discord.gg/mEAsmKTMF",
+  "comments": {
+   "19tjrrgyb9e76": "グラフィックが結構好きだな。どうやって作ったのか、もう少し教えてくれないか？",
+   "19tji3peyu5ut": "僕も実はKenshiみたいなゲームを作りかけてたんだ。君がこれからどうなるか、興味深く見守らせてもらうよ。",
+   "19tj6z89m37l1": "これは大きなプロジェクトだね！僕も一人で、ドラゴンが出てくるSFベースのMMORPGを作ってるんだ！",
+   "19tj6wnu33n6t": "やあ、2つ質問があるんだ。どのエンジンを選んだんだい？それと、このグラフィックスタイルはどうやって決めたの？あと、テクスチャはどうやって作ったんだい？まさか手作業じゃないよね？",
+   "19tjk5fnnxd0i": "いいね、俺はアイソメトリック視点のゲームが大好きなんだ…",
+   "19tj0zpms5sf4": "いいね、気に入ったよ。僕は他の人のゲーム作りを手伝いながら、自分のゲームも作ってるんだ。外部の視点から答えられる質問があれば、遠慮なく聞いてくれよ。",
+   "19tl21w35i0bk": "すごく面白そうだね！",
+   "19tj2nrnnsso5": "あの巨大な木、最高だね。",
+   "19tj40t3ajtpc": "これは本当に良さそうだ。プレイテストにも興味があるね。君のサイトにダウンロード版があるのを見たんだけど、そのバージョンをテストしてほしいのかい？それとも特定の状況やシナリオ別に？それとも単に全体的な感想が欲しいだけ？",
+   "19tkwx50u0zs5": "なあ、俺はずっと前からこういうゲームを作りたいと思っていたんだ。Claudeをいじって、どこまでいけるか試してみようと思ってたところさ。こういうゲームに夢中なのが俺だけじゃないと分かって嬉しいよ😀"
+  },
+  "notes": {
+   "19tji3peyu5ut": [
+    "almost started on … 〜を始めかけていた、もう少しで着手するところだった",
+    "watch your career with great interest … 「君の今後の活動を大いに興味を持って見守る」という決まり文句"
+   ],
+   "19tj6z89m37l1": [
+    "science based … 科学・SF設定をベースにした",
+    "solo developing … 一人で開発している"
+   ],
+   "19tj6wnu33n6t": [
+    "graphic style … 画のテイスト、見た目のスタイル",
+    "hand crafted … 手作業で作られた（AIや自動生成ではなく）"
+   ],
+   "19tjk5fnnxd0i": [
+    "isometric … 斜め上から見下ろす視点（RPGやシム系ゲームでよく使われる画面構成）。原文の「live」は「love」の誤字とみられる。"
+   ],
+   "19tj0zpms5sf4": [
+    "from the outside looking in … 「外から内を見る」立場、つまり当事者ではなく第三者の視点からのアドバイス"
+   ],
+   "19tj40t3ajtpc": [
+    "general feedback … 細かい指定なしの全体的な感想・意見"
+   ],
+   "19tkwx50u0zs5": [
+    "for ages … ずっと長い間（長期間を強調するくだけた言い方）",
+    "meddling with … いじり回す、手を出してみる",
+    "crazy for … 〜に夢中になっている"
+   ]
+  },
+  "parts": {
+   "body": [
+    {
+     "en": "Hey guys I’m a solo dev building a medieval sandbox RPG inspired by games like Kenshi and Rimworld with Opus 5.5 and Fable 5.2",
+     "ja": "やあみんな、僕は一人でKenshiやRimworldみたいなゲームに触発された中世サンドボックスRPGを作っている、Opus 5.5とFable 5.2を使ってね。",
+     "notes": [
+      "solo dev … 一人で開発しているインディー開発者",
+      "inspired by … 〜に触発されて、〜からインスピレーションを得て"
+     ]
+    },
+    {
+     "en": "With the latest playable version, my focus was to make the players feel ridiculously small in a beautiful, dangerous, colossal world that surrounds them",
+     "ja": "最新のプレイ可能版では、美しくて危険で、とてつもなく大きな世界に囲まれて、プレイヤーが「とんでもなく小さい」と感じられるようにすることに力を入れたんだ。",
+     "notes": [
+      "ridiculously small … 「馬鹿げたほど小さい」というくらい強調した言い方",
+      "colossal … 巨大な、とてつもない規模の"
+     ]
+    },
+    {
+     "en": "Latest update includes:\n\\- 11 distinct regional environment types",
+     "ja": "最新アップデートの内容は以下の通り：\n・11種類の異なる地域環境タイプ",
+     "notes": []
+    },
+    {
+     "en": "\\- Colossal ancient trees\n\\- The remnants of forgotten civilizations",
+     "ja": "・とてつもなく巨大な古代の木々\n・忘れ去られた文明の遺跡",
+     "notes": [
+      "remnants of forgotten civilizations … 忘れられた文明の「残されたもの（遺跡・痕跡）」"
+     ]
+    },
+    {
+     "en": "\\- Enormous skeletal remains of ancient creatures\n\\- Frozen wilderness and towering glaciers",
+     "ja": "・古代生物の巨大な骨の残骸\n・凍てついた荒野とそびえ立つ氷河",
+     "notes": [
+      "skeletal remains … 骨だけになった残骸、骸骨",
+      "towering … そびえ立つほど高い"
+     ]
+    },
+    {
+     "en": "\\- Volcanic landscapes and desert regions\n\\- Improved ground textures, vegetation and environmental diversity",
+     "ja": "・火山地帯や砂漠地域\n・地面のテクスチャ、植物、環境の多様性を改善",
+     "notes": []
+    },
+    {
+     "en": "I used Opus 5.2 and Fable 5.2 as autonomous coding agents with local file and terminal access to implement, test, and iterate on Valdmark directly in Godot and Blender",
+     "ja": "僕はOpus 5.2とFable 5.2を、ローカルのファイルやターミナルにアクセスできる自律型コーディングエージェントとして使って、GodotとBlenderの中で直接「Valdmark」の実装・テスト・改良を行ったんだ。",
+     "notes": [
+      "autonomous coding agents … 人の指示なしに自分で作業を進めるAIのコーディング役",
+      "Godot … 無料で使える人気のゲームエンジン",
+      "Blender … 3Dモデリングで広く使われる無料ソフト"
+     ]
+    },
+    {
+     "en": "Check out more game features and the devlogs on itch",
+     "ja": "itchではもっと詳しいゲームの機能や開発日記(devlog)もチェックできるよ。",
+     "notes": [
+      "devlog … 開発の進捗を記録したブログ（development logの略）"
+     ]
+    },
+    {
+     "en": "https://ynotved.itch.io/valdmark",
+     "ja": "https://ynotved.itch.io/valdmark",
+     "notes": []
+    },
+    {
+     "en": "Also looking for play testers to help play specific scenarios/help with future development through feedback/suggestions",
+     "ja": "特定のシナリオをプレイしてもらったり、感想や提案を通じて今後の開発を手伝ってくれるプレイテスターも探しているよ。",
+     "notes": []
+    },
+    {
+     "en": "https://discord.gg/mEAsmKTMF",
+     "ja": "https://discord.gg/mEAsmKTMF",
+     "notes": []
+    }
+   ]
+  }
+ },
+ "published": "2026-12-06T10:25:25+00:00"
+}
