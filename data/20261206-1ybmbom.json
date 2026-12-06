@@ -1,0 +1,160 @@
+{
+ "id": "1ybmbom",
+ "subreddit": "claudeskills",
+ "title": "I collected 48 web-scraping Agent Skills for Claude Code, Cursor and Codex",
+ "selftext": "I've been collecting web-scraping skills that developers can plug into their AI coding agents.\n\nThe directory currently has 48 skills covering browser automation, crawling, data extraction, proxies and other scraping workflows.\n\nIt includes official vendor skills and community projects, along with installation commands, a capability matrix and rankings based on GitHub stars and installs... not a promotion.\n\nThe idea is pretty simple: instead of hunting through different repositories every time you need an agent to handle a scraping task, have the available skills in one place.\n\nMissing something? Contributions and Suggestions are welcome.\n\nGitHub: [https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills)",
+ "author": "ian_k93",
+ "score": 142,
+ "num_comments": 11,
+ "created_utc": 1796277283,
+ "image": "",
+ "over_18": false,
+ "media": [],
+ "video": false,
+ "link": "",
+ "permalink": "https://www.reddit.com/r/claudeskills/comments/1ybmbom/",
+ "comments": [
+  {
+   "id": "19tkd62hwdq4g",
+   "author": "rumblepup",
+   "score": 10,
+   "is_op": false,
+   "body": "An idea: Add Camoufox to the mix.\n\nhttps://camoufox.com/",
+   "replies": []
+  },
+  {
+   "id": "19tkbc6vw73i8",
+   "author": "SinghReddit",
+   "score": 3,
+   "is_op": false,
+   "body": "bruh this is exactly what ive been looking for!!! been copy pasting random skill folders from github for weeks. do these mostly work the same in cursor or is it a claude code thing",
+   "replies": []
+  },
+  {
+   "id": "19tkss81mohol",
+   "author": "m4stero",
+   "score": 2,
+   "is_op": false,
+   "body": "thanks a lot",
+   "replies": []
+  },
+  {
+   "id": "19tkxctzx0lfo",
+   "author": "EntrepreneurSea4283",
+   "score": 1,
+   "is_op": false,
+   "body": "Do they all work universally for Claude, codex, etc llm or are certain ones for different companies",
+   "replies": []
+  },
+  {
+   "id": "19tl1ghtz6oow",
+   "author": "fooooter",
+   "score": 1,
+   "is_op": false,
+   "body": "Thank you!",
+   "replies": []
+  },
+  {
+   "id": "19tki8xmd9y11",
+   "author": "0Xbroliiii",
+   "score": 0,
+   "is_op": false,
+   "body": "Do you tried how they works?",
+   "replies": []
+  },
+  {
+   "id": "19tknd27t4nlx",
+   "author": "[deleted]",
+   "score": 0,
+   "is_op": false,
+   "body": "Hey I have a question can you write me a dm",
+   "replies": []
+  }
+ ],
+ "ja": {
+  "title": "Claude Code、Cursor、Codex用のWebスクレイピング系Agent Skillを48個集めてみた",
+  "context": "「Agent Skills」はClaude Codeなどのコーディング用AIエージェントに後付けで組み込める「作業用スキル」パッケージのこと。CursorやCodexもAIがコードを書くのを助ける開発ツール。",
+  "tags": [
+   "テック"
+  ],
+  "body": "開発者がAIコーディングエージェントに組み込めるWebスクレイピング系のスキルを集めてるんだ。\n\nこのディレクトリには今、ブラウザ操作の自動化やクローリング、データ抽出、プロキシなど、スクレイピング関連の作業をカバーするスキルが48個入ってる。\n\n公式ベンダー製のスキルとコミュニティ製のプロジェクトを両方含んでて、インストールコマンドや機能比較表、GitHubのスター数・インストール数に基づくランキングも載せてる……これは宣伝じゃないよ。\n\n考え方はシンプルさ。スクレイピングの作業をエージェントにやらせたいたびに、あちこちのリポジトリを探し回る代わりに、使えるスキルを一か所にまとめておくってこと。\n\n何か足りないものがあれば、コントリビューションや提案は大歓迎だよ。\n\nGitHub: https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills",
+  "comments": {
+   "19tkd62hwdq4g": "提案だけど、Camoufoxもリストに加えたらどうかな。\n\nhttps://camoufox.com/",
+   "19tkbc6vw73i8": "おいおい、まさにこれを探してたんだよ！！！何週間もGitHubから適当にスキルフォルダをコピペしてたんだ。これってCursorでもだいたい同じように動くのかい、それともClaude Code専用のものなのかい？",
+   "19tkss81mohol": "どうもありがとう。",
+   "19tkxctzx0lfo": "これって全部Claudeやcodexとか色んなLLMで汎用的に使えるのかい、それとも会社ごとに専用のものがあるのかい？",
+   "19tl1ghtz6oow": "ありがとう！",
+   "19tki8xmd9y11": "君はそれらがどう動くか実際に試してみたのかい？",
+   "19tknd27t4nlx": "ねえ、聞きたいことがあるんだ。DMしてもらえるかい？"
+  },
+  "notes": {
+   "title": [
+    "Agent Skills … Claude Codeなどに追加できる、特定の作業用の「スキル」パッケージ",
+    "Cursor … AIを統合したコードエディタ",
+    "Codex … OpenAIが出しているAIコーディングツール"
+   ],
+   "19tkd62hwdq4g": [
+    "add ... to the mix … 〜も加える、ラインナップに入れる",
+    "Camoufox … ボット検知を回避するためにカスタマイズされたFirefoxベースのブラウザで、スクレイピング用途でよく使われる"
+   ],
+   "19tkbc6vw73i8": [
+    "bruh … 「おいおい」「マジかよ」といった驚き・呆れを表すスラング",
+    "exactly what I've been looking for … まさに探していたもの",
+    "a ... thing … 「〜特有のもの」「〜限定の話」という口語表現"
+   ],
+   "19tkxctzx0lfo": [
+    "LLM … 大規模言語モデル（Large Language Modelの略で、ChatGPTやClaudeの基盤技術）"
+   ],
+   "19tknd27t4nlx": [
+    "DM … ダイレクトメッセージ（個人宛のメッセージ）の略"
+   ]
+  },
+  "parts": {
+   "body": [
+    {
+     "en": "I've been collecting web-scraping skills that developers can plug into their AI coding agents.",
+     "ja": "開発者がAIコーディングエージェントに組み込めるWebスクレイピング系のスキルを集めてるんだ。",
+     "notes": [
+      "plug into … (システムなどに)組み込む、接続する"
+     ]
+    },
+    {
+     "en": "The directory currently has 48 skills covering browser automation, crawling, data extraction, proxies and other scraping workflows.",
+     "ja": "このディレクトリには今、ブラウザ操作の自動化やクローリング、データ抽出、プロキシなど、スクレイピング関連の作業をカバーするスキルが48個入ってる。",
+     "notes": [
+      "directory … ここでは「一覧・カタログ」の意味（電話帳のような意味ではない）",
+      "crawling … Webサイトを自動でたどって情報を収集すること"
+     ]
+    },
+    {
+     "en": "It includes official vendor skills and community projects, along with installation commands, a capability matrix and rankings based on GitHub stars and installs... not a promotion.",
+     "ja": "公式ベンダー製のスキルとコミュニティ製のプロジェクトを両方含んでて、インストールコマンドや機能比較表、GitHubのスター数・インストール数に基づくランキングも載せてる……これは宣伝じゃないよ。",
+     "notes": [
+      "capability matrix … 機能を一覧で比較できる表",
+      "not a promotion … 「これは宣伝じゃない」という念押し。自分のプロジェクトの売り込みに見えないようにする言い回し"
+     ]
+    },
+    {
+     "en": "The idea is pretty simple: instead of hunting through different repositories every time you need an agent to handle a scraping task, have the available skills in one place.",
+     "ja": "考え方はシンプルさ。スクレイピングの作業をエージェントにやらせたいたびに、あちこちのリポジトリを探し回る代わりに、使えるスキルを一か所にまとめておくってこと。",
+     "notes": [
+      "hunting through … あちこち探し回る"
+     ]
+    },
+    {
+     "en": "Missing something? Contributions and Suggestions are welcome.",
+     "ja": "何か足りないものがあれば、コントリビューションや提案は大歓迎だよ。",
+     "notes": [
+      "Contributions and Suggestions are welcome … GitHubのプロジェクトでよく使われる「貢献・提案歓迎」の定型文"
+     ]
+    },
+    {
+     "en": "GitHub: [https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills)",
+     "ja": "GitHub: https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills",
+     "notes": []
+    }
+   ]
+  }
+ },
+ "published": "2026-12-06T09:25:45+00:00"
+}

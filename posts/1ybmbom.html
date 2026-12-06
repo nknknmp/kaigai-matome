@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Claude Code、Cursor、Codex用のWebスクレイピング系Agent Skillを48個集めてみた</title>
+<link rel="alternate" type="application/atom+xml" title="海外まとめフィード" href="../feed.xml">
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--text:#222;--sub:#777;--line:#e2e0da;--accent:#c0392b;--name:#2e7d32;--quote:#f0eee8;--op:#1565c0}
+@media (prefers-color-scheme:dark){:root{--bg:#17171a;--card:#202024;--text:#e6e6e6;--sub:#9a9a9a;--line:#33333a;--accent:#ff7a6b;--name:#7bc67e;--quote:#2a2a30;--op:#7ab4ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif;line-height:1.75}
+a{color:inherit}
+header.site{background:var(--card);border-bottom:1px solid var(--line);padding:14px 16px}
+header.site a{text-decoration:none;font-weight:700;font-size:1.25rem}
+header.site p{margin:2px 0 0;color:var(--sub);font-size:.85rem}
+main{max-width:760px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin-bottom:12px}
+.card h2{font-size:1.05rem;margin:0 0 6px;line-height:1.5}
+.card h2 a{text-decoration:none}
+.card h2 a:hover{color:var(--accent)}
+.meta{color:var(--sub);font-size:.8rem}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:0 8px;margin-right:4px;font-size:.75rem}
+article h1{font-size:1.3rem;line-height:1.5;margin:4px 0 8px}
+.context{background:var(--quote);border-radius:6px;padding:8px 12px;font-size:.9rem;margin:12px 0}
+.res{margin:18px 0}
+.res .head{font-size:.85rem;color:var(--sub)}
+.res .head b{color:var(--name)}
+.res .head .op{color:#fff;background:var(--op);font-weight:700;font-size:.7rem;border-radius:4px;padding:0 5px;margin-left:4px}
+.res .body{margin:2px 0 0 1em;font-size:1rem}
+.res.post{border-bottom:1px solid var(--line);padding-bottom:14px}
+.res .en{margin:4px 0 0 1em;font-size:.85rem;color:var(--sub);font-family:system-ui,"Segoe UI",sans-serif;line-height:1.55;border-left:3px solid var(--line);padding-left:8px}
+.res ul.notes{margin:6px 0 0 1em;padding:6px 10px 6px 1.6em;background:var(--quote);border-radius:6px;font-size:.85rem;line-height:1.6}
+.res ul.notes li::marker{content:"📘 "}
+.reply{margin-left:1.6em;border-left:2px solid var(--line);padding-left:10px}
+img.post{max-width:100%;border-radius:6px;margin:8px 0}
+figure.media{margin:10px 0}
+figure.media img.post,figure.media video.post{display:block;max-width:100%;max-height:80vh;margin:0 auto;border-radius:6px;background:#000}
+figure.media img.post{background:none}
+iframe.embed{display:block;width:100%;max-height:80vh;border:0;border-radius:6px;background:#000}
+.cap{font-size:.8rem;color:var(--sub);margin-top:4px}
+.res .cimg{margin:6px 0 0 1em}
+.res .cimg img{max-width:100%;max-height:320px;border-radius:6px}
+img.thumb{max-width:100%;max-height:240px;border-radius:6px;border:1px solid var(--line)}
+.src{margin-top:24px;font-size:.85rem}
+.srctop{margin:6px 0 10px;font-size:.9rem}
+.res .en+.body,.res ul.notes+.body{margin-top:12px}
+.pager{text-align:center;color:var(--sub);font-size:.85rem}
+</style></head><body>
+<header class="site"><a href="../index.html">海外まとめフィード</a><p>英語圏の Reddit で話題になったスレを、原文と英語メモ付きの日本語で</p></header>
+<main><article class="card"><h1>Claude Code、Cursor、Codex用のWebスクレイピング系Agent Skillを48個集めてみた</h1><div class="meta"><span class="tag">テック</span> r/claudeskills ・ ⬆142 ・ 2026/12/06 18:25</div><p class="srctop">🔗 元スレ: <a href="https://www.reddit.com/r/claudeskills/comments/1ybmbom/" rel="noopener">r/claudeskills で開く</a></p>
+<p class="context">💡 「Agent Skills」はClaude Codeなどのコーディング用AIエージェントに後付けで組み込める「作業用スキル」パッケージのこと。CursorやCodexもAIがコードを書くのを助ける開発ツール。</p>
+
+<div class="res post"><div class="head"><b>u/ian_k93</b> <span class="op">OP</span> ・ ⬆142</div><div class="body">Claude Code、Cursor、Codex用のWebスクレイピング系Agent Skillを48個集めてみた</div><div class="en" lang="en">I collected 48 web-scraping Agent Skills for Claude Code, Cursor and Codex</div><ul class="notes"><li>Agent Skills … Claude Codeなどに追加できる、特定の作業用の「スキル」パッケージ</li><li>Cursor … AIを統合したコードエディタ</li><li>Codex … OpenAIが出しているAIコーディングツール</li></ul><div class="body">開発者がAIコーディングエージェントに組み込めるWebスクレイピング系のスキルを集めてるんだ。</div><div class="en" lang="en">I&#x27;ve been collecting web-scraping skills that developers can plug into their AI coding agents.</div><ul class="notes"><li>plug into … (システムなどに)組み込む、接続する</li></ul><div class="body">このディレクトリには今、ブラウザ操作の自動化やクローリング、データ抽出、プロキシなど、スクレイピング関連の作業をカバーするスキルが48個入ってる。</div><div class="en" lang="en">The directory currently has 48 skills covering browser automation, crawling, data extraction, proxies and other scraping workflows.</div><ul class="notes"><li>directory … ここでは「一覧・カタログ」の意味（電話帳のような意味ではない）</li><li>crawling … Webサイトを自動でたどって情報を収集すること</li></ul><div class="body">公式ベンダー製のスキルとコミュニティ製のプロジェクトを両方含んでて、インストールコマンドや機能比較表、GitHubのスター数・インストール数に基づくランキングも載せてる……これは宣伝じゃないよ。</div><div class="en" lang="en">It includes official vendor skills and community projects, along with installation commands, a capability matrix and rankings based on GitHub stars and installs... not a promotion.</div><ul class="notes"><li>capability matrix … 機能を一覧で比較できる表</li><li>not a promotion … 「これは宣伝じゃない」という念押し。自分のプロジェクトの売り込みに見えないようにする言い回し</li></ul><div class="body">考え方はシンプルさ。スクレイピングの作業をエージェントにやらせたいたびに、あちこちのリポジトリを探し回る代わりに、使えるスキルを一か所にまとめておくってこと。</div><div class="en" lang="en">The idea is pretty simple: instead of hunting through different repositories every time you need an agent to handle a scraping task, have the available skills in one place.</div><ul class="notes"><li>hunting through … あちこち探し回る</li></ul><div class="body">何か足りないものがあれば、コントリビューションや提案は大歓迎だよ。</div><div class="en" lang="en">Missing something? Contributions and Suggestions are welcome.</div><ul class="notes"><li>Contributions and Suggestions are welcome … GitHubのプロジェクトでよく使われる「貢献・提案歓迎」の定型文</li></ul><div class="body">GitHub: <a href="https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills" rel="noopener">https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills</a></div><div class="en" lang="en">GitHub: [<a href="https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills)" rel="noopener">https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills)</a></div></div>
+<div class="res "><div class="head"><b>u/rumblepup</b> ・ ⬆10</div><div class="body">提案だけど、Camoufoxもリストに加えたらどうかな。<br><br><a href="https://camoufox.com/" rel="noopener">https://camoufox.com/</a></div><div class="en" lang="en">An idea: Add Camoufox to the mix.<br><br><a href="https://camoufox.com/" rel="noopener">https://camoufox.com/</a></div><ul class="notes"><li>add ... to the mix … 〜も加える、ラインナップに入れる</li><li>Camoufox … ボット検知を回避するためにカスタマイズされたFirefoxベースのブラウザで、スクレイピング用途でよく使われる</li></ul></div>
+<div class="res "><div class="head"><b>u/SinghReddit</b> ・ ⬆3</div><div class="body">おいおい、まさにこれを探してたんだよ！！！何週間もGitHubから適当にスキルフォルダをコピペしてたんだ。これってCursorでもだいたい同じように動くのかい、それともClaude Code専用のものなのかい？</div><div class="en" lang="en">bruh this is exactly what ive been looking for!!! been copy pasting random skill folders from github for weeks. do these mostly work the same in cursor or is it a claude code thing</div><ul class="notes"><li>bruh … 「おいおい」「マジかよ」といった驚き・呆れを表すスラング</li><li>exactly what I&#x27;ve been looking for … まさに探していたもの</li><li>a ... thing … 「〜特有のもの」「〜限定の話」という口語表現</li></ul></div>
+<div class="res "><div class="head"><b>u/m4stero</b> ・ ⬆2</div><div class="body">どうもありがとう。</div><div class="en" lang="en">thanks a lot</div></div>
+<div class="res "><div class="head"><b>u/EntrepreneurSea4283</b> ・ ⬆1</div><div class="body">これって全部Claudeやcodexとか色んなLLMで汎用的に使えるのかい、それとも会社ごとに専用のものがあるのかい？</div><div class="en" lang="en">Do they all work universally for Claude, codex, etc llm or are certain ones for different companies</div><ul class="notes"><li>LLM … 大規模言語モデル（Large Language Modelの略で、ChatGPTやClaudeの基盤技術）</li></ul></div>
+<div class="res "><div class="head"><b>u/fooooter</b> ・ ⬆1</div><div class="body">ありがとう！</div><div class="en" lang="en">Thank you!</div></div>
+<div class="res "><div class="head"><b>u/0Xbroliiii</b> ・ ⬆0</div><div class="body">君はそれらがどう動くか実際に試してみたのかい？</div><div class="en" lang="en">Do you tried how they works?</div></div>
+<div class="res "><div class="head"><b>u/[deleted]</b> ・ ⬆0</div><div class="body">ねえ、聞きたいことがあるんだ。DMしてもらえるかい？</div><div class="en" lang="en">Hey I have a question can you write me a dm</div><ul class="notes"><li>DM … ダイレクトメッセージ（個人宛のメッセージ）の略</li></ul></div>
+<p class="src">元スレ: <a href="https://www.reddit.com/r/claudeskills/comments/1ybmbom/" rel="noopener">r/claudeskills</a>（⬆142 ・ 💬11）</p></article><p class="pager"><a href="../index.html">← 記事一覧へ</a></p></main></body></html>
