@@ -1,0 +1,1331 @@
+{
+ "id": "1ydmh9r",
+ "subreddit": "ClaudeGameDev",
+ "title": "What I've learned making games with AI - PART 2 (art direction and visual coherence)",
+ "selftext": "A while ago I posted a long guide about making games with AI coding agents. This is the follow-up on the art side. It's where most of my last few weeks went, and \"it looks like a kitbash\" is probably the most common thing people say about AI-made games. They're usually right.\n\nQuick background, if you missed the first one: I've been making games since 2004 with my small studio, Ramza Engine ([https://ramzaengine.com](https://ramzaengine.com/)). For the last many months I've also been building games part time with AI coding agents, alongside my regular work. I design, play and decide; the AI writes the code. On the art side, here's what it makes, no hiding:\n\n* The 3D models are built in code by the AI (shapes, lofts, noise), on open CC0 base meshes for the people.\n* Textures, materials, wear, skies and effects are shaders and scripts it wrote.\n* Wherever a store asks about AI use, I answer it honestly.\n\nSo this isn't about prompting an image generator for nice concept art. It's about getting hundreds of pieces, made over months in separate sessions, to look like they belong to the same world. Most of it would work just as well if your art came from asset packs, which is where the kitbash look comes from in the first place.\n\nThe lessons come from several of my games, in different genres. Different looks, mostly the same mistakes.\n\n# The short version\n\n1. Get someone outside to tell you what's wrong, and believe them.\n2. Write an art direction before you fix anything: a few directions to pick from, rules for the one you pick, and a list of what's already right.\n3. Audit everything against it, with pictures all made the same way, and rank the misfits by how often they're on screen.\n4. Fix one thing at a time, behind a switch, with full-size before/after pictures. You say go.\n5. Ask for an in-between. I pick \"half way\" more than anything else.\n6. Look again by night, in bad weather, in every level, and at the effects. Each pass found things the others missed.\n7. Better art can't cost the frame rate. Every change reports its cost, and the heavy ones follow the quality settings.\n8. Write every look ruling down, \"no, keep it as it is\" included.\n9. Rebuild every pack asset, and every model another AI makes, in your own look, and check it in your own renderer, never by its maker's pictures.\n10. Tell things apart by shape first. Colours get a job, and get checked against what's behind them.\n\n# 1. Why AI-built games look stitched together\n\nI've watched a lot of trailers for AI-made games by now, and the same thing jumps out in most of them. Every piece is fine on its own, but the pieces don't share one idea. It looks like parts of several different games cut out and glued into one. Watch a few frame by frame and you see the same tells again and again:\n\n* pieces from another era or genre sitting side by side, because each was made in its own session that asked \"what does a wall (or a well, or a lamp) look like?\" and got the most common answer;\n* very detailed characters standing next to plain boxes and smooth, toy-like animals;\n* some surfaces worn and dirty, others flat clean colour;\n* one thing in the sky sharp, another blurry;\n* bright, saturated colours here and there, unworn, like toys.\n\nI think this is the AI's default failure on art, and it helps to see why. Each session starts fresh and remembers nothing but what you wrote down. Ask it for a thing and it builds the generic version of that thing, usually brighter and cleaner than you want. And it judges each piece alone, nicely framed, at noon. Nobody, human or AI, is looking at the whole picture unless you make it someone's job.\n\nFixing pieces one by one doesn't help either. Without a target, every fix is a new guess.\n\n# 2. Write the art direction first\n\nIn one game, before touching a single model, I had the AI write an art direction. Not a mood board: a short document with rules it can check things against.\n\nIt started with three possible directions. Each had what it's made of, how the world should feel, a handful of references (films, games, real places), and one honest line for it and one against. I picked one, and the rules underneath were written for that one. I'd really recommend the \"pick from three\" step. My taste is much easier to say as \"that one, not those\" than to describe from nothing.\n\nThe direction should come out of the game's own story, not out of what looks cool. Say your game is a fantasy one where an old empire fell and the hill clans moved into its ruins. Then everything the empire built is cut stone, exact and symmetrical, faded but still standing, and everything the clans add is timber, hide and rope, crooked and patched into the gaps. One decision like that does more for coherence than any texture, because every piece gets an obvious answer to \"which side is this?\". Players can also tell who made a place, and who holds it now, at a glance.\n\nThe rules that did most of the work, made generic:\n\n* **Nothing from another era.** For me that meant nothing medieval: no battlements, no storybook well with a little roof and a bucket, no lanterns hanging off wooden posts. The rule also says what replaces each one (a wall is a blast wall, a tower is a steel mast with a floodlight, water comes from a pump). Your list will be different, but you'll have one.\n* **One surface language.** Every surface carries the same three things at the same strength: wear on the edges, dirt rising from the ground, and a material texture (pores, panel lines, weave). No flat, untextured colour on anything bigger than a crate.\n* **Detail matched to the most detailed thing on screen.** For me that's the characters, so the eye reads everything else against them. A building gets at least three sizes of detail: its big shape, its parts (doors, windows, vents) and small dressing (pipes, cables, signs, a crate by the door). No plain wall longer than about 4 m.\n* **A palette per area, one grade over all of it.** Each level keeps its own colours, but one shared colour grade (lifted shadows, gently muted saturation) sits over everything, so the levels feel like one game. Faction colours are always worn in, never pure.\n* **Creatures follow the same surface rule as buildings.** Hide or skin detail at the characters' level, a darker belly, dust on the legs. The big ones get the most, since they fill the screen in a fight.\n* **Things in the sky are drawn one way everywhere.** If something shows up in two places, it's the same model at two sizes, not a sharp one here and a blurry one there.\n* **The ground shows what people did to it.** Tracks, scuffs, worn paths, darker ground round a fire. Scattered rocks alone read as empty.\n* **Planned or grown.** Whoever plans builds in grids and straight lines, and that's their character. Everything else grows from what was there first (a road, water, a cliff), at uneven angles and spacing. A grown place gets no rings and no mirror images. Picture a goblin camp with every tent on a perfect circle: from above it screams \"placed by code\".\n* **Fire is fire.** Soft, flickering and glowing, never a solid yellow cone.\n\nJust as important, a **\"kept as they are\" list**: the interface, the icons, the logo, the character bodies and armour, whatever already works. Without it an eager agent will \"improve\" the parts you like, and you'll spend a week getting them back.\n\n**Turn the rules into numbers, and test them.** In the survival game, \"nothing bright or glossy\" became a test: any model colour over a saturation limit fails. Measure the colour as it's drawn, after the lighting, not the number in the file. A batch of new clothes passed on paper and came out at more than twice the game's saturation and almost white on screen. Real sizes go in the brief the same way (a pistol is about 20 cm, a door 2 m), because the AI will happily make a spark plug twice its real size.\n\n**References and the games you name can pull different ways.** The space shooter's look was built from a folder of screenshots of one game, while the design doc named three others as its inspiration. After a few rounds I asked the AI straight out whether our ships looked like the ones I'd named. It said, honestly, no, we'd made something else: the ink outlines and banded light came from the screenshots, and our shapes were blockier than any of them. A plain-metal trial, closer to what I'd actually asked for, won the same day. Ask that question early.\n\nHave it look at all the references, not a few. When I said the skies were overdone, the first fix went almost black. Once it put all 26 screenshots on contact sheets, it could see their space was deep navy full of stars, never black, and it landed in between. It also wrote down in its own words what makes that look before drawing anything, which gave us something to argue about besides \"make it like that\". The references are for mood only; nothing is traced.\n\n**Settle the look before building content on placeholders.** Halfway through the space game's missions I asked whether we shouldn't fix the ships, effects and interface first. Yes: missions staged on grey boxes get staged twice, and a playtest on placeholders ends up judging the placeholders. We reordered: the look, then ships, effects, interface, sound.\n\n# 3. The audit: photograph everything the same way\n\nNext, the AI photographed every model in the game, all the same way: each kind from the same 3/4 angle, framed by its own size, at noon, on the highest settings, standing on the ground where it really stands. Contact sheets per category, one small tile per model with a code. And every point of interest from straight above, next to a plan drawn from the game's own list of what's placed where.\n\nEach model was rated against the rules as fits, borderline or misfit, with the smallest change that would fix it. About 60% fit, 30% were borderline (right idea, but too plain, too bright or too smooth), and 10% were misfits. They clustered, which was good news: mostly in the first area I ever built (back when there were no rules), the animals' skin, and the layouts.\n\nTwo things kept that list useful instead of crushing:\n\n**Rank by how often it's on screen.** In a fantasy game, the cobblestones of every village square are seen all the time; a candlestick that doesn't match in one dungeon room, almost never. So the dull thing underfoot everywhere beats the fancy statue nobody walks past. My own number one was something that dull, and it didn't even feel like an art problem until it was ranked.\n\n**Mark the shared fixes.** One hide material for every animal, one colour pass for every over-bright material. One change fixes thirty items, so those go first.\n\nThe list also said what each fix would cost besides looks: frames, and whether it touched old save files. In my games moving scenery is free, but moving a building with saved furniture inside isn't. Better to know that before agreeing to \"move all the houses\".\n\n# 4. One change at a time, and you say go\n\nEvery item on the list became its own trial: built behind a switch that's off by default, shown to me as before/after pictures, and shipped as its own version only after I said go. In ranked order, the AI asking before building each one. Slow, but nothing went in that I hadn't seen.\n\nWhat I learned about the pictures:\n\n**Full size, several angles.** Thumbnails on a sheet aren't enough. I want full 1920×1080 pictures from the game's own camera, from a low angle, and close-ups of whatever is new. That's where the small faults are: a rope ending in mid-air at the corner of every market stall, which the AI's report never mentioned and I spotted in the pictures.\n\n**Three columns: today, half way, full.** If you take one thing from this post, take this one. The AI goes too far or not far enough, and a middle column gets a decision in one round. I picked \"half way\" on the ground, the layouts and the colours. On the colours, \"full\" washed out the blue that one faction is known by.\n\n**The cost up front.** One rework added 20% more triangles to a city of thousands of near-identical blocks. I asked \"isn't 20% a lot?\" and it came back at half that, same look. Now every change gives its triangle count by part, and its frame cost, before I'm asked to pick.\n\n**Real options when it's really a choice.** When two looks were both good (two kinds of roof), I got both side by side and picked \"a mix of both\". When I simply liked what we had, I said so (\"none, I like the one we have\"), and that went in the rulings so nobody proposes it again.\n\n**Split the look into dials.** The space game's first trial was three whole directions. Later each part became its own dial: sky, effects, ship surfaces, shading, the final colour pass. That made answers cheap. \"Show me a mix\" got a new mix, \"less neon please\" turned one dial down, and when I liked one look's ships but not its explosions and sky, it took the other look's world and kept its ships. Prune what doesn't differ, too: two looks that came out nearly the same on the ships weren't worth offering as two choices.\n\n**Know when to let it run.** For one area I said \"do all of them without stopping\", and it did, and it was fine, but then there were a dozen changes to look at in one go. For the places players see most, one at a time was worth the wait.\n\n# 5. Asset packs, and models from other AIs\n\nThe survival game is built mostly from free packs (vehicles, animals, clothes), plus a batch of models another AI tool made. Both need the same treatment.\n\n**Rebuild every pack asset in your look. Never drop it in as it came.** When I asked why we converted the downloaded models instead of using them as they were, the answer was that they were clean, glossy, textured new cars and healthy farm animals in a world that's supposed to be falling apart, and they'd stand out like stickers. The conversion tool drops their textures for colours from the game's own palette, cuts the insides you never see (a pickup of 60-70k triangles became about 1,200, plus a far version), and does the wear once, in the tool: rust low on the sills, soot on the burnt ones. Clothes keep their cloth texture, but evened out and tinted to the game's worn colours.\n\n**Never accept the maker's own pictures or claims.** Not from a pack, not from another AI, not from yours. The other AI drew everything two-sided, which hid inside-out tyres; the game draws one side, so in the game they looked hollow. Its report said there were no overlapping faces, and 11 of the 20 shapes had them. Four \"new\" clothes copied pieces we already had. Seats fitted only the male body, so women sank 5-18 cm into them. Its frame-time numbers got measured again too, old against new, alternated. Check everything in your own renderer, with scripts that count.\n\n**Count across the whole map, not in a few pictures.** A script found 15 to 24 of every 60 town cars partly sunk into the ground, on three different seeds. You could see it in the maker's own pictures, and nobody had said a word. The same kind of check caught a tyre half the size of every other wheel.\n\n**When a proven free base exists, stop hand-building.** The AI's own faces in the space game were stiff and mask-like next to the faces in my other game, which are built on an open CC0 base, and it said itself that more work on its builder wouldn't close that gap soon. Same with animals: the one built from scratch had blob legs and a toy look, and a CC0 animated pack beat every hand-made one on looks and ran several times faster. Read each file's own licence line, always.\n\n**One version of each thing.** Whatever a thing looks like in one place (held, dropped, in a menu), it should be the same thing everywhere. Nothing gets a second, prettier version that drifts away from the real one.\n\n# 6. What reads as fake\n\nThese came up again and again. Some are just my taste, but most are things players feel even when they can't say why.\n\n**Bright, saturated and glossy** reads as a cartoon, or as AI. Muted and worn reads as a place.\n\n**Perfect geometry**: circles, rings, mirror images, plus signs, evenly spaced rows. Real places grow from what was there. Even paths: the first try ran a path from every door straight to the centre and drew a fake-looking starburst. Joining each door to its nearest path fixed it.\n\n**Things laid on top instead of being part of it.** Frost made of scattered plates on the ground looked like tiles (\"patches of squares, not like real ice\"). Frost painted into the ground's own shader looked real.\n\n**Dressing that does nothing.** Picture market awnings stretched over a village square with no stalls under them: they shade nothing, sell nothing, and only make the square look busy from far away. Every piece needs a reason to be there.\n\n**Wear that comes from nowhere, or changes in front of you.** In the survival game a town's neglect comes from its own record (how many houses are empty, and for how long): weeds, rubble, faded paint. It's read once, when that part of the map loads, so a town never changes while you're looking at it. Bullet holes and blood fade over minutes.\n\n**Detail stuck on instead of painted in.** To get the space ships closer to the references, the AI scattered little machinery boxes over every ship's hull. I said they looked like they had smallpox. The games whose feel we were after paint that detail into the texture; we kept adding it as geometry. All of it came off, and the big battle got lighter too.\n\n**Loose ends.** Every rope, cable and strap ends on what it ties. Small add-ons on curved surfaces tend to float off them, so check those up close.\n\n**Shapes that read as something else.** Round sandbags read as bread rolls (flattened boxes fixed it). A grave marker read as a cross when it shouldn't. A ruin wasn't broken enough to read as a ruin, so I asked for \"more broken\". A helmet built as a shell following the skull looked \"like a bad hat\": a helmet needs its own hard shape standing off the head, with a rim. A folded fur coat read as rolled logs. Animals posed frame by frame looked like they were bowing.\n\n**Losing what people already like.** When the animals got more detailed hides, I kept asking for their colours to stay near the old ones (\"darker\", \"more red\"). Better detail, same identity.\n\n**Judging art on a white background.** I tried a batch of 2D art made by an image AI. On a white review sheet it looked great. In the real game, next to everything else, it felt \"from another game\": too bright, too clean. Judge art where the player will see it, next to what's already there.\n\n# 7. Look again: by night, in weather, everywhere, and the effects\n\nWhen the main list was done I thought I was done. Nope. Each new kind of pass found a different set of problems, and none of them showed in the noon pictures.\n\n**Across levels.** The pieces the player builds all had the first area's look. Think oak beams and thatch from a green valley: perfect there, but in a desert level they look copy-pasted from the first one, and thatch makes no sense where no grass grows. Each area gives the same pieces its own face, same footprint. A material and colour swap first, since it's cheap; new shapes only where a swap can't help. Same with the small things that get reused everywhere without anyone noticing.\n\n**By night.** Every point of interest at night, from the game's camera. In a fantasy game, say: the torches on the castle walls glow but light nothing around them, the forest road goes pitch black so you can't see where to walk, and the moon on the snow is brighter than the midday sun. Fixes like these are usually cheap (making a light that's already there do its job), but you'd never spot them in daytime screenshots, which are the only ones anyone takes.\n\n**In weather.** Each kind of weather set off next to the same spot without it. Rain didn't wet anything: ground and roofs stayed exactly as dry. A tropical storm looked like ordinary rain. And one dangerous storm showed nothing at all in the world, only a line of text, so you couldn't see it coming. That last one is a gameplay problem dressed up as an art one.\n\n**Effects.** Every effect was set off again and again and photographed at its peak, day and night, close up and from the game's camera. To catch effects in a still, the script played them at 0.4 speed. The kind of thing a pass like that turns up, in a fantasy game for example:\n\n* A spell's golden sparks turn green as they fade, because the fade drops the red first. Nobody notices in play, because sparks are fast, but it's in every fight. Hot things should cool towards dull red, then dark.\n* An arrow's trail is a hairline that vanishes against a bright sky at noon. At dusk it looks great, which is when someone last tested it.\n* A potion's glow is drawn unlit, so in a dark cave it shines brighter than the torch beside it.\n* Smoke from a chimney is a stack of hard grey balls.\n* A beacon fire on a hilltop is lovely close up and a single orange pixel from the game's camera, with no smoke and nothing lit around it. Nobody plays close up.\n\n**Every state, and the neighbours.** A reworked tree flashed back to its old look for about a second while it fell: bright green cubes. Check every state a thing goes through (built, damaged, falling, burning, far away). And an upgrade raises the bar for whatever stands next to it. Once the trees were rounded, the old cube bushes stood out more; once some animals had smooth skin, the stiff ones beside them showed. List the neighbours that now look worse.\n\n**Check models in the plainest look.** In the space game, one big ship's parts had a 15 m gap and its bridge floated above the hull. The stylised look's ink outlines hid it. The plain metal look showed it at once.\n\nWhich gave me my favourite rule from all of this: judge from where the player looks. Almost every close-up was fine. The problems were at the distance and the hour the game is actually played.\n\n# 8. Readable at a glance\n\nCoherent isn't enough if players can't tell things apart, and with crowds or fast fights that's a job of its own.\n\n**Tell kinds apart by shape, clothing and movement, not by a colour of their own.** In the survival game a guard wears a helmet and a vest, a trader an apron, a bandit a hood. Enemy types differ by build and gait: the fast one thin, the big one upright. A colour code fights the palette, and fails the colour-blind.\n\n**Give colours a job, and check them against what's behind them.** The space game's interface went cyan, and when I asked why, the AI admitted it had picked it first and found the reasons after. Still, good reasons: amber sat on top of amber clouds, green clashed with green lasers and green friends, and red against green is the commonest colour blindness. The rule we wrote down: if the sky changes, look at the HUD again. Friend and foe differ by shape as well as colour, a test fails any palette where red and green collapse for a colour-blind player, and the smallest text is 11 px at 1080p.\n\n**Versions by distance, measured.** Close up a 27,000-triangle person, out to 25 m a 3,000-triangle one, beyond that a 300-triangle figure a few pixels tall. 300 enemies on screen cost under half a millisecond on the real card. Fine detail fades out before it gets smaller than a pixel, so nothing shimmers in the distance.\n\n# 9. Better art can't cost the frame rate\n\nI told the AI plainly: I want better art, but not at the cost of the game running slow. In practice:\n\n* Every look change reports its cost before and after, worst frames included, measured on the real graphics card, not the preview browser's integrated chip.\n* The heavier effects follow the quality setting the game already has: full on the top setting, half on the middle, none on the lowest. Thick smoke from a burning building more than doubled the worst GPU frame when it filled the screen; on the middle setting it's half that, and on the lowest it isn't there.\n* The ground fills most of the screen, so anything computed per pixel on it is paid almost everywhere. Cheap material, noise read from a small texture, never worked out per pixel.\n* Wear painted into vertex colours doesn't show on big flat faces (a box's face only has four corners), so a long wall came out one even colour. Big faces need a material that wears in the shader; small pieces can keep the cheap way.\n* Bake textures to files instead of painting them at every start, with a check that the files still match the code.\n* Drop what's too small to matter. One rework left out the far-away rooftop machinery for cost.\n* Give the look a budget with a running total. The survival game's realism pass could cost at most 1 ms a stage and 4 ms in all; six stages came to 2.8 ms. The lowest setting had to be the old picture exactly, with a bench proving it cost nothing, and the middle one had to stay within 1 ms on a laptop's built-in graphics. Every stage was shown from the same six views (a street at noon, dusk, night by a lamp, a forest edge, indoors, a storm) plus a person close up.\n* Measure before settling for a cheap stand-in. Enemies there started as boxes, then flat cards. Measured, 300 animated bodies cost about the same as 300 boxes. The cheap trick paid off somewhere else: far trees as flat cards took a forest from 736k to 332k triangles, 1.3–1.5 ms a frame faster.\n* Realism can come from light, air and surface rather than photo textures. That pass added a film tone curve, a colour grade by hour and weather, longer shadows, darker corners, haze, sun shafts, wind in the grass, and relief from spare channels of a noise texture it already had. No new texture, and the shapes stayed chunky and low-poly.\n\nMost of the reworks I measured came out \"within the noise\". The few that didn't went behind the quality settings. Don't let the AI tell you something is free without a number.\n\n# 10. Help the AI see properly\n\nThe AI can only judge what it can render, and it trusts its own pictures. What made them worth trusting:\n\n**Highest detail, everything loaded.** A promo shot once had characters in their simplified far-away form and plain ground. Now every picture waits for everything to load, at top settings, and the AI looks for stand-ins at full size before using it.\n\n**Same camera, same hour, same settings.** Before and after should differ only by the change. Two picture jobs running at once gave me sheets with views that didn't match. One at a time.\n\n**Look at it big.** Crop hands, heads and the edges of new pieces at full size. Backlit figures were fine by me, as long as they didn't turn into black cut-outs.\n\n**Lock the look in the picture tool.** \"Why am I seeing squarish ships?\" A helper had shot its close-ups in a look I'd already rejected, because its profile still had that look saved. The photo step now forces the chosen look. And the first picture after a tool loads can be dark or catch the menu: wait for a real frame.\n\n**Measure before calling it a regression.** One faction's dark gunmetal ships came out pale grey-white. The paint was dark all along: a low sun behind them lit their big flat panels as a white sheen (the brightest 8% of one fighter at 195 out of 255). Older builds did the same. Matte paint for that faction alone brought it down to about 95, then it was checked under every mission's light.\n\n**It reads every picture before sending it.** And when a picture can't show the thing (an effect too small, a storm with nothing visible), it says so instead of sending it anyway.\n\n**Motion needs motion.** Slow an effect down to catch its peak in a still, but for anything that's really about how it moves (an animation, a streak across the sky), ask for a short video or go play it.\n\n# 11. Write the rulings down\n\nSame as the first guide, but for looks. Every decision goes into a looks file with the date and my own words, so the next session checks it before proposing anything. A few of the kind I mean:\n\n* The castle wall stays square. Don't propose an uneven one again.\n* No awnings, banners or clutter that serve no purpose: every piece needs a reason to be there.\n* Every rope ends on what it ties.\n* Judge new art in the game, next to the rest, never on a white sheet.\n* Creature colours stay close to the old ones.\n* Smooth stays smooth: no stiff jointed animals next to skinned ones.\n* Nothing bright or glossy. A test checks it.\n\nWithout these, a new session proposes the bent wall again next week. With them, the art direction gets more specific over time instead of drifting.\n\n# 12. Prompts that worked\n\n**The audit**\n\n>\"Photograph every building, prop and creature the same way: same angle per kind, framed by its own size, noon, highest settings, standing on its own ground. Contact sheets, a code per model. Rate each against the art direction as fits, borderline or misfit, with the smallest change that would fix it. Rank the misfits by how often they're on screen, mark the fixes that cover many at once, and say what each costs in frames and in old saves. Change nothing in the game.\"\n\n**One change**\n\n>\"Item 7, the tents. Build it behind a switch, off by default. Show me today, half way and full at full size: the game's camera, a low angle, and close-ups of the new parts. Give me the triangle count by part and the frame cost. Ask before making it the default.\"\n\n**A new pass**\n\n>\"Do a night pass: every point of interest at night, top settings, from the game's camera and from low. List what looks wrong or doesn't match between areas, ranked, with a fix for each. Change nothing.\"\n\n**Someone else's models**\n\n>\"Review this batch in our renderer, not in its own pictures: drawn one-sided as the game draws it, real sizes against the brief, colours measured as drawn against our palette, every state (held, dropped, damaged), both body types wherever it's worn or sat in. Count problems with a script over the whole map. Re-measure the frame cost, old against new, alternated. Report numbers and change nothing.\"\n\n# 13. A starter art direction doc\n\n    # <Game>: art direction\n    Pick from three directions first (what it's made of, the feel, references, for and against). Rules below are for\n    the one picked.\n    \n    \n    ## The idea in one paragraph\n    (What the world is made of and why, tied to the story. Who builds clean, who builds rough.)\n    \n    \n    ## Rules\n    1. Nothing from another era/genre. <old thing> becomes <new thing>.\n    2. One surface language: edge wear, dirt from the ground up, a material texture. No flat colour bigger than a crate.\n    3. Detail matched to <the most detailed thing>: three sizes of detail; no plain face over ~4 m.\n    4. A palette per area; one colour grade over all; faction colours worn, never pure.\n    5. Creatures: the same surface rule.\n    6. The ground shows what people did to it.\n    7. Planned (grids, straight) vs grown (from what was there; no rings, no mirrors).\n    8. Light and small things: <fire, lamps, water...>.\n    9. Readable: kinds told apart by shape first; each colour has a job, checked against the background.\n    10. Numbers a test checks: saturation under <x> as drawn; real sizes (<door>, <weapon>...).\n    \n    \n    ## Budget\n    <x> ms a stage, <y> in all, running total; lowest setting = today's picture exactly.\n    \n    \n    ## Kept as they are (don't \"improve\")\n    - <interface, icons, logo, characters...>\n    \n    \n    ## Rulings (date, my words)\n    - <date> <piece>: <decision>. \"<my words>\". Don't propose <x> again.\n\nThen the audit, ranked, and one change at a time.\n\nThat's it. Shorter than the last one, I promise. Happy to answer questions in the comments.",
+ "author": "Sirramza",
+ "score": 72,
+ "num_comments": 7,
+ "created_utc": 1796489837,
+ "image": "",
+ "over_18": false,
+ "media": [],
+ "video": false,
+ "link": "",
+ "permalink": "https://www.reddit.com/r/ClaudeGameDev/comments/1ydmh9r/",
+ "comments": [
+  {
+   "id": "19tomes4sxhid",
+   "author": "LunaGamingYTTV",
+   "score": 3,
+   "is_op": false,
+   "body": "Very well written, thank you. Could you please post a link to the first part? I would love to read it. Thank you.",
+   "replies": []
+  },
+  {
+   "id": "19toa121ap80y",
+   "author": "CroAtTheTop",
+   "score": 2,
+   "is_op": false,
+   "body": "Could you walk through how you made one building you were happy to ship, from the initial brief to what ended up in-game? I’ve spent 2–3 weeks iterating on a handful of buildings for an Unreal city sandbox and spent billions of tokens for subpar results, so I’m curious what you started with, what the AI generated, and what you had to fix by hand. Was the geometry generated in-engine or exported as a mesh? Roughly how many rounds did it take? A before/after or a snippet of the generator would be great if you can share one.",
+   "replies": []
+  },
+  {
+   "id": "19toacr90ayud",
+   "author": "The_Right_Trousers",
+   "score": -1,
+   "is_op": false,
+   "body": "I had a really hard time scanning past \"no hiding,\" and 1) I use Claude extensively for game dev, and 2) this is a topic I'm very interested in. (So I'm still reading!) I hope this kind of toddler-speak Claudism isn't finding its way into your game's prose.\n\n(And if I'm wrong, and this is a new idiom that's found its way to Reddit from TikTok or something, someone please tell me so I can start getting used to it.)\n\nEdit: Cool, bring on the downvotes. Do the Reddit thing. Sink a comment that looks anti-however-your-in-group-identifies, which was actually made by someone lacking the context that was in a whole-ass *other conversation*. God damn.\n\nOn the off chance someone wants to learn something from this tiny drama, here's an idea. AI has the same problems generating prose as it does any art asset: the output is average but weirdly uneven, and lacking intentionality and theory of mind. If used for translation into a language you're not immersed in, this will be invisible to you.",
+   "replies": []
+  }
+ ],
+ "ja": {
+  "title": "AIでゲームを作って学んだこと　第2回（アートディレクションと画の一貫性について）",
+  "context": "投稿者は「AIコーディングエージェント（Claudeなど）にコードを書かせてゲームを作る」方法についての長文ガイドの第2回。3Dモデルやテクスチャも画像生成AIで描いたものではなく、AIが書いたコードやシェーダーで作っており、見た目の一貫性をどう保つかという話。",
+  "tags": [
+   "テック",
+   "ゲーム"
+  ],
+  "body": "少し前に、AIコーディングエージェントでゲームを作る話について長いガイドを投稿した。今回はその続編で、アートの話だ。\n\n最近の数週間はほとんどこれに時間を使っていて、AI製のゲームについて一番よく言われるのはおそらく「キットバッシュ（既製パーツの寄せ集め）みたいに見える」という感想だ。大抵その通りなんだけどね。\n\n最初の記事を読んでいない人のために簡単に説明しておくと、僕は2004年から小さなスタジオ「Ramza Engine」(https://ramzaengine.com) でゲームを作っている。\n\nここ数ヶ月は、本業と並行してAIコーディングエージェントを使ったゲーム制作もパートタイムで行っている。僕が設計・プレイ・判断を担当し、AIがコードを書く。\n\nアートの面では、AIが作っているものを隠さずに言うとこうだ。\n\n・3Dモデルは、人物用に公開されたCC0ベースメッシュの上に、AIがコードで（形、ロフト、ノイズを使って）組み立てている。\n・テクスチャ、マテリアル、経年変化、空、エフェクトは、AIが書いたシェーダーとスクリプトによるものだ。\n\n・ストアがAI利用について尋ねてくる場合は、正直に答えている。\n\nつまりこれは、画像生成AIに「いい感じのコンセプトアートを出して」とプロンプトを打つ話じゃない。何ヶ月もかけて別々のセッションで作られた何百個ものパーツを、同じ世界のものに見せるという話だ。\n\nこのやり方は、アセットパックから持ってきた素材でも同じようにうまくいくはずだ。そもそもキットバッシュっぽい見た目は、そこから生まれるものだからね。\n\nこの教訓は、ジャンルの異なる僕のいくつかのゲームから得たものだ。見た目は違っても、やってしまう失敗はだいたい同じだった。\n\n# 短くまとめると\n\n1. 外部の人に「どこがダメか」を指摘してもらい、それを信じること。\n\n2. 何かを直す前にアートディレクションを書くこと。選べる方向性をいくつか用意し、選んだ方向性のルールを決め、すでに合っているものの一覧も作る。\n\n3. 全部を同じやり方で撮影した画像を使い、そのルールと見比べて監査する。そして、ミスマッチなものを「どれだけ画面に映る頻度が高いか」で順位付けする。\n\n4. 一度に1つずつ直す。スイッチの裏に隠し、フルサイズのビフォーアフター画像を見せる。\nあなたがgoと言ったら進める。\n5. 中間案も頼むこと。僕は「半分くらい」を選ぶことが一番多い。\n\n6. 夜、悪天候、全レベル、エフェクトについても見直すこと。\nそれぞれのチェックで、他では見つからなかった問題が見つかった。\n7. 見た目の向上がフレームレートを犠牲にしてはいけない。\n\nすべての変更にはコストが報告され、負荷の高いものは画質設定に従う。\n8.\n\n見た目に関する判断はすべて書き残すこと。「いや、今のままでいい」という判断も含めて。\n9.\n\nアセットパックのアイテムも、他のAIが作ったモデルも、すべて自分の世界観に合わせて作り直し、自分のレンダラーで確認すること。作った側の画像を信用してはいけない。\n10.\n\n見分けるときはまず形で区別すること。色には役割を持たせ、背景と見比べてチェックすること。\n\n# 1. AIが作ったゲームが「切り貼り」に見える理由\n\nここまで、AI製ゲームのトレーラーをたくさん見てきたが、ほとんどで同じことが目につく。パーツ単体は悪くないのに、全体で一つの考えを共有していない。\n\nいくつかの別々のゲームの一部を切り出して貼り合わせたように見える。何本かをフレームごとに見ていくと、同じ「サイン」が何度も出てくる。\n\n・時代やジャンルが違うパーツが並んでいる。それぞれ別のセッションで「壁（または井戸、ランプ）ってどんな見た目？」と聞かれ、一番ありふれた答えが返ってきたからだ。\n\n・ものすごく精細なキャラクターのすぐ隣に、ただの箱やツルツルの玩具っぽい動物が立っている。\n・一部の表面は汚れて使い古されているのに、他は単色でツルツルのまま。\n\n・空に浮かぶものの一つはシャープなのに、もう一つはボケている。\n・あちこちに鮮やかで彩度の高い色が、使い込まれていない玩具みたいな感じで置かれている。\n\nこれはAIがアートで陥りがちな既定の失敗だと思うし、なぜそうなるかを見ておくと役に立つ。各セッションはゼロから始まり、書き留めたこと以外は何も覚えていない。\n\n何かを頼むと、AIはその「一般的な版」を作る。だいたい思っているより明るくきれいに。そして各パーツは単体で、きれいに枠に収めて、正午の光で判断される。\n\n人間だろうとAIだろうと、誰かの仕事にしない限り、全体像を見ている人なんていない。\n\nパーツを1個ずつ直すのも助けにならない。目標がなければ、修正はいつも新しい当てずっぽうになるだけだ。\n\n# 2. まずアートディレクションを書く\n\nあるゲームでは、モデルに一切触れる前に、AIにアートディレクションを書かせた。ムードボードじゃない。物事を照らし合わせてチェックできる、ルール付きの短い文書だ。\n\nそこでは最初に3つの方向性候補が示された。それぞれに「何でできているか」「世界がどう感じられるべきか」、参考作品（映画、ゲーム、実在の場所）がいくつか、そして賛成意見と反対意見が1つずつ書かれていた。\n\n僕はその中から1つを選び、以降のルールはその選んだ方向性に合わせて書かれた。この「3つから選ぶ」ステップは本当にお勧めだ。\n\n僕の好みは、ゼロから説明するより「これだ、あれじゃない」と言う方がずっと簡単なんだ。\n\n方向性は「見た目がかっこいいから」ではなく、ゲーム自体のストーリーから生まれるべきだ。例えば、古い帝国が滅び、丘の部族がその廃墟に移り住んだファンタジーゲームだとしよう。\n\nその場合、帝国が建てたものはすべて切石造りで、正確で左右対称、色褪せてはいるがまだ立っている。一方、部族が付け加えたものはすべて木材と皮と縄で、歪んでいて隙間に継ぎ当てされている。\n\nこうした一つの決定は、どんなテクスチャよりも一貫性に効く。なぜならすべてのパーツに「これはどちら側のものか」という明確な答えが与えられるからだ。プレイヤーも、誰がその場所を作ったのか、今誰が支配しているのかを一目で分かる。\n\n一番効果があったルールを、一般化して挙げる。\n\n・**別の時代のものを持ち込まない。** 僕の場合、それは「中世風は一切なし」ということだった。銃眼付きの壁、小さな屋根とバケツが付いた絵本みたいな井戸、木の柱に吊るされたランタンはなし。\n\nそのルールには、それぞれの代わりになるものも書いてある（壁は防爆壁、塔はサーチライト付きの鋼鉄マストに、水はポンプから出す、など）。あなたのリストは違う内容になるだろうが、きっと何かはあるはずだ。\n\n・**表面の言語を一つにする。** すべての表面は同じ3つの要素を同じ強さで持つ。縁の摩耗、地面から立ち上がる汚れ、素材のテクスチャ（毛穴、パネルライン、織り目）。木箱より大きいものに、模様のない単色面はなし。\n\n・**画面上で一番精細なものにディテールを合わせる。** 僕の場合それはキャラクターだ。だから他のすべてはそのキャラクターと見比べて読まれることになる。\n\n建物には最低3段階のディテールを持たせる。大きな形、パーツ（ドア、窓、通気口）、そして小さな装飾（パイプ、ケーブル、看板、ドア脇の木箱）。4m以上続く無地の壁はなし。\n\n・**エリアごとに配色を、全体に一つのグレードを。** 各レベルは独自の色を保つが、一つの共通カラーグレード（持ち上げたシャドウ、わずかに抑えた彩度）を全体にかけ、レベル間が一つのゲームに感じられるようにする。勢力ごとの色は常に使い込まれた感じにし、純色は使わない。\n\n・**クリーチャーも建物と同じ表面ルールに従う。** キャラクターと同じレベルの毛皮や皮膚のディテール、腹側は暗く、脚には埃。大きな個体ほどディテールを多くする。戦闘中に画面を占める面積が大きいからだ。\n\n・**空にあるものはどこでも同じ描き方にする。** 同じものが2箇所に出てくるなら、同じモデルを2つのサイズで使う。片方はシャープ、片方はボケている、というのはダメだ。\n\n・**地面には人がそこで何をしたかが表れる。** 足跡、擦り跡、踏み慣らされた道、焚き火の周りの黒ずんだ地面。ただ岩を散らしただけでは「何もない」ように見える。\n\n・**計画的に作られたか、自然に生まれたか。** 計画して作る者は格子状・直線状に建てる。それが彼らの個性だ。それ以外のものはすでにあったもの（道、水、崖）から、不均一な角度と間隔で成長する。\n\n自然に生まれた場所には、輪や鏡像対称があってはいけない。ゴブリンの野営地で、すべてのテントが完璧な円を描いていると想像してみてほしい。上から見れば「コードで配置された」感がまる出しだ。\n\n・**火は火らしく。** 柔らかく、揺らめき、光を放つように。べったりした黄色い円錐は絶対にダメ。\n\n同じくらい重要なのが、**「今のままにしておくリスト」**だ。インターフェース、アイコン、ロゴ、キャラクターの体型と装備など、すでにうまくいっているもの全部。これがないと、やる気満々のエージェントが気に入っているパーツまで「改善」してしまい、元に戻すのに1週間かかることになる。\n\n**ルールを数値化して、テストする。** サバイバルゲームでは、「鮮やかすぎる・ツヤツヤすぎるのはダメ」というルールを、「彩度が一定の値を超えるモデルの色は不合格」というテストに変換した。色は、ライティングを通して描画された後の値で測る。ファイルに書かれた数値ではない。\n\n新しい服の一群は、仕様書上では合格だったのに、実際にはゲームの彩度の2倍以上、画面上ではほぼ真っ白になっていた。\n\n実際のサイズも同じように仕様書に入れる（ピストルは約20cm、ドアは2m、など）。AIは平気でスパークプラグを実寸の2倍の大きさに作ってしまうからだ。\n\n**参考資料と、名前を挙げたゲームが違う方向を指すこともある。** このスペースシューティングの見た目は、あるゲームのスクリーンショット集から作られていたが、デザイン文書では別の3本のゲームをインスピレーション元として挙げていた。\n\n何度かやり取りした後、僕はAIに率直に「僕たちの船は、名前を挙げたゲームの船に似ているか？」と聞いた。AIは正直に「いいえ、僕たちは別物を作ってしまっています」と答えた。インクの輪郭線と帯状の光はスクリーンショットから来たもので、僕たちの形はそれらのどれよりも角ばっていた、と。\n\nその同じ日、僕が実際に求めていたものに近い、プレーンな金属仕上げの試作が選ばれた。この質問は早めにしておくべきだ。\n\n参考資料は少数ではなく全部見せること。「空が描き込みすぎだ」と言ったとき、最初の修正はほぼ真っ黒になった。\n\n26枚のスクリーンショット全部をコンタクトシート（一覧表）にしてみると、AIはその空間が「決して真っ黒ではなく、星でいっぱいの深いネイビー」だと分かり、ちょうど中間に落ち着いた。\n\nAIは何かを描く前に、その見た目を作り出している要素を自分の言葉で書き出した。これにより、「あれみたいに作って」以外に議論できるものができた。参考資料はあくまで雰囲気のためのもので、そのままトレースされることはない。\n\n**プレースホルダーの上にコンテンツを作る前に、見た目を固めること。** スペースゲームのミッション作成が半分進んだところで、僕は船やエフェクト、インターフェースを先に直すべきじゃないかと聞いた。\n\n答えはYesだった。グレーの箱で作ったミッションは二度作ることになるし、プレースホルダーでのプレイテストは結局プレースホルダー自体を評価することになる。僕たちは順番を入れ替えた。見た目→船→エフェクト→インターフェース→サウンドの順に。\n\n# 3. 監査：すべてを同じ方法で撮影する\n\n次に、AIはゲーム内のすべてのモデルを同じ方法で撮影した。種類ごとに同じ4分の3アングルから、それぞれのサイズに合わせてフレーミングし、正午の光で、最高画質設定で、実際に立っている地面の上に立たせて。\n\nカテゴリごとのコンタクトシートには、モデル1つにつき1つの小さなタイル画像とコードが並ぶ。そして、興味を引く地点はすべて真上から撮影し、ゲーム自体の配置リストから描いた平面図と並べて確認した。\n\n各モデルはルールに照らして「合格」「ボーダーライン」「不合格」として評価され、直すとしたら最小限で済む変更内容も書かれた。だいたい60%が合格、30%がボーダーライン（方向性は合っているが、単調すぎる、明るすぎる、滑らかすぎる）、10%が不合格だった。\n\n問題は固まって出てきたので、これは良いニュースだった。主に、僕が一番最初に作ったエリア（まだルールがなかった頃）、動物の皮膚、そしてレイアウトに集中していた。\n\nそのリストが押し潰されそうな量にならず使えるものになったのには、2つの要因があった。\n\n**「どれだけ画面に出るか」で順位をつける。** あるファンタジーゲームでは、どの村の広場の石畳も常に目に入る。一方、あるダンジョンの一室で合っていない燭台は、ほとんど見られない。\n\nだから、どこにでもある地味なものの方が、誰も通らない立派な像より優先度が高い。僕自身の第1位もそういう地味なもので、順位付けされるまではアートの問題だとすら思っていなかった。\n\n**共通で直せる箇所に印をつける。** 全動物共通の毛皮マテリアル1つ、明るすぎるマテリアル全部に対する1つの色調補正。1つの変更で30個のアイテムが直るなら、それを最初にやる。\n\nそのリストには、見た目以外にかかるコストも書かれていた。フレームレートへの影響や、古いセーブデータに影響するかどうかなど。僕のゲームでは背景のオブジェクトを動かすのは無料だが、セーブされた家具が中にある建物を動かすのはそうではない。\n\n「家を全部移動させて」と安易に同意する前に、それを知っておく方がいい。\n\n# 4. 一度に1つだけ変える。進めるかはあなたが決める\n\nリストのアイテムはすべて、それぞれ独立した試作になった。デフォルトでオフのスイッチの裏に作り、僕にビフォーアフター画像として見せ、僕が「進めて」と言った後にだけ正式バージョンとして出荷される。順位順に、AIが作る前に毎回確認を求めてくる。\n\n遅いけれど、僕が見ていないものが入ることはなかった。\n\n画像について学んだこと。\n\n**フルサイズで、複数のアングルから。** シート上のサムネイルだけでは不十分だ。欲しいのは、ゲーム自体のカメラから撮ったフル解像度（1920×1080）の画像、低いアングルからの画像、そして新しい部分のクローズアップだ。\n\n細かい欠陥はそこにある。市場の屋台の角で、縄が空中で途切れていたことがあった。AIの報告には一言もなかったが、画像を見て気づいたんだ。\n\n**3つの列：今のまま、半分、フル。** この記事から1つだけ持って帰るなら、これにしてほしい。AIはやりすぎるか、やり足りないかのどちらかになりがちで、真ん中の列があれば1回のやり取りで判断できる。\n\n地面、レイアウト、色については「半分」を選んだ。色については、「フル」にすると、ある勢力を象徴する青色が薄れてしまった。\n\n**コストは先に出す。** ある改修で、ほぼ同じブロックが何千個も並ぶ都市の三角形数が20%増えた。「20%って多すぎない？」と聞くと、見た目を変えずにその半分まで減らしたバージョンが返ってきた。\n\n今では、どの変更も選ぶ前にパーツごとの三角形数とフレームコストを提示してくる。\n\n**本当に選択肢がある場合は、実際の選択肢を出させる。** 2つの見た目（屋根の2種類）がどちらも良かったときは、両方を並べて見せてもらい、「両方のミックス」を選んだ。\n\n単純に今のままが気に入っていたときは、そう言った（「変えなくていい、今のが好き」）。それはルール集に書き込まれ、二度と提案されないようになった。\n\n**見た目をダイヤルに分解する。** スペースゲームの最初の試作は、丸ごと3つの方向性だった。後で、空、エフェクト、船体の表面、シェーディング、最終的な色調補正など、各パーツがそれぞれ独立したダイヤルになった。\n\nこれで答えるのが楽になった。「ミックスを見せて」と言えば新しいミックスが出てきて、「もっとネオンを抑えて」と言えば一つのダイヤルを下げてくれる。ある見た目の船は好きだけど爆発と空は気に入らない、というときは、もう一方の見た目の世界をベースに、船だけそのまま残してくれた。\n\n違いがないものは間引くこと。船の見た目がほぼ同じになった2案は、2つの選択肢として提示する価値がなかった。\n\n**AIに任せて走らせるタイミングを知る。** あるエリアでは「止まらずに全部やって」と言い、それでうまくいったが、結果として一度に十数件の変更を見ることになった。プレイヤーが一番よく見る場所については、1つずつ待つ方が価値があった。\n\n# 5. アセットパックと、他のAIが作ったモデル\n\nサバイバルゲームは主に無料のアセットパック（車両、動物、服）と、別のAIツールが作ったモデル群から作られている。どちらも同じ扱いが必要だ。\n\n**パックのアセットはすべて自分の見た目に作り直す。そのまま入れてはいけない。** ダウンロードしたモデルをそのまま使わずに変換した理由を聞くと、答えはこうだった。清潔でツヤのある、テクスチャの効いた新品の車や元気な農場動物は、崩壊しかけの世界ではシールのように浮いて見える、というものだった。\n\n変換ツールは、元のテクスチャをゲーム自体のパレットの色に置き換え、見えない内部を削り（6万〜7万三角形のピックアップトラックが約1,200個になり、遠景用バージョンも作る）、ツールの中で一度だけ経年変化を加える。下回りには低めの錆、焼けた車体には煤、といった感じに。\n\n服は布のテクスチャをそのまま残しつつ、トーンを均一にして、ゲームの使い込まれた色合いに染め直す。\n\n**作り手自身の画像や主張をそのまま信じない。** パックでも、他のAIでも、自分のAIでも同じだ。もう一方のAIはすべてを両面描画していて、それが裏返ったタイヤを隠していた。ゲームの方は片面しか描かないので、ゲーム内では中が空洞のように見えてしまった。\n\nそのAIの報告書には「重なった面はない」と書かれていたが、実際には20個の形のうち11個にそれがあった。「新しい」服のうち4点は、すでに持っていたパーツをコピーしたものだった。\n\n座席は男性体型にしか合っておらず、女性キャラは5〜18cm沈み込んでいた。フレーム処理時間の数値も、新旧を交互に切り替えながら再測定した。\n\nすべてを、数を数えるスクリプトを使って、自分のレンダラーで確認すること。\n\n**画像数枚ではなく、マップ全体で数える。** スクリプトを使うと、3つの異なるシード値で、60台の町の車のうち15〜24台が地面に部分的に埋まっていることが分かった。作り手自身の画像でも見て分かる状態だったのに、誰も何も言っていなかった。\n\n同じ種類のチェックで、他のホイールの半分のサイズしかないタイヤも見つかった。\n\n**実績のある無料素材が存在するなら、自作をやめる。** スペースゲームでAI自身が作った顔は、僕の別のゲーム（公開されたCC0ベースを使っている）の顔と比べると硬くて仮面っぽかった。AI自身も、自分のビルダーにこれ以上手を入れてもすぐにはその差は埋まらないだろう、と言っていた。\n\n動物も同様だった。ゼロから作ったものは脚が塊のようで玩具っぽい見た目になり、CC0のアニメーション付きパックは見た目でも、手作りのどれよりも何倍も速く動作する点でも勝っていた。各ファイルのライセンス表記は必ず読むこと。\n\n**どんなものも版は1つだけにする。** あるものが1つの場所（持っているとき、落ちているとき、メニュー内）でどう見えるかは、どこでも同じであるべきだ。本物からズレていく、二番目の「より綺麗な」バージョンを持たせてはいけない。\n\n# 6. 嘘っぽく見えるもの\n\nこれらは何度も出てきた問題だ。いくつかは単に僕の好みだが、ほとんどはプレイヤーが理由を言葉にできなくても感じ取ってしまうものだ。\n\n**鮮やかで、彩度が高く、ツヤツヤしている**ものはアニメっぽく、あるいはAIっぽく見える。抑えられて、使い古された感じは「実在する場所」に見える。\n\n**完璧すぎる幾何形状**：円、輪、鏡像対称、プラス記号、均等な間隔の並び。実在の場所は、既にあったものから育っていく。\n\n道も同じだ。最初の試作では、すべてのドアから中央へ一直線に道を伸ばして、嘘っぽい星型の放射状パターンになってしまった。各ドアを最も近い道につなぐようにしたら直った。\n\n**「上に乗せただけ」で一部になっていないもの。** 地面に散らした板で作った霜は、タイルのように見えた（「本物の氷じゃなく、四角いパッチみたいに見える」）。地面自体のシェーダーに描き込んだ霜は本物らしく見えた。\n\n**何の役にも立たない装飾。** 村の広場に張られた市場の日除けを想像してほしい。下に屋台が一つもない。それは何も陰を作らず、何も売っておらず、遠くから見て広場を賑やかに見せるだけだ。すべてのパーツには、そこにある理由が必要だ。\n\n**どこからともなく現れる経年変化、あるいは目の前で変わってしまう経年変化。** サバイバルゲームでは、町の荒廃具合はその町自身の記録（空き家の数とその期間）から来ている。雑草、瓦礫、色褪せた塗装などだ。\n\nそれはそのマップ部分が読み込まれる時に一度だけ読み取られるので、見ている間に町が変化することはない。弾痕や血痕は数分かけて消えていく。\n\n**描き込むべきところを後付けの立体で済ませてしまう。** スペースシップを参考資料に近づけるため、AIは船体表面に小さな機械部品の箱をたくさん散りばめた。僕は「水疱瘡みたいに見える」と言った。\n\n僕たちが目指していた雰囲気のゲームたちは、そのディテールをテクスチャに描き込んでいた。それなのに僕たちは立体として追加し続けていたんだ。全部取り除いたら、大きな戦闘シーンの負荷も軽くなった。\n\n**結び目のない端。** ロープ、ケーブル、ストラップはすべて、それが結びつく先で終わるようにする。曲面に付いた小さな付属パーツは、面から浮いて見えがちなので、近くでよく確認すること。\n\n**別のものに見えてしまう形。** 丸い砂袋はパン（ロールパン）に見えた（平らな箱型にしたら直った）。墓標が、そうであってはいけないのに十字架に見えてしまった。\n\nある廃墟は「廃墟らしく」見えるほど壊れていなかったので、「もっと壊して」と頼んだ。頭蓋骨の形にぴったり沿ったシェルとして作られたヘルメットは「変な帽子みたい」に見えた。ヘルメットには頭から離れた独自の硬い形と、縁（リム）が必要だ。\n\n折り畳まれた毛皮のコートは丸めた丸太に見えた。フレームごとにポーズを取る動物は、お辞儀しているように見えた。\n\n**プレイヤーが既に気に入っているものを失うこと。** 動物の毛皮がより精細になったとき、僕は色を元の色に近づけてほしいと何度も頼んだ（「もっと暗く」「もっと赤みを」）。ディテールは良くなったが、アイデンティティは変わらないようにした。\n\n**白背景でアートを判断すること。** 画像生成AIが作った2Dアートの一群を試してみた。白いレビューシート上では素晴らしく見えた。\n\n実際のゲームの中で、他の全部と並べると「別のゲームから来た」ような感じになった。明るすぎて、きれいすぎたんだ。アートは、プレイヤーが実際に見る場所で、すでにあるものと並べて判断すること。\n\n# 7. もう一度見直す：夜、悪天候、あらゆる場所、そしてエフェクト\n\nメインのリストが終わったとき、僕はもう終わったと思った。だが違った。新しい種類のチェックをするたびに、それぞれ別の問題が見つかり、どれも正午の画像には出てこなかったものだった。\n\n**レベルをまたいで。** プレイヤーが建てられる部材はすべて、最初のエリアの見た目をしていた。緑の谷から来たオーク材の梁と茅葺き屋根を想像してほしい。そこでは完璧だが、砂漠のレベルでは最初のエリアからコピペしたように見え、草も生えない場所で茅葺きなんて意味が通らない。\n\n各エリアは同じ部材に、同じ輪郭を保ったまま、それぞれ独自の見た目を与える。まずマテリアルと色の切り替えを行う。これは安いからだ。新しい形が必要になるのは、切り替えだけでは対応できない場合だけだ。\n\n誰にも気づかれずに至る所で再利用されている小さなものについても同じだった。\n\n**夜に。** すべての注目地点を、ゲームのカメラから夜に見てみる。\n\n例えばファンタジーゲームなら、城壁の松明は光っているのに周囲の何も照らしていなかったり、森の道が真っ暗になって道が見えなかったり、雪に反射する月光が真昼の太陽より明るかったり、といった感じだ。\n\nこういった修正はたいてい安く済む（すでにある光源に仕事をさせるだけだ）が、昼間のスクリーンショット（みんなが撮るのはそれだけ）では絶対に気づけない。\n\n**天候の中で。** それぞれの天候を、同じ場所の「天候なし」の状態と並べて発生させてみた。雨は何も濡らしていなかった。地面も屋根も、完全に乾いたままだった。\n\n熱帯の嵐が、普通の雨にしか見えなかった。そしてある危険な嵐は、世界の中に何の表示もなく、テキストの一行だけが出ていたので、近づいてくるのが見えなかった。\n\nその最後の例は、アートの問題に見えかけたゲームプレイの問題だ。\n\n**エフェクト。** すべてのエフェクトを何度も発動させ、その頂点（最も見栄えがする瞬間）を昼と夜、近距離とゲームのカメラ視点の両方で撮影した。静止画でエフェクトを捉えるため、スクリプトは0.4倍速で再生した。\n\nこうしたチェックで見つかる類の問題を、例えばファンタジーゲームで挙げると：\n\n・魔法の金色の火花は、消える際に緑色になってしまう。フェードの処理が赤を先に落としてしまうからだ。プレイ中は火花が速いので誰も気づかないが、すべての戦闘でそれが起きている。\n\n熱いものは暗い赤へ、そして暗闇へ冷えていくべきだ。\n・矢の軌跡は細い線で、正午の明るい空では消えてしまう。\n\n夕暮れ時にはいい感じに見える。それは誰かが最後にテストしたのがその時間帯だったからだ。\n・ポーションの光は「照らされていない」状態で描かれているため、暗い洞窟の中では隣の松明より明るく輝いてしまう。\n\n・煙突から出る煙は、硬いグレーの球を積み重ねたものになっている。\n・丘の上の狼煙は、近くで見るととても綺麗だが、ゲームのカメラからは単一のオレンジ色のピクセルで、煙もなく、周りに何も照らされていない。\n\n誰も近くでプレイしていないんだ。\n\n**すべての状態と、隣接物。** 作り直した木は、倒れる最中の約1秒間、元の見た目（明るい緑の立方体）に戻ってしまった。あるものが通る状態（建設中、損傷、倒壊中、炎上中、遠景）はすべて確認すること。\n\nそして、何かをアップグレードすると、その隣にあるものの水準も上がってしまう。木が丸く滑らかになると、古い立方体の低木がより目立つようになった。一部の動物の皮膚が滑らかになると、硬い動きの動物がより目についた。\n\nこうして見劣りするようになった「隣接物」をリストアップすること。\n\n**最もプレーンな見た目でモデルを確認する。** スペースゲームでは、ある大型船のパーツ同士に15mの隙間があり、艦橋が船体から浮いていた。スタイライズされた見た目では、インクの輪郭線がそれを隠していた。\n\nプレーンな金属の見た目にすると、それが一目で分かった。\n\nこれが、今回の経験から得た僕の一番好きなルールにつながった。「プレイヤーが見る場所から判断すること」。クローズアップのほとんどは問題なかった。\n\n問題は、実際にゲームがプレイされる距離と時間帯にあった。\n\n# 8. 一目で見分けられること\n\n一貫性があるだけでは足りない。プレイヤーがものを見分けられないなら意味がないし、人が集まる場面や速い戦闘ではそれ自体が一つの仕事になる。\n\n**種類を、専用の色ではなく形・服・動きで見分けさせる。** サバイバルゲームでは、衛兵はヘルメットとベストを、商人はエプロンを、盗賊はフードを身につけている。敵のタイプは体格と足取りで違いが出る。速いタイプは細身、大きいタイプは直立している。\n\n色による区別はパレット（配色）と競合するし、色覚異常の人には通じない。\n\n**色には役割を持たせ、背景と比べてチェックする。** スペースゲームのインターフェースはシアン色になった。なぜかと聞くと、AIは「先に色を選んで、後から理由をつけた」と認めた。\n\nそれでも理由自体は良いものだった。アンバー色は、アンバー色の雲の上では見えにくい。緑色は、緑色のレーザーや緑色の味方キャラとぶつかる。そして赤と緑の組み合わせは、最も一般的な色覚異常のパターンだ。僕たちが書き留めたルールはこうだ。「空の色が変わったら、HUD（表示画面）も見直すこと」。\n\n味方と敵は色だけでなく形でも区別される。テストでは、色覚異常のプレイヤーにとって赤と緑が同化してしまう配色はすべて不合格になり、最小のテキストサイズは1080p表示で11pxとされた。\n\n**距離に応じたバージョンを、数値で管理する。** 近距離では27,000三角形のキャラクター、25m先までは3,000三角形、それより遠くは数ピクセルの300三角形の人影になる。画面上に300人の敵がいても、実機のグラフィックボードで0.5ミリ秒未満のコストしかかからない。\n\n細かいディテールは、1ピクセルより小さくなる前に消えるようにしてあるので、遠くでチラつくことはない。\n\n# 9. よりいいアートはフレームレートを犠牲にしてはいけない\n\n僕はAIにはっきり言った。「アートを良くしたいが、そのせいでゲームが遅くなるのは困る」。実際にはこうなった。\n\n・見た目の変更はすべて、変更前後のコスト（最悪のフレームも含めて）を、プレビューブラウザの内蔵チップではなく、実際のグラフィックボードで測って報告する。\n\n・重いエフェクトは、ゲームに既にある画質設定に従う。最高設定ではフル、中設定では半分、最低設定ではなし、という具合だ。\n\n燃える建物から出る濃い煙は、画面を覆うと最悪時のGPUフレーム負荷を2倍以上にしていた。中設定ではその半分、最低設定では表示されない。\n\n・地面は画面の大部分を占めるので、そこでピクセルごとに計算される処理は、ほぼどこでも負荷として発生する。安いマテリアル（小さなテクスチャから読み取るノイズ）は、決してピクセルごとに計算しない。\n\n・頂点カラーに描き込んだ経年変化は、大きな平らな面（箱の面には角が4つしかない）では見えない。だから長い壁が一様な単色に見えてしまった。大きな面には、シェーダー内で劣化表現をするマテリアルが必要で、小さいパーツは安価な方法のままでいい。\n\n・テクスチャは起動ごとに描くのではなく、ファイルに焼き付ける（ベイクする）。ファイルがコードと一致しているかのチェックも行う。\n・取るに足らないほど小さいものは省く。\n\nあるリワークでは、コストの関係で遠くの屋上の機械類を省いた。\n・見た目にも予算を与え、合計を常に把握する。\n\nサバイバルゲームのリアリズム強化パスは、1段階あたり最大1ミリ秒、合計で4ミリ秒までというコスト制限があった。6段階合計で2.8ミリ秒に収まった。最低設定は今の見た目と完全に同じでなければならず、それがコスト0であることをベンチマークで証明する必要があった。中設定はノートPCの内蔵グラフィックで1ミリ秒以内に収める必要があった。\n\n各段階は、同じ6つの視点（正午の通り、夕暮れ、ランプのそばの夜、森の端、屋内、嵐）とキャラクターのクローズアップから確認された。\n・安い代替案に決める前に、必ず計測する。\n\nそこの敵は最初は箱、次は平らなカードとして始まった。実際に計測すると、300体のアニメーション付きキャラクターは、300個の箱とほぼ同じコストだった。\n\n一方で、別の場所では安い手法が効果を発揮した。遠くの木を平らなカードにすることで、森全体が736,000三角形から332,000三角形に減り、1フレームあたり1.3〜1.5ミリ秒速くなった。\n・リアリズムは、写真のようなテクスチャよりも光・空気・表面から生み出せる。\n\nそのパスでは、フィルム調のトーンカーブ、時間帯や天候に応じた色調補正、より長い影、暗めのコーナー、かすみ、太陽の光の筋、草の揺れ、そしてすでに持っていたノイズテクスチャの余った色チャンネルから得た凹凸表現を追加した。\n\n新しいテクスチャは一切使わず、形はそのままどっしりとした低ポリゴンのままだった。\n\n測定したリワークの大半は「誤差の範囲内」だった。そうでなかったものだけが画質設定の裏に回された。\n\nAIに、数値の裏付けなしで「これは無料（コストなし）」と言わせてはいけない。\n\n# 10. AIにきちんと「見させる」ための工夫\n\nAIは自分がレンダリングできるものしか判断できず、自分が撮った画像を信用する。それらの画像を信頼できるものにするためにやったことは次の通り。\n\n**最高のディテールで、すべて読み込んだ状態で。** あるプロモーション画像では、キャラクターが簡易版の遠景モデルのまま、地面もただの平面だったことがあった。今では、どの画像もすべてが読み込まれるまで待ち、最高設定で撮影する。使う前に、AIはフルサイズでそれが仮モデルでないか確認する。\n\n**同じカメラ、同じ時間帯、同じ設定で。** ビフォーとアフターは、その変更部分だけが違うようにする。2つの撮影ジョブを同時に走らせたとき、視点が一致しないシートができてしまった。\n\n一度に1つずつ。\n\n**大きく見ること。** 手、頭、新しいパーツの端などをフルサイズでクロップして見ること。逆光のキャラクターは、黒い切り抜きみたいに見えない限り、僕は構わなかった。\n\n**撮影ツール側で見た目を固定する。** 「なんで角ばった船が見えるんだ？」。ある補助ツールが、僕が既に却下した見た目でクローズアップを撮っていた。そのツールの設定プロファイルに、その見た目がまだ保存されていたからだ。\n\n今では撮影ステップが、選ばれた見た目を強制するようになっている。そして、ツールが読み込まれた直後の最初の画像は暗かったり、メニューを写し込んでしまうことがある。本物のフレームが出るまで待つこと。\n\n**「劣化した」と判断する前に計測する。** ある勢力の暗いガンメタル色の船が、妙に薄い灰白色で出てきた。実際には塗装はずっと暗いままだった。背後からの低い太陽が、船の大きな平らなパネルを白く光らせていたからだ（ある戦闘機の最も明るい箇所は255段階中195、上位8%に相当する明るさだった）。\n\n古いビルドでも同じ現象が起きていた。その勢力だけマット塗装にすることで、明るさを約95まで下げ、その後すべてのミッションの照明条件下で確認した。\n\n**送信する前に、毎回画像を「読んで」確認する。** そして、画像がそのもの（小さすぎるエフェクトや、何も見えない嵐など）を示せていない場合は、そのまま送らずに「見せられない」と報告する。\n\n**動きには動きが必要。** 静止画でピークを捉えるためにエフェクトをスローにするのはいいが、本当に「動き方」が重要なもの（アニメーション、空を横切る光の筋など）については、短い動画を頼むか、実際にプレイして確認すること。\n\n# 11. 判断内容を書き残す\n\n最初のガイドと同じだが、今回は見た目についての話だ。すべての判断は日付と自分の言葉と共に「見た目ファイル」に記録され、次のセッションは何かを提案する前にそれを確認する。\n\n僕が言いたい種類の例をいくつか挙げる。\n\n・城壁は四角いままにする。二度と不均一な形を提案しないこと。\n\n・目的のない日除け、垂れ幕、ガラクタは置かない。すべてのパーツには、そこにある理由が必要だ。\n・すべてのロープは、結びつく先で終わるようにする。\n\n・新しいアートは白いシートの上ではなく、必ずゲーム内で他のものと並べて判断する。\n・クリーチャーの色は、元の色に近いままにする。\n\n・滑らかなものは滑らかなままにする。関節がぎこちない動物の隣に、スキン処理された滑らかな動物を置かないこと。\n・鮮やかすぎる、ツヤツヤしすぎるものはなし。\n\nテストでそれをチェックする。\n\nこれがないと、新しいセッションは来週また同じ「歪んだ壁」を提案してくる。これがあれば、アートディレクションはブレるのではなく、時間をかけてより具体的になっていく。\n\n# 12. 効果があったプロンプト\n\n**監査**\n\n＞「すべての建物・プロップ・クリーチャーを同じ方法で撮影して。種類ごとに同じアングル、それぞれのサイズに合わせたフレーミング、正午、最高設定、それぞれが実際に立つ地面の上で。コンタクトシートを作り、モデルごとにコードを振って。\n\nアートディレクションに照らして、各モデルを「合格」「ボーダーライン」「不合格」で評価して。直すなら最小限の変更内容も添えて。不合格のものは画面に出る頻度で順位をつけて、一度に多くを直せる修正には印をつけて。それぞれの修正にかかるフレームコストと、古いセーブへの影響も教えて。\n\nゲーム内は何も変えないで」\n\n**1つの変更**\n\n＞「項目7のテントについて。デフォルトでオフのスイッチの裏に作って。\n\n今の状態、半分、フルの3パターンをフルサイズで見せて。ゲームのカメラ視点、低いアングル、そして新しい部分のクローズアップで。パーツごとの三角形数とフレームコストも教えて。\n\nそれをデフォルトにする前に、確認を取って」\n\n**新しいチェック**\n\n＞「夜のチェックをして。すべての注目地点を、最高設定で、ゲームのカメラ視点と低いアングルから夜に見て。エリア間でおかしい点や合っていない点を順位付けしてリストにして、それぞれの修正案も添えて。\n\n何も変えないで」\n\n**他人が作ったモデル**\n\n＞「このモデル群を、自分たちのレンダラーで（そのツール自身の画像ではなく）レビューして。ゲームの描画方式に合わせて片面描画、仕様書に対して実寸かどうか、自分たちのパレットに対して描画後の色を計測、すべての状態（持っている、落ちている、損傷している）、着用・搭乗する場所がある場合は両方の体型で。\n\nマップ全体でスクリプトを使って問題の数を数えて。フレーム処理時間も、新旧を交互に切り替えながら再計測して。\n\n数値を報告して。何も変えないで」\n\n# 13. アートディレクション文書のひな形\n\n# <ゲーム名>：アートディレクション\nまず3つの方向性から選ぶ（何でできているか、雰囲気、参考資料、賛成意見と反対意見）。\n\n以下のルールは選んだ方向性に向けたもの。\n\n## 一段落での世界観\n（世界が何でできていて、それがなぜなのか。物語と結びつけて。\n\n誰が綺麗に作り、誰が粗く作るか。）\n\n## ルール\n1. 別の時代・ジャンルのものは持ち込まない。<古いもの>は<新しいもの>になる。\n\n2. 表面の言語は一つ。縁の摩耗、地面から立ち上がる汚れ、素材のテクスチャ。\n\n木箱より大きい単色面はなし。\n3. ディテールは<最も精細なもの>に合わせる。3段階のディテール。約4m以上の無地の面はなし。\n\n4. エリアごとに配色、全体に一つのカラーグレード。勢力の色は使い込まれた感じにし、純色は使わない。\n\n5. クリーチャーも同じ表面ルール。\n6. 地面には、人がそこで何をしたかが表れる。\n\n7. 計画的（格子状、直線）か、自然に生まれたか（既にあったものから。輪や鏡像対称はなし）。\n\n8. 光と小物：<火、ランプ、水…>。\n9. 見分けやすさ：種類はまず形で区別。各色には役割を持たせ、背景と見比べて確認する。\n\n10. テストで確認する数値：描画後の彩度は<x>未満、実寸サイズ（<ドア>、<武器>…）。\n\n## 予算\n1段階あたり<x>ミリ秒、合計<y>ミリ秒、常に合計を把握。最低設定＝今の見た目と完全に同じ。\n\n## 今のままにしておくもの（「改善」しない）\n- <インターフェース、アイコン、ロゴ、キャラクター…>\n\n## 判断記録（日付、自分の言葉）\n- <日付> <パーツ>：<判断内容>。「<自分の言葉>」。\n\n二度と<x>は提案しないこと。\n\nその後に監査、順位付け、そして一度に1つずつの変更が続く。\n\nこれで全部だ。前回より短いと約束するよ。コメントで質問があれば答えるよ。\n\n次に監査をして、優先順位をつけて、一つずつ変更していくんだ。\n\nこれで終わりだ。前回よりも短いって約束するよ。コメントで質問があれば何でも答えるよ。",
+  "comments": {
+   "19tomes4sxhid": "すごく良い文章だね、ありがとう！前編へのリンクを貼ってもらえないかい？ぜひ読みたいんだ。よろしくね。",
+   "19toa121ap80y": "最初のブリーフから、実際にゲームに入れて満足できた建物1つが出来上がるまでの流れを、詳しく教えてもらえないかい？\n\n僕はUnrealで作っている都市サンドボックス向けに、いくつかの建物を2〜3週間かけて何度も作り直したんだけど、何十億トークンも使ったのに今一つの結果にしかならなかったんだ。だから、君が最初に何を与えて、AIが何を生成し、手作業で何を直す必要があったのか知りたいんだよ。\n\nそのジオメトリはエンジン内で生成したのか、それともメッシュとして書き出したのかい？だいたい何回くらいやり直したんだろう？\n\n可能なら、ビフォーアフターの比較か、生成に使ったコードの一部を見せてもらえたら嬉しいな。",
+   "19toacr90ayud": "「no hiding（隠さずに言うと）」のところでもう読むのに苦労したよ。だって、1）僕はゲーム開発でClaudeをかなり使っているし、2）このテーマにはすごく興味があるからね。（だから、まだ読み続けてるんだけどさ！）\n\nこういう、子供っぽい言い回しの「Claudism（Claudeっぽい表現）」が、君のゲームの文章には入り込んでいないといいんだけどね。\n\n（もし僕が間違っていて、これがTikTokか何かからRedditに流れてきた新しい言い回しだったら、誰か教えてくれよ。僕もそれに慣れていくから。）\n\n追記：いいね、どんどん低評価してくれ。いつものRedditのやり方通りにね。実際には全く別の会話の中にあった文脈を知らない人間が書いただけのコメントを、まるで「お前らの仲間意識に反する」もののように見せて沈めるってやつさ。\n\nなんてことだ。\n\n万が一、この小さな揉め事から何か学びたい人がいるなら、一つ考えを共有するよ。AIは文章を生成するときも、アートアセットを作るときと同じ問題を抱えている。出力は平均的なのに妙にムラがあって、意図や「心の理論（相手の意図を読む力）」が欠けているんだ。\n\nそれを、自分がどっぷり浸かっていない言語への翻訳に使うと、その問題は君には見えなくなってしまうんだ。"
+  },
+  "notes": {
+   "title": [
+    "no hiding … 隠し事なしに、正直に（言う）",
+    "kitbash … 既製のパーツ（プラモデルや3Dアセット）を切り貼りして組み合わせること"
+   ]
+  },
+  "parts": {
+   "body": [
+    {
+     "en": "A while ago I posted a long guide about making games with AI coding agents. This is the follow-up on the art side.",
+     "ja": "少し前に、AIコーディングエージェントでゲームを作る話について長いガイドを投稿した。今回はその続編で、アートの話だ。",
+     "notes": []
+    },
+    {
+     "en": "It's where most of my last few weeks went, and \"it looks like a kitbash\" is probably the most common thing people say about AI-made games. They're usually right.",
+     "ja": "最近の数週間はほとんどこれに時間を使っていて、AI製のゲームについて一番よく言われるのはおそらく「キットバッシュ（既製パーツの寄せ集め）みたいに見える」という感想だ。大抵その通りなんだけどね。",
+     "notes": []
+    },
+    {
+     "en": "Quick background, if you missed the first one: I've been making games since 2004 with my small studio, Ramza Engine ([https://ramzaengine.com](https://ramzaengine.com/)).",
+     "ja": "最初の記事を読んでいない人のために簡単に説明しておくと、僕は2004年から小さなスタジオ「Ramza Engine」(https://ramzaengine.com) でゲームを作っている。",
+     "notes": []
+    },
+    {
+     "en": "For the last many months I've also been building games part time with AI coding agents, alongside my regular work. I design, play and decide; the AI writes the code.",
+     "ja": "ここ数ヶ月は、本業と並行してAIコーディングエージェントを使ったゲーム制作もパートタイムで行っている。僕が設計・プレイ・判断を担当し、AIがコードを書く。",
+     "notes": []
+    },
+    {
+     "en": "On the art side, here's what it makes, no hiding:",
+     "ja": "アートの面では、AIが作っているものを隠さずに言うとこうだ。",
+     "notes": []
+    },
+    {
+     "en": "* The 3D models are built in code by the AI (shapes, lofts, noise), on open CC0 base meshes for the people.\n* Textures, materials, wear, skies and effects are shaders and scripts it wrote.",
+     "ja": "・3Dモデルは、人物用に公開されたCC0ベースメッシュの上に、AIがコードで（形、ロフト、ノイズを使って）組み立てている。\n・テクスチャ、マテリアル、経年変化、空、エフェクトは、AIが書いたシェーダーとスクリプトによるものだ。",
+     "notes": [
+      "CC0 … クリエイティブ・コモンズの「著作権放棄」ライセンス。誰でも自由に使える",
+      "loft … 3DCGで断面形状を押し出して立体を作る手法"
+     ]
+    },
+    {
+     "en": "* Wherever a store asks about AI use, I answer it honestly.",
+     "ja": "・ストアがAI利用について尋ねてくる場合は、正直に答えている。",
+     "notes": []
+    },
+    {
+     "en": "So this isn't about prompting an image generator for nice concept art. It's about getting hundreds of pieces, made over months in separate sessions, to look like they belong to the same world.",
+     "ja": "つまりこれは、画像生成AIに「いい感じのコンセプトアートを出して」とプロンプトを打つ話じゃない。何ヶ月もかけて別々のセッションで作られた何百個ものパーツを、同じ世界のものに見せるという話だ。",
+     "notes": []
+    },
+    {
+     "en": "Most of it would work just as well if your art came from asset packs, which is where the kitbash look comes from in the first place.",
+     "ja": "このやり方は、アセットパックから持ってきた素材でも同じようにうまくいくはずだ。そもそもキットバッシュっぽい見た目は、そこから生まれるものだからね。",
+     "notes": []
+    },
+    {
+     "en": "The lessons come from several of my games, in different genres. Different looks, mostly the same mistakes.",
+     "ja": "この教訓は、ジャンルの異なる僕のいくつかのゲームから得たものだ。見た目は違っても、やってしまう失敗はだいたい同じだった。",
+     "notes": []
+    },
+    {
+     "en": "# The short version",
+     "ja": "# 短くまとめると",
+     "notes": []
+    },
+    {
+     "en": "1. Get someone outside to tell you what's wrong, and believe them.",
+     "ja": "1. 外部の人に「どこがダメか」を指摘してもらい、それを信じること。",
+     "notes": []
+    },
+    {
+     "en": "2. Write an art direction before you fix anything: a few directions to pick from, rules for the one you pick, and a list of what's already right.",
+     "ja": "2. 何かを直す前にアートディレクションを書くこと。選べる方向性をいくつか用意し、選んだ方向性のルールを決め、すでに合っているものの一覧も作る。",
+     "notes": []
+    },
+    {
+     "en": "3. Audit everything against it, with pictures all made the same way, and rank the misfits by how often they're on screen.",
+     "ja": "3. 全部を同じやり方で撮影した画像を使い、そのルールと見比べて監査する。そして、ミスマッチなものを「どれだけ画面に映る頻度が高いか」で順位付けする。",
+     "notes": []
+    },
+    {
+     "en": "4. Fix one thing at a time, behind a switch, with full-size before/after pictures.",
+     "ja": "4. 一度に1つずつ直す。スイッチの裏に隠し、フルサイズのビフォーアフター画像を見せる。\nあなたがgoと言ったら進める。\n5. 中間案も頼むこと。僕は「半分くらい」を選ぶことが一番多い。",
+     "notes": []
+    },
+    {
+     "en": "You say go.\n5. Ask for an in-between. I pick \"half way\" more than anything else.",
+     "ja": "6. 夜、悪天候、全レベル、エフェクトについても見直すこと。\nそれぞれのチェックで、他では見つからなかった問題が見つかった。\n7. 見た目の向上がフレームレートを犠牲にしてはいけない。",
+     "notes": []
+    },
+    {
+     "en": "6. Look again by night, in bad weather, in every level, and at the effects.",
+     "ja": "すべての変更にはコストが報告され、負荷の高いものは画質設定に従う。\n8.",
+     "notes": []
+    },
+    {
+     "en": "Each pass found things the others missed.\n7. Better art can't cost the frame rate.",
+     "ja": "見た目に関する判断はすべて書き残すこと。「いや、今のままでいい」という判断も含めて。\n9.",
+     "notes": []
+    },
+    {
+     "en": "Every change reports its cost, and the heavy ones follow the quality settings.\n8.",
+     "ja": "アセットパックのアイテムも、他のAIが作ったモデルも、すべて自分の世界観に合わせて作り直し、自分のレンダラーで確認すること。作った側の画像を信用してはいけない。\n10.",
+     "notes": []
+    },
+    {
+     "en": "Write every look ruling down, \"no, keep it as it is\" included.\n9.",
+     "ja": "見分けるときはまず形で区別すること。色には役割を持たせ、背景と見比べてチェックすること。",
+     "notes": []
+    },
+    {
+     "en": "Rebuild every pack asset, and every model another AI makes, in your own look, and check it in your own renderer, never by its maker's pictures.\n10.",
+     "ja": "# 1. AIが作ったゲームが「切り貼り」に見える理由",
+     "notes": []
+    },
+    {
+     "en": "Tell things apart by shape first. Colours get a job, and get checked against what's behind them.",
+     "ja": "ここまで、AI製ゲームのトレーラーをたくさん見てきたが、ほとんどで同じことが目につく。パーツ単体は悪くないのに、全体で一つの考えを共有していない。",
+     "notes": []
+    },
+    {
+     "en": "# 1. Why AI-built games look stitched together",
+     "ja": "いくつかの別々のゲームの一部を切り出して貼り合わせたように見える。何本かをフレームごとに見ていくと、同じ「サイン」が何度も出てくる。",
+     "notes": [
+      "tells … （ポーカー用語から）見抜ける手がかり、特徴"
+     ]
+    },
+    {
+     "en": "I've watched a lot of trailers for AI-made games by now, and the same thing jumps out in most of them. Every piece is fine on its own, but the pieces don't share one idea.",
+     "ja": "・時代やジャンルが違うパーツが並んでいる。それぞれ別のセッションで「壁（または井戸、ランプ）ってどんな見た目？」と聞かれ、一番ありふれた答えが返ってきたからだ。",
+     "notes": []
+    },
+    {
+     "en": "It looks like parts of several different games cut out and glued into one. Watch a few frame by frame and you see the same tells again and again:",
+     "ja": "・ものすごく精細なキャラクターのすぐ隣に、ただの箱やツルツルの玩具っぽい動物が立っている。\n・一部の表面は汚れて使い古されているのに、他は単色でツルツルのまま。",
+     "notes": []
+    },
+    {
+     "en": "* pieces from another era or genre sitting side by side, because each was made in its own session that asked \"what does a wall (or a well, or a lamp) look like?\" and got the most common answer;",
+     "ja": "・空に浮かぶものの一つはシャープなのに、もう一つはボケている。\n・あちこちに鮮やかで彩度の高い色が、使い込まれていない玩具みたいな感じで置かれている。",
+     "notes": []
+    },
+    {
+     "en": "* very detailed characters standing next to plain boxes and smooth, toy-like animals;\n* some surfaces worn and dirty, others flat clean colour;",
+     "ja": "これはAIがアートで陥りがちな既定の失敗だと思うし、なぜそうなるかを見ておくと役に立つ。各セッションはゼロから始まり、書き留めたこと以外は何も覚えていない。",
+     "notes": []
+    },
+    {
+     "en": "* one thing in the sky sharp, another blurry;\n* bright, saturated colours here and there, unworn, like toys.",
+     "ja": "何かを頼むと、AIはその「一般的な版」を作る。だいたい思っているより明るくきれいに。そして各パーツは単体で、きれいに枠に収めて、正午の光で判断される。",
+     "notes": []
+    },
+    {
+     "en": "I think this is the AI's default failure on art, and it helps to see why. Each session starts fresh and remembers nothing but what you wrote down.",
+     "ja": "人間だろうとAIだろうと、誰かの仕事にしない限り、全体像を見ている人なんていない。",
+     "notes": []
+    },
+    {
+     "en": "Ask it for a thing and it builds the generic version of that thing, usually brighter and cleaner than you want. And it judges each piece alone, nicely framed, at noon.",
+     "ja": "パーツを1個ずつ直すのも助けにならない。目標がなければ、修正はいつも新しい当てずっぽうになるだけだ。",
+     "notes": []
+    },
+    {
+     "en": "Nobody, human or AI, is looking at the whole picture unless you make it someone's job.",
+     "ja": "# 2. まずアートディレクションを書く",
+     "notes": []
+    },
+    {
+     "en": "Fixing pieces one by one doesn't help either. Without a target, every fix is a new guess.",
+     "ja": "あるゲームでは、モデルに一切触れる前に、AIにアートディレクションを書かせた。ムードボードじゃない。物事を照らし合わせてチェックできる、ルール付きの短い文書だ。",
+     "notes": [
+      "mood board … 写真やサンプルを集めたイメージ資料。デザインの雰囲気を伝えるための参考集"
+     ]
+    },
+    {
+     "en": "# 2. Write the art direction first",
+     "ja": "そこでは最初に3つの方向性候補が示された。それぞれに「何でできているか」「世界がどう感じられるべきか」、参考作品（映画、ゲーム、実在の場所）がいくつか、そして賛成意見と反対意見が1つずつ書かれていた。",
+     "notes": []
+    },
+    {
+     "en": "In one game, before touching a single model, I had the AI write an art direction. Not a mood board: a short document with rules it can check things against.",
+     "ja": "僕はその中から1つを選び、以降のルールはその選んだ方向性に合わせて書かれた。この「3つから選ぶ」ステップは本当にお勧めだ。",
+     "notes": []
+    },
+    {
+     "en": "It started with three possible directions. Each had what it's made of, how the world should feel, a handful of references (films, games, real places), and one honest line for it and one against.",
+     "ja": "僕の好みは、ゼロから説明するより「これだ、あれじゃない」と言う方がずっと簡単なんだ。",
+     "notes": []
+    },
+    {
+     "en": "I picked one, and the rules underneath were written for that one. I'd really recommend the \"pick from three\" step.",
+     "ja": "方向性は「見た目がかっこいいから」ではなく、ゲーム自体のストーリーから生まれるべきだ。例えば、古い帝国が滅び、丘の部族がその廃墟に移り住んだファンタジーゲームだとしよう。",
+     "notes": []
+    },
+    {
+     "en": "My taste is much easier to say as \"that one, not those\" than to describe from nothing.",
+     "ja": "その場合、帝国が建てたものはすべて切石造りで、正確で左右対称、色褪せてはいるがまだ立っている。一方、部族が付け加えたものはすべて木材と皮と縄で、歪んでいて隙間に継ぎ当てされている。",
+     "notes": []
+    },
+    {
+     "en": "The direction should come out of the game's own story, not out of what looks cool. Say your game is a fantasy one where an old empire fell and the hill clans moved into its ruins.",
+     "ja": "こうした一つの決定は、どんなテクスチャよりも一貫性に効く。なぜならすべてのパーツに「これはどちら側のものか」という明確な答えが与えられるからだ。プレイヤーも、誰がその場所を作ったのか、今誰が支配しているのかを一目で分かる。",
+     "notes": []
+    },
+    {
+     "en": "Then everything the empire built is cut stone, exact and symmetrical, faded but still standing, and everything the clans add is timber, hide and rope, crooked and patched into the gaps.",
+     "ja": "一番効果があったルールを、一般化して挙げる。",
+     "notes": []
+    },
+    {
+     "en": "One decision like that does more for coherence than any texture, because every piece gets an obvious answer to \"which side is this?\". Players can also tell who made a place, and who holds it now, at a glance.",
+     "ja": "・**別の時代のものを持ち込まない。** 僕の場合、それは「中世風は一切なし」ということだった。銃眼付きの壁、小さな屋根とバケツが付いた絵本みたいな井戸、木の柱に吊るされたランタンはなし。",
+     "notes": []
+    },
+    {
+     "en": "The rules that did most of the work, made generic:",
+     "ja": "そのルールには、それぞれの代わりになるものも書いてある（壁は防爆壁、塔はサーチライト付きの鋼鉄マストに、水はポンプから出す、など）。あなたのリストは違う内容になるだろうが、きっと何かはあるはずだ。",
+     "notes": []
+    },
+    {
+     "en": "* **Nothing from another era.** For me that meant nothing medieval: no battlements, no storybook well with a little roof and a bucket, no lanterns hanging off wooden posts.",
+     "ja": "・**表面の言語を一つにする。** すべての表面は同じ3つの要素を同じ強さで持つ。縁の摩耗、地面から立ち上がる汚れ、素材のテクスチャ（毛穴、パネルライン、織り目）。木箱より大きいものに、模様のない単色面はなし。",
+     "notes": []
+    },
+    {
+     "en": "The rule also says what replaces each one (a wall is a blast wall, a tower is a steel mast with a floodlight, water comes from a pump). Your list will be different, but you'll have one.",
+     "ja": "・**画面上で一番精細なものにディテールを合わせる。** 僕の場合それはキャラクターだ。だから他のすべてはそのキャラクターと見比べて読まれることになる。",
+     "notes": []
+    },
+    {
+     "en": "* **One surface language.** Every surface carries the same three things at the same strength: wear on the edges, dirt rising from the ground, and a material texture (pores, panel lines, weave). No flat, untextured colour on anything bigger than a crate.",
+     "ja": "建物には最低3段階のディテールを持たせる。大きな形、パーツ（ドア、窓、通気口）、そして小さな装飾（パイプ、ケーブル、看板、ドア脇の木箱）。4m以上続く無地の壁はなし。",
+     "notes": []
+    },
+    {
+     "en": "* **Detail matched to the most detailed thing on screen.** For me that's the characters, so the eye reads everything else against them.",
+     "ja": "・**エリアごとに配色を、全体に一つのグレードを。** 各レベルは独自の色を保つが、一つの共通カラーグレード（持ち上げたシャドウ、わずかに抑えた彩度）を全体にかけ、レベル間が一つのゲームに感じられるようにする。勢力ごとの色は常に使い込まれた感じにし、純色は使わない。",
+     "notes": []
+    },
+    {
+     "en": "A building gets at least three sizes of detail: its big shape, its parts (doors, windows, vents) and small dressing (pipes, cables, signs, a crate by the door). No plain wall longer than about 4 m.",
+     "ja": "・**クリーチャーも建物と同じ表面ルールに従う。** キャラクターと同じレベルの毛皮や皮膚のディテール、腹側は暗く、脚には埃。大きな個体ほどディテールを多くする。戦闘中に画面を占める面積が大きいからだ。",
+     "notes": []
+    },
+    {
+     "en": "* **A palette per area, one grade over all of it.** Each level keeps its own colours, but one shared colour grade (lifted shadows, gently muted saturation) sits over everything, so the levels feel like one game. Faction colours are always worn in, never pure.",
+     "ja": "・**空にあるものはどこでも同じ描き方にする。** 同じものが2箇所に出てくるなら、同じモデルを2つのサイズで使う。片方はシャープ、片方はボケている、というのはダメだ。",
+     "notes": []
+    },
+    {
+     "en": "* **Creatures follow the same surface rule as buildings.** Hide or skin detail at the characters' level, a darker belly, dust on the legs. The big ones get the most, since they fill the screen in a fight.",
+     "ja": "・**地面には人がそこで何をしたかが表れる。** 足跡、擦り跡、踏み慣らされた道、焚き火の周りの黒ずんだ地面。ただ岩を散らしただけでは「何もない」ように見える。",
+     "notes": []
+    },
+    {
+     "en": "* **Things in the sky are drawn one way everywhere.** If something shows up in two places, it's the same model at two sizes, not a sharp one here and a blurry one there.",
+     "ja": "・**計画的に作られたか、自然に生まれたか。** 計画して作る者は格子状・直線状に建てる。それが彼らの個性だ。それ以外のものはすでにあったもの（道、水、崖）から、不均一な角度と間隔で成長する。",
+     "notes": []
+    },
+    {
+     "en": "* **The ground shows what people did to it.** Tracks, scuffs, worn paths, darker ground round a fire. Scattered rocks alone read as empty.",
+     "ja": "自然に生まれた場所には、輪や鏡像対称があってはいけない。ゴブリンの野営地で、すべてのテントが完璧な円を描いていると想像してみてほしい。上から見れば「コードで配置された」感がまる出しだ。",
+     "notes": []
+    },
+    {
+     "en": "* **Planned or grown.** Whoever plans builds in grids and straight lines, and that's their character. Everything else grows from what was there first (a road, water, a cliff), at uneven angles and spacing.",
+     "ja": "・**火は火らしく。** 柔らかく、揺らめき、光を放つように。べったりした黄色い円錐は絶対にダメ。",
+     "notes": []
+    },
+    {
+     "en": "A grown place gets no rings and no mirror images. Picture a goblin camp with every tent on a perfect circle: from above it screams \"placed by code\".",
+     "ja": "同じくらい重要なのが、**「今のままにしておくリスト」**だ。インターフェース、アイコン、ロゴ、キャラクターの体型と装備など、すでにうまくいっているもの全部。これがないと、やる気満々のエージェントが気に入っているパーツまで「改善」してしまい、元に戻すのに1週間かかることになる。",
+     "notes": []
+    },
+    {
+     "en": "* **Fire is fire.** Soft, flickering and glowing, never a solid yellow cone.",
+     "ja": "**ルールを数値化して、テストする。** サバイバルゲームでは、「鮮やかすぎる・ツヤツヤすぎるのはダメ」というルールを、「彩度が一定の値を超えるモデルの色は不合格」というテストに変換した。色は、ライティングを通して描画された後の値で測る。ファイルに書かれた数値ではない。",
+     "notes": []
+    },
+    {
+     "en": "Just as important, a **\"kept as they are\" list**: the interface, the icons, the logo, the character bodies and armour, whatever already works. Without it an eager agent will \"improve\" the parts you like, and you'll spend a week getting them back.",
+     "ja": "新しい服の一群は、仕様書上では合格だったのに、実際にはゲームの彩度の2倍以上、画面上ではほぼ真っ白になっていた。",
+     "notes": []
+    },
+    {
+     "en": "**Turn the rules into numbers, and test them.** In the survival game, \"nothing bright or glossy\" became a test: any model colour over a saturation limit fails. Measure the colour as it's drawn, after the lighting, not the number in the file.",
+     "ja": "実際のサイズも同じように仕様書に入れる（ピストルは約20cm、ドアは2m、など）。AIは平気でスパークプラグを実寸の2倍の大きさに作ってしまうからだ。",
+     "notes": []
+    },
+    {
+     "en": "A batch of new clothes passed on paper and came out at more than twice the game's saturation and almost white on screen.",
+     "ja": "**参考資料と、名前を挙げたゲームが違う方向を指すこともある。** このスペースシューティングの見た目は、あるゲームのスクリーンショット集から作られていたが、デザイン文書では別の3本のゲームをインスピレーション元として挙げていた。",
+     "notes": []
+    },
+    {
+     "en": "Real sizes go in the brief the same way (a pistol is about 20 cm, a door 2 m), because the AI will happily make a spark plug twice its real size.",
+     "ja": "何度かやり取りした後、僕はAIに率直に「僕たちの船は、名前を挙げたゲームの船に似ているか？」と聞いた。AIは正直に「いいえ、僕たちは別物を作ってしまっています」と答えた。インクの輪郭線と帯状の光はスクリーンショットから来たもので、僕たちの形はそれらのどれよりも角ばっていた、と。",
+     "notes": []
+    },
+    {
+     "en": "**References and the games you name can pull different ways.** The space shooter's look was built from a folder of screenshots of one game, while the design doc named three others as its inspiration.",
+     "ja": "その同じ日、僕が実際に求めていたものに近い、プレーンな金属仕上げの試作が選ばれた。この質問は早めにしておくべきだ。",
+     "notes": []
+    },
+    {
+     "en": "After a few rounds I asked the AI straight out whether our ships looked like the ones I'd named. It said, honestly, no, we'd made something else: the ink outlines and banded light came from the screenshots, and our shapes were blockier than any of them.",
+     "ja": "参考資料は少数ではなく全部見せること。「空が描き込みすぎだ」と言ったとき、最初の修正はほぼ真っ黒になった。",
+     "notes": []
+    },
+    {
+     "en": "A plain-metal trial, closer to what I'd actually asked for, won the same day. Ask that question early.",
+     "ja": "26枚のスクリーンショット全部をコンタクトシート（一覧表）にしてみると、AIはその空間が「決して真っ黒ではなく、星でいっぱいの深いネイビー」だと分かり、ちょうど中間に落ち着いた。",
+     "notes": []
+    },
+    {
+     "en": "Have it look at all the references, not a few. When I said the skies were overdone, the first fix went almost black.",
+     "ja": "AIは何かを描く前に、その見た目を作り出している要素を自分の言葉で書き出した。これにより、「あれみたいに作って」以外に議論できるものができた。参考資料はあくまで雰囲気のためのもので、そのままトレースされることはない。",
+     "notes": []
+    },
+    {
+     "en": "Once it put all 26 screenshots on contact sheets, it could see their space was deep navy full of stars, never black, and it landed in between.",
+     "ja": "**プレースホルダーの上にコンテンツを作る前に、見た目を固めること。** スペースゲームのミッション作成が半分進んだところで、僕は船やエフェクト、インターフェースを先に直すべきじゃないかと聞いた。",
+     "notes": []
+    },
+    {
+     "en": "It also wrote down in its own words what makes that look before drawing anything, which gave us something to argue about besides \"make it like that\". The references are for mood only; nothing is traced.",
+     "ja": "答えはYesだった。グレーの箱で作ったミッションは二度作ることになるし、プレースホルダーでのプレイテストは結局プレースホルダー自体を評価することになる。僕たちは順番を入れ替えた。見た目→船→エフェクト→インターフェース→サウンドの順に。",
+     "notes": []
+    },
+    {
+     "en": "**Settle the look before building content on placeholders.** Halfway through the space game's missions I asked whether we shouldn't fix the ships, effects and interface first.",
+     "ja": "# 3. 監査：すべてを同じ方法で撮影する",
+     "notes": []
+    },
+    {
+     "en": "Yes: missions staged on grey boxes get staged twice, and a playtest on placeholders ends up judging the placeholders. We reordered: the look, then ships, effects, interface, sound.",
+     "ja": "次に、AIはゲーム内のすべてのモデルを同じ方法で撮影した。種類ごとに同じ4分の3アングルから、それぞれのサイズに合わせてフレーミングし、正午の光で、最高画質設定で、実際に立っている地面の上に立たせて。",
+     "notes": []
+    },
+    {
+     "en": "# 3. The audit: photograph everything the same way",
+     "ja": "カテゴリごとのコンタクトシートには、モデル1つにつき1つの小さなタイル画像とコードが並ぶ。そして、興味を引く地点はすべて真上から撮影し、ゲーム自体の配置リストから描いた平面図と並べて確認した。",
+     "notes": []
+    },
+    {
+     "en": "Next, the AI photographed every model in the game, all the same way: each kind from the same 3/4 angle, framed by its own size, at noon, on the highest settings, standing on the ground where it really stands.",
+     "ja": "各モデルはルールに照らして「合格」「ボーダーライン」「不合格」として評価され、直すとしたら最小限で済む変更内容も書かれた。だいたい60%が合格、30%がボーダーライン（方向性は合っているが、単調すぎる、明るすぎる、滑らかすぎる）、10%が不合格だった。",
+     "notes": []
+    },
+    {
+     "en": "Contact sheets per category, one small tile per model with a code. And every point of interest from straight above, next to a plan drawn from the game's own list of what's placed where.",
+     "ja": "問題は固まって出てきたので、これは良いニュースだった。主に、僕が一番最初に作ったエリア（まだルールがなかった頃）、動物の皮膚、そしてレイアウトに集中していた。",
+     "notes": []
+    },
+    {
+     "en": "Each model was rated against the rules as fits, borderline or misfit, with the smallest change that would fix it. About 60% fit, 30% were borderline (right idea, but too plain, too bright or too smooth), and 10% were misfits.",
+     "ja": "そのリストが押し潰されそうな量にならず使えるものになったのには、2つの要因があった。",
+     "notes": []
+    },
+    {
+     "en": "They clustered, which was good news: mostly in the first area I ever built (back when there were no rules), the animals' skin, and the layouts.",
+     "ja": "**「どれだけ画面に出るか」で順位をつける。** あるファンタジーゲームでは、どの村の広場の石畳も常に目に入る。一方、あるダンジョンの一室で合っていない燭台は、ほとんど見られない。",
+     "notes": []
+    },
+    {
+     "en": "Two things kept that list useful instead of crushing:",
+     "ja": "だから、どこにでもある地味なものの方が、誰も通らない立派な像より優先度が高い。僕自身の第1位もそういう地味なもので、順位付けされるまではアートの問題だとすら思っていなかった。",
+     "notes": []
+    },
+    {
+     "en": "**Rank by how often it's on screen.** In a fantasy game, the cobblestones of every village square are seen all the time; a candlestick that doesn't match in one dungeon room, almost never.",
+     "ja": "**共通で直せる箇所に印をつける。** 全動物共通の毛皮マテリアル1つ、明るすぎるマテリアル全部に対する1つの色調補正。1つの変更で30個のアイテムが直るなら、それを最初にやる。",
+     "notes": []
+    },
+    {
+     "en": "So the dull thing underfoot everywhere beats the fancy statue nobody walks past. My own number one was something that dull, and it didn't even feel like an art problem until it was ranked.",
+     "ja": "そのリストには、見た目以外にかかるコストも書かれていた。フレームレートへの影響や、古いセーブデータに影響するかどうかなど。僕のゲームでは背景のオブジェクトを動かすのは無料だが、セーブされた家具が中にある建物を動かすのはそうではない。",
+     "notes": []
+    },
+    {
+     "en": "**Mark the shared fixes.** One hide material for every animal, one colour pass for every over-bright material. One change fixes thirty items, so those go first.",
+     "ja": "「家を全部移動させて」と安易に同意する前に、それを知っておく方がいい。",
+     "notes": []
+    },
+    {
+     "en": "The list also said what each fix would cost besides looks: frames, and whether it touched old save files. In my games moving scenery is free, but moving a building with saved furniture inside isn't.",
+     "ja": "# 4. 一度に1つだけ変える。進めるかはあなたが決める",
+     "notes": []
+    },
+    {
+     "en": "Better to know that before agreeing to \"move all the houses\".",
+     "ja": "リストのアイテムはすべて、それぞれ独立した試作になった。デフォルトでオフのスイッチの裏に作り、僕にビフォーアフター画像として見せ、僕が「進めて」と言った後にだけ正式バージョンとして出荷される。順位順に、AIが作る前に毎回確認を求めてくる。",
+     "notes": []
+    },
+    {
+     "en": "# 4. One change at a time, and you say go",
+     "ja": "遅いけれど、僕が見ていないものが入ることはなかった。",
+     "notes": []
+    },
+    {
+     "en": "Every item on the list became its own trial: built behind a switch that's off by default, shown to me as before/after pictures, and shipped as its own version only after I said go. In ranked order, the AI asking before building each one.",
+     "ja": "画像について学んだこと。",
+     "notes": []
+    },
+    {
+     "en": "Slow, but nothing went in that I hadn't seen.",
+     "ja": "**フルサイズで、複数のアングルから。** シート上のサムネイルだけでは不十分だ。欲しいのは、ゲーム自体のカメラから撮ったフル解像度（1920×1080）の画像、低いアングルからの画像、そして新しい部分のクローズアップだ。",
+     "notes": []
+    },
+    {
+     "en": "What I learned about the pictures:",
+     "ja": "細かい欠陥はそこにある。市場の屋台の角で、縄が空中で途切れていたことがあった。AIの報告には一言もなかったが、画像を見て気づいたんだ。",
+     "notes": []
+    },
+    {
+     "en": "**Full size, several angles.** Thumbnails on a sheet aren't enough. I want full 1920×1080 pictures from the game's own camera, from a low angle, and close-ups of whatever is new.",
+     "ja": "**3つの列：今のまま、半分、フル。** この記事から1つだけ持って帰るなら、これにしてほしい。AIはやりすぎるか、やり足りないかのどちらかになりがちで、真ん中の列があれば1回のやり取りで判断できる。",
+     "notes": []
+    },
+    {
+     "en": "That's where the small faults are: a rope ending in mid-air at the corner of every market stall, which the AI's report never mentioned and I spotted in the pictures.",
+     "ja": "地面、レイアウト、色については「半分」を選んだ。色については、「フル」にすると、ある勢力を象徴する青色が薄れてしまった。",
+     "notes": []
+    },
+    {
+     "en": "**Three columns: today, half way, full.** If you take one thing from this post, take this one. The AI goes too far or not far enough, and a middle column gets a decision in one round.",
+     "ja": "**コストは先に出す。** ある改修で、ほぼ同じブロックが何千個も並ぶ都市の三角形数が20%増えた。「20%って多すぎない？」と聞くと、見た目を変えずにその半分まで減らしたバージョンが返ってきた。",
+     "notes": []
+    },
+    {
+     "en": "I picked \"half way\" on the ground, the layouts and the colours. On the colours, \"full\" washed out the blue that one faction is known by.",
+     "ja": "今では、どの変更も選ぶ前にパーツごとの三角形数とフレームコストを提示してくる。",
+     "notes": []
+    },
+    {
+     "en": "**The cost up front.** One rework added 20% more triangles to a city of thousands of near-identical blocks. I asked \"isn't 20% a lot?\" and it came back at half that, same look.",
+     "ja": "**本当に選択肢がある場合は、実際の選択肢を出させる。** 2つの見た目（屋根の2種類）がどちらも良かったときは、両方を並べて見せてもらい、「両方のミックス」を選んだ。",
+     "notes": []
+    },
+    {
+     "en": "Now every change gives its triangle count by part, and its frame cost, before I'm asked to pick.",
+     "ja": "単純に今のままが気に入っていたときは、そう言った（「変えなくていい、今のが好き」）。それはルール集に書き込まれ、二度と提案されないようになった。",
+     "notes": []
+    },
+    {
+     "en": "**Real options when it's really a choice.** When two looks were both good (two kinds of roof), I got both side by side and picked \"a mix of both\".",
+     "ja": "**見た目をダイヤルに分解する。** スペースゲームの最初の試作は、丸ごと3つの方向性だった。後で、空、エフェクト、船体の表面、シェーディング、最終的な色調補正など、各パーツがそれぞれ独立したダイヤルになった。",
+     "notes": []
+    },
+    {
+     "en": "When I simply liked what we had, I said so (\"none, I like the one we have\"), and that went in the rulings so nobody proposes it again.",
+     "ja": "これで答えるのが楽になった。「ミックスを見せて」と言えば新しいミックスが出てきて、「もっとネオンを抑えて」と言えば一つのダイヤルを下げてくれる。ある見た目の船は好きだけど爆発と空は気に入らない、というときは、もう一方の見た目の世界をベースに、船だけそのまま残してくれた。",
+     "notes": []
+    },
+    {
+     "en": "**Split the look into dials.** The space game's first trial was three whole directions. Later each part became its own dial: sky, effects, ship surfaces, shading, the final colour pass.",
+     "ja": "違いがないものは間引くこと。船の見た目がほぼ同じになった2案は、2つの選択肢として提示する価値がなかった。",
+     "notes": []
+    },
+    {
+     "en": "That made answers cheap. \"Show me a mix\" got a new mix, \"less neon please\" turned one dial down, and when I liked one look's ships but not its explosions and sky, it took the other look's world and kept its ships.",
+     "ja": "**AIに任せて走らせるタイミングを知る。** あるエリアでは「止まらずに全部やって」と言い、それでうまくいったが、結果として一度に十数件の変更を見ることになった。プレイヤーが一番よく見る場所については、1つずつ待つ方が価値があった。",
+     "notes": []
+    },
+    {
+     "en": "Prune what doesn't differ, too: two looks that came out nearly the same on the ships weren't worth offering as two choices.",
+     "ja": "# 5. アセットパックと、他のAIが作ったモデル",
+     "notes": []
+    },
+    {
+     "en": "**Know when to let it run.** For one area I said \"do all of them without stopping\", and it did, and it was fine, but then there were a dozen changes to look at in one go. For the places players see most, one at a time was worth the wait.",
+     "ja": "サバイバルゲームは主に無料のアセットパック（車両、動物、服）と、別のAIツールが作ったモデル群から作られている。どちらも同じ扱いが必要だ。",
+     "notes": []
+    },
+    {
+     "en": "# 5. Asset packs, and models from other AIs",
+     "ja": "**パックのアセットはすべて自分の見た目に作り直す。そのまま入れてはいけない。** ダウンロードしたモデルをそのまま使わずに変換した理由を聞くと、答えはこうだった。清潔でツヤのある、テクスチャの効いた新品の車や元気な農場動物は、崩壊しかけの世界ではシールのように浮いて見える、というものだった。",
+     "notes": []
+    },
+    {
+     "en": "The survival game is built mostly from free packs (vehicles, animals, clothes), plus a batch of models another AI tool made. Both need the same treatment.",
+     "ja": "変換ツールは、元のテクスチャをゲーム自体のパレットの色に置き換え、見えない内部を削り（6万〜7万三角形のピックアップトラックが約1,200個になり、遠景用バージョンも作る）、ツールの中で一度だけ経年変化を加える。下回りには低めの錆、焼けた車体には煤、といった感じに。",
+     "notes": []
+    },
+    {
+     "en": "**Rebuild every pack asset in your look. Never drop it in as it came.** When I asked why we converted the downloaded models instead of using them as they were, the answer was that they were clean, glossy, textured new cars and healthy farm animals in a world that's supposed to be falling apart, and they'd stand out like stickers.",
+     "ja": "服は布のテクスチャをそのまま残しつつ、トーンを均一にして、ゲームの使い込まれた色合いに染め直す。",
+     "notes": []
+    },
+    {
+     "en": "The conversion tool drops their textures for colours from the game's own palette, cuts the insides you never see (a pickup of 60-70k triangles became about 1,200, plus a far version), and does the wear once, in the tool: rust low on the sills, soot on the burnt ones.",
+     "ja": "**作り手自身の画像や主張をそのまま信じない。** パックでも、他のAIでも、自分のAIでも同じだ。もう一方のAIはすべてを両面描画していて、それが裏返ったタイヤを隠していた。ゲームの方は片面しか描かないので、ゲーム内では中が空洞のように見えてしまった。",
+     "notes": []
+    },
+    {
+     "en": "Clothes keep their cloth texture, but evened out and tinted to the game's worn colours.",
+     "ja": "そのAIの報告書には「重なった面はない」と書かれていたが、実際には20個の形のうち11個にそれがあった。「新しい」服のうち4点は、すでに持っていたパーツをコピーしたものだった。",
+     "notes": []
+    },
+    {
+     "en": "**Never accept the maker's own pictures or claims.** Not from a pack, not from another AI, not from yours. The other AI drew everything two-sided, which hid inside-out tyres; the game draws one side, so in the game they looked hollow.",
+     "ja": "座席は男性体型にしか合っておらず、女性キャラは5〜18cm沈み込んでいた。フレーム処理時間の数値も、新旧を交互に切り替えながら再測定した。",
+     "notes": []
+    },
+    {
+     "en": "Its report said there were no overlapping faces, and 11 of the 20 shapes had them. Four \"new\" clothes copied pieces we already had.",
+     "ja": "すべてを、数を数えるスクリプトを使って、自分のレンダラーで確認すること。",
+     "notes": []
+    },
+    {
+     "en": "Seats fitted only the male body, so women sank 5-18 cm into them. Its frame-time numbers got measured again too, old against new, alternated.",
+     "ja": "**画像数枚ではなく、マップ全体で数える。** スクリプトを使うと、3つの異なるシード値で、60台の町の車のうち15〜24台が地面に部分的に埋まっていることが分かった。作り手自身の画像でも見て分かる状態だったのに、誰も何も言っていなかった。",
+     "notes": []
+    },
+    {
+     "en": "Check everything in your own renderer, with scripts that count.",
+     "ja": "同じ種類のチェックで、他のホイールの半分のサイズしかないタイヤも見つかった。",
+     "notes": []
+    },
+    {
+     "en": "**Count across the whole map, not in a few pictures.** A script found 15 to 24 of every 60 town cars partly sunk into the ground, on three different seeds. You could see it in the maker's own pictures, and nobody had said a word.",
+     "ja": "**実績のある無料素材が存在するなら、自作をやめる。** スペースゲームでAI自身が作った顔は、僕の別のゲーム（公開されたCC0ベースを使っている）の顔と比べると硬くて仮面っぽかった。AI自身も、自分のビルダーにこれ以上手を入れてもすぐにはその差は埋まらないだろう、と言っていた。",
+     "notes": []
+    },
+    {
+     "en": "The same kind of check caught a tyre half the size of every other wheel.",
+     "ja": "動物も同様だった。ゼロから作ったものは脚が塊のようで玩具っぽい見た目になり、CC0のアニメーション付きパックは見た目でも、手作りのどれよりも何倍も速く動作する点でも勝っていた。各ファイルのライセンス表記は必ず読むこと。",
+     "notes": []
+    },
+    {
+     "en": "**When a proven free base exists, stop hand-building.** The AI's own faces in the space game were stiff and mask-like next to the faces in my other game, which are built on an open CC0 base, and it said itself that more work on its builder wouldn't close that gap soon.",
+     "ja": "**どんなものも版は1つだけにする。** あるものが1つの場所（持っているとき、落ちているとき、メニュー内）でどう見えるかは、どこでも同じであるべきだ。本物からズレていく、二番目の「より綺麗な」バージョンを持たせてはいけない。",
+     "notes": []
+    },
+    {
+     "en": "Same with animals: the one built from scratch had blob legs and a toy look, and a CC0 animated pack beat every hand-made one on looks and ran several times faster. Read each file's own licence line, always.",
+     "ja": "# 6. 嘘っぽく見えるもの",
+     "notes": []
+    },
+    {
+     "en": "**One version of each thing.** Whatever a thing looks like in one place (held, dropped, in a menu), it should be the same thing everywhere. Nothing gets a second, prettier version that drifts away from the real one.",
+     "ja": "これらは何度も出てきた問題だ。いくつかは単に僕の好みだが、ほとんどはプレイヤーが理由を言葉にできなくても感じ取ってしまうものだ。",
+     "notes": []
+    },
+    {
+     "en": "# 6. What reads as fake",
+     "ja": "**鮮やかで、彩度が高く、ツヤツヤしている**ものはアニメっぽく、あるいはAIっぽく見える。抑えられて、使い古された感じは「実在する場所」に見える。",
+     "notes": []
+    },
+    {
+     "en": "These came up again and again. Some are just my taste, but most are things players feel even when they can't say why.",
+     "ja": "**完璧すぎる幾何形状**：円、輪、鏡像対称、プラス記号、均等な間隔の並び。実在の場所は、既にあったものから育っていく。",
+     "notes": []
+    },
+    {
+     "en": "**Bright, saturated and glossy** reads as a cartoon, or as AI. Muted and worn reads as a place.",
+     "ja": "道も同じだ。最初の試作では、すべてのドアから中央へ一直線に道を伸ばして、嘘っぽい星型の放射状パターンになってしまった。各ドアを最も近い道につなぐようにしたら直った。",
+     "notes": []
+    },
+    {
+     "en": "**Perfect geometry**: circles, rings, mirror images, plus signs, evenly spaced rows. Real places grow from what was there.",
+     "ja": "**「上に乗せただけ」で一部になっていないもの。** 地面に散らした板で作った霜は、タイルのように見えた（「本物の氷じゃなく、四角いパッチみたいに見える」）。地面自体のシェーダーに描き込んだ霜は本物らしく見えた。",
+     "notes": []
+    },
+    {
+     "en": "Even paths: the first try ran a path from every door straight to the centre and drew a fake-looking starburst. Joining each door to its nearest path fixed it.",
+     "ja": "**何の役にも立たない装飾。** 村の広場に張られた市場の日除けを想像してほしい。下に屋台が一つもない。それは何も陰を作らず、何も売っておらず、遠くから見て広場を賑やかに見せるだけだ。すべてのパーツには、そこにある理由が必要だ。",
+     "notes": []
+    },
+    {
+     "en": "**Things laid on top instead of being part of it.** Frost made of scattered plates on the ground looked like tiles (\"patches of squares, not like real ice\"). Frost painted into the ground's own shader looked real.",
+     "ja": "**どこからともなく現れる経年変化、あるいは目の前で変わってしまう経年変化。** サバイバルゲームでは、町の荒廃具合はその町自身の記録（空き家の数とその期間）から来ている。雑草、瓦礫、色褪せた塗装などだ。",
+     "notes": []
+    },
+    {
+     "en": "**Dressing that does nothing.** Picture market awnings stretched over a village square with no stalls under them: they shade nothing, sell nothing, and only make the square look busy from far away. Every piece needs a reason to be there.",
+     "ja": "それはそのマップ部分が読み込まれる時に一度だけ読み取られるので、見ている間に町が変化することはない。弾痕や血痕は数分かけて消えていく。",
+     "notes": []
+    },
+    {
+     "en": "**Wear that comes from nowhere, or changes in front of you.** In the survival game a town's neglect comes from its own record (how many houses are empty, and for how long): weeds, rubble, faded paint.",
+     "ja": "**描き込むべきところを後付けの立体で済ませてしまう。** スペースシップを参考資料に近づけるため、AIは船体表面に小さな機械部品の箱をたくさん散りばめた。僕は「水疱瘡みたいに見える」と言った。",
+     "notes": []
+    },
+    {
+     "en": "It's read once, when that part of the map loads, so a town never changes while you're looking at it. Bullet holes and blood fade over minutes.",
+     "ja": "僕たちが目指していた雰囲気のゲームたちは、そのディテールをテクスチャに描き込んでいた。それなのに僕たちは立体として追加し続けていたんだ。全部取り除いたら、大きな戦闘シーンの負荷も軽くなった。",
+     "notes": []
+    },
+    {
+     "en": "**Detail stuck on instead of painted in.** To get the space ships closer to the references, the AI scattered little machinery boxes over every ship's hull. I said they looked like they had smallpox.",
+     "ja": "**結び目のない端。** ロープ、ケーブル、ストラップはすべて、それが結びつく先で終わるようにする。曲面に付いた小さな付属パーツは、面から浮いて見えがちなので、近くでよく確認すること。",
+     "notes": []
+    },
+    {
+     "en": "The games whose feel we were after paint that detail into the texture; we kept adding it as geometry. All of it came off, and the big battle got lighter too.",
+     "ja": "**別のものに見えてしまう形。** 丸い砂袋はパン（ロールパン）に見えた（平らな箱型にしたら直った）。墓標が、そうであってはいけないのに十字架に見えてしまった。",
+     "notes": []
+    },
+    {
+     "en": "**Loose ends.** Every rope, cable and strap ends on what it ties. Small add-ons on curved surfaces tend to float off them, so check those up close.",
+     "ja": "ある廃墟は「廃墟らしく」見えるほど壊れていなかったので、「もっと壊して」と頼んだ。頭蓋骨の形にぴったり沿ったシェルとして作られたヘルメットは「変な帽子みたい」に見えた。ヘルメットには頭から離れた独自の硬い形と、縁（リム）が必要だ。",
+     "notes": []
+    },
+    {
+     "en": "**Shapes that read as something else.** Round sandbags read as bread rolls (flattened boxes fixed it). A grave marker read as a cross when it shouldn't.",
+     "ja": "折り畳まれた毛皮のコートは丸めた丸太に見えた。フレームごとにポーズを取る動物は、お辞儀しているように見えた。",
+     "notes": []
+    },
+    {
+     "en": "A ruin wasn't broken enough to read as a ruin, so I asked for \"more broken\". A helmet built as a shell following the skull looked \"like a bad hat\": a helmet needs its own hard shape standing off the head, with a rim.",
+     "ja": "**プレイヤーが既に気に入っているものを失うこと。** 動物の毛皮がより精細になったとき、僕は色を元の色に近づけてほしいと何度も頼んだ（「もっと暗く」「もっと赤みを」）。ディテールは良くなったが、アイデンティティは変わらないようにした。",
+     "notes": []
+    },
+    {
+     "en": "A folded fur coat read as rolled logs. Animals posed frame by frame looked like they were bowing.",
+     "ja": "**白背景でアートを判断すること。** 画像生成AIが作った2Dアートの一群を試してみた。白いレビューシート上では素晴らしく見えた。",
+     "notes": []
+    },
+    {
+     "en": "**Losing what people already like.** When the animals got more detailed hides, I kept asking for their colours to stay near the old ones (\"darker\", \"more red\"). Better detail, same identity.",
+     "ja": "実際のゲームの中で、他の全部と並べると「別のゲームから来た」ような感じになった。明るすぎて、きれいすぎたんだ。アートは、プレイヤーが実際に見る場所で、すでにあるものと並べて判断すること。",
+     "notes": []
+    },
+    {
+     "en": "**Judging art on a white background.** I tried a batch of 2D art made by an image AI. On a white review sheet it looked great.",
+     "ja": "# 7. もう一度見直す：夜、悪天候、あらゆる場所、そしてエフェクト",
+     "notes": []
+    },
+    {
+     "en": "In the real game, next to everything else, it felt \"from another game\": too bright, too clean. Judge art where the player will see it, next to what's already there.",
+     "ja": "メインのリストが終わったとき、僕はもう終わったと思った。だが違った。新しい種類のチェックをするたびに、それぞれ別の問題が見つかり、どれも正午の画像には出てこなかったものだった。",
+     "notes": []
+    },
+    {
+     "en": "# 7. Look again: by night, in weather, everywhere, and the effects",
+     "ja": "**レベルをまたいで。** プレイヤーが建てられる部材はすべて、最初のエリアの見た目をしていた。緑の谷から来たオーク材の梁と茅葺き屋根を想像してほしい。そこでは完璧だが、砂漠のレベルでは最初のエリアからコピペしたように見え、草も生えない場所で茅葺きなんて意味が通らない。",
+     "notes": []
+    },
+    {
+     "en": "When the main list was done I thought I was done. Nope. Each new kind of pass found a different set of problems, and none of them showed in the noon pictures.",
+     "ja": "各エリアは同じ部材に、同じ輪郭を保ったまま、それぞれ独自の見た目を与える。まずマテリアルと色の切り替えを行う。これは安いからだ。新しい形が必要になるのは、切り替えだけでは対応できない場合だけだ。",
+     "notes": []
+    },
+    {
+     "en": "**Across levels.** The pieces the player builds all had the first area's look. Think oak beams and thatch from a green valley: perfect there, but in a desert level they look copy-pasted from the first one, and thatch makes no sense where no grass grows.",
+     "ja": "誰にも気づかれずに至る所で再利用されている小さなものについても同じだった。",
+     "notes": []
+    },
+    {
+     "en": "Each area gives the same pieces its own face, same footprint. A material and colour swap first, since it's cheap; new shapes only where a swap can't help.",
+     "ja": "**夜に。** すべての注目地点を、ゲームのカメラから夜に見てみる。",
+     "notes": []
+    },
+    {
+     "en": "Same with the small things that get reused everywhere without anyone noticing.",
+     "ja": "例えばファンタジーゲームなら、城壁の松明は光っているのに周囲の何も照らしていなかったり、森の道が真っ暗になって道が見えなかったり、雪に反射する月光が真昼の太陽より明るかったり、といった感じだ。",
+     "notes": []
+    },
+    {
+     "en": "**By night.** Every point of interest at night, from the game's camera.",
+     "ja": "こういった修正はたいてい安く済む（すでにある光源に仕事をさせるだけだ）が、昼間のスクリーンショット（みんなが撮るのはそれだけ）では絶対に気づけない。",
+     "notes": []
+    },
+    {
+     "en": "In a fantasy game, say: the torches on the castle walls glow but light nothing around them, the forest road goes pitch black so you can't see where to walk, and the moon on the snow is brighter than the midday sun.",
+     "ja": "**天候の中で。** それぞれの天候を、同じ場所の「天候なし」の状態と並べて発生させてみた。雨は何も濡らしていなかった。地面も屋根も、完全に乾いたままだった。",
+     "notes": []
+    },
+    {
+     "en": "Fixes like these are usually cheap (making a light that's already there do its job), but you'd never spot them in daytime screenshots, which are the only ones anyone takes.",
+     "ja": "熱帯の嵐が、普通の雨にしか見えなかった。そしてある危険な嵐は、世界の中に何の表示もなく、テキストの一行だけが出ていたので、近づいてくるのが見えなかった。",
+     "notes": []
+    },
+    {
+     "en": "**In weather.** Each kind of weather set off next to the same spot without it. Rain didn't wet anything: ground and roofs stayed exactly as dry.",
+     "ja": "その最後の例は、アートの問題に見えかけたゲームプレイの問題だ。",
+     "notes": []
+    },
+    {
+     "en": "A tropical storm looked like ordinary rain. And one dangerous storm showed nothing at all in the world, only a line of text, so you couldn't see it coming.",
+     "ja": "**エフェクト。** すべてのエフェクトを何度も発動させ、その頂点（最も見栄えがする瞬間）を昼と夜、近距離とゲームのカメラ視点の両方で撮影した。静止画でエフェクトを捉えるため、スクリプトは0.4倍速で再生した。",
+     "notes": []
+    },
+    {
+     "en": "That last one is a gameplay problem dressed up as an art one.",
+     "ja": "こうしたチェックで見つかる類の問題を、例えばファンタジーゲームで挙げると：",
+     "notes": []
+    },
+    {
+     "en": "**Effects.** Every effect was set off again and again and photographed at its peak, day and night, close up and from the game's camera. To catch effects in a still, the script played them at 0.4 speed.",
+     "ja": "・魔法の金色の火花は、消える際に緑色になってしまう。フェードの処理が赤を先に落としてしまうからだ。プレイ中は火花が速いので誰も気づかないが、すべての戦闘でそれが起きている。",
+     "notes": [
+      "fade … 色や光が薄れて消えていくこと（グラフィックスでの減衰処理）"
+     ]
+    },
+    {
+     "en": "The kind of thing a pass like that turns up, in a fantasy game for example:",
+     "ja": "熱いものは暗い赤へ、そして暗闇へ冷えていくべきだ。\n・矢の軌跡は細い線で、正午の明るい空では消えてしまう。",
+     "notes": []
+    },
+    {
+     "en": "* A spell's golden sparks turn green as they fade, because the fade drops the red first. Nobody notices in play, because sparks are fast, but it's in every fight.",
+     "ja": "夕暮れ時にはいい感じに見える。それは誰かが最後にテストしたのがその時間帯だったからだ。\n・ポーションの光は「照らされていない」状態で描かれているため、暗い洞窟の中では隣の松明より明るく輝いてしまう。",
+     "notes": []
+    },
+    {
+     "en": "Hot things should cool towards dull red, then dark.\n* An arrow's trail is a hairline that vanishes against a bright sky at noon.",
+     "ja": "・煙突から出る煙は、硬いグレーの球を積み重ねたものになっている。\n・丘の上の狼煙は、近くで見るととても綺麗だが、ゲームのカメラからは単一のオレンジ色のピクセルで、煙もなく、周りに何も照らされていない。",
+     "notes": []
+    },
+    {
+     "en": "At dusk it looks great, which is when someone last tested it.\n* A potion's glow is drawn unlit, so in a dark cave it shines brighter than the torch beside it.",
+     "ja": "誰も近くでプレイしていないんだ。",
+     "notes": []
+    },
+    {
+     "en": "* Smoke from a chimney is a stack of hard grey balls.\n* A beacon fire on a hilltop is lovely close up and a single orange pixel from the game's camera, with no smoke and nothing lit around it.",
+     "ja": "**すべての状態と、隣接物。** 作り直した木は、倒れる最中の約1秒間、元の見た目（明るい緑の立方体）に戻ってしまった。あるものが通る状態（建設中、損傷、倒壊中、炎上中、遠景）はすべて確認すること。",
+     "notes": []
+    },
+    {
+     "en": "Nobody plays close up.",
+     "ja": "そして、何かをアップグレードすると、その隣にあるものの水準も上がってしまう。木が丸く滑らかになると、古い立方体の低木がより目立つようになった。一部の動物の皮膚が滑らかになると、硬い動きの動物がより目についた。",
+     "notes": []
+    },
+    {
+     "en": "**Every state, and the neighbours.** A reworked tree flashed back to its old look for about a second while it fell: bright green cubes. Check every state a thing goes through (built, damaged, falling, burning, far away).",
+     "ja": "こうして見劣りするようになった「隣接物」をリストアップすること。",
+     "notes": []
+    },
+    {
+     "en": "And an upgrade raises the bar for whatever stands next to it. Once the trees were rounded, the old cube bushes stood out more; once some animals had smooth skin, the stiff ones beside them showed.",
+     "ja": "**最もプレーンな見た目でモデルを確認する。** スペースゲームでは、ある大型船のパーツ同士に15mの隙間があり、艦橋が船体から浮いていた。スタイライズされた見た目では、インクの輪郭線がそれを隠していた。",
+     "notes": []
+    },
+    {
+     "en": "List the neighbours that now look worse.",
+     "ja": "プレーンな金属の見た目にすると、それが一目で分かった。",
+     "notes": []
+    },
+    {
+     "en": "**Check models in the plainest look.** In the space game, one big ship's parts had a 15 m gap and its bridge floated above the hull. The stylised look's ink outlines hid it.",
+     "ja": "これが、今回の経験から得た僕の一番好きなルールにつながった。「プレイヤーが見る場所から判断すること」。クローズアップのほとんどは問題なかった。",
+     "notes": []
+    },
+    {
+     "en": "The plain metal look showed it at once.",
+     "ja": "問題は、実際にゲームがプレイされる距離と時間帯にあった。",
+     "notes": []
+    },
+    {
+     "en": "Which gave me my favourite rule from all of this: judge from where the player looks. Almost every close-up was fine.",
+     "ja": "# 8. 一目で見分けられること",
+     "notes": []
+    },
+    {
+     "en": "The problems were at the distance and the hour the game is actually played.",
+     "ja": "一貫性があるだけでは足りない。プレイヤーがものを見分けられないなら意味がないし、人が集まる場面や速い戦闘ではそれ自体が一つの仕事になる。",
+     "notes": []
+    },
+    {
+     "en": "# 8. Readable at a glance",
+     "ja": "**種類を、専用の色ではなく形・服・動きで見分けさせる。** サバイバルゲームでは、衛兵はヘルメットとベストを、商人はエプロンを、盗賊はフードを身につけている。敵のタイプは体格と足取りで違いが出る。速いタイプは細身、大きいタイプは直立している。",
+     "notes": []
+    },
+    {
+     "en": "Coherent isn't enough if players can't tell things apart, and with crowds or fast fights that's a job of its own.",
+     "ja": "色による区別はパレット（配色）と競合するし、色覚異常の人には通じない。",
+     "notes": []
+    },
+    {
+     "en": "**Tell kinds apart by shape, clothing and movement, not by a colour of their own.** In the survival game a guard wears a helmet and a vest, a trader an apron, a bandit a hood. Enemy types differ by build and gait: the fast one thin, the big one upright.",
+     "ja": "**色には役割を持たせ、背景と比べてチェックする。** スペースゲームのインターフェースはシアン色になった。なぜかと聞くと、AIは「先に色を選んで、後から理由をつけた」と認めた。",
+     "notes": []
+    },
+    {
+     "en": "A colour code fights the palette, and fails the colour-blind.",
+     "ja": "それでも理由自体は良いものだった。アンバー色は、アンバー色の雲の上では見えにくい。緑色は、緑色のレーザーや緑色の味方キャラとぶつかる。そして赤と緑の組み合わせは、最も一般的な色覚異常のパターンだ。僕たちが書き留めたルールはこうだ。「空の色が変わったら、HUD（表示画面）も見直すこと」。",
+     "notes": []
+    },
+    {
+     "en": "**Give colours a job, and check them against what's behind them.** The space game's interface went cyan, and when I asked why, the AI admitted it had picked it first and found the reasons after.",
+     "ja": "味方と敵は色だけでなく形でも区別される。テストでは、色覚異常のプレイヤーにとって赤と緑が同化してしまう配色はすべて不合格になり、最小のテキストサイズは1080p表示で11pxとされた。",
+     "notes": []
+    },
+    {
+     "en": "Still, good reasons: amber sat on top of amber clouds, green clashed with green lasers and green friends, and red against green is the commonest colour blindness. The rule we wrote down: if the sky changes, look at the HUD again.",
+     "ja": "**距離に応じたバージョンを、数値で管理する。** 近距離では27,000三角形のキャラクター、25m先までは3,000三角形、それより遠くは数ピクセルの300三角形の人影になる。画面上に300人の敵がいても、実機のグラフィックボードで0.5ミリ秒未満のコストしかかからない。",
+     "notes": []
+    },
+    {
+     "en": "Friend and foe differ by shape as well as colour, a test fails any palette where red and green collapse for a colour-blind player, and the smallest text is 11 px at 1080p.",
+     "ja": "細かいディテールは、1ピクセルより小さくなる前に消えるようにしてあるので、遠くでチラつくことはない。",
+     "notes": []
+    },
+    {
+     "en": "**Versions by distance, measured.** Close up a 27,000-triangle person, out to 25 m a 3,000-triangle one, beyond that a 300-triangle figure a few pixels tall. 300 enemies on screen cost under half a millisecond on the real card.",
+     "ja": "# 9. よりいいアートはフレームレートを犠牲にしてはいけない",
+     "notes": []
+    },
+    {
+     "en": "Fine detail fades out before it gets smaller than a pixel, so nothing shimmers in the distance.",
+     "ja": "僕はAIにはっきり言った。「アートを良くしたいが、そのせいでゲームが遅くなるのは困る」。実際にはこうなった。",
+     "notes": []
+    },
+    {
+     "en": "# 9. Better art can't cost the frame rate",
+     "ja": "・見た目の変更はすべて、変更前後のコスト（最悪のフレームも含めて）を、プレビューブラウザの内蔵チップではなく、実際のグラフィックボードで測って報告する。",
+     "notes": []
+    },
+    {
+     "en": "I told the AI plainly: I want better art, but not at the cost of the game running slow. In practice:",
+     "ja": "・重いエフェクトは、ゲームに既にある画質設定に従う。最高設定ではフル、中設定では半分、最低設定ではなし、という具合だ。",
+     "notes": []
+    },
+    {
+     "en": "* Every look change reports its cost before and after, worst frames included, measured on the real graphics card, not the preview browser's integrated chip.",
+     "ja": "燃える建物から出る濃い煙は、画面を覆うと最悪時のGPUフレーム負荷を2倍以上にしていた。中設定ではその半分、最低設定では表示されない。",
+     "notes": []
+    },
+    {
+     "en": "* The heavier effects follow the quality setting the game already has: full on the top setting, half on the middle, none on the lowest.",
+     "ja": "・地面は画面の大部分を占めるので、そこでピクセルごとに計算される処理は、ほぼどこでも負荷として発生する。安いマテリアル（小さなテクスチャから読み取るノイズ）は、決してピクセルごとに計算しない。",
+     "notes": []
+    },
+    {
+     "en": "Thick smoke from a burning building more than doubled the worst GPU frame when it filled the screen; on the middle setting it's half that, and on the lowest it isn't there.",
+     "ja": "・頂点カラーに描き込んだ経年変化は、大きな平らな面（箱の面には角が4つしかない）では見えない。だから長い壁が一様な単色に見えてしまった。大きな面には、シェーダー内で劣化表現をするマテリアルが必要で、小さいパーツは安価な方法のままでいい。",
+     "notes": [
+      "vertex colours … 3Dモデルの頂点ごとに割り当てる色情報。頂点が少ない面では十分な表現ができない"
+     ]
+    },
+    {
+     "en": "* The ground fills most of the screen, so anything computed per pixel on it is paid almost everywhere. Cheap material, noise read from a small texture, never worked out per pixel.",
+     "ja": "・テクスチャは起動ごとに描くのではなく、ファイルに焼き付ける（ベイクする）。ファイルがコードと一致しているかのチェックも行う。\n・取るに足らないほど小さいものは省く。",
+     "notes": [
+      "bake … ゲーム開発で、計算結果（テクスチャや照明など）を事前にファイルとして焼き付け保存しておく処理"
+     ]
+    },
+    {
+     "en": "* Wear painted into vertex colours doesn't show on big flat faces (a box's face only has four corners), so a long wall came out one even colour. Big faces need a material that wears in the shader; small pieces can keep the cheap way.",
+     "ja": "あるリワークでは、コストの関係で遠くの屋上の機械類を省いた。\n・見た目にも予算を与え、合計を常に把握する。",
+     "notes": []
+    },
+    {
+     "en": "* Bake textures to files instead of painting them at every start, with a check that the files still match the code.\n* Drop what's too small to matter.",
+     "ja": "サバイバルゲームのリアリズム強化パスは、1段階あたり最大1ミリ秒、合計で4ミリ秒までというコスト制限があった。6段階合計で2.8ミリ秒に収まった。最低設定は今の見た目と完全に同じでなければならず、それがコスト0であることをベンチマークで証明する必要があった。中設定はノートPCの内蔵グラフィックで1ミリ秒以内に収める必要があった。",
+     "notes": []
+    },
+    {
+     "en": "One rework left out the far-away rooftop machinery for cost.\n* Give the look a budget with a running total.",
+     "ja": "各段階は、同じ6つの視点（正午の通り、夕暮れ、ランプのそばの夜、森の端、屋内、嵐）とキャラクターのクローズアップから確認された。\n・安い代替案に決める前に、必ず計測する。",
+     "notes": []
+    },
+    {
+     "en": "The survival game's realism pass could cost at most 1 ms a stage and 4 ms in all; six stages came to 2.8 ms. The lowest setting had to be the old picture exactly, with a bench proving it cost nothing, and the middle one had to stay within 1 ms on a laptop's built-in graphics.",
+     "ja": "そこの敵は最初は箱、次は平らなカードとして始まった。実際に計測すると、300体のアニメーション付きキャラクターは、300個の箱とほぼ同じコストだった。",
+     "notes": []
+    },
+    {
+     "en": "Every stage was shown from the same six views (a street at noon, dusk, night by a lamp, a forest edge, indoors, a storm) plus a person close up.\n* Measure before settling for a cheap stand-in.",
+     "ja": "一方で、別の場所では安い手法が効果を発揮した。遠くの木を平らなカードにすることで、森全体が736,000三角形から332,000三角形に減り、1フレームあたり1.3〜1.5ミリ秒速くなった。\n・リアリズムは、写真のようなテクスチャよりも光・空気・表面から生み出せる。",
+     "notes": []
+    },
+    {
+     "en": "Enemies there started as boxes, then flat cards. Measured, 300 animated bodies cost about the same as 300 boxes.",
+     "ja": "そのパスでは、フィルム調のトーンカーブ、時間帯や天候に応じた色調補正、より長い影、暗めのコーナー、かすみ、太陽の光の筋、草の揺れ、そしてすでに持っていたノイズテクスチャの余った色チャンネルから得た凹凸表現を追加した。",
+     "notes": []
+    },
+    {
+     "en": "The cheap trick paid off somewhere else: far trees as flat cards took a forest from 736k to 332k triangles, 1.3–1.5 ms a frame faster.\n* Realism can come from light, air and surface rather than photo textures.",
+     "ja": "新しいテクスチャは一切使わず、形はそのままどっしりとした低ポリゴンのままだった。",
+     "notes": []
+    },
+    {
+     "en": "That pass added a film tone curve, a colour grade by hour and weather, longer shadows, darker corners, haze, sun shafts, wind in the grass, and relief from spare channels of a noise texture it already had.",
+     "ja": "測定したリワークの大半は「誤差の範囲内」だった。そうでなかったものだけが画質設定の裏に回された。",
+     "notes": [
+      "within the noise … 「誤差の範囲内」。測定のばらつき（ノイズ）に埋もれる程度の、無視できる差"
+     ]
+    },
+    {
+     "en": "No new texture, and the shapes stayed chunky and low-poly.",
+     "ja": "AIに、数値の裏付けなしで「これは無料（コストなし）」と言わせてはいけない。",
+     "notes": []
+    },
+    {
+     "en": "Most of the reworks I measured came out \"within the noise\". The few that didn't went behind the quality settings.",
+     "ja": "# 10. AIにきちんと「見させる」ための工夫",
+     "notes": []
+    },
+    {
+     "en": "Don't let the AI tell you something is free without a number.",
+     "ja": "AIは自分がレンダリングできるものしか判断できず、自分が撮った画像を信用する。それらの画像を信頼できるものにするためにやったことは次の通り。",
+     "notes": []
+    },
+    {
+     "en": "# 10. Help the AI see properly",
+     "ja": "**最高のディテールで、すべて読み込んだ状態で。** あるプロモーション画像では、キャラクターが簡易版の遠景モデルのまま、地面もただの平面だったことがあった。今では、どの画像もすべてが読み込まれるまで待ち、最高設定で撮影する。使う前に、AIはフルサイズでそれが仮モデルでないか確認する。",
+     "notes": []
+    },
+    {
+     "en": "The AI can only judge what it can render, and it trusts its own pictures. What made them worth trusting:",
+     "ja": "**同じカメラ、同じ時間帯、同じ設定で。** ビフォーとアフターは、その変更部分だけが違うようにする。2つの撮影ジョブを同時に走らせたとき、視点が一致しないシートができてしまった。",
+     "notes": []
+    },
+    {
+     "en": "**Highest detail, everything loaded.** A promo shot once had characters in their simplified far-away form and plain ground. Now every picture waits for everything to load, at top settings, and the AI looks for stand-ins at full size before using it.",
+     "ja": "一度に1つずつ。",
+     "notes": []
+    },
+    {
+     "en": "**Same camera, same hour, same settings.** Before and after should differ only by the change. Two picture jobs running at once gave me sheets with views that didn't match.",
+     "ja": "**大きく見ること。** 手、頭、新しいパーツの端などをフルサイズでクロップして見ること。逆光のキャラクターは、黒い切り抜きみたいに見えない限り、僕は構わなかった。",
+     "notes": []
+    },
+    {
+     "en": "One at a time.",
+     "ja": "**撮影ツール側で見た目を固定する。** 「なんで角ばった船が見えるんだ？」。ある補助ツールが、僕が既に却下した見た目でクローズアップを撮っていた。そのツールの設定プロファイルに、その見た目がまだ保存されていたからだ。",
+     "notes": []
+    },
+    {
+     "en": "**Look at it big.** Crop hands, heads and the edges of new pieces at full size. Backlit figures were fine by me, as long as they didn't turn into black cut-outs.",
+     "ja": "今では撮影ステップが、選ばれた見た目を強制するようになっている。そして、ツールが読み込まれた直後の最初の画像は暗かったり、メニューを写し込んでしまうことがある。本物のフレームが出るまで待つこと。",
+     "notes": []
+    },
+    {
+     "en": "**Lock the look in the picture tool.** \"Why am I seeing squarish ships?\" A helper had shot its close-ups in a look I'd already rejected, because its profile still had that look saved.",
+     "ja": "**「劣化した」と判断する前に計測する。** ある勢力の暗いガンメタル色の船が、妙に薄い灰白色で出てきた。実際には塗装はずっと暗いままだった。背後からの低い太陽が、船の大きな平らなパネルを白く光らせていたからだ（ある戦闘機の最も明るい箇所は255段階中195、上位8%に相当する明るさだった）。",
+     "notes": []
+    },
+    {
+     "en": "The photo step now forces the chosen look. And the first picture after a tool loads can be dark or catch the menu: wait for a real frame.",
+     "ja": "古いビルドでも同じ現象が起きていた。その勢力だけマット塗装にすることで、明るさを約95まで下げ、その後すべてのミッションの照明条件下で確認した。",
+     "notes": []
+    },
+    {
+     "en": "**Measure before calling it a regression.** One faction's dark gunmetal ships came out pale grey-white. The paint was dark all along: a low sun behind them lit their big flat panels as a white sheen (the brightest 8% of one fighter at 195 out of 255).",
+     "ja": "**送信する前に、毎回画像を「読んで」確認する。** そして、画像がそのもの（小さすぎるエフェクトや、何も見えない嵐など）を示せていない場合は、そのまま送らずに「見せられない」と報告する。",
+     "notes": []
+    },
+    {
+     "en": "Older builds did the same. Matte paint for that faction alone brought it down to about 95, then it was checked under every mission's light.",
+     "ja": "**動きには動きが必要。** 静止画でピークを捉えるためにエフェクトをスローにするのはいいが、本当に「動き方」が重要なもの（アニメーション、空を横切る光の筋など）については、短い動画を頼むか、実際にプレイして確認すること。",
+     "notes": []
+    },
+    {
+     "en": "**It reads every picture before sending it.** And when a picture can't show the thing (an effect too small, a storm with nothing visible), it says so instead of sending it anyway.",
+     "ja": "# 11. 判断内容を書き残す",
+     "notes": []
+    },
+    {
+     "en": "**Motion needs motion.** Slow an effect down to catch its peak in a still, but for anything that's really about how it moves (an animation, a streak across the sky), ask for a short video or go play it.",
+     "ja": "最初のガイドと同じだが、今回は見た目についての話だ。すべての判断は日付と自分の言葉と共に「見た目ファイル」に記録され、次のセッションは何かを提案する前にそれを確認する。",
+     "notes": []
+    },
+    {
+     "en": "# 11. Write the rulings down",
+     "ja": "僕が言いたい種類の例をいくつか挙げる。",
+     "notes": []
+    },
+    {
+     "en": "Same as the first guide, but for looks. Every decision goes into a looks file with the date and my own words, so the next session checks it before proposing anything.",
+     "ja": "・城壁は四角いままにする。二度と不均一な形を提案しないこと。",
+     "notes": []
+    },
+    {
+     "en": "A few of the kind I mean:",
+     "ja": "・目的のない日除け、垂れ幕、ガラクタは置かない。すべてのパーツには、そこにある理由が必要だ。\n・すべてのロープは、結びつく先で終わるようにする。",
+     "notes": []
+    },
+    {
+     "en": "* The castle wall stays square. Don't propose an uneven one again.",
+     "ja": "・新しいアートは白いシートの上ではなく、必ずゲーム内で他のものと並べて判断する。\n・クリーチャーの色は、元の色に近いままにする。",
+     "notes": []
+    },
+    {
+     "en": "* No awnings, banners or clutter that serve no purpose: every piece needs a reason to be there.\n* Every rope ends on what it ties.",
+     "ja": "・滑らかなものは滑らかなままにする。関節がぎこちない動物の隣に、スキン処理された滑らかな動物を置かないこと。\n・鮮やかすぎる、ツヤツヤしすぎるものはなし。",
+     "notes": []
+    },
+    {
+     "en": "* Judge new art in the game, next to the rest, never on a white sheet.\n* Creature colours stay close to the old ones.",
+     "ja": "テストでそれをチェックする。",
+     "notes": []
+    },
+    {
+     "en": "* Smooth stays smooth: no stiff jointed animals next to skinned ones.\n* Nothing bright or glossy.",
+     "ja": "これがないと、新しいセッションは来週また同じ「歪んだ壁」を提案してくる。これがあれば、アートディレクションはブレるのではなく、時間をかけてより具体的になっていく。",
+     "notes": []
+    },
+    {
+     "en": "A test checks it.",
+     "ja": "# 12. 効果があったプロンプト",
+     "notes": []
+    },
+    {
+     "en": "Without these, a new session proposes the bent wall again next week. With them, the art direction gets more specific over time instead of drifting.",
+     "ja": "**監査**",
+     "notes": []
+    },
+    {
+     "en": "# 12. Prompts that worked",
+     "ja": "＞「すべての建物・プロップ・クリーチャーを同じ方法で撮影して。種類ごとに同じアングル、それぞれのサイズに合わせたフレーミング、正午、最高設定、それぞれが実際に立つ地面の上で。コンタクトシートを作り、モデルごとにコードを振って。",
+     "notes": []
+    },
+    {
+     "en": "**The audit**",
+     "ja": "アートディレクションに照らして、各モデルを「合格」「ボーダーライン」「不合格」で評価して。直すなら最小限の変更内容も添えて。不合格のものは画面に出る頻度で順位をつけて、一度に多くを直せる修正には印をつけて。それぞれの修正にかかるフレームコストと、古いセーブへの影響も教えて。",
+     "notes": []
+    },
+    {
+     "en": ">\"Photograph every building, prop and creature the same way: same angle per kind, framed by its own size, noon, highest settings, standing on its own ground. Contact sheets, a code per model.",
+     "ja": "ゲーム内は何も変えないで」",
+     "notes": []
+    },
+    {
+     "en": "Rate each against the art direction as fits, borderline or misfit, with the smallest change that would fix it. Rank the misfits by how often they're on screen, mark the fixes that cover many at once, and say what each costs in frames and in old saves.",
+     "ja": "**1つの変更**",
+     "notes": []
+    },
+    {
+     "en": "Change nothing in the game.\"",
+     "ja": "＞「項目7のテントについて。デフォルトでオフのスイッチの裏に作って。",
+     "notes": []
+    },
+    {
+     "en": "**One change**",
+     "ja": "今の状態、半分、フルの3パターンをフルサイズで見せて。ゲームのカメラ視点、低いアングル、そして新しい部分のクローズアップで。パーツごとの三角形数とフレームコストも教えて。",
+     "notes": []
+    },
+    {
+     "en": ">\"Item 7, the tents. Build it behind a switch, off by default.",
+     "ja": "それをデフォルトにする前に、確認を取って」",
+     "notes": []
+    },
+    {
+     "en": "Show me today, half way and full at full size: the game's camera, a low angle, and close-ups of the new parts. Give me the triangle count by part and the frame cost.",
+     "ja": "**新しいチェック**",
+     "notes": []
+    },
+    {
+     "en": "Ask before making it the default.\"",
+     "ja": "＞「夜のチェックをして。すべての注目地点を、最高設定で、ゲームのカメラ視点と低いアングルから夜に見て。エリア間でおかしい点や合っていない点を順位付けしてリストにして、それぞれの修正案も添えて。",
+     "notes": []
+    },
+    {
+     "en": "**A new pass**",
+     "ja": "何も変えないで」",
+     "notes": []
+    },
+    {
+     "en": ">\"Do a night pass: every point of interest at night, top settings, from the game's camera and from low. List what looks wrong or doesn't match between areas, ranked, with a fix for each.",
+     "ja": "**他人が作ったモデル**",
+     "notes": []
+    },
+    {
+     "en": "Change nothing.\"",
+     "ja": "＞「このモデル群を、自分たちのレンダラーで（そのツール自身の画像ではなく）レビューして。ゲームの描画方式に合わせて片面描画、仕様書に対して実寸かどうか、自分たちのパレットに対して描画後の色を計測、すべての状態（持っている、落ちている、損傷している）、着用・搭乗する場所がある場合は両方の体型で。",
+     "notes": []
+    },
+    {
+     "en": "**Someone else's models**",
+     "ja": "マップ全体でスクリプトを使って問題の数を数えて。フレーム処理時間も、新旧を交互に切り替えながら再計測して。",
+     "notes": []
+    },
+    {
+     "en": ">\"Review this batch in our renderer, not in its own pictures: drawn one-sided as the game draws it, real sizes against the brief, colours measured as drawn against our palette, every state (held, dropped, damaged), both body types wherever it's worn or sat in.",
+     "ja": "数値を報告して。何も変えないで」",
+     "notes": []
+    },
+    {
+     "en": "Count problems with a script over the whole map. Re-measure the frame cost, old against new, alternated.",
+     "ja": "# 13. アートディレクション文書のひな形",
+     "notes": []
+    },
+    {
+     "en": "Report numbers and change nothing.\"",
+     "ja": "# <ゲーム名>：アートディレクション\nまず3つの方向性から選ぶ（何でできているか、雰囲気、参考資料、賛成意見と反対意見）。",
+     "notes": []
+    },
+    {
+     "en": "# 13. A starter art direction doc",
+     "ja": "以下のルールは選んだ方向性に向けたもの。",
+     "notes": []
+    },
+    {
+     "en": "# <Game>: art direction\nPick from three directions first (what it's made of, the feel, references, for and against).",
+     "ja": "## 一段落での世界観\n（世界が何でできていて、それがなぜなのか。物語と結びつけて。",
+     "notes": []
+    },
+    {
+     "en": "Rules below are for\nthe one picked.",
+     "ja": "誰が綺麗に作り、誰が粗く作るか。）",
+     "notes": []
+    },
+    {
+     "en": "## The idea in one paragraph\n(What the world is made of and why, tied to the story.",
+     "ja": "## ルール\n1. 別の時代・ジャンルのものは持ち込まない。<古いもの>は<新しいもの>になる。",
+     "notes": []
+    },
+    {
+     "en": "Who builds clean, who builds rough.)",
+     "ja": "2. 表面の言語は一つ。縁の摩耗、地面から立ち上がる汚れ、素材のテクスチャ。",
+     "notes": []
+    },
+    {
+     "en": "## Rules\n1. Nothing from another era/genre. <old thing> becomes <new thing>.",
+     "ja": "木箱より大きい単色面はなし。\n3. ディテールは<最も精細なもの>に合わせる。3段階のディテール。約4m以上の無地の面はなし。",
+     "notes": []
+    },
+    {
+     "en": "2. One surface language: edge wear, dirt from the ground up, a material texture.",
+     "ja": "4. エリアごとに配色、全体に一つのカラーグレード。勢力の色は使い込まれた感じにし、純色は使わない。",
+     "notes": []
+    },
+    {
+     "en": "No flat colour bigger than a crate.\n3. Detail matched to <the most detailed thing>: three sizes of detail; no plain face over ~4 m.",
+     "ja": "5. クリーチャーも同じ表面ルール。\n6. 地面には、人がそこで何をしたかが表れる。",
+     "notes": []
+    },
+    {
+     "en": "4. A palette per area; one colour grade over all; faction colours worn, never pure.",
+     "ja": "7. 計画的（格子状、直線）か、自然に生まれたか（既にあったものから。輪や鏡像対称はなし）。",
+     "notes": []
+    },
+    {
+     "en": "5. Creatures: the same surface rule.\n6. The ground shows what people did to it.",
+     "ja": "8. 光と小物：<火、ランプ、水…>。\n9. 見分けやすさ：種類はまず形で区別。各色には役割を持たせ、背景と見比べて確認する。",
+     "notes": []
+    },
+    {
+     "en": "7. Planned (grids, straight) vs grown (from what was there; no rings, no mirrors).",
+     "ja": "10. テストで確認する数値：描画後の彩度は<x>未満、実寸サイズ（<ドア>、<武器>…）。",
+     "notes": []
+    },
+    {
+     "en": "8. Light and small things: <fire, lamps, water...>.\n9. Readable: kinds told apart by shape first; each colour has a job, checked against the background.",
+     "ja": "## 予算\n1段階あたり<x>ミリ秒、合計<y>ミリ秒、常に合計を把握。最低設定＝今の見た目と完全に同じ。",
+     "notes": []
+    },
+    {
+     "en": "10. Numbers a test checks: saturation under <x> as drawn; real sizes (<door>, <weapon>...).",
+     "ja": "## 今のままにしておくもの（「改善」しない）\n- <インターフェース、アイコン、ロゴ、キャラクター…>",
+     "notes": []
+    },
+    {
+     "en": "## Budget\n<x> ms a stage, <y> in all, running total; lowest setting = today's picture exactly.",
+     "ja": "## 判断記録（日付、自分の言葉）\n- <日付> <パーツ>：<判断内容>。「<自分の言葉>」。",
+     "notes": []
+    },
+    {
+     "en": "## Kept as they are (don't \"improve\")\n- <interface, icons, logo, characters...>",
+     "ja": "二度と<x>は提案しないこと。",
+     "notes": []
+    },
+    {
+     "en": "## Rulings (date, my words)\n- <date> <piece>: <decision>. \"<my words>\".",
+     "ja": "その後に監査、順位付け、そして一度に1つずつの変更が続く。",
+     "notes": []
+    },
+    {
+     "en": "Don't propose <x> again.",
+     "ja": "これで全部だ。前回より短いと約束するよ。コメントで質問があれば答えるよ。",
+     "notes": []
+    },
+    {
+     "en": "Then the audit, ranked, and one change at a time.",
+     "ja": "次に監査をして、優先順位をつけて、一つずつ変更していくんだ。",
+     "notes": [
+      "audit … 監査（ここでは問題点を一通りチェックすること）",
+      "ranked … 優先順位をつける",
+      "one change at a time … 一度に一つずつ変更すること"
+     ]
+    },
+    {
+     "en": "That's it. Shorter than the last one, I promise. Happy to answer questions in the comments.",
+     "ja": "これで終わりだ。前回よりも短いって約束するよ。コメントで質問があれば何でも答えるよ。",
+     "notes": [
+      "That's it. … これで終わり（話を締めるときの決まり文句）",
+      "I promise … 約束するよ（念押しの口語表現）",
+      "Happy to answer questions in the comments. … コメントで質問があればいつでも答えるよ（Redditの投稿の締めによく使われる定型句）"
+     ]
+    }
+   ],
+   "19toa121ap80y": [
+    {
+     "en": "Could you walk through how you made one building you were happy to ship, from the initial brief to what ended up in-game?",
+     "ja": "最初のブリーフから、実際にゲームに入れて満足できた建物1つが出来上がるまでの流れを、詳しく教えてもらえないかい？",
+     "notes": [
+      "walk through … （手順などを）順を追って説明する",
+      "brief … 依頼内容、方針を示した指示書",
+      "ship … （ゲーム業界で）製品として出荷する、完成させて出す"
+     ]
+    },
+    {
+     "en": "I’ve spent 2–3 weeks iterating on a handful of buildings for an Unreal city sandbox and spent billions of tokens for subpar results, so I’m curious what you started with, what the AI generated, and what you had to fix by hand.",
+     "ja": "僕はUnrealで作っている都市サンドボックス向けに、いくつかの建物を2〜3週間かけて何度も作り直したんだけど、何十億トークンも使ったのに今一つの結果にしかならなかったんだ。だから、君が最初に何を与えて、AIが何を生成し、手作業で何を直す必要があったのか知りたいんだよ。",
+     "notes": [
+      "subpar … 標準以下の、今一つの",
+      "iterate on … 〜を何度も改良・試行する"
+     ]
+    },
+    {
+     "en": "Was the geometry generated in-engine or exported as a mesh? Roughly how many rounds did it take?",
+     "ja": "そのジオメトリはエンジン内で生成したのか、それともメッシュとして書き出したのかい？だいたい何回くらいやり直したんだろう？",
+     "notes": [
+      "in-engine … ゲームエンジンの中で（直接）処理すること"
+     ]
+    },
+    {
+     "en": "A before/after or a snippet of the generator would be great if you can share one.",
+     "ja": "可能なら、ビフォーアフターの比較か、生成に使ったコードの一部を見せてもらえたら嬉しいな。",
+     "notes": [
+      "snippet … （コードなどの）一部、断片"
+     ]
+    }
+   ],
+   "19toacr90ayud": [
+    {
+     "en": "I had a really hard time scanning past \"no hiding,\" and 1) I use Claude extensively for game dev, and 2) this is a topic I'm very interested in. (So I'm still reading!)",
+     "ja": "「no hiding（隠さずに言うと）」のところでもう読むのに苦労したよ。だって、1）僕はゲーム開発でClaudeをかなり使っているし、2）このテーマにはすごく興味があるからね。（だから、まだ読み続けてるんだけどさ！）",
+     "notes": [
+      "scan past … さっと目を通して読み飛ばそうとする",
+      "extensively … 大いに、広く"
+     ]
+    },
+    {
+     "en": "I hope this kind of toddler-speak Claudism isn't finding its way into your game's prose.",
+     "ja": "こういう、子供っぽい言い回しの「Claudism（Claudeっぽい表現）」が、君のゲームの文章には入り込んでいないといいんだけどね。",
+     "notes": [
+      "toddler-speak … 幼児言葉、子供がしゃべるような言い回し",
+      "Claudism … Claude（AI）が使いがちな特徴的な言い回しを指す造語。ここでは皮肉交じりに使われている"
+     ]
+    },
+    {
+     "en": "(And if I'm wrong, and this is a new idiom that's found its way to Reddit from TikTok or something, someone please tell me so I can start getting used to it.)",
+     "ja": "（もし僕が間違っていて、これがTikTokか何かからRedditに流れてきた新しい言い回しだったら、誰か教えてくれよ。僕もそれに慣れていくから。）",
+     "notes": [
+      "find its way to … （物事が自然な経路をたどって）〜に流れ着く、伝わってくる"
+     ]
+    },
+    {
+     "en": "Edit: Cool, bring on the downvotes. Do the Reddit thing. Sink a comment that looks anti-however-your-in-group-identifies, which was actually made by someone lacking the context that was in a whole-ass *other conversation*.",
+     "ja": "追記：いいね、どんどん低評価してくれ。いつものRedditのやり方通りにね。実際には全く別の会話の中にあった文脈を知らない人間が書いただけのコメントを、まるで「お前らの仲間意識に反する」もののように見せて沈めるってやつさ。",
+     "notes": [
+      "bring on … さあ来い、どんとこい（挑戦的に受け入れる言い方）",
+      "downvote … Redditなどで低評価をつける投票",
+      "do the Reddit thing … 「いつものRedditのお決まりの行動をする」という皮肉",
+      "sink a comment … コメントを（低評価で）埋もれさせる、沈める",
+      "whole-ass … （スラング）完全に、まるまる別の〜と強調する言い方"
+     ]
+    },
+    {
+     "en": "God damn.",
+     "ja": "なんてことだ。",
+     "notes": []
+    },
+    {
+     "en": "On the off chance someone wants to learn something from this tiny drama, here's an idea. AI has the same problems generating prose as it does any art asset: the output is average but weirdly uneven, and lacking intentionality and theory of mind.",
+     "ja": "万が一、この小さな揉め事から何か学びたい人がいるなら、一つ考えを共有するよ。AIは文章を生成するときも、アートアセットを作るときと同じ問題を抱えている。出力は平均的なのに妙にムラがあって、意図や「心の理論（相手の意図を読む力）」が欠けているんだ。",
+     "notes": [
+      "theory of mind … 心理学用語「心の理論」。他者の意図・感情・視点を推測する能力のこと"
+     ]
+    },
+    {
+     "en": "If used for translation into a language you're not immersed in, this will be invisible to you.",
+     "ja": "それを、自分がどっぷり浸かっていない言語への翻訳に使うと、その問題は君には見えなくなってしまうんだ。",
+     "notes": []
+    }
+   ]
+  }
+ },
+ "published": "2026-12-06T09:36:50+00:00"
+}
