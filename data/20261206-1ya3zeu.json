@@ -1,0 +1,279 @@
+{
+ "id": "1ya3zeu",
+ "subreddit": "aigamedev",
+ "title": "Why is godot so easy to work with AI?",
+ "selftext": "I made a simulator in godot (large 3D area, lots of moving things) and never had trouble with implementing a new feature.\n\nNow i tried to do similar thing in unity and unreal (to get better visuals) and this thing just doesnt work...\n\nSimply placing a object and setting physics up now takes half of my quota and 20 minutes instead of 5 percent in godot and few minutes max to write the code and run automated tests.",
+ "author": "Rusofil__",
+ "score": 37,
+ "num_comments": 36,
+ "created_utc": 1796133547,
+ "image": "",
+ "over_18": false,
+ "media": [],
+ "video": false,
+ "link": "",
+ "permalink": "https://www.reddit.com/r/aigamedev/comments/1ya3zeu/",
+ "comments": [
+  {
+   "id": "19tgwjt0pkq03",
+   "author": "Ok_Implement627",
+   "score": 29,
+   "is_op": false,
+   "body": "Open source and decent documentation.\n\nI've been using Claude as AI has progressed and it just gets better every iteration.\n\nI remember I basically could only use it as a code complete at first now I can do crazy stuff.\n\nPlus the architecture of Godot is just goated",
+   "replies": [
+    {
+     "id": "19tgxc5kjmf8h",
+     "author": "amunozo1",
+     "score": 15,
+     "is_op": false,
+     "body": "Everything is text, this is the most important reason."
+    }
+   ]
+  },
+  {
+   "id": "19tgwk595f6w2",
+   "author": "_HoundOfJustice",
+   "score": 19,
+   "is_op": false,
+   "body": "Godot is smaller and simpler and everything is basically plain text. However that time of where it was far harder with UE and Unity are over, both did catch up with their solution to LLM. I expect both Unreal Engine and Unity to work better or far better in the future when it comes to AI integration and it already shows with the last updates of both engines.\n\nEdit: I work with Unreal Engine.",
+   "replies": []
+  },
+  {
+   "id": "19tgwhweoqaw1",
+   "author": "OverratedMacaron",
+   "score": 13,
+   "is_op": false,
+   "body": "Well documented, open source, MCP available, relatively possible to use it headless, quick to boot and launch from the terminal, fast compile time\n\nUE is great but you need to know what you are doing. Having the Agent explore by itself will indeed use tokens and be slow.  \nUnity is shit. Always been.",
+   "replies": []
+  },
+  {
+   "id": "19tgyn9x87sth",
+   "author": "liquidtv78",
+   "score": 9,
+   "is_op": false,
+   "body": "documented libraries.  same reason python was so easy to work with pre-ai.  It was so easy to google everything you needed",
+   "replies": []
+  },
+  {
+   "id": "19th31hzyp675",
+   "author": "mckirkus",
+   "score": 5,
+   "is_op": false,
+   "body": "The real reason nobody has mentioned.  It's open source so all of that code is in the training dataset.  You can ask AI about how it works and it just knows on a deep level.  Unity documents aren't as good as source code.",
+   "replies": []
+  },
+  {
+   "id": "19th0c8px5ajo",
+   "author": "Eymrich",
+   "score": 3,
+   "is_op": false,
+   "body": "Are you using proper cli tools for unity and a good mcp like monolith for unreal?",
+   "replies": []
+  },
+  {
+   "id": "19thaqs52sjvp",
+   "author": "GryphonTak",
+   "score": 3,
+   "is_op": false,
+   "body": "Because everything in godot is text. It's text all the way down. LLMs work very well with a structure like that.",
+   "replies": []
+  },
+  {
+   "id": "19thgtowji17o",
+   "author": "dantemp",
+   "score": 2,
+   "is_op": false,
+   "body": "I keep asking my agents if I can switch to unreal cause I want to use the procedural terrain generation, nanite and ray tracing. They keep saying that switching to unreal will be very costly because in Godot they can program everything with code and in unreal they have to work with UI and it's gonna be a lot slower and lot more expensive on usage. And im already burning through a single week's worth of fable usage in a day. ",
+   "replies": []
+  },
+  {
+   "id": "19th6zdu0r1r4",
+   "author": "Hads84",
+   "score": 1,
+   "is_op": false,
+   "body": "I use unity because of the assets I have in the store from many humble bundles.   I find it fairly good, but it can't check the results so does require manual testing by me.",
+   "replies": []
+  },
+  {
+   "id": "19th9h0wuk97k",
+   "author": "TerribleVania",
+   "score": 1,
+   "is_op": false,
+   "body": "Opus ported my game from unity to godot last night. Now it compiles and builds so fast!",
+   "replies": []
+  }
+ ],
+ "ja": {
+  "title": "GodotはなぜこんなにAIと一緒に作業しやすいんだろう?",
+  "context": "Godot・Unity・Unreal Engine(UE)はいずれもゲーム開発で使われる代表的なゲームエンジン。Godotは無料・オープンソースで、Unity・Unrealは商用エンジンとして長年主流になっている。本文やコメントに出てくる「quota(使用量)」はClaudeなどのAIコーディングエージェントを使う際の利用上限のこと、「MCP」はAIエージェントが外部ツールと連携するための仕組み(Model Context Protocol)のこと。",
+  "tags": [
+   "ゲーム",
+   "テック"
+  ],
+  "body": "Godotでシミュレーターを作ったんだ(広い3Dエリアに、動くものがたくさんある感じ)。新しい機能を実装していて、一度も困ったことがなかった。\n\nそれで今度は、もっと綺麗なビジュアルを出したくてUnityとUnrealで同じようなことをやってみたんだけど……全然うまくいかない。\n\nオブジェクトを1つ置いて物理設定をするだけなのに、今だと使用量の半分、20分もかかる。Godotなら使用量のたった5%、コードを書いて自動テストを走らせるところまで数分で済んだのに。",
+  "comments": {
+   "19tgxc5kjmf8h": "全部テキストだからだよ。これが一番大事な理由さ。",
+   "19tgyn9x87sth": "ドキュメント化されたライブラリがあるからだよ。AIが出てくる前にPythonが扱いやすかったのと同じ理由さ。知りたいことは何でもググればすぐ出てきたからね。",
+   "19th31hzyp675": "誰も言ってない本当の理由を教えるよ。オープンソースだから、そのコードが全部AIの学習データセットに入ってるんだ。だからAIにその仕組みを聞けば、深いレベルでちゃんと理解した上で答えてくれる。Unityのドキュメントは、ソースコードほど充実してないんだよ。",
+   "19th0c8px5ajo": "Unity用にちゃんとしたCLIツールを使ってる? Unreal用にはmonolithみたいな良いMCPを使ってるのかい?",
+   "19thaqs52sjvp": "Godotでは全部がテキストだからだよ。テキスト、テキスト、どこまでいってもテキスト。LLMはそういう構造のものをすごく得意に扱えるんだ。",
+   "19th6zdu0r1r4": "僕はUnityを使ってるよ。Humble Bundleでいろいろ買ったアセットがストアにあるからね。かなり良いと思うけど、AIは結果を自分でチェックできないから、結局僕が手動でテストする必要があるんだ。",
+   "19th9h0wuk97k": "Opusが昨日の夜、僕のゲームをUnityからGodotに移植してくれたよ。おかげでコンパイルもビルドもめちゃ速くなった!",
+   "19tgwjt0pkq03": "オープンソースだし、ドキュメントもちゃんとしてる。\n\nAIが進化していく中でずっとClaudeを使ってきたんだけど、バージョンが上がるごとに良くなっていくんだ。\n\n最初はほとんどコード補完としてしか使えなかったのに、今じゃとんでもないことまでできるようになった。\n\nそれに、Godotのアーキテクチャ自体が最強なんだよ。",
+   "19tgwk595f6w2": "Godotの方が小さくてシンプルだし、基本的に全部プレーンテキストだからね。ただ、UEとUnityが明らかに不利だった時代はもう終わったよ。どちらもLLM対応にしっかり追いついてきてる。\n\nUnrealEngineもUnityも、今後AI統合に関してはもっと良くなる、あるいはずっと良くなると思うね。実際、両方とも最近のアップデートでその傾向が見えてきてる。\n\n追記: 僕はUnreal Engineを使ってるよ。",
+   "19tgwhweoqaw1": "ドキュメントはしっかりしてるし、オープンソースで、MCPも使えるし、ヘッドレスでの実行も比較的できるし、ターミナルからすぐ起動できて、コンパイルも速い。\n\nUEは素晴らしいけど、ちゃんと分かってないと使えない。エージェントに自分で探索させると、トークンを食うし遅くなるんだ。\n\nUnityはゴミだね。昔からずっと。",
+   "19thgtowji17o": "うちのAIエージェントに、Unrealに切り替えてもいいか何度も聞いてるんだ。プロシージャルな地形生成とNanite、レイトレーシングを使いたくてね。\n\nでもエージェントはいつも、Unrealへの切り替えはすごくコストがかかるって言うんだ。Godotなら全部コードでプログラムできるけど、UnrealだとUIで作業しなきゃいけなくて、それだとずっと遅くて使用量もずっと高くなるからって。\n\nそれに、僕はもう1週間分のFableの使用量を1日で使い切っちゃってるんだよね。"
+  },
+  "notes": {
+   "19tgxc5kjmf8h": [
+    "Everything is text … Godotのシーンやリソースファイルがテキスト形式(.tscn等)で保存されていることを指す。LLMはテキストの読み書きを得意とするので扱いやすいという話"
+   ],
+   "19tgyn9x87sth": [
+    "pre-ai … AIが登場する前の時代",
+    "google … ここでは動詞で「ググる、検索する」という意味"
+   ],
+   "19th31hzyp675": [
+    "training dataset … AIモデルを学習させるために使われるデータの集合",
+    "on a deep level … 深いレベルで、本質的なところまで"
+   ],
+   "19th0c8px5ajo": [
+    "CLI tools … コマンドライン(ターミナル)で操作するツールのこと",
+    "monolith … ここではUnreal Engine向けのMCPツールとして挙げられている固有の名称"
+   ],
+   "19thaqs52sjvp": [
+    "all the way down … 「どこまでいっても」を強調する言い回し(「turtles all the way down」という有名な表現のもじり)"
+   ],
+   "19th6zdu0r1r4": [
+    "Humble Bundle … ゲームやソフトをまとめて安く販売するサービス。開発用アセットもよく含まれる",
+    "asset … ゲーム開発で使う素材(モデル、音声、ツールなど)のこと"
+   ],
+   "19th9h0wuk97k": [
+    "Opus … Anthropic社のAIモデル「Claude Opus」のこと",
+    "port … (ソフトを)別の環境やプラットフォームに移植すること"
+   ]
+  },
+  "parts": {
+   "body": [
+    {
+     "en": "I made a simulator in godot (large 3D area, lots of moving things) and never had trouble with implementing a new feature.",
+     "ja": "Godotでシミュレーターを作ったんだ(広い3Dエリアに、動くものがたくさんある感じ)。新しい機能を実装していて、一度も困ったことがなかった。",
+     "notes": []
+    },
+    {
+     "en": "Now i tried to do similar thing in unity and unreal (to get better visuals) and this thing just doesnt work...",
+     "ja": "それで今度は、もっと綺麗なビジュアルを出したくてUnityとUnrealで同じようなことをやってみたんだけど……全然うまくいかない。",
+     "notes": []
+    },
+    {
+     "en": "Simply placing a object and setting physics up now takes half of my quota and 20 minutes instead of 5 percent in godot and few minutes max to write the code and run automated tests.",
+     "ja": "オブジェクトを1つ置いて物理設定をするだけなのに、今だと使用量の半分、20分もかかる。Godotなら使用量のたった5%、コードを書いて自動テストを走らせるところまで数分で済んだのに。",
+     "notes": [
+      "quota … AIコーディングエージェントの利用上限(使用量)。既出の背景参照",
+      "automated tests … 自動テスト、コードが正しく動くかを自動でチェックする仕組み"
+     ]
+    }
+   ],
+   "19tgwjt0pkq03": [
+    {
+     "en": "Open source and decent documentation.",
+     "ja": "オープンソースだし、ドキュメントもちゃんとしてる。",
+     "notes": [
+      "decent … まあまあ良い、十分な(ここでは「ちゃんとした」というニュアンス)"
+     ]
+    },
+    {
+     "en": "I've been using Claude as AI has progressed and it just gets better every iteration.",
+     "ja": "AIが進化していく中でずっとClaudeを使ってきたんだけど、バージョンが上がるごとに良くなっていくんだ。",
+     "notes": [
+      "as AI has progressed … AIが進化するにつれて",
+      "every iteration … バージョンアップのたびに、1回ごとに"
+     ]
+    },
+    {
+     "en": "I remember I basically could only use it as a code complete at first now I can do crazy stuff.",
+     "ja": "最初はほとんどコード補完としてしか使えなかったのに、今じゃとんでもないことまでできるようになった。",
+     "notes": [
+      "code complete … コード補完。入力中のコードの続きをAIが自動で予測・補完してくれる機能",
+      "crazy stuff … とんでもないこと、すごいこと"
+     ]
+    },
+    {
+     "en": "Plus the architecture of Godot is just goated",
+     "ja": "それに、Godotのアーキテクチャ自体が最強なんだよ。",
+     "notes": [
+      "goated … 「GOAT(Greatest Of All Time=史上最高)」から来たスラングで「最強・歴代最強」という意味"
+     ]
+    }
+   ],
+   "19tgwk595f6w2": [
+    {
+     "en": "Godot is smaller and simpler and everything is basically plain text. However that time of where it was far harder with UE and Unity are over, both did catch up with their solution to LLM.",
+     "ja": "Godotの方が小さくてシンプルだし、基本的に全部プレーンテキストだからね。ただ、UEとUnityが明らかに不利だった時代はもう終わったよ。どちらもLLM対応にしっかり追いついてきてる。",
+     "notes": [
+      "plain text … 人間がそのまま読める普通のテキスト形式",
+      "catch up with … 〜に追いつく"
+     ]
+    },
+    {
+     "en": "I expect both Unreal Engine and Unity to work better or far better in the future when it comes to AI integration and it already shows with the last updates of both engines.",
+     "ja": "UnrealEngineもUnityも、今後AI統合に関してはもっと良くなる、あるいはずっと良くなると思うね。実際、両方とも最近のアップデートでその傾向が見えてきてる。",
+     "notes": []
+    },
+    {
+     "en": "Edit: I work with Unreal Engine.",
+     "ja": "追記: 僕はUnreal Engineを使ってるよ。",
+     "notes": []
+    }
+   ],
+   "19tgwhweoqaw1": [
+    {
+     "en": "Well documented, open source, MCP available, relatively possible to use it headless, quick to boot and launch from the terminal, fast compile time",
+     "ja": "ドキュメントはしっかりしてるし、オープンソースで、MCPも使えるし、ヘッドレスでの実行も比較的できるし、ターミナルからすぐ起動できて、コンパイルも速い。",
+     "notes": [
+      "headless … 画面(GUI)を表示せずプログラムだけを動かすこと",
+      "MCP … AIエージェントが外部ツールと連携する仕組み(Model Context Protocol)"
+     ]
+    },
+    {
+     "en": "UE is great but you need to know what you are doing. Having the Agent explore by itself will indeed use tokens and be slow.",
+     "ja": "UEは素晴らしいけど、ちゃんと分かってないと使えない。エージェントに自分で探索させると、トークンを食うし遅くなるんだ。",
+     "notes": [
+      "tokens … AIモデルが処理するテキストの単位。使うほど料金や利用上限を消費する"
+     ]
+    },
+    {
+     "en": "Unity is shit. Always been.",
+     "ja": "Unityはゴミだね。昔からずっと。",
+     "notes": []
+    }
+   ],
+   "19thgtowji17o": [
+    {
+     "en": "I keep asking my agents if I can switch to unreal cause I want to use the procedural terrain generation, nanite and ray tracing.",
+     "ja": "うちのAIエージェントに、Unrealに切り替えてもいいか何度も聞いてるんだ。プロシージャルな地形生成とNanite、レイトレーシングを使いたくてね。",
+     "notes": [
+      "procedural terrain generation … アルゴリズムで自動的に地形を生成する技術",
+      "Nanite … Unreal Engine 5の超高精細なジオメトリ描画機能の名称",
+      "ray tracing … 光の反射や屈折をリアルに再現する描画技術"
+     ]
+    },
+    {
+     "en": "They keep saying that switching to unreal will be very costly because in Godot they can program everything with code and in unreal they have to work with UI and it's gonna be a lot slower and lot more expensive on usage.",
+     "ja": "でもエージェントはいつも、Unrealへの切り替えはすごくコストがかかるって言うんだ。Godotなら全部コードでプログラムできるけど、UnrealだとUIで作業しなきゃいけなくて、それだとずっと遅くて使用量もずっと高くなるからって。",
+     "notes": [
+      "UI … ここではUnrealのエディタ上のGUI操作のこと(コードを書く代わりにメニューなどで作業すること)"
+     ]
+    },
+    {
+     "en": "And im already burning through a single week's worth of fable usage in a day.",
+     "ja": "それに、僕はもう1週間分のFableの使用量を1日で使い切っちゃってるんだよね。",
+     "notes": [
+      "burn through … (資源やお金などを)あっという間に使い切る",
+      "Fable … AI開発支援ツール/サービスの名称と思われる(文脈からの推測で詳細は不明)"
+     ]
+    }
+   ]
+  }
+ },
+ "published": "2026-12-06T10:09:30+00:00"
+}

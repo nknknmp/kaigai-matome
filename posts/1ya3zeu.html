@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>GodotはなぜこんなにAIと一緒に作業しやすいんだろう?</title>
+<link rel="alternate" type="application/atom+xml" title="海外まとめフィード" href="../feed.xml">
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--text:#222;--sub:#777;--line:#e2e0da;--accent:#c0392b;--name:#2e7d32;--quote:#f0eee8;--op:#1565c0}
+@media (prefers-color-scheme:dark){:root{--bg:#17171a;--card:#202024;--text:#e6e6e6;--sub:#9a9a9a;--line:#33333a;--accent:#ff7a6b;--name:#7bc67e;--quote:#2a2a30;--op:#7ab4ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif;line-height:1.75}
+a{color:inherit}
+header.site{background:var(--card);border-bottom:1px solid var(--line);padding:14px 16px}
+header.site a{text-decoration:none;font-weight:700;font-size:1.25rem}
+header.site p{margin:2px 0 0;color:var(--sub);font-size:.85rem}
+main{max-width:760px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin-bottom:12px}
+.card h2{font-size:1.05rem;margin:0 0 6px;line-height:1.5}
+.card h2 a{text-decoration:none}
+.card h2 a:hover{color:var(--accent)}
+.meta{color:var(--sub);font-size:.8rem}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:0 8px;margin-right:4px;font-size:.75rem}
+article h1{font-size:1.3rem;line-height:1.5;margin:4px 0 8px}
+.context{background:var(--quote);border-radius:6px;padding:8px 12px;font-size:.9rem;margin:12px 0}
+.res{margin:18px 0}
+.res .head{font-size:.85rem;color:var(--sub)}
+.res .head b{color:var(--name)}
+.res .head .op{color:#fff;background:var(--op);font-weight:700;font-size:.7rem;border-radius:4px;padding:0 5px;margin-left:4px}
+.res .body{margin:2px 0 0 1em;font-size:1rem}
+.res.post{border-bottom:1px solid var(--line);padding-bottom:14px}
+.res .en{margin:4px 0 0 1em;font-size:.85rem;color:var(--sub);font-family:system-ui,"Segoe UI",sans-serif;line-height:1.55;border-left:3px solid var(--line);padding-left:8px}
+.res ul.notes{margin:6px 0 0 1em;padding:6px 10px 6px 1.6em;background:var(--quote);border-radius:6px;font-size:.85rem;line-height:1.6}
+.res ul.notes li::marker{content:"📘 "}
+.reply{margin-left:1.6em;border-left:2px solid var(--line);padding-left:10px}
+img.post{max-width:100%;border-radius:6px;margin:8px 0}
+figure.media{margin:10px 0}
+figure.media img.post,figure.media video.post{display:block;max-width:100%;max-height:80vh;margin:0 auto;border-radius:6px;background:#000}
+figure.media img.post{background:none}
+iframe.embed{display:block;width:100%;max-height:80vh;border:0;border-radius:6px;background:#000}
+.cap{font-size:.8rem;color:var(--sub);margin-top:4px}
+.res .cimg{margin:6px 0 0 1em}
+.res .cimg img{max-width:100%;max-height:320px;border-radius:6px}
+img.thumb{max-width:100%;max-height:240px;border-radius:6px;border:1px solid var(--line)}
+.src{margin-top:24px;font-size:.85rem}
+.srctop{margin:6px 0 10px;font-size:.9rem}
+.res .en+.body,.res ul.notes+.body{margin-top:12px}
+.pager{text-align:center;color:var(--sub);font-size:.85rem}
+</style></head><body>
+<header class="site"><a href="../index.html">海外まとめフィード</a><p>英語圏の Reddit で話題になったスレを、原文と英語メモ付きの日本語で</p></header>
+<main><article class="card"><h1>GodotはなぜこんなにAIと一緒に作業しやすいんだろう?</h1><div class="meta"><span class="tag">ゲーム</span><span class="tag">テック</span> r/aigamedev ・ ⬆37 ・ 2026/12/06 19:09</div><p class="srctop">🔗 元スレ: <a href="https://www.reddit.com/r/aigamedev/comments/1ya3zeu/" rel="noopener">r/aigamedev で開く</a></p>
+<p class="context">💡 Godot・Unity・Unreal Engine(UE)はいずれもゲーム開発で使われる代表的なゲームエンジン。Godotは無料・オープンソースで、Unity・Unrealは商用エンジンとして長年主流になっている。本文やコメントに出てくる「quota(使用量)」はClaudeなどのAIコーディングエージェントを使う際の利用上限のこと、「MCP」はAIエージェントが外部ツールと連携するための仕組み(Model Context Protocol)のこと。</p>
+
+<div class="res post"><div class="head"><b>u/Rusofil__</b> <span class="op">OP</span> ・ ⬆37</div><div class="body">GodotはなぜこんなにAIと一緒に作業しやすいんだろう?</div><div class="en" lang="en">Why is godot so easy to work with AI?</div><div class="body">Godotでシミュレーターを作ったんだ(広い3Dエリアに、動くものがたくさんある感じ)。新しい機能を実装していて、一度も困ったことがなかった。</div><div class="en" lang="en">I made a simulator in godot (large 3D area, lots of moving things) and never had trouble with implementing a new feature.</div><div class="body">それで今度は、もっと綺麗なビジュアルを出したくてUnityとUnrealで同じようなことをやってみたんだけど……全然うまくいかない。</div><div class="en" lang="en">Now i tried to do similar thing in unity and unreal (to get better visuals) and this thing just doesnt work...</div><div class="body">オブジェクトを1つ置いて物理設定をするだけなのに、今だと使用量の半分、20分もかかる。Godotなら使用量のたった5%、コードを書いて自動テストを走らせるところまで数分で済んだのに。</div><div class="en" lang="en">Simply placing a object and setting physics up now takes half of my quota and 20 minutes instead of 5 percent in godot and few minutes max to write the code and run automated tests.</div><ul class="notes"><li>quota … AIコーディングエージェントの利用上限(使用量)。既出の背景参照</li><li>automated tests … 自動テスト、コードが正しく動くかを自動でチェックする仕組み</li></ul></div>
+<div class="res "><div class="head"><b>u/Ok_Implement627</b> ・ ⬆29</div><div class="body">オープンソースだし、ドキュメントもちゃんとしてる。</div><div class="en" lang="en">Open source and decent documentation.</div><ul class="notes"><li>decent … まあまあ良い、十分な(ここでは「ちゃんとした」というニュアンス)</li></ul><div class="body">AIが進化していく中でずっとClaudeを使ってきたんだけど、バージョンが上がるごとに良くなっていくんだ。</div><div class="en" lang="en">I&#x27;ve been using Claude as AI has progressed and it just gets better every iteration.</div><ul class="notes"><li>as AI has progressed … AIが進化するにつれて</li><li>every iteration … バージョンアップのたびに、1回ごとに</li></ul><div class="body">最初はほとんどコード補完としてしか使えなかったのに、今じゃとんでもないことまでできるようになった。</div><div class="en" lang="en">I remember I basically could only use it as a code complete at first now I can do crazy stuff.</div><ul class="notes"><li>code complete … コード補完。入力中のコードの続きをAIが自動で予測・補完してくれる機能</li><li>crazy stuff … とんでもないこと、すごいこと</li></ul><div class="body">それに、Godotのアーキテクチャ自体が最強なんだよ。</div><div class="en" lang="en">Plus the architecture of Godot is just goated</div><ul class="notes"><li>goated … 「GOAT(Greatest Of All Time=史上最高)」から来たスラングで「最強・歴代最強」という意味</li></ul></div>
+<div class="res reply"><div class="head"><b>u/amunozo1</b> ・ ⬆15</div><div class="body">全部テキストだからだよ。これが一番大事な理由さ。</div><div class="en" lang="en">Everything is text, this is the most important reason.</div><ul class="notes"><li>Everything is text … Godotのシーンやリソースファイルがテキスト形式(.tscn等)で保存されていることを指す。LLMはテキストの読み書きを得意とするので扱いやすいという話</li></ul></div>
+<div class="res "><div class="head"><b>u/_HoundOfJustice</b> ・ ⬆19</div><div class="body">Godotの方が小さくてシンプルだし、基本的に全部プレーンテキストだからね。ただ、UEとUnityが明らかに不利だった時代はもう終わったよ。どちらもLLM対応にしっかり追いついてきてる。</div><div class="en" lang="en">Godot is smaller and simpler and everything is basically plain text. However that time of where it was far harder with UE and Unity are over, both did catch up with their solution to LLM.</div><ul class="notes"><li>plain text … 人間がそのまま読める普通のテキスト形式</li><li>catch up with … 〜に追いつく</li></ul><div class="body">UnrealEngineもUnityも、今後AI統合に関してはもっと良くなる、あるいはずっと良くなると思うね。実際、両方とも最近のアップデートでその傾向が見えてきてる。</div><div class="en" lang="en">I expect both Unreal Engine and Unity to work better or far better in the future when it comes to AI integration and it already shows with the last updates of both engines.</div><div class="body">追記: 僕はUnreal Engineを使ってるよ。</div><div class="en" lang="en">Edit: I work with Unreal Engine.</div></div>
+<div class="res "><div class="head"><b>u/OverratedMacaron</b> ・ ⬆13</div><div class="body">ドキュメントはしっかりしてるし、オープンソースで、MCPも使えるし、ヘッドレスでの実行も比較的できるし、ターミナルからすぐ起動できて、コンパイルも速い。</div><div class="en" lang="en">Well documented, open source, MCP available, relatively possible to use it headless, quick to boot and launch from the terminal, fast compile time</div><ul class="notes"><li>headless … 画面(GUI)を表示せずプログラムだけを動かすこと</li><li>MCP … AIエージェントが外部ツールと連携する仕組み(Model Context Protocol)</li></ul><div class="body">UEは素晴らしいけど、ちゃんと分かってないと使えない。エージェントに自分で探索させると、トークンを食うし遅くなるんだ。</div><div class="en" lang="en">UE is great but you need to know what you are doing. Having the Agent explore by itself will indeed use tokens and be slow.</div><ul class="notes"><li>tokens … AIモデルが処理するテキストの単位。使うほど料金や利用上限を消費する</li></ul><div class="body">Unityはゴミだね。昔からずっと。</div><div class="en" lang="en">Unity is shit. Always been.</div></div>
+<div class="res "><div class="head"><b>u/liquidtv78</b> ・ ⬆9</div><div class="body">ドキュメント化されたライブラリがあるからだよ。AIが出てくる前にPythonが扱いやすかったのと同じ理由さ。知りたいことは何でもググればすぐ出てきたからね。</div><div class="en" lang="en">documented libraries.  same reason python was so easy to work with pre-ai.  It was so easy to google everything you needed</div><ul class="notes"><li>pre-ai … AIが登場する前の時代</li><li>google … ここでは動詞で「ググる、検索する」という意味</li></ul></div>
+<div class="res "><div class="head"><b>u/mckirkus</b> ・ ⬆5</div><div class="body">誰も言ってない本当の理由を教えるよ。オープンソースだから、そのコードが全部AIの学習データセットに入ってるんだ。だからAIにその仕組みを聞けば、深いレベルでちゃんと理解した上で答えてくれる。Unityのドキュメントは、ソースコードほど充実してないんだよ。</div><div class="en" lang="en">The real reason nobody has mentioned.  It&#x27;s open source so all of that code is in the training dataset.  You can ask AI about how it works and it just knows on a deep level.  Unity documents aren&#x27;t as good as source code.</div><ul class="notes"><li>training dataset … AIモデルを学習させるために使われるデータの集合</li><li>on a deep level … 深いレベルで、本質的なところまで</li></ul></div>
+<div class="res "><div class="head"><b>u/Eymrich</b> ・ ⬆3</div><div class="body">Unity用にちゃんとしたCLIツールを使ってる? Unreal用にはmonolithみたいな良いMCPを使ってるのかい?</div><div class="en" lang="en">Are you using proper cli tools for unity and a good mcp like monolith for unreal?</div><ul class="notes"><li>CLI tools … コマンドライン(ターミナル)で操作するツールのこと</li><li>monolith … ここではUnreal Engine向けのMCPツールとして挙げられている固有の名称</li></ul></div>
+<div class="res "><div class="head"><b>u/GryphonTak</b> ・ ⬆3</div><div class="body">Godotでは全部がテキストだからだよ。テキスト、テキスト、どこまでいってもテキスト。LLMはそういう構造のものをすごく得意に扱えるんだ。</div><div class="en" lang="en">Because everything in godot is text. It&#x27;s text all the way down. LLMs work very well with a structure like that.</div><ul class="notes"><li>all the way down … 「どこまでいっても」を強調する言い回し(「turtles all the way down」という有名な表現のもじり)</li></ul></div>
+<div class="res "><div class="head"><b>u/dantemp</b> ・ ⬆2</div><div class="body">うちのAIエージェントに、Unrealに切り替えてもいいか何度も聞いてるんだ。プロシージャルな地形生成とNanite、レイトレーシングを使いたくてね。</div><div class="en" lang="en">I keep asking my agents if I can switch to unreal cause I want to use the procedural terrain generation, nanite and ray tracing.</div><ul class="notes"><li>procedural terrain generation … アルゴリズムで自動的に地形を生成する技術</li><li>Nanite … Unreal Engine 5の超高精細なジオメトリ描画機能の名称</li><li>ray tracing … 光の反射や屈折をリアルに再現する描画技術</li></ul><div class="body">でもエージェントはいつも、Unrealへの切り替えはすごくコストがかかるって言うんだ。Godotなら全部コードでプログラムできるけど、UnrealだとUIで作業しなきゃいけなくて、それだとずっと遅くて使用量もずっと高くなるからって。</div><div class="en" lang="en">They keep saying that switching to unreal will be very costly because in Godot they can program everything with code and in unreal they have to work with UI and it&#x27;s gonna be a lot slower and lot more expensive on usage.</div><ul class="notes"><li>UI … ここではUnrealのエディタ上のGUI操作のこと(コードを書く代わりにメニューなどで作業すること)</li></ul><div class="body">それに、僕はもう1週間分のFableの使用量を1日で使い切っちゃってるんだよね。</div><div class="en" lang="en">And im already burning through a single week&#x27;s worth of fable usage in a day.</div><ul class="notes"><li>burn through … (資源やお金などを)あっという間に使い切る</li><li>Fable … AI開発支援ツール/サービスの名称と思われる(文脈からの推測で詳細は不明)</li></ul></div>
+<div class="res "><div class="head"><b>u/Hads84</b> ・ ⬆1</div><div class="body">僕はUnityを使ってるよ。Humble Bundleでいろいろ買ったアセットがストアにあるからね。かなり良いと思うけど、AIは結果を自分でチェックできないから、結局僕が手動でテストする必要があるんだ。</div><div class="en" lang="en">I use unity because of the assets I have in the store from many humble bundles.   I find it fairly good, but it can&#x27;t check the results so does require manual testing by me.</div><ul class="notes"><li>Humble Bundle … ゲームやソフトをまとめて安く販売するサービス。開発用アセットもよく含まれる</li><li>asset … ゲーム開発で使う素材(モデル、音声、ツールなど)のこと</li></ul></div>
+<div class="res "><div class="head"><b>u/TerribleVania</b> ・ ⬆1</div><div class="body">Opusが昨日の夜、僕のゲームをUnityからGodotに移植してくれたよ。おかげでコンパイルもビルドもめちゃ速くなった!</div><div class="en" lang="en">Opus ported my game from unity to godot last night. Now it compiles and builds so fast!</div><ul class="notes"><li>Opus … Anthropic社のAIモデル「Claude Opus」のこと</li><li>port … (ソフトを)別の環境やプラットフォームに移植すること</li></ul></div>
+<p class="src">元スレ: <a href="https://www.reddit.com/r/aigamedev/comments/1ya3zeu/" rel="noopener">r/aigamedev</a>（⬆37 ・ 💬36）</p></article><p class="pager"><a href="../index.html">← 記事一覧へ</a></p></main></body></html>
