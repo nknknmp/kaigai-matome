@@ -48,6 +48,8 @@ article h1{font-size:1.3rem;line-height:1.5;margin:4px 0 8px}
 .reply{margin-left:1.6em;border-left:2px solid var(--line);padding-left:10px}
 img.post{max-width:100%;border-radius:6px;margin:8px 0}
 figure.media{margin:10px 0}
+.res.ocr{margin-top:0}
+.res .imgtext{color:var(--sub);font-size:.85rem}
 figure.media img.post,figure.media video.post{display:block;max-width:100%;max-height:80vh;margin:0 auto;border-radius:6px;background:#000}
 figure.media img.post{background:none}
 iframe.embed{display:block;width:100%;max-height:80vh;border:0;border-radius:6px;background:#000}
@@ -134,19 +136,23 @@ def comment_images(text, inline):
                    f'<img src="{html.escape(u)}" alt="" loading="lazy"{st}></a></div>' for u in urls)
 
 
-def media_html(a, inline):
+def media_html(a, inline, after_image=None):
     """スレの画像・動画を埋め込む。
     ページ: Reddit の動画は <video>（音つきの HLS をスクリプトで流す）、YouTube・Streamable は iframe。
     フィード（inline=True）: フィードリーダーは iframe やスクリプトを消すことが多いので、サムネイルに「▶ 再生」のリンクを付ける。"""
     e = html.escape
     h = []
     play_link = a["permalink"]
+    n_img = 0
     for m in a.get("media") or []:
         t = m["type"]
         cap = f'<div class="cap">{e(m["caption"])}</div>' if m.get("caption") else ""
         if t == "image":
             h.append(f'<figure class="media"><a href="{e(m["url"])}" rel="noopener">'
                      f'<img class="post" src="{e(m["url"])}" alt="" loading="lazy"></a>{cap}</figure>')
+            n_img += 1
+            if after_image:  # 画像から読み取った文字の「訳 → 原文 → 解説」（2026-12-10〜）
+                h.append(after_image(n_img))
         elif t == "gif":
             h.append(f'<figure class="media"><video class="post" src="{e(m["mp4"])}" autoplay muted loop playsinline controls></video>{cap}</figure>'
                      if not inline else f'<p>🎞 <a href="{e(play_link)}" rel="noopener">動く画像（元スレで見る）</a></p>')
@@ -207,16 +213,6 @@ def article_body(a, inline=False):
     if ja.get("context"):
         st = ' style="background:#f0eee8;padding:8px 12px"' if inline else ''
         out.append(f'<p class="context"{st}>💡 {text_html(ja["context"])}</p>')
-    if "media" in a:  # 2026-12-05 以降に作った（または --media で取り直した）記事
-        out.append(media_html(a, inline))
-    else:
-        if a.get("image"):
-            out.append(f'<p><img class="post" src="{html.escape(a["image"])}" alt=""></p>')
-        if a.get("video"):
-            out.append(f'<p>🎥 <a href="{html.escape(a["permalink"])}" rel="noopener">動画は元スレで見られます</a></p>')
-    if a.get("link") and not any(m["type"] == "embed" for m in a.get("media") or []):  # 埋め込んだ動画は下に元のリンクがある
-        out.append(f'<p>🔗 <a href="{html.escape(a["link"])}" rel="noopener">{html.escape(a["link"][:80])}</a></p>')
-
     notes = ja.get("notes", {})
 
     def res(head, pairs, note_lines, cls="", first_notes=False):
@@ -254,6 +250,28 @@ def article_body(a, inline=False):
         return f'<b{st_nm}>u/{html.escape(author or "[deleted]")}</b>{badge}{pts}'
 
     parts = ja.get("parts", {})
+
+    def image_text(n):
+        """n 枚目の画像から読み取った文字（OCR）の 訳 → 原文 → 解説。文字の無い画像は何も出さない。"""
+        imgs = [m for m in a.get("media") or [] if m["type"] == "image"]
+        en = imgs[n - 1].get("ocr") if n <= len(imgs) else ""
+        if not en:
+            return ""
+        key = f"img{n}"
+        st_h = ' style="color:#777"' if inline else ''
+        head = f'<span class="imgtext"{st_h}>🖼 画像{n} の文字</span>' if len(imgs) > 1 else f'<span class="imgtext"{st_h}>🖼 画像の文字</span>'
+        return res(head, pairs_of(tr.get(key, en), en, parts.get(key)), notes.get(key, []), "ocr")
+
+    if "media" in a:  # 2026-12-05 以降に作った（または --media で取り直した）記事
+        out.append(media_html(a, inline, image_text))
+    else:
+        if a.get("image"):
+            out.append(f'<p><img class="post" src="{html.escape(a["image"])}" alt=""></p>')
+        if a.get("video"):
+            out.append(f'<p>🎥 <a href="{html.escape(a["permalink"])}" rel="noopener">動画は元スレで見られます</a></p>')
+    if a.get("link") and not any(m["type"] == "embed" for m in a.get("media") or []):  # 埋め込んだ動画は下に元のリンクがある
+        out.append(f'<p>🔗 <a href="{html.escape(a["link"])}" rel="noopener">{html.escape(a["link"][:80])}</a></p>')
+
     body1 = ja.get("body") or ""
     if body1 and parts.get("body"):
         # 1〜2文ずつに区切った本文は、タイトルを独立した組にする（タイトルの訳と解説を、本文の最初の文と混ぜない）

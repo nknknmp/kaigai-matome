@@ -205,6 +205,10 @@ PROMPT = """あなたは、日本の「海外の反応」系まとめブログ�
   スレのタイトルの解説は === n:title に書く。
 区切っていない書き込みの解説は、これまでどおり === n:<id> に1つにまとめる。
 
+画像の文字: JSON に images があるときは、スレに付いている画像から読み取った文字（id は img1, img2 …）。
+コメントと同じように === c:img1 / === n:img1 で訳と解説を書く（parts があれば === c:img1#1 / === n:img1#1 …）。
+画像の文字も1つも飛ばさず訳す。スレの内容の中心なので、解説もコメントと同じくらい付ける。
+
 スレ:
 """
 
@@ -258,8 +262,76 @@ def parse_sections(text):
             "comments": comments, "_parts": parts, "_pnotes": pnotes, "notes": notes}
 
 
+OCR_PROMPT = """このフォルダにある画像ファイル {files} を、Read ツールで1枚ずつ開いて、写っている文字を読み取ってください。
+- 文字は書き換えず、見えるとおりにそのまま書き写す（翻訳・要約・説明はしない）。改行・段落も画像に合わせる。
+- 吹き出しやコマが複数ある画像は、読む順に上から書く。発言者の名前が画像に書いてあれば「名前: 発言」の形にする。
+- ロゴ・透かし・ユーザー名の小さな表示・UI のボタン（Like, Reply など）のような、内容と関係ない文字は省く。
+- 意味のある文字が無い画像（写真だけ・絵だけ）は「なし」と書く。
+
+次の形のテキストだけを出力してください（前後に説明を付けない）:
+=== 1
+（1枚目の文字 または なし）
+=== 2
+（2枚目の文字 または なし）
+"""
+
+
+def ocr_media(thread, model):
+    """スレの画像に写っている文字を読み取り、media の各画像に "ocr" として入れる（2026-12-10〜）。
+    画像の中に文章がある投稿（本文が空で、画像だけのスレ）が多く、訳が無いと内容が分からないため。
+    読み取った文字は、コメントと同じ仕組みで「訳 → 原文 → 解説」にする（all_texts / thread_src の img1, img2 …）。"""
+    imgs = [m for m in thread.get("media") or [] if m["type"] == "image" and "ocr" not in m]
+    if not imgs:
+        return
+    with tempfile.TemporaryDirectory() as tmp:
+        names = []
+        for i, m in enumerate(imgs, 1):
+            ext = (re.search(r"\.(jpe?g|png|gif|webp)\b", m["url"], re.I) or [None, "jpg"])[1].lower()
+            name = f"{i}.{ext}"
+            try:
+                req = urllib.request.Request(m["url"], headers={"User-Agent": UA})
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    Path(tmp, name).write_bytes(r.read())
+                names.append((i, name))
+            except Exception as e:
+                log(f"  画像 {i} を取れない（{type(e).__name__} {str(e)[:60]}）→ 文字は読まない")
+        if not names:
+            return
+        prompt = OCR_PROMPT.replace("{files}", "、".join(n for _, n in names))
+        r = subprocess.run(["claude", "-p", "--model", model, "--allowedTools", "Read", "--output-format", "text"],
+                           input=prompt, capture_output=True, text=True, encoding="utf-8",
+                           cwd=tmp, timeout=1200, shell=sys.platform == "win32")
+    if r.returncode != 0:
+        log(f"  画像の文字を読めなかった: {(r.stderr or r.stdout)[:200]}")
+        return
+    sec, cur = {}, None
+    for line in r.stdout.splitlines():
+        mm = re.match(r"^===\s*(\d+)\s*$", line)
+        if mm:
+            cur = int(mm.group(1))
+            sec[cur] = []
+        elif cur is not None:
+            sec[cur].append(line)
+    for i, _ in names:
+        text = "\n".join(sec.get(i, [])).strip()
+        imgs[i - 1]["ocr"] = "" if text in ("", "なし", "（なし）") else text
+    log(f"  画像の文字を読み取った: {sum(1 for m in imgs if m.get('ocr'))} / {len(imgs)} 枚")
+
+
+def image_texts(thread):
+    """読み取った画像の文字を {"img1": 文字, …} にする。番号は media の中の画像の順（1から）。"""
+    out, n = {}, 0
+    for m in thread.get("media") or []:
+        if m["type"] == "image":
+            n += 1
+            if m.get("ocr"):
+                out[f"img{n}"] = m["ocr"]
+    return out
+
+
 def ask_claude(thread, model, force=False):
     """返答の形が崩れていたら、もう1回だけ頼む。"""
+    ocr_media(thread, model)
     try:
         return _ask_claude(thread, model, force)
     except (ValueError, RuntimeError) as e:
@@ -325,11 +397,14 @@ def thread_src(thread):
            "comments": [{**item(c["id"], c["body"]),
                          "replies": [item(r["id"], r["body"]) for r in c["replies"]]}
                         for c in thread["comments"]]}
+    imgs = image_texts(thread)
+    if imgs:
+        src["images"] = [item(k, v) for k, v in imgs.items()]
     return json.dumps(src, ensure_ascii=False)
 
 
 def all_texts(thread):
-    texts = {"body": thread["selftext"]}
+    texts = {"body": thread["selftext"], **image_texts(thread)}
     for c in thread["comments"]:
         texts[c["id"]] = c["body"]
         for r in c["replies"]:
@@ -527,7 +602,8 @@ def refresh_media():
             if not f:
                 continue
             a = json.loads(f.read_text(encoding="utf-8"))
-            a["media"] = media_of(p)
+            ocr = {m.get("url"): m["ocr"] for m in a.get("media") or [] if "ocr" in m}  # 読み取った画像の文字は残す
+            a["media"] = [{**m, **({"ocr": ocr[m["url"]]} if m.get("url") in ocr else {})} for m in media_of(p)]
             f.write_text(json.dumps(a, ensure_ascii=False, indent=1), encoding="utf-8")
             log(f"  {p['id']}: {', '.join(m['type'] for m in a['media']) or 'なし'}")
 
