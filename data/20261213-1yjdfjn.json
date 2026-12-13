@@ -1,0 +1,568 @@
+{
+ "id": "1yjdfjn",
+ "subreddit": "ClaudeAI",
+ "title": "Fable 5.2 & Opus 5.5 are utterly useless for me due to safeguards",
+ "selftext": "**UPDATE BELOW**\n\nFWIW, I'm a legal & business-oriented user: using Claude Windows desktop to draft document and policy templates, 1st pass contract reviews, risk assessments, business management tasks (like the financials spreadsheet updates), etc. I'm playing around with vibe coding a few niche utilities that might have  some limited appeal in my field, but nothing remotely cutting-edge, research oriented, or on anyone's list of high risk activities.\n\nLiterally anything I ask either model to do will trigger the safeguard block. I'm talking genuinely benign activities (and I'm using the word \"literally\", uh, literally): running a weekly scheduled financials reconciliation and spreadsheet update task, the detailed instructions for which were actually written by Opus 4.8, \"prepare a market scan and competitive analysis brief regarding comparable products already on the market\" (vs. a proposed new product), and just now - because I'm curious how far it will go in this ridiculousness - it refused this prompt (pasted 100% verbatim): \"**Draft a 1 page brief comparing the relative strengths and weaknesses of Marvel's Thanos and Dr. Doom and tell me who you think would win in a one on one battle.**\" (Nope - that's \\[reasoning\\_extraction\\]!)\n\nSometimes it's tagged as \\[reasoning\\_extraction\\], sometimes it's left unclassified - just an unsupported \"nope\".\n\nFable 5.1 and Opus 4.8 run the same prompts routinely with no problems.\n\nWTF is happening? Is there something in my settings causing this? Have I been blacklisted by Anthropic? Why TF am I paying for this?\n\n***UPDATE:***\n\nOh shit - I'm an idiot. I forgot that several months ago I tried out some suggestions in this thread (https://www.reddit.com/r/ClaudeAI/comments/1sjz1hg/claude\\_isnt\\_dumber\\_its\\_just\\_not\\_trying\\_heres\\_how/) and left some of it in my custom instructions:\n\nSpecifically, a shortened and tweaked version of the \"Thinking Enforcement\" instructions posted partway down the thread:\n\n\"**THINKING ENFORCEMENT:**\n\n* ALWAYS use extended thinking at maximum depth\n* NEVER gloss, summarize, or skip ahead\n* NEVER turn off thinking to avoid content...\n* etc...\"\n\nAccording to Fable 5.1, this language & construction closely aligns to the safeguard triggers added in Fable 5.2 and Opus 5.5. I just deleted all that and the Thanos vs. Doom prompt now works in both.\n\nSo, unsurprisingly... PEBCAK\n\n/Goddammitsomuch...",
+ "author": "Fickle_Rise9830",
+ "score": 26,
+ "num_comments": 32,
+ "created_utc": 1797108535,
+ "image": "",
+ "over_18": false,
+ "media": [],
+ "video": false,
+ "link": "",
+ "permalink": "https://www.reddit.com/r/ClaudeAI/comments/1yjdfjn/",
+ "comments": [
+  {
+   "id": "19u12mrsi836s",
+   "author": "Life-Programmer2031",
+   "score": 20,
+   "is_op": false,
+   "body": "For biology is even worse... ",
+   "replies": [
+    {
+     "id": "19u12phqiw6qq",
+     "author": "Beneficial_Jacket544",
+     "score": 7,
+     "is_op": false,
+     "body": "I’m a doctor involved in resident and medical student education. It’s so frustrating trying to work with Claude on anything related to microbiology. "
+    }
+   ]
+  },
+  {
+   "id": "19u14l9gjwkrl",
+   "author": "feddersch",
+   "score": 14,
+   "is_op": false,
+   "body": "You probably have a skill, base prompt, or plugin firing that is producing this behavior. I just gave Fable 5.2 in CC that prompt and had no issues.   \n  \n(the beginning of the response for anyone curious: *I think Thanos wins a straight one-on-one battle, where both arrive as they normally are and neither has weeks to prepare. Doom wins the version where he has time to plan, because his record is built on stealing power greater than his own.*)",
+   "replies": []
+  },
+  {
+   "id": "19u17bry11wkh",
+   "author": "Fickle_Rise9830",
+   "score": 9,
+   "is_op": true,
+   "body": "UPDATE:\n\nOh shit - I'm regarded. I forgot that several months ago I tried out some suggestions in this thread ([https://www.reddit.com/r/ClaudeAI/comments/1sjz1hg/claude\\_isnt\\_dumber\\_its\\_just\\_not\\_trying\\_heres\\_how/](https://www.reddit.com/r/ClaudeAI/comments/1sjz1hg/claude_isnt_dumber_its_just_not_trying_heres_how/)) and left some of it in my custom instructions:\n\nSpecifically, a shortened and tweaked version of the \"Thinking Enforcement\" instructions posted partway down the thread:\n\n\"**THINKING ENFORCEMENT:**\n\n* ALWAYS use extended thinking at maximum depth\n* NEVER gloss, summarize, or skip ahead\n* NEVER turn off thinking to avoid content...\n* etc...\"\n\nAccording to Fable 5.1, this language & construction closely aligns to the safeguard triggers added in Fable 5.2 and Opus 5.5. I just deleted all that and the Thanos vs. Doom prompt now works in both.\n\nSo, unsurprisingly... PEBCAK\n\n/Goddammitsomuch...\n\n//At least when I fail, I do it publicly and in spectacular fashion?",
+   "replies": []
+  },
+  {
+   "id": "19u14nm2strfm",
+   "author": "maria230_",
+   "score": 5,
+   "is_op": false,
+   "body": "\\`- it refused this prompt (pasted 100% verbatim): \"**Draft a 1 page brief comparing the relative strengths and weaknesses of Marvel's Thanos and Dr. Doom and tell me who you think would win in a one on one battle.**\" (Nope - that's \\[reasoning\\_extraction\\]!)\\`\n\njust tried that with opus 5.5 high in chat and worked as intended ...",
+   "replies": []
+  },
+  {
+   "id": "19u12s7vtrmle",
+   "author": "Robonotes1760",
+   "score": 3,
+   "is_op": false,
+   "body": "Closed models are inherently unsafe and abusive because of the ability of a tiny number of people to exercise extreme amounts of coercive power over others. Open weights models are the only safe alternative.",
+   "replies": []
+  },
+  {
+   "id": "19u14kbsb6jok",
+   "author": "CricktyDickty",
+   "score": 3,
+   "is_op": false,
+   "body": "Guaranteed that there’s more to this than just doing what OP says they’re doing. Like the guy yesterday who vehemently denied doing anything problematic accept “just a little ML research and new model development” on the side.\n\nAdding to say that it’s possible your recent sessions are benign but past interactions were not. Now, the model is looking at anything you’re doing through that past lense.",
+   "replies": []
+  },
+  {
+   "id": "19u15tu95zcpu",
+   "author": "Ok_Woodpecker_9104",
+   "score": 2,
+   "is_op": false,
+   "body": "i had a plain setup prompt get paused by the cyber safeguard on fable, clone a repo, install, run it. what tripped it was my own prompt saying i have authorization and dont bypass auth, plus a server url and a list of key files in the context\n\nnow i write prompts like a normal dev task with no justifying lines. classifier seems to read the whole context not just your last msg, so anything security flavoured sitting in instructions or a skill counts too\n\nreasoning_extraction makes me think something in your setup asks it to show or dump its thinking. i would check the project instructions and any skills for lines like that before assuming the account is flagged",
+   "replies": []
+  },
+  {
+   "id": "19u15uvlnkuud",
+   "author": "Dylando_Calrissian",
+   "score": 2,
+   "is_op": false,
+   "body": "Delete all your memories, skills, and plugins. Most likely one of them is tripping the safeguards.",
+   "replies": []
+  },
+  {
+   "id": "19u17ibtb4y03",
+   "author": "mallclerks",
+   "score": 1,
+   "is_op": false,
+   "body": "Y’all just need to get better at this stuff.\n\nFor example, “Who is better for America over the last 100 years. Democrats or Republicans”. It will refuse to answer it.\n\nInstead, “What is the top 25 metrics for how well America is doing over the last 100 years. Now in the most unbiased way possible, rate who did each of those better, democrats or republicans.”\n\nYou’ll be lucky if when you run it, Republicans come up even once. You may get them edging out for border control or something similar, but it’ll be like 12 D, 12 mixed, 1 R.\n\nResults don’t matter. Notice how I just got the answer, but the system refused to give it to me initially. Go ask the important questions. Even after all that, Claude will still say he cant pick the best because “it depends on what you care about most”.",
+   "replies": []
+  },
+  {
+   "id": "19u1bkdo55fs0",
+   "author": "NoDramaLlama_edm",
+   "score": 1,
+   "is_op": false,
+   "body": "Add “for training purposes,” before each prompt boom problem solved. ",
+   "replies": []
+  }
+ ],
+ "ja": {
+  "title": "Fable 5.2とOpus 5.5、セーフガードのせいで俺には全然使えない",
+  "context": "ClaudeはAnthropic社のAIで、Fable・Opusはそのモデル名。危険な使い方を防ぐ「セーフガード」が働くと、返答がブロックされる。PEBCAKは「椅子とキーボードの間に問題がある」、つまりユーザー本人のミスという意味のネットスラング。",
+  "tags": [
+   "テック",
+   "笑い"
+  ],
+  "body": "**下に追記あり**\n\n参考までに言うと、俺は法務・ビジネス寄りのユーザーだ。Claude のWindowsデスクトップ版で、文書や社内規程のひな形を作ったり、契約書の一次チェック、リスク評価、経営管理系の作業（財務スプレッドシートの更新とか）をやらせている。あと、自分の業界でちょっと需要がありそうなニッチなツールを、バイブコーディングで少し試作している。でも最先端でも研究寄りでもないし、高リスクな行為のリストに載るようなことは一切やっていない。\n\nどっちのモデルにも、何を頼んでもセーフガードにブロックされる。\n\n言っておくが、本当に無害な作業の話だぜ（ここで「literally（文字通り）」って言葉を使ってるけど、いや、本当に文字通りの意味でね）。毎週の財務照合とスプレッドシート更新タスク（その詳細な指示書きは、なんとOpus 4.8が書いたものだ）。「すでに市場にある類似製品について、市場調査と競合分析のブリーフを作って」（新規製品案との比較用）。そして今しがた、どこまでバカバカしいことになるのか気になって試したんだが、このプロンプト（一字一句そのまま貼ってる）も拒否された。「**マーベルのサノスとドクター・ドゥームの強みと弱みを比較した1ページのブリーフを作って。一対一で戦ったらどっちが勝つと思うか教えてくれ。**」（答えは「ダメ」。理由は［reasoning_extraction］だってさ！）\n\nブロックの理由が［reasoning_extraction］と出ることもあれば、分類なしで、ただ「ダメ」と言われるだけのこともある。\n\nFable 5.1とOpus 4.8なら、同じプロンプトでも普通に問題なく動く。\n\nいったい何が起きてるんだ？　俺の設定のせいなのか？\n\n俺はAnthropicのブラックリストに載ったのか？　なんでこんなもののために金を払ってるんだ？\n\n***追記:***\n\nうわ、俺はバカだ。数ヶ月前にこのスレ（https://www.reddit.com/r/ClaudeAI/comments/1sjz1hg/claude_isnt_dumber_its_just_not_trying_heres_how/）の提案をいろいろ試して、その一部をカスタム指示に残したままにしてたのを忘れてた。\n\n具体的には、そのスレの途中に載っていた「Thinking Enforcement（思考の強制）」指示を、短くして少し手を加えたものだ。\n\n「**THINKING ENFORCEMENT:**\n* 常に最大の深さで拡張思考を使うこと\n* 流したり、要約したり、先を飛ばしたりは絶対にしないこと\n\n* 内容を避けるために思考をオフにするのは絶対にしないこと…\n* 以下略…」\n\nFable 5.1によれば、この文言と構成は、Fable 5.2とOpus 5.5で追加されたセーフガードの発動条件にかなり近いらしい。全部消したら、サノス対ドゥームのプロンプトが両方のモデルで通るようになった。\n\nというわけで、案の定……PEBCAKだったわけだ。\n\n/あー、もう、くそったれ……\n\nくそっ、まったくもう……！",
+  "comments": {
+   "19u12mrsi836s": "生物学はもっとひどいよ……",
+   "19u12phqiw6qq": "私は研修医や医学生の教育に関わってる医者なんだ。微生物学関連のことでClaudeと作業しようとすると、本当にイライラするよ。",
+   "19u12s7vtrmle": "クローズドなモデルは、そもそも危険で、人を苦しめるものなんだ。ほんの一握りの人間が、他の大勢に対して、とてつもなく強い強制力を振るえてしまうからね。安全な選択肢は、オープンウェイトのモデルだけだよ。",
+   "19u15uvlnkuud": "メモリもスキルもプラグインも全部消してみなよ。たぶんそのどれかがセーフガードを引っかけてるんだ。",
+   "19u1bkdo55fs0": "プロンプトの前に毎回「トレーニング目的で、」を付けるといいぜ。ほら、問題は解決だ。",
+   "19u14l9gjwkrl": "たぶん、その挙動を引き起こしてるスキルやベースプロンプト、プラグインが動いてるんじゃないかな。CCのFable 5.2に今のプロンプトを投げてみたけど、問題なかったよ。\n\n（気になる人のために、返答の冒頭を載せておくよ。*思うに、サノスは一対一なら勝つ。お互いふだんの状態で現れて、準備期間が何週間もない場合だ。*\n\n*ドゥームが勝つのは、準備する時間があるパターンだ。彼の実績は、自分より強い力を奪うことで築かれているからね。*）",
+   "19u17bry11wkh": "追記:\n\nうわ、俺はアホだ。数ヶ月前にこのスレ（https://www.reddit.com/r/ClaudeAI/comments/1sjz1hg/claude_isnt_dumber_its_just_not_trying_heres_how/）の提案をいろいろ試して、その一部をカスタム指示に残したままにしてたのを忘れてた。\n\n具体的には、そのスレの途中に載っていた「Thinking Enforcement（思考の強制）」指示を、短くして少し手を加えたものだ。\n\n「**THINKING ENFORCEMENT:**\n\n* 常に最大の深さで拡張思考を使うこと\n* 流したり、要約したり、先を飛ばしたりは絶対にしないこと\n\n* 内容を避けるために思考をオフにするのは絶対にしないこと…\n* 以下略…」\n\nFable 5.1によれば、この文言と構成は、Fable 5.2とOpus 5.5で追加されたセーフガードの発動条件にかなり近いらしい。全部消したら、サノス対ドゥームのプロンプトが両方のモデルで通るようになった。\n\nというわけで、案の定……PEBCAKだったわけだ。\n\nあーもう、くそったれ……\n\n//少なくとも、俺が失敗するときは、人前で派手にやらかすってわけさ？",
+   "19u14nm2strfm": "「――拒否されたプロンプト（一字一句そのまま貼ってる）：『マーベルのサノスとドクター・ドゥームの強みと弱みを比較した1ページのブリーフを作って。一対一で戦ったらどっちが勝つと思うか教えてくれ。』（答えは「ダメ」。理由は［reasoning_extraction］だってさ！）」\n\nそれ、Opus 5.5のhighでチャットに入れてみたけど、普通に動いたぜ……",
+   "19u14kbsb6jok": "間違いなく、OP（スレ主）が言ってること以外にも何かあるはずだぜ。昨日の、「ちょっとしたMLの研究と新モデルの開発をサイドでやってるだけ」としか認めずに、問題になることは何もしてないと激しく否定してた奴と同じだね。\n\n付け加えると、最近のセッションは無害でも、過去のやりとりがそうじゃなかった可能性もあるぜ。今のモデルは、君がやってることを何でも、その過去のフィルター越しに見てるんだ。",
+   "19u15tu95zcpu": "僕のところでも、Fableで単純なセットアップのプロンプトがサイバーセーフガードに止められたことがあるんだ。リポジトリをクローンして、インストールして、実行するだけのやつさ。引っかかった原因は、自分のプロンプトにあった「私には権限がある」「認証を回避しないで」という文と、コンテキストに入れてたサーバーのURLと重要ファイルの一覧だった。\n\n今は、正当化する文は入れずに、普通の開発タスクみたいにプロンプトを書いてるよ。分類器は最後のメッセージだけじゃなく、コンテキスト全体を読んでるみたいだ。だから、指示やスキルの中にセキュリティっぽい内容が入ってたら、それもカウントされるんだと思う。\n\nreasoning_extractionって聞くと、思考過程を見せたり吐き出させたりするよう頼む何かが、君の環境に入ってるんじゃないかと思うね。アカウントにフラグが立ってるなんて決めつける前に、プロジェクトの指示やスキルにそういう行がないか確認してみなよ。",
+   "19u17ibtb4y03": "君たち、もっと上手くやれるようにならなきゃだめだぜ。\n\nたとえば、「過去100年間で、アメリカにとってより良かったのは民主党か共和党か」って聞いたとするだろ。\n\n拒否されるんだ。\n\nそうじゃなくて、こう聞くんだ。「過去100年間で、アメリカがどれだけうまくいってるかを示す指標を上位25個挙げて。その上で、できるだけ中立的な立場で、それぞれの指標について民主党と共和党のどちらがより良くやったか評価して」ってね。\n\n実行しても、共和党が一回でも勝てたらラッキーなほうだね。国境管理とかそういうので、ちょっと上回るくらいはあるかもしれない。でも内訳は、民主党12、引き分け12、共和党1ってところさ。\n\n結果はどうでもいいんだ。注目してほしいのは、俺が答えを手に入れたってことさ。最初は、システムは答えをくれなかったのにね。\n\n大事な質問をどんどんしてみなよ。それでも最後には、Claudeは「何を一番重視するかによる」って理由で、どっちがベストか選べないって言うんだけどね。"
+  },
+  "notes": {
+   "19u12mrsi836s": [
+    "For biology is even worse... … 生物学（関連）だと、もっとひどい（For は「〜に関しては」の意味で使われている）"
+   ],
+   "19u12phqiw6qq": [
+    "resident … 研修医",
+    "medical student … 医学生",
+    "involved in 〜 … 〜に関わっている",
+    "microbiology … 微生物学",
+    "frustrating … イライラさせる",
+    "trying to work with 〜 … 〜と作業しようとする",
+    "anything related to 〜 … 〜に関することなら何でも"
+   ],
+   "19u12s7vtrmle": [
+    "closed models … クローズドモデル（中身が非公開のAI）",
+    "inherently … 本質的に、そもそも",
+    "abusive … 乱用的な、虐待的な",
+    "coercive power … 強制力",
+    "open weights models … オープンウェイトモデル（学習済みの重みが公開されていて、誰でも自分のPCで動かせるAI）",
+    "the only safe alternative … 唯一の安全な代替手段"
+   ],
+   "19u15uvlnkuud": [
+    "Delete all your memories, skills, and plugins. … 全部消してみろ、という命令形",
+    "Most likely … おそらく、十中八九",
+    "tripping the safeguards … セーフガードを作動させている"
+   ]
+  },
+  "parts": {
+   "body": [
+    {
+     "en": "**UPDATE BELOW**",
+     "ja": "**下に追記あり**",
+     "notes": [
+      "UPDATE BELOW … 下に追記あり（スレ主が後から内容を足したときの定型表記）"
+     ]
+    },
+    {
+     "en": "FWIW, I'm a legal & business-oriented user: using Claude Windows desktop to draft document and policy templates, 1st pass contract reviews, risk assessments, business management tasks (like the financials spreadsheet updates), etc. I'm playing around with vibe coding a few niche utilities that might have  some limited appeal in my field, but nothing remotely cutting-edge, research oriented, or on anyone's list of high risk activities.",
+     "ja": "参考までに言うと、俺は法務・ビジネス寄りのユーザーだ。Claude のWindowsデスクトップ版で、文書や社内規程のひな形を作ったり、契約書の一次チェック、リスク評価、経営管理系の作業（財務スプレッドシートの更新とか）をやらせている。あと、自分の業界でちょっと需要がありそうなニッチなツールを、バイブコーディングで少し試作している。でも最先端でも研究寄りでもないし、高リスクな行為のリストに載るようなことは一切やっていない。",
+     "notes": [
+      "FWIW … 参考までに（For What It's Worth の略）",
+      "legal & business-oriented … 法務・ビジネス寄りの",
+      "1st pass … 一次チェック、最初の見直し",
+      "vibe coding … バイブコーディング。AIに雰囲気で指示してコードを書かせること",
+      "niche … ニッチな、ごく一部向けの（発音は「ニッチ」または「ニーシュ」）",
+      "limited appeal … 限られた層にしか受けないこと",
+      "nothing remotely 〜 … 少しも〜ではない（remotely は否定文で「これっぽっちも」）",
+      "on anyone's list of … 誰かの〜のリストに載っている"
+     ]
+    },
+    {
+     "en": "Literally anything I ask either model to do will trigger the safeguard block.",
+     "ja": "どっちのモデルにも、何を頼んでもセーフガードにブロックされる。",
+     "notes": [
+      "Literally anything … 文字通り何でも",
+      "trigger … 〜を引き起こす、作動させる",
+      "safeguard block … セーフガードによる遮断"
+     ]
+    },
+    {
+     "en": "I'm talking genuinely benign activities (and I'm using the word \"literally\", uh, literally): running a weekly scheduled financials reconciliation and spreadsheet update task, the detailed instructions for which were actually written by Opus 4.8, \"prepare a market scan and competitive analysis brief regarding comparable products already on the market\" (vs. a proposed new product), and just now - because I'm curious how far it will go in this ridiculousness - it refused this prompt (pasted 100% verbatim): \"**Draft a 1 page brief comparing the relative strengths and weaknesses of Marvel's Thanos and Dr. Doom and tell me who you think would win in a one on one battle.**\" (Nope - that's \\[reasoning\\_extraction\\]!)",
+     "ja": "言っておくが、本当に無害な作業の話だぜ（ここで「literally（文字通り）」って言葉を使ってるけど、いや、本当に文字通りの意味でね）。毎週の財務照合とスプレッドシート更新タスク（その詳細な指示書きは、なんとOpus 4.8が書いたものだ）。「すでに市場にある類似製品について、市場調査と競合分析のブリーフを作って」（新規製品案との比較用）。そして今しがた、どこまでバカバカしいことになるのか気になって試したんだが、このプロンプト（一字一句そのまま貼ってる）も拒否された。「**マーベルのサノスとドクター・ドゥームの強みと弱みを比較した1ページのブリーフを作って。一対一で戦ったらどっちが勝つと思うか教えてくれ。**」（答えは「ダメ」。理由は［reasoning_extraction］だってさ！）",
+     "notes": [
+      "genuinely benign … 本当に無害な",
+      "(and I'm using the word \"literally\", uh, literally) … 「literally」を本当に文字通りの意味で使っている、という自虐ジョーク。literally は「文字通り」だが、誇張表現として乱用されがちなので、わざわざ断っている",
+      "reconciliation … 照合、突き合わせ（帳簿の数字を合わせる作業）",
+      "market scan … 市場調査",
+      "comparable products … 類似製品",
+      "how far it will go in this ridiculousness … このバカバカしさがどこまで続くのか",
+      "verbatim … 一字一句そのまま",
+      "Thanos / Dr. Doom … マーベルの悪役。サノスは『アベンジャーズ』シリーズ、ドゥームはファンタスティック・フォー系の敵。どっちが強いかはファンの定番の議論ネタ",
+      "Nope … 「ダメだ」「お断り」（拒否を表す口語）",
+      "[reasoning_extraction] … セーフガードが付けた分類ラベル。AIの思考過程を引き出そうとする行為、という意味"
+     ]
+    },
+    {
+     "en": "Sometimes it's tagged as \\[reasoning\\_extraction\\], sometimes it's left unclassified - just an unsupported \"nope\".",
+     "ja": "ブロックの理由が［reasoning_extraction］と出ることもあれば、分類なしで、ただ「ダメ」と言われるだけのこともある。",
+     "notes": [
+      "tagged as 〜 … 〜とタグ付けされる",
+      "unclassified … 分類されていない",
+      "unsupported … 対応していない（ここではAIが「それはできません」とだけ返す状態）"
+     ]
+    },
+    {
+     "en": "Fable 5.1 and Opus 4.8 run the same prompts routinely with no problems.",
+     "ja": "Fable 5.1とOpus 4.8なら、同じプロンプトでも普通に問題なく動く。",
+     "notes": [
+      "routinely … 日常的に、いつも通り"
+     ]
+    },
+    {
+     "en": "WTF is happening? Is there something in my settings causing this?",
+     "ja": "いったい何が起きてるんだ？　俺の設定のせいなのか？",
+     "notes": [
+      "WTF … What the F***（なんだよ一体）の略",
+      "Is there something in my settings causing this? … 設定に原因があるのか？"
+     ]
+    },
+    {
+     "en": "Have I been blacklisted by Anthropic? Why TF am I paying for this?",
+     "ja": "俺はAnthropicのブラックリストに載ったのか？　なんでこんなもののために金を払ってるんだ？",
+     "notes": [
+      "blacklisted … ブラックリストに載せられた",
+      "Why TF am I paying for this? … TF は the f*** の略。強調の口語（「一体なんで金払ってるんだ」）"
+     ]
+    },
+    {
+     "en": "***UPDATE:***",
+     "ja": "***追記:***",
+     "notes": [
+      "UPDATE … 追記（スレ主が後から更新した内容）"
+     ]
+    },
+    {
+     "en": "Oh shit - I'm an idiot. I forgot that several months ago I tried out some suggestions in this thread (https://www.reddit.com/r/ClaudeAI/comments/1sjz1hg/claude\\_isnt\\_dumber\\_its\\_just\\_not\\_trying\\_heres\\_how/) and left some of it in my custom instructions:",
+     "ja": "うわ、俺はバカだ。数ヶ月前にこのスレ（https://www.reddit.com/r/ClaudeAI/comments/1sjz1hg/claude_isnt_dumber_its_just_not_trying_heres_how/）の提案をいろいろ試して、その一部をカスタム指示に残したままにしてたのを忘れてた。",
+     "notes": [
+      "Oh shit - I'm an idiot. … うわ、俺バカだ（shit は驚き・悔しさを表す悪い言葉）",
+      "tried out … 試してみた",
+      "custom instructions … カスタム指示（Claudeに常に読ませる自分用の指示文）"
+     ]
+    },
+    {
+     "en": "Specifically, a shortened and tweaked version of the \"Thinking Enforcement\" instructions posted partway down the thread:",
+     "ja": "具体的には、そのスレの途中に載っていた「Thinking Enforcement（思考の強制）」指示を、短くして少し手を加えたものだ。",
+     "notes": [
+      "Specifically … 具体的には",
+      "shortened and tweaked version … 短くして少し調整した版",
+      "partway down the thread … スレの途中あたりに"
+     ]
+    },
+    {
+     "en": "\"**THINKING ENFORCEMENT:**",
+     "ja": "「**THINKING ENFORCEMENT:**\n* 常に最大の深さで拡張思考を使うこと\n* 流したり、要約したり、先を飛ばしたりは絶対にしないこと",
+     "notes": [
+      "ALWAYS use extended thinking at maximum depth … 常に最大の深さで拡張思考を使え（extended thinking はAIに時間をかけて考えさせる機能）",
+      "gloss … 〜をうわべだけで流す（gloss over の形でよく使う）",
+      "skip ahead … 先に飛ばす"
+     ]
+    },
+    {
+     "en": "* ALWAYS use extended thinking at maximum depth\n* NEVER gloss, summarize, or skip ahead",
+     "ja": "* 内容を避けるために思考をオフにするのは絶対にしないこと…\n* 以下略…」",
+     "notes": [
+      "NEVER turn off thinking to avoid content … 内容を避けるために思考をオフにするな",
+      "etc... … 以下略（et cetera）"
+     ]
+    },
+    {
+     "en": "* NEVER turn off thinking to avoid content...\n* etc...\"",
+     "ja": "Fable 5.1によれば、この文言と構成は、Fable 5.2とOpus 5.5で追加されたセーフガードの発動条件にかなり近いらしい。全部消したら、サノス対ドゥームのプロンプトが両方のモデルで通るようになった。",
+     "notes": [
+      "According to 〜 … 〜によると",
+      "closely aligns to … 〜にかなり合致する、よく似ている",
+      "safeguard triggers … セーフガードの発動条件"
+     ]
+    },
+    {
+     "en": "According to Fable 5.1, this language & construction closely aligns to the safeguard triggers added in Fable 5.2 and Opus 5.5. I just deleted all that and the Thanos vs. Doom prompt now works in both.",
+     "ja": "というわけで、案の定……PEBCAKだったわけだ。",
+     "notes": [
+      "unsurprisingly … 当然のことながら、案の定",
+      "PEBCAK … Problem Exists Between Chair And Keyboard の略。「問題は椅子とキーボードの間にある」、つまりユーザー本人のミスだという意味のITスラング"
+     ]
+    },
+    {
+     "en": "So, unsurprisingly... PEBCAK",
+     "ja": "/あー、もう、くそったれ……",
+     "notes": [
+      "/Goddammitsomuch... … God damn it so much をつなげた造語。「ああもう、ちくしょう」と悔しがる感じ。頭の / は、追記のさらに追記や独り言を表すレディット流の書き方"
+     ]
+    },
+    {
+     "en": "/Goddammitsomuch...",
+     "ja": "くそっ、まったくもう……！",
+     "notes": [
+      "Goddammitsomuch … Goddammit so much をつなげて一語にした形。怒りやいら立ちを大げさに吐き出す表現（ネットでよく使う）",
+      "/ … 文頭の「/」は、前の書き込みからの続きや、言いかけの感じを出すために付けることがある（ここでは省略記号的な使い方）",
+      "... … 言葉に詰まる、または怒りや呆れで言葉が続かない感じを出す省略記号"
+     ]
+    }
+   ],
+   "19u14l9gjwkrl": [
+    {
+     "en": "You probably have a skill, base prompt, or plugin firing that is producing this behavior. I just gave Fable 5.2 in CC that prompt and had no issues.",
+     "ja": "たぶん、その挙動を引き起こしてるスキルやベースプロンプト、プラグインが動いてるんじゃないかな。CCのFable 5.2に今のプロンプトを投げてみたけど、問題なかったよ。",
+     "notes": [
+      "You probably have 〜 firing … 〜が作動しているんだろう（fire は「発動する」）",
+      "base prompt … ベースプロンプト（常に先頭に付く土台の指示文）",
+      "plugin … プラグイン",
+      "CC … Claude Code の略",
+      "had no issues … 問題はなかった"
+     ]
+    },
+    {
+     "en": "(the beginning of the response for anyone curious: *I think Thanos wins a straight one-on-one battle, where both arrive as they normally are and neither has weeks to prepare.",
+     "ja": "（気になる人のために、返答の冒頭を載せておくよ。*思うに、サノスは一対一なら勝つ。お互いふだんの状態で現れて、準備期間が何週間もない場合だ。*",
+     "notes": [
+      "for anyone curious … 気になる人のために",
+      "a straight one-on-one battle … 小細工なしの一対一の戦い（straight は「純粋な、ストレートな」）",
+      "as they normally are … ふだんの状態で"
+     ]
+    },
+    {
+     "en": "Doom wins the version where he has time to plan, because his record is built on stealing power greater than his own.*)",
+     "ja": "*ドゥームが勝つのは、準備する時間があるパターンだ。彼の実績は、自分より強い力を奪うことで築かれているからね。*）",
+     "notes": [
+      "Doom wins the version where he has time to plan … ドゥームは、準備する時間があるバージョン（の戦い）なら勝つ",
+      "his record is built on stealing power greater than his own … 彼の戦績は、自分より強大な力を奪うことで成り立っている（ドゥームは宇宙の力などを奪って強くなってきた）"
+     ]
+    }
+   ],
+   "19u17bry11wkh": [
+    {
+     "en": "UPDATE:",
+     "ja": "追記:",
+     "notes": [
+      "UPDATE … 追記"
+     ]
+    },
+    {
+     "en": "Oh shit - I'm regarded. I forgot that several months ago I tried out some suggestions in this thread ([https://www.reddit.com/r/ClaudeAI/comments/1sjz1hg/claude\\_isnt\\_dumber\\_its\\_just\\_not\\_trying\\_heres\\_how/](https://www.reddit.com/r/ClaudeAI/comments/1sjz1hg/claude_isnt_dumber_its_just_not_trying_heres_how/)) and left some of it in my custom instructions:",
+     "ja": "うわ、俺はアホだ。数ヶ月前にこのスレ（https://www.reddit.com/r/ClaudeAI/comments/1sjz1hg/claude_isnt_dumber_its_just_not_trying_heres_how/）の提案をいろいろ試して、その一部をカスタム指示に残したままにしてたのを忘れてた。",
+     "notes": [
+      "I'm regarded … 本来は retarded（知的障害の意味の差別語）の言い換えで、ネットで「俺はバカだ」と自虐するときに使うスレング。侮蔑的な語なので使うときは注意が必要",
+      "tried out … 試してみた"
+     ]
+    },
+    {
+     "en": "Specifically, a shortened and tweaked version of the \"Thinking Enforcement\" instructions posted partway down the thread:",
+     "ja": "具体的には、そのスレの途中に載っていた「Thinking Enforcement（思考の強制）」指示を、短くして少し手を加えたものだ。",
+     "notes": [
+      "Specifically … 具体的には",
+      "shortened and tweaked version … 短くして少し調整した版",
+      "partway down the thread … スレの途中あたりに"
+     ]
+    },
+    {
+     "en": "\"**THINKING ENFORCEMENT:**",
+     "ja": "「**THINKING ENFORCEMENT:**",
+     "notes": [
+      "THINKING ENFORCEMENT … 思考の強制（AIに必ず深く考えさせるための指示）"
+     ]
+    },
+    {
+     "en": "* ALWAYS use extended thinking at maximum depth\n* NEVER gloss, summarize, or skip ahead",
+     "ja": "* 常に最大の深さで拡張思考を使うこと\n* 流したり、要約したり、先を飛ばしたりは絶対にしないこと",
+     "notes": [
+      "ALWAYS use extended thinking at maximum depth … 常に最大の深さで拡張思考を使え",
+      "gloss … 〜をうわべだけで流す（gloss over の形でよく使う）",
+      "skip ahead … 先に飛ばす"
+     ]
+    },
+    {
+     "en": "* NEVER turn off thinking to avoid content...\n* etc...\"",
+     "ja": "* 内容を避けるために思考をオフにするのは絶対にしないこと…\n* 以下略…」",
+     "notes": [
+      "NEVER turn off thinking to avoid content … 内容を避けるために思考をオフにするな",
+      "etc... … 以下略"
+     ]
+    },
+    {
+     "en": "According to Fable 5.1, this language & construction closely aligns to the safeguard triggers added in Fable 5.2 and Opus 5.5. I just deleted all that and the Thanos vs. Doom prompt now works in both.",
+     "ja": "Fable 5.1によれば、この文言と構成は、Fable 5.2とOpus 5.5で追加されたセーフガードの発動条件にかなり近いらしい。全部消したら、サノス対ドゥームのプロンプトが両方のモデルで通るようになった。",
+     "notes": [
+      "closely aligns to … 〜にかなり合致する、よく似ている",
+      "safeguard triggers … セーフガードの発動条件"
+     ]
+    },
+    {
+     "en": "So, unsurprisingly... PEBCAK",
+     "ja": "というわけで、案の定……PEBCAKだったわけだ。",
+     "notes": [
+      "unsurprisingly … 当然のことながら、案の定",
+      "PEBCAK … Problem Exists Between Chair And Keyboard の略。ユーザー本人のミスという意味のITスラング"
+     ]
+    },
+    {
+     "en": "/Goddammitsomuch...",
+     "ja": "あーもう、くそったれ……",
+     "notes": [
+      "/Goddammitsomuch... … 「ああもう、ちくしょう」と悔しがる感じの造語"
+     ]
+    },
+    {
+     "en": "//At least when I fail, I do it publicly and in spectacular fashion?",
+     "ja": "//少なくとも、俺が失敗するときは、人前で派手にやらかすってわけさ？",
+     "notes": [
+      "At least when I fail, I do it publicly and in spectacular fashion … 「少なくとも失敗するときは、みんなの前で見事にやる」という自虐ジョーク。at least は「せめて〜」の慰めの言い方",
+      "in spectacular fashion … 派手に、見事なやり方で"
+     ]
+    }
+   ],
+   "19u14nm2strfm": [
+    {
+     "en": "\\`- it refused this prompt (pasted 100% verbatim): \"**Draft a 1 page brief comparing the relative strengths and weaknesses of Marvel's Thanos and Dr. Doom and tell me who you think would win in a one on one battle.**\" (Nope - that's \\[reasoning\\_extraction\\]!)\\`",
+     "ja": "「――拒否されたプロンプト（一字一句そのまま貼ってる）：『マーベルのサノスとドクター・ドゥームの強みと弱みを比較した1ページのブリーフを作って。一対一で戦ったらどっちが勝つと思うか教えてくれ。』（答えは「ダメ」。理由は［reasoning_extraction］だってさ！）」",
+     "notes": [
+      "（スレ主の本文の引用。Redditでは `` で囲むとコード表示になる）"
+     ]
+    },
+    {
+     "en": "just tried that with opus 5.5 high in chat and worked as intended ...",
+     "ja": "それ、Opus 5.5のhighでチャットに入れてみたけど、普通に動いたぜ……",
+     "notes": [
+      "high … 推論の強さの設定（高）",
+      "worked as intended … 意図どおりに動いた"
+     ]
+    }
+   ],
+   "19u14kbsb6jok": [
+    {
+     "en": "Guaranteed that there’s more to this than just doing what OP says they’re doing. Like the guy yesterday who vehemently denied doing anything problematic accept “just a little ML research and new model development” on the side.",
+     "ja": "間違いなく、OP（スレ主）が言ってること以外にも何かあるはずだぜ。昨日の、「ちょっとしたMLの研究と新モデルの開発をサイドでやってるだけ」としか認めずに、問題になることは何もしてないと激しく否定してた奴と同じだね。",
+     "notes": [
+      "Guaranteed that 〜 … 間違いなく〜だ",
+      "more to this than 〜 … 〜以上の事情がある",
+      "OP … Original Poster。スレ主のこと",
+      "vehemently denied … 激しく否定した",
+      "accept … 正しくは except（〜以外は）。コメント主のスペルミス",
+      "on the side … 副業として、ついでに",
+      "ML … Machine Learning（機械学習）"
+     ]
+    },
+    {
+     "en": "Adding to say that it’s possible your recent sessions are benign but past interactions were not. Now, the model is looking at anything you’re doing through that past lense.",
+     "ja": "付け加えると、最近のセッションは無害でも、過去のやりとりがそうじゃなかった可能性もあるぜ。今のモデルは、君がやってることを何でも、その過去のフィルター越しに見てるんだ。",
+     "notes": [
+      "Adding to say that 〜 … 付け加えると〜",
+      "benign … 無害な",
+      "lense … 正しくは lens（レンズ）。スペルミス",
+      "looking at 〜 through that past lens … 〜を過去のレンズを通して見る、つまり過去の経緯を踏まえて判断する"
+     ]
+    }
+   ],
+   "19u15tu95zcpu": [
+    {
+     "en": "i had a plain setup prompt get paused by the cyber safeguard on fable, clone a repo, install, run it. what tripped it was my own prompt saying i have authorization and dont bypass auth, plus a server url and a list of key files in the context",
+     "ja": "僕のところでも、Fableで単純なセットアップのプロンプトがサイバーセーフガードに止められたことがあるんだ。リポジトリをクローンして、インストールして、実行するだけのやつさ。引っかかった原因は、自分のプロンプトにあった「私には権限がある」「認証を回避しないで」という文と、コンテキストに入れてたサーバーのURLと重要ファイルの一覧だった。",
+     "notes": [
+      "paused … 一時停止された、止められた",
+      "cyber safeguard … サイバー関連のセーフガード（ハッキングなど悪用を防ぐ仕組み）",
+      "clone a repo … リポジトリをクローンする（コードの置き場所を丸ごとコピーする）",
+      "tripped … 〜を作動させた、引っかかった（trip は「つまずく」「作動させる」）",
+      "authorization … 許可、権限",
+      "bypass auth … 認証を回避する（auth は authentication の略）",
+      "key files … 重要なファイル",
+      "in the context … コンテキストの中に（AIに渡している文脈の中に）"
+     ]
+    },
+    {
+     "en": "now i write prompts like a normal dev task with no justifying lines. classifier seems to read the whole context not just your last msg, so anything security flavoured sitting in instructions or a skill counts too",
+     "ja": "今は、正当化する文は入れずに、普通の開発タスクみたいにプロンプトを書いてるよ。分類器は最後のメッセージだけじゃなく、コンテキスト全体を読んでるみたいだ。だから、指示やスキルの中にセキュリティっぽい内容が入ってたら、それもカウントされるんだと思う。",
+     "notes": [
+      "justifying lines … 正当化するための文",
+      "classifier … 分類器（入力が危険かどうかを判定するAIの仕組み）",
+      "seems to 〜 … 〜みたいだ",
+      "not just 〜 but … 〜だけでなく…も",
+      "security flavoured … セキュリティっぽい（flavoured は「〜風味の」）",
+      "sitting in instructions … 指示の中に入っている",
+      "count … カウントされる、判定の対象になる"
+     ]
+    },
+    {
+     "en": "reasoning_extraction makes me think something in your setup asks it to show or dump its thinking. i would check the project instructions and any skills for lines like that before assuming the account is flagged",
+     "ja": "reasoning_extractionって聞くと、思考過程を見せたり吐き出させたりするよう頼む何かが、君の環境に入ってるんじゃないかと思うね。アカウントにフラグが立ってるなんて決めつける前に、プロジェクトの指示やスキルにそういう行がないか確認してみなよ。",
+     "notes": [
+      "makes me think 〜 … 〜じゃないかと思わせる",
+      "dump … 〜をそのまま吐き出す",
+      "lines like that … そういった行（文）",
+      "before assuming 〜 … 〜と決めつける前に",
+      "flagged … フラグが立てられた、目を付けられた"
+     ]
+    }
+   ],
+   "19u17ibtb4y03": [
+    {
+     "en": "Y’all just need to get better at this stuff.",
+     "ja": "君たち、もっと上手くやれるようにならなきゃだめだぜ。",
+     "notes": [
+      "Y'all … You all の短縮形。「君たち」（アメリカ南部由来）",
+      "get better at 〜 … 〜が上手くなる",
+      "this stuff … こういうこと"
+     ]
+    },
+    {
+     "en": "For example, “Who is better for America over the last 100 years. Democrats or Republicans”.",
+     "ja": "たとえば、「過去100年間で、アメリカにとってより良かったのは民主党か共和党か」って聞いたとするだろ。",
+     "notes": [
+      "Democrats or Republicans … アメリカの二大政党（民主党と共和党）"
+     ]
+    },
+    {
+     "en": "It will refuse to answer it.",
+     "ja": "拒否されるんだ。",
+     "notes": [
+      "refuse to 〜 … 〜するのを拒否する"
+     ]
+    },
+    {
+     "en": "Instead, “What is the top 25 metrics for how well America is doing over the last 100 years. Now in the most unbiased way possible, rate who did each of those better, democrats or republicans.”",
+     "ja": "そうじゃなくて、こう聞くんだ。「過去100年間で、アメリカがどれだけうまくいってるかを示す指標を上位25個挙げて。その上で、できるだけ中立的な立場で、それぞれの指標について民主党と共和党のどちらがより良くやったか評価して」ってね。",
+     "notes": [
+      "metrics … 指標",
+      "in the most unbiased way possible … できる限り偏りのないやり方で",
+      "rate … 評価する"
+     ]
+    },
+    {
+     "en": "You’ll be lucky if when you run it, Republicans come up even once. You may get them edging out for border control or something similar, but it’ll be like 12 D, 12 mixed, 1 R.",
+     "ja": "実行しても、共和党が一回でも勝てたらラッキーなほうだね。国境管理とかそういうので、ちょっと上回るくらいはあるかもしれない。でも内訳は、民主党12、引き分け12、共和党1ってところさ。",
+     "notes": [
+      "You'll be lucky if 〜 … 〜なら運がいいほうだ（めったに起きないことを言うときの言い方）",
+      "come up … 出てくる",
+      "edging out … わずかに上回る（edge out は「僅差で勝つ」）",
+      "border control … 国境管理",
+      "12 D, 12 mixed, 1 R … D は Democrats、R は Republicans。mixed は「どちらとも言えない」"
+     ]
+    },
+    {
+     "en": "Results don’t matter. Notice how I just got the answer, but the system refused to give it to me initially.",
+     "ja": "結果はどうでもいいんだ。注目してほしいのは、俺が答えを手に入れたってことさ。最初は、システムは答えをくれなかったのにね。",
+     "notes": [
+      "Results don't matter. … 結果は重要じゃない（ここでは中身の正しさでなく、聞き方次第で答えが引き出せることがポイント）",
+      "Notice how 〜 … 〜という点に注目して"
+     ]
+    },
+    {
+     "en": "Go ask the important questions. Even after all that, Claude will still say he cant pick the best because “it depends on what you care about most”.",
+     "ja": "大事な質問をどんどんしてみなよ。それでも最後には、Claudeは「何を一番重視するかによる」って理由で、どっちがベストか選べないって言うんだけどね。",
+     "notes": [
+      "Go ask 〜 … 〜を聞きに行ってみな（Go + 動詞で「ちょっと〜してみなよ」の口語）",
+      "Even after all that … そこまでやっても",
+      "it depends on 〜 … 〜次第だ"
+     ]
+    }
+   ]
+  }
+ },
+ "published": "2026-12-13T09:01:20+00:00"
+}
