@@ -1,0 +1,400 @@
+{
+ "id": "1ygpzlj",
+ "subreddit": "AI_Agents",
+ "title": "We rolled out Claude company-wide: 60 of 62 people use it daily. Here's the setup and what drove adoption.",
+ "selftext": "Most Claude rollouts I've seen stall the same way. Seats get bought, a few people use it every day, everyone else tries it once, and the best prompts stay buried in someone's personal chat history.\n\nWe moved BotsCrew (62 people) onto Claude in Q2, with pilots in five departments at once. Here's what our admin dashboard shows now:\n\n* 60 of 62 used it daily last week. The other two were on vacation. We checked.\n* 9.4 actions per request on average, vs 2–3 in plain chat. People hand it whole tasks.\n* 4,700 updates made straight in Jira, Slack and Drive in 30 days.\n* \\~3,100 hours saved in 30 days. That's the dashboard's own estimate, and most of it comes from engineering, so take it with some salt.\n\nThe setup is based on what a new hire needs in their first week: a team, a way of doing things, and access to the right info. Claude needs the same:\n\n* One shared Claude project per team, with the same instructions, files, and playbooks. If one person figures something out, everyone gets it.\n* Written rules. Things that rarely change go into the instructions (use numbers only from named sources, never make up a quote). Anything we've done twice becomes a playbook. When Claude gets something wrong, we fix the instructions, so it stays fixed for everyone.\n* Connected tools: Jira, Confluence, Slack, Drive, Gmail, HubSpot and call recordings. Case studies used to take marketing 1–2 weeks of chasing engineers for numbers and quotes. Now Claude pulls those from Jira and call recordings, and a case study takes up to 5 hours, proofreading included.\n\nWhat got people to actually use it:\n\n* Start small and real. Each team picked 2–3 tasks from its actual week and added one more once those worked. One team is enough to build a setup the next team can copy.\n* Write the limits down. People review everything that goes out, and that rule lives in the project too. Our morning digest turns email, Slack and call notes into a to-do list, but it can't send or reply to anything.\n* Don't overbuild. The digest is just a scheduled task. Our link-building tool is a Chrome extension made by someone who doesn't code, and it saves 1–2 hours a day.\n* Show what works. Teams demo their setups at internal sessions, and anything that works for several teams becomes the company standard.\n\nIf I had to pick a starting point: ask each team which recurring task eats the most hours, and time it before Claude touches it. Skip that step, and six months later all you'll have is a vague feeling that things got faster.",
+ "author": "max_gladysh",
+ "score": 56,
+ "num_comments": 18,
+ "created_utc": 1796822755,
+ "image": "",
+ "over_18": false,
+ "media": [],
+ "video": false,
+ "link": "",
+ "permalink": "https://www.reddit.com/r/AI_Agents/comments/1ygpzlj/",
+ "comments": [
+  {
+   "id": "19tv9qw6w839e",
+   "author": "Just-Information-697",
+   "score": 5,
+   "is_op": false,
+   "body": "I run an ai consulting business and this is a very strong approach. The simple and quick wins early will snowball and pique curiosity. Nicely done!",
+   "replies": []
+  },
+  {
+   "id": "19tvcmf8e5f9g",
+   "author": "SeaglassAI",
+   "score": 2,
+   "is_op": false,
+   "body": "Are you using claude \"Tag\" in slack channels? What are your thoughts?\n\nI've always thought using tools in \"public\"/front of other (slack rooms) shows people what's possible. ",
+   "replies": []
+  },
+  {
+   "id": "19tvttnc7lpc5",
+   "author": "mirzabicer-dev",
+   "score": 2,
+   "is_op": false,
+   "body": "Would you consider adding one more connected tool to the stack? It's my tool and I think it's absolutely perfect for your team.\n\nIt's a tool for Claude to build pages to ask people (one or multiple) things, build live dashboards that teams can interact with together, build demos, add buttons that take actions (a simple example would be closing a Jira issue); then wait on & read your answers, choices, comments, and so on. Kind of self-promoting here but you can basically use it for 100% free and decide for yourself. You can check [mostradev.com](http://mostradev.com) or just paste the following prompt into Claude to help you evaluate whether you should try it:\n\n    Should we use Mostra in BotsCrew? Show me what it can do: mostradev.com/use.md",
+   "replies": []
+  },
+  {
+   "id": "19tvdi8zpgz29",
+   "author": "Budget_Log8320",
+   "score": 1,
+   "is_op": false,
+   "body": "3,100 hours in a month for 62 people is a massive number!\n\nCurious how you are thinking about the next steps from the value / spend / ROI.  I'd imagine at some point someone will want to dig into that 3,100 number vs total spend more closely.",
+   "replies": []
+  },
+  {
+   "id": "19tvlptfc8fwj",
+   "author": "Top-Cauliflower-1808",
+   "score": 1,
+   "is_op": false,
+   "body": "the 3100 hours is the dashboard grading its own homework and most of it lands in engineering. one shared project per team is also a single point of failure the day the person who wrote those instructions leaves. track one recurring task that still takes the same time in six months.",
+   "replies": []
+  },
+  {
+   "id": "19tvstpmosex1",
+   "author": "Indaflow",
+   "score": 1,
+   "is_op": false,
+   "body": "How much did you pay in tokens?\n\nHow does it work at enterprise level? \n\nYou pay for a max subscription per user per month or is it api open credits shared across the business? ",
+   "replies": []
+  },
+  {
+   "id": "19tvstretfkhv",
+   "author": "QuanTradin",
+   "score": 1,
+   "is_op": false,
+   "body": "those 4,700 updates in Jira, Slack and Drive, does anyone review the writes, or do they get the same access as the reads?",
+   "replies": []
+  },
+  {
+   "id": "19twv6p6ncfwi",
+   "author": "HotCatch8090",
+   "score": 1,
+   "is_op": false,
+   "body": "This sounds like AI wrote it",
+   "replies": []
+  },
+  {
+   "id": "19tyd6wsyu2kk",
+   "author": "s0uthoftheborder",
+   "score": 1,
+   "is_op": false,
+   "body": "What are the main objections you get during the sales process? I'm guessing most are cost, data privacy, and security-related, but I'm interested in whether \"risk of existential threat\" has started popping up, now that mainstream media interest in AI has increased.",
+   "replies": []
+  },
+  {
+   "id": "19tvk7a077nnl",
+   "author": "No_Recipe_3669",
+   "score": -1,
+   "is_op": false,
+   "body": "The 60/62 is a usage number. the one i'd watch is how many of those people changed a process, not just drafted faster inside the old one. A daily seat proves the tool is open, not that the work moved.",
+   "replies": []
+  }
+ ],
+ "ja": {
+  "title": "Claude を全社導入したら、62人中60人が毎日使うようになった。導入の中身と、定着した理由",
+  "context": "BotsCrew は AI チャットボットなどを手がける会社。Jira（タスク管理）、Confluence（社内Wiki）、HubSpot（営業・顧客管理）は業務ツールの名前。",
+  "tags": [
+   "テック",
+   "仕事"
+  ],
+  "body": "Claude の導入って、どこも同じところで止まってしまうのをよく見るんだ。席（ライセンス）だけは買う。毎日使う人が数人いる。残りの人は一度試して終わり。一番いいプロンプトは、誰かの個人のチャット履歴に埋もれたまま。\n\nうちの BotsCrew（62人）は第2四半期に Claude へ移行した。5つの部署で同時に試験導入もやった。今の管理ダッシュボードはこうなっている。\n\n* 先週、62人中60人が毎日使った。残りの2人は休暇中だった。\n\nちゃんと確認したよ。\n* 1リクエストあたりの平均アクション数は9.4回。普通のチャットだと2〜3回。\n\nみんな、仕事まるごとを任せているんだ。\n* 30日間で、Jira、Slack、Drive 上で直接行われた更新が4,700件。\n\n* 30日間で約3,100時間の削減。これはダッシュボード自身の見積もりで、大半はエンジニアリング部門のぶん。だから話半分で見てほしい。\n\nこの仕組みは、新入社員が最初の1週間に必要なものがベースになっている。チーム、仕事のやり方、そして必要な情報へのアクセスだ。Claude にも同じものが要る。\n\n* チームごとに共有の Claude プロジェクトを1つ作り、指示、ファイル、プレイブック（手順書）は全員同じにする。誰かが何かを見つけたら、全員がその恩恵を受けられる。\n\n* ルールは文章で書く。めったに変わらないことは指示に入れる（数字は出典を明示したものだけ使う、引用を捏造しない、など）。\n\n2回やったことは、すべてプレイブックにする。Claude が間違えたときは指示を直すから、全員のぶんが直ったままになる。\n\n* ツールをつなぐ。Jira、Confluence、Slack、Drive、Gmail、HubSpot、通話の録音。以前は、事例記事を作るのにマーケチームが1〜2週間かけて、エンジニアを追いかけて数字やコメントを集めていた。\n\n今は Claude が Jira と通話録音からそれらを引っ張ってくるから、校正込みで最大5時間で事例記事ができる。\n\n実際に使ってもらえた決め手はこれ。\n\n* 小さく、現実的に始める。各チームが実際の1週間の業務から2〜3個のタスクを選び、それがうまくいったらもう1つ足した。\n\n1チームあれば、次のチームが真似できる仕組みは作れる。\n* 限界を書き出す。\n\n外に出るものは、すべて人間が確認する。このルールもプロジェクトの中に書いてある。朝のダイジェストはメール、Slack、通話メモを To Do リストにまとめてくれるけど、何かを送信したり返信したりはできない。\n\n* 作り込みすぎない。ダイジェストは、ただのスケジュール実行タスク。リンクビルディングのツールは、コードを書かない人が作った Chrome 拡張機能で、1日1〜2時間の節約になっている。\n\n* 動くものを見せる。チームが社内の勉強会で自分たちの仕組みをデモする。複数のチームでうまくいったものは、会社の標準になる。\n\n出発点を1つ挙げるなら、こうだ。各チームに「繰り返しやっている作業で、一番時間を食っているのはどれ？」と聞いて、Claude を触る前にその時間を測っておく。このステップを飛ばすと、半年後に残るのは「なんとなく速くなった気がする」という漠然とした感覚だけになるよ。",
+  "comments": {
+   "19tv9qw6w839e": "僕はAIコンサルの会社をやってるんだけど、これはすごくいいやり方だね。早い段階でシンプルで手早い成果を出せば、それが雪だるま式に広がって、みんなの好奇心も刺激される。よくやったよ！",
+   "19tvcmf8e5f9g": "Slack のチャンネルで Claude の「タグ」（メンション）は使ってる？ どう思う？\n\n僕はずっと、ツールを「公の場」、つまり他の人の目の前（Slack のルーム）で使えば、何ができるのかをみんなに見せられると思ってるんだ。",
+   "19tvdi8zpgz29": "62人で1か月に3,100時間って、すごい数字だね！\n\nこれから先、価値や費用、ROI（投資対効果）の面ではどう考えてるのか気になるよ。そのうち誰かが、3,100という数字と総コストをもっと詳しく突き合わせたがるだろうね。",
+   "19tvlptfc8fwj": "3,100時間って、ダッシュボードが自分で自分の宿題を採点してるようなもんだ。しかもその大半はエンジニアリング部門のぶんだしね。それに、チームごとに共有プロジェクトを1つというのは、その指示を書いた人が辞めた日に単一障害点になる。半年後も同じ時間がかかっている繰り返しタスクを、1つ追跡してみてよ。",
+   "19tvstpmosex1": "トークン代はいくら払ったの？\n\n企業レベルだとどういう仕組みになってるんだい？\n\nユーザー1人あたり月額のMaxサブスクを払うのかい？ それとも、会社全体で共有するAPIのクレジットなのかい？",
+   "19tvstretfkhv": "Jira、Slack、Drive での4,700件の更新だけど、その書き込みは誰かがレビューしてるの？ それとも読み取りと同じ権限で動いてるの？",
+   "19twv6p6ncfwi": "これ、AIが書いた文章っぽいね。",
+   "19tvk7a077nnl": "60/62というのは利用数の数字だ。僕が注目したいのは、そのうち何人がプロセスを変えたかだね。古いやり方の中でただ下書きが速くなっただけじゃなくてさ。毎日席が使われているのは、ツールが開かれていることの証明にしかならない。仕事が前に進んだ証拠じゃないんだ。",
+   "19tvttnc7lpc5": "もう1つ、連携ツールを追加する気はないかい？ 僕が作ったツールなんだけど、君たちのチームにぴったりだと思うんだ。\n\nClaude が人に質問するページを作ったり（相手は1人でも複数でも）、チームで一緒に操作できるライブダッシュボードや、デモを作ったりできるんだ。ボタンを付けて操作もさせられる（簡単な例だと Jira のチケットを閉じるとか）。その後、返ってきた答えや選択、コメントを待って読み取ってくれる。\n\n自己宣伝っぽくて悪いけど、ほぼ100%無料で使えるから、自分で判断してほしい。[mostradev.com](http://mostradev.com) を見てもいいし、次のプロンプトを Claude に貼り付けて、試す価値があるか評価させてもいい。\n\n「うちの BotsCrew で Mostra を使うべき？ 何ができるか見せて：mostradev.com/use.md」",
+   "19tyd6wsyu2kk": "営業の過程で出てくる主な反対意見は何だい？\n\nたぶんコスト、データのプライバシー、セキュリティ関連が多いんだろうけど、AI への主流メディアの関心が高まった今、「存在そのものへの脅威になるリスク」って話も出始めたのか気になるんだ。"
+  },
+  "notes": {
+   "19tv9qw6w839e": [
+    "very strong approach … とても強力な（優れた）やり方",
+    "quick wins … 早く出せる小さな成果",
+    "snowball … 雪だるま式に膨らむ（動詞）",
+    "pique curiosity … 好奇心をそそる（pique = 刺激する）",
+    "Nicely done! … お見事！"
+   ],
+   "19tvcmf8e5f9g": [
+    "tag … @でメンションして呼び出す",
+    "shows people what's possible … 何ができるかを人々に見せる",
+    "in public / in front of ~ … 公の場で、〜の目の前で"
+   ],
+   "19tvdi8zpgz29": [
+    "a massive number … とてつもなく大きな数字",
+    "Curious how ~ … 〜がどうなのか気になる（I'm が省略されている）",
+    "ROI … Return on Investment。投資対効果",
+    "spend … 支出、費用（名詞）",
+    "dig into ~ … 〜を詳しく調べる",
+    "at some point … そのうち、いずれ"
+   ],
+   "19tvlptfc8fwj": [
+    "grading its own homework … 自分で自分の宿題を採点している。自己評価で当てにならない、という皮肉",
+    "lands in ~ … 〜に落ち着く、〜に集中する",
+    "single point of failure … 単一障害点。そこが壊れると全体が止まる部分",
+    "the day ~ leaves … 〜が辞める日に",
+    "track … 追跡する、記録していく"
+   ],
+   "19tvstpmosex1": [
+    "How much did you pay in tokens? … トークン（AIの利用量の単位）でいくら払った？",
+    "enterprise level … 大企業向けの水準",
+    "max subscription … Claude の上位プラン「Max」",
+    "per user per month … ユーザー1人あたり月ごとに",
+    "open credits … 使った分だけ引かれる前払い枠"
+   ],
+   "19tvstretfkhv": [
+    "those 4,700 updates … その4,700件の更新（those は話題に出た数字を指す）",
+    "the writes … 書き込み操作（write は名詞扱い）",
+    "the reads … 読み取り操作",
+    "get the same access as ~ … 〜と同じ権限を持つ"
+   ],
+   "19twv6p6ncfwi": [
+    "This sounds like ~ … 〜みたいに聞こえる、〜っぽい",
+    "AI wrote it … AIが書いた（「AIっぽい文体」への指摘。短い箇条書きや対比が多いため）"
+   ],
+   "19tvk7a077nnl": [
+    "a usage number … 利用状況の数字",
+    "the one I'd watch … 僕なら注目するのはそっち（one = number）",
+    "not just ~ … 〜するだけでなく",
+    "draft … 下書きする（動詞）",
+    "A proves ~, not that ... … Aが示すのは〜であって、…ではない",
+    "the work moved … 仕事が前進した"
+   ]
+  },
+  "parts": {
+   "body": [
+    {
+     "en": "Most Claude rollouts I've seen stall the same way. Seats get bought, a few people use it every day, everyone else tries it once, and the best prompts stay buried in someone's personal chat history.",
+     "ja": "Claude の導入って、どこも同じところで止まってしまうのをよく見るんだ。席（ライセンス）だけは買う。毎日使う人が数人いる。残りの人は一度試して終わり。一番いいプロンプトは、誰かの個人のチャット履歴に埋もれたまま。",
+     "notes": [
+      "stall … 行き詰まる、停滞する",
+      "seats get bought … 席（ライセンス）が買われる（seat = 利用者1人分のライセンス）",
+      "the best prompts stay buried in ~ … 一番いいプロンプトが〜に埋もれたままになる"
+     ]
+    },
+    {
+     "en": "We moved BotsCrew (62 people) onto Claude in Q2, with pilots in five departments at once. Here's what our admin dashboard shows now:",
+     "ja": "うちの BotsCrew（62人）は第2四半期に Claude へ移行した。5つの部署で同時に試験導入もやった。今の管理ダッシュボードはこうなっている。",
+     "notes": [
+      "Q2 … 第2四半期（4〜6月）",
+      "pilot … 試験導入",
+      "admin dashboard … 管理者用の画面"
+     ]
+    },
+    {
+     "en": "* 60 of 62 used it daily last week. The other two were on vacation.",
+     "ja": "* 先週、62人中60人が毎日使った。残りの2人は休暇中だった。",
+     "notes": [
+      "on vacation … 休暇中で（アメリカ英語。イギリス英語では on holiday）"
+     ]
+    },
+    {
+     "en": "We checked.\n* 9.4 actions per request on average, vs 2–3 in plain chat.",
+     "ja": "ちゃんと確認したよ。\n* 1リクエストあたりの平均アクション数は9.4回。普通のチャットだと2〜3回。",
+     "notes": [
+      "We checked. … 確認済みだよ（前の「休暇中」というオチを裏付ける一言）",
+      "vs … 〜と比べて（versus の略）",
+      "plain chat … ツールにつながっていない普通のチャット"
+     ]
+    },
+    {
+     "en": "People hand it whole tasks.\n* 4,700 updates made straight in Jira, Slack and Drive in 30 days.",
+     "ja": "みんな、仕事まるごとを任せているんだ。\n* 30日間で、Jira、Slack、Drive 上で直接行われた更新が4,700件。",
+     "notes": [
+      "hand it whole tasks … 仕事を丸ごと任せる",
+      "straight in ~ … 〜の中で直接"
+     ]
+    },
+    {
+     "en": "* \\~3,100 hours saved in 30 days. That's the dashboard's own estimate, and most of it comes from engineering, so take it with some salt.",
+     "ja": "* 30日間で約3,100時間の削減。これはダッシュボード自身の見積もりで、大半はエンジニアリング部門のぶん。だから話半分で見てほしい。",
+     "notes": [
+      "take it with some salt … 話半分に聞く（正しくは take it with a grain of salt）",
+      "most of it comes from ~ … その大半は〜から来ている"
+     ]
+    },
+    {
+     "en": "The setup is based on what a new hire needs in their first week: a team, a way of doing things, and access to the right info. Claude needs the same:",
+     "ja": "この仕組みは、新入社員が最初の1週間に必要なものがベースになっている。チーム、仕事のやり方、そして必要な情報へのアクセスだ。Claude にも同じものが要る。",
+     "notes": [
+      "is based on ~ … 〜をベースにしている",
+      "a way of doing things … 仕事のやり方"
+     ]
+    },
+    {
+     "en": "* One shared Claude project per team, with the same instructions, files, and playbooks. If one person figures something out, everyone gets it.",
+     "ja": "* チームごとに共有の Claude プロジェクトを1つ作り、指示、ファイル、プレイブック（手順書）は全員同じにする。誰かが何かを見つけたら、全員がその恩恵を受けられる。",
+     "notes": [
+      "figure something out … 〜を解き明かす、見つける（句動詞）",
+      "playbook … 手順書、定番のやり方集"
+     ]
+    },
+    {
+     "en": "* Written rules. Things that rarely change go into the instructions (use numbers only from named sources, never make up a quote).",
+     "ja": "* ルールは文章で書く。めったに変わらないことは指示に入れる（数字は出典を明示したものだけ使う、引用を捏造しない、など）。",
+     "notes": [
+      "Written rules … 文書化されたルール",
+      "make up a quote … 引用をでっち上げる（make up = 作り話をする）",
+      "named sources … 名前の挙がっている出典"
+     ]
+    },
+    {
+     "en": "Anything we've done twice becomes a playbook. When Claude gets something wrong, we fix the instructions, so it stays fixed for everyone.",
+     "ja": "2回やったことは、すべてプレイブックにする。Claude が間違えたときは指示を直すから、全員のぶんが直ったままになる。",
+     "notes": [
+      "Anything we've done twice … 2回やったことは何でも",
+      "stay fixed … 直ったままでいる"
+     ]
+    },
+    {
+     "en": "* Connected tools: Jira, Confluence, Slack, Drive, Gmail, HubSpot and call recordings. Case studies used to take marketing 1–2 weeks of chasing engineers for numbers and quotes.",
+     "ja": "* ツールをつなぐ。Jira、Confluence、Slack、Drive、Gmail、HubSpot、通話の録音。以前は、事例記事を作るのにマーケチームが1〜2週間かけて、エンジニアを追いかけて数字やコメントを集めていた。",
+     "notes": [
+      "Connected tools … 連携させたツール",
+      "case study … 導入事例（記事）",
+      "chase ~ for … 〜に（〜をくれと）しつこく催促する"
+     ]
+    },
+    {
+     "en": "Now Claude pulls those from Jira and call recordings, and a case study takes up to 5 hours, proofreading included.",
+     "ja": "今は Claude が Jira と通話録音からそれらを引っ張ってくるから、校正込みで最大5時間で事例記事ができる。",
+     "notes": [
+      "pull ~ from … 〜から引き出す、取ってくる",
+      "proofreading included … 校正込みで"
+     ]
+    },
+    {
+     "en": "What got people to actually use it:",
+     "ja": "実際に使ってもらえた決め手はこれ。",
+     "notes": [
+      "What got people to ~ … 人々に〜させたもの（無生物主語。直訳は「何が人々に〜させたか」）"
+     ]
+    },
+    {
+     "en": "* Start small and real. Each team picked 2–3 tasks from its actual week and added one more once those worked.",
+     "ja": "* 小さく、現実的に始める。各チームが実際の1週間の業務から2〜3個のタスクを選び、それがうまくいったらもう1つ足した。",
+     "notes": [
+      "Start small and real. … 小さく、現実的に始める"
+     ]
+    },
+    {
+     "en": "One team is enough to build a setup the next team can copy.\n* Write the limits down.",
+     "ja": "1チームあれば、次のチームが真似できる仕組みは作れる。\n* 限界を書き出す。",
+     "notes": [
+      "copy … 真似する、コピーする",
+      "Write the limits down. … できないこと・やってはいけないことを書いて残す（write down = 書き留める）"
+     ]
+    },
+    {
+     "en": "People review everything that goes out, and that rule lives in the project too. Our morning digest turns email, Slack and call notes into a to-do list, but it can't send or reply to anything.",
+     "ja": "外に出るものは、すべて人間が確認する。このルールもプロジェクトの中に書いてある。朝のダイジェストはメール、Slack、通話メモを To Do リストにまとめてくれるけど、何かを送信したり返信したりはできない。",
+     "notes": [
+      "go out … （外部に）出ていく、送られる",
+      "digest … 要約まとめ",
+      "turn A into B … AをBに変える"
+     ]
+    },
+    {
+     "en": "* Don't overbuild. The digest is just a scheduled task. Our link-building tool is a Chrome extension made by someone who doesn't code, and it saves 1–2 hours a day.",
+     "ja": "* 作り込みすぎない。ダイジェストは、ただのスケジュール実行タスク。リンクビルディングのツールは、コードを書かない人が作った Chrome 拡張機能で、1日1〜2時間の節約になっている。",
+     "notes": [
+      "Don't overbuild. … 作り込みすぎるな",
+      "scheduled task … 決まった時間に自動で動くタスク",
+      "link-building … SEO対策で、他のサイトから自社サイトへのリンクを増やす作業",
+      "someone who doesn't code … コードを書かない人"
+     ]
+    },
+    {
+     "en": "* Show what works. Teams demo their setups at internal sessions, and anything that works for several teams becomes the company standard.",
+     "ja": "* 動くものを見せる。チームが社内の勉強会で自分たちの仕組みをデモする。複数のチームでうまくいったものは、会社の標準になる。",
+     "notes": [
+      "demo … 実演する（動詞）",
+      "internal sessions … 社内の勉強会・発表会",
+      "becomes the company standard … 会社の標準になる"
+     ]
+    },
+    {
+     "en": "If I had to pick a starting point: ask each team which recurring task eats the most hours, and time it before Claude touches it. Skip that step, and six months later all you'll have is a vague feeling that things got faster.",
+     "ja": "出発点を1つ挙げるなら、こうだ。各チームに「繰り返しやっている作業で、一番時間を食っているのはどれ？」と聞いて、Claude を触る前にその時間を測っておく。このステップを飛ばすと、半年後に残るのは「なんとなく速くなった気がする」という漠然とした感覚だけになるよ。",
+     "notes": [
+      "If I had to pick ~ … 1つ選ぶとしたら（仮定法）",
+      "eat (up) hours … 時間を食う",
+      "Skip that step, and ~ … そのステップを飛ばせば〜（命令文＋and で「〜すれば…」）",
+      "a vague feeling that ~ … 〜という漠然とした感覚"
+     ]
+    }
+   ],
+   "19tvttnc7lpc5": [
+    {
+     "en": "Would you consider adding one more connected tool to the stack? It's my tool and I think it's absolutely perfect for your team.",
+     "ja": "もう1つ、連携ツールを追加する気はないかい？ 僕が作ったツールなんだけど、君たちのチームにぴったりだと思うんだ。",
+     "notes": [
+      "Would you consider ~ing? … 〜することを検討してもらえませんか？",
+      "the stack … 使っているツールの組み合わせ（tech stack）",
+      "absolutely perfect for ~ … 〜に完璧に合う"
+     ]
+    },
+    {
+     "en": "It's a tool for Claude to build pages to ask people (one or multiple) things, build live dashboards that teams can interact with together, build demos, add buttons that take actions (a simple example would be closing a Jira issue); then wait on & read your answers, choices, comments, and so on.",
+     "ja": "Claude が人に質問するページを作ったり（相手は1人でも複数でも）、チームで一緒に操作できるライブダッシュボードや、デモを作ったりできるんだ。ボタンを付けて操作もさせられる（簡単な例だと Jira のチケットを閉じるとか）。その後、返ってきた答えや選択、コメントを待って読み取ってくれる。",
+     "notes": [
+      "build pages to ask people ~ … 人に質問するためのページを作る",
+      "live dashboard … リアルタイムで更新される画面",
+      "add buttons that take actions … 操作を実行するボタンを付ける",
+      "wait on & read … 待って読む（wait on は「〜を待つ」。「給仕する」の意味もあるが、ここは待つ）",
+      "and so on … など"
+     ]
+    },
+    {
+     "en": "Kind of self-promoting here but you can basically use it for 100% free and decide for yourself. You can check [mostradev.com](http://mostradev.com) or just paste the following prompt into Claude to help you evaluate whether you should try it:",
+     "ja": "自己宣伝っぽくて悪いけど、ほぼ100%無料で使えるから、自分で判断してほしい。[mostradev.com](http://mostradev.com) を見てもいいし、次のプロンプトを Claude に貼り付けて、試す価値があるか評価させてもいい。",
+     "notes": [
+      "Kind of self-promoting here but ~ … ちょっと自己宣伝だけど〜（kind of = ちょっと）",
+      "basically … 基本的に",
+      "decide for yourself … 自分で決める",
+      "paste ~ into … 〜を…に貼り付ける"
+     ]
+    },
+    {
+     "en": "Should we use Mostra in BotsCrew? Show me what it can do: mostradev.com/use.md",
+     "ja": "「うちの BotsCrew で Mostra を使うべき？ 何ができるか見せて：mostradev.com/use.md」",
+     "notes": [
+      "Should we use ~? … 〜を使うべき？",
+      "Show me what it can do … 何ができるか見せて"
+     ]
+    }
+   ],
+   "19tyd6wsyu2kk": [
+    {
+     "en": "What are the main objections you get during the sales process?",
+     "ja": "営業の過程で出てくる主な反対意見は何だい？",
+     "notes": [
+      "sales process … 営業・商談の過程",
+      "objection … 異議、反対意見"
+     ]
+    },
+    {
+     "en": "I'm guessing most are cost, data privacy, and security-related, but I'm interested in whether \"risk of existential threat\" has started popping up, now that mainstream media interest in AI has increased.",
+     "ja": "たぶんコスト、データのプライバシー、セキュリティ関連が多いんだろうけど、AI への主流メディアの関心が高まった今、「存在そのものへの脅威になるリスク」って話も出始めたのか気になるんだ。",
+     "notes": [
+      "I'm guessing ~ … 〜だろうと思う",
+      "related … 〜関連の",
+      "existential threat … 人類の存亡に関わる脅威（AIが人類を滅ぼすかもという議論）",
+      "pop up … 急に出てくる",
+      "mainstream media … 主流のマスメディア",
+      "now that ~ … 今や〜なので"
+     ]
+    }
+   ]
+  }
+ },
+ "published": "2026-12-13T08:54:36+00:00"
+}
