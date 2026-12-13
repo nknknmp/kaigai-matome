@@ -1,0 +1,642 @@
+{
+ "id": "1yj5k29",
+ "subreddit": "ClaudeAI",
+ "title": "What are you guys automating with Claude? Need ideas",
+ "selftext": "I've been using Claude a ton lately and I'm ready to actually build some stuff instead of just chatting with it. Not a developer but I can follow along in Claude Code and figure things out.\n\nSo what are you all using it for? Daily life, work, side projects, whatever. I'm curious what's actually saving people time.\n\nWhat's the best thing you've built with Claude? Any tools or MCP servers you swear by? If you've got a home server, what's worth running on it?  \nAlso open to hearing about stuff that wasn't worth the effort so I don't waste a weekend on it lol",
+ "author": "Competitive_Sun828",
+ "score": 149,
+ "num_comments": 119,
+ "created_utc": 1797087192,
+ "image": "",
+ "over_18": false,
+ "media": [],
+ "video": false,
+ "link": "",
+ "permalink": "https://www.reddit.com/r/ClaudeAI/comments/1yj5k29/",
+ "comments": [
+  {
+   "id": "19u0m808f808y",
+   "author": "keralawala",
+   "score": 93,
+   "is_op": false,
+   "body": "I made www.cookalong.dev to make my daily cooking easier.\n\nI was tired of replaying the same recipe YouTube videos over and over and struggling to rewind them to figure out the measurements.",
+   "replies": [
+    {
+     "id": "19u0nlpowtf7m",
+     "author": "bugzzzz",
+     "score": 15,
+     "is_op": false,
+     "body": "Did you create this format for recipes? I really love it but forgot where I saw it first."
+    },
+    {
+     "id": "19u0tj4cpf8ld",
+     "author": "Distinct-Tank-1644",
+     "score": 6,
+     "is_op": false,
+     "body": "Looks awesome, maybe offer different metric measurements for us Europeans?😅"
+    }
+   ]
+  },
+  {
+   "id": "19u0mcajknps3",
+   "author": "AntaresBounder",
+   "score": 51,
+   "is_op": false,
+   "body": "I have a daily “wellness” survey we have to do each day. If we accrue enough points, we get 6% off our healthcare. Just doing the survey fills me with rage. I’ve had Claude build a daily “fill in the survey for me” automation on my laptop. If fires 2x a day (to ensure I get the points) when my laptop is on/open. \n\nI haven completed a survey myself in nearly 2 years. ",
+   "replies": [
+    {
+     "id": "19u0n5x2b6o1x",
+     "author": "OwnAd2284",
+     "score": 6,
+     "is_op": false,
+     "body": "I love this "
+    }
+   ]
+  },
+  {
+   "id": "19u0m9enmoo5d",
+   "author": "ThanhDongNguyen",
+   "score": 14,
+   "is_op": false,
+   "body": "A good low-risk starting point is something repetitive and boring, like turning messy notes into a structured tracker or batch-formatting files, since mistakes are easy to spot and the payoff shows up quickly. Starting with one small, single-purpose automation and only expanding once it works reliably is usually more sustainable than building a big multi-step setup right away. It might also help to write down one task that repeats every week and begin there.",
+   "replies": []
+  },
+  {
+   "id": "19u0m2izmd64k",
+   "author": "rocket_66",
+   "score": 9,
+   "is_op": false,
+   "body": "Made a what's app / discord bot to DM me when the ufc fights I want to watch are about to start ",
+   "replies": []
+  },
+  {
+   "id": "19u0mhe0r5u11",
+   "author": "sfall",
+   "score": 9,
+   "is_op": false,
+   "body": "i have a repo that tracks the apps installed on my machine so if i setup a new computer i dont have recall what apps i like or not. it has a script that runs weekly\n\ni have it setup scripts that display stats on my machine (mac) via the swiftbar\n\ni have a service written to monitor a few websites for changes via some public software already and some tools specifically to monitor for options\n\ni have it write scripts to check local national parks messages on conditions so if something / opens / closes / frees up i can book\n\ni have it running a telegram bot to message me on the go when i am away from my setup and it can start a session on mobile for me to have access to a project even if i didnt do a /rc session.\n\nthis is not even half of it these are the small tools i have had it build \n\ni am not a software developer but have been writing scripts and small tools, db, and simple websites for years. if you know software principals it will make a difference if you dont it may work but will break quickly\n\n  \ndont just jump in the deep end have it redo something you have done. even an excel formulas. give it a complex excel file you have done and see if it can make a more efficient one. it will give you ideas and you can then ask why\n\nas for servers i have: \n\n2 proxmox nodes \n\n1 control server \n\n1 nas\n\n\n\n\n\nqwadasda\n\n\n\nOn them I run:\n\n* home assistant \n* ollama\n* n8n\n* Paperless-ngx\n* Uptime Kuma\n* syncthings\n* github actions runner\n* pihole\n* homepage\n* jellyfin\n* photo backup\n* tailscale\n* metube\n* node red\n* scheduled jobs\n* custom tools\n\n\n\n ",
+   "replies": []
+  },
+  {
+   "id": "19u0r39a0g7k3",
+   "author": "intensityflow",
+   "score": 9,
+   "is_op": false,
+   "body": "not a dev either, day job is corporate. the stuff that actually stuck for me:\n\n- **morning briefing.** scheduled claude code run at 10am reads my email, teams and meeting notes, turns it into a to-do list in notion and sends me a short summary on telegram. easily the biggest time saver\n- **telegram bot hooked to claude code on my home pc.** I forward it a receipt, a recipe, a business card, a random thought, and it files it where it belongs. gets used the most\n- **evening \"loose ends\" message.** what I promised people in whatsapp that day and haven't done yet. embarrassingly useful lol\n- **a markdown wiki it maintains** about my projects and people, so every new session already knows the context\n\nbiggest tip: put your preferences in CLAUDE.md and tell it to fix its own skill files when something breaks. it gets noticeably better week over week\n\nnot worth the weekend for me: anything that drives a browser on sites with bot checks (some banks, social sites). flaky, breaks every few weeks. if there's an API use the API",
+   "replies": []
+  },
+  {
+   "id": "19u0tdkj8c0n8",
+   "author": "gadgetjon",
+   "score": 7,
+   "is_op": false,
+   "body": "I have it pull all of my work wins from the past week across slack convos, meetings notes and figma collab into a new markdown file. When performance reviews come around, it drafts for me directly into our review portal, I review, edit and submit. Really makes gunning for a promotion easier!",
+   "replies": []
+  },
+  {
+   "id": "19u0stmroy1xh",
+   "author": "moddsblow4fun",
+   "score": 5,
+   "is_op": false,
+   "body": "Family planner app - All of our calendars are overlaid for coordinating events, classes, etc. For school, the app tracks homework and due dates in a table and a morning before school to do chart. The app includes chore and rewards charts the kids can clock they have completed and the adults verify. We also use the app to plan meals and grocery shopping for the week. I have a collection of recipes and we created full weeks of meal.llans so we can just select one and the next week's meals are done and the grocery list is auto-generated. Plus the usual To Do task coordination. \n\n  \nHome server and pi-hole set up. Used Claude to adjust all the setting on my router to maximize speed and channel distribution. Then connected Claude to the TV to debloat and fix privacy settings.\n\n  \nFor the holidays I create custom window displays using old TVs. I use Claude to generate graphics and interactive elements that take the distance between screens I to account. For example, during Halloween we had a bunch of 2D cartoon ghosts that were playing games and telling jokes amongst themselves. Using a webcam to scan for people, when someone approached, the ghosts would stop what they were doing and tell Halloween jokes of it was a child or try half heartedly to scare them, if it was an adult the ghosts would run away Scooby Doo style and peer out from around the corner of their screen. This was a lot of fun to create.\n\n  \nMurder mystery party - developed a scrip, roles, and props for a murder mystery party. Then coded an app that mimicked an inbox during the game so an off premises character could send messages and drop clues through the evening. \n\n\n\nCreated a security camera channel on my Roku so we could just watch them from the TVs. I want to expand this into a picture in picture setup but don't have the time. ",
+   "replies": []
+  },
+  {
+   "id": "19u0x300916wz",
+   "author": "daniel",
+   "score": 5,
+   "is_op": false,
+   "body": "I haven't actually done this yet, but I'm considering moving to a new city.  If I do, I plan to give claude its own email address and sign up for anything and everything that looks interesting to me, then have claude analyze all the emails daily to see what all I might be interested in doing, once I tell it the sort of things I'm looking for.",
+   "replies": []
+  },
+  {
+   "id": "19u0m06n5jo75",
+   "author": "didy115",
+   "score": 4,
+   "is_op": false,
+   "body": "Pure python scripts I have made are web scrapers to download on going data accumulation. Other than that, I’ve used the “Schedule” to have recurring tasks of pulling my local government’s agenda for their meetings and building daily posts for veteran advocacy work I feel strongly about. ",
+   "replies": []
+  }
+ ],
+ "ja": {
+  "title": "みんなClaudeで何を自動化してる？ アイデアが欲しい",
+  "context": "",
+  "tags": [
+   "テック",
+   "生活"
+  ],
+  "body": "最近Claudeをめちゃくちゃ使っていて、チャットするだけじゃなくて、そろそろ実際に何か作ってみたいんだ。開発者じゃないけど、Claude Codeなら見よう見まねでなんとか進められるよ。\n\nみんなは何に使ってるの？ 日常生活でも、仕事でも、個人プロジェクトでも、何でもいいんだ。\n\n実際に時間の節約になってるものが知りたいんだよね。\n\nClaudeで作った中で一番のものは何？ 絶対おすすめっていうツールやMCPサーバーはある？\n\nホームサーバーを持ってる人は、何を動かす価値がある？\nあと、手間をかけるほどじゃなかった話も聞きたいな。週末を無駄にしたくないからさ（笑）",
+  "comments": {
+   "19u0m808f808y": "俺は毎日の料理をラクにするために www.cookalong.dev を作ったよ。\n\n同じレシピ動画をYouTubeで何度も見返すのにうんざりしてたんだ。分量を確認しようと巻き戻すのも大変でさ。",
+   "19u0nlpowtf7m": "このレシピの形式は君が考えたのかい？ すごく気に入ったんだけど、最初にどこで見たのか忘れちゃってさ。",
+   "19u0tj4cpf8ld": "すごくいいね。僕らヨーロッパ人のために、メートル法の単位も選べるようにしてくれないかな？😅",
+   "19u0n5x2b6o1x": "これは最高だね。",
+   "19u0m2izmd64k": "WhatsApp／Discordのボットを作ったよ。見たいUFCの試合がもうすぐ始まるときに、DMで知らせてくれるんだ。",
+   "19u0mcajknps3": "毎日やらなきゃいけない「ウェルネス」アンケートがあるんだ。十分なポイントがたまると、医療保険料が6%割引になるのさ。\n\nそのアンケートに答えるだけで怒りがこみ上げてくるんだ。だからClaudeに、ノートPCで毎日「アンケートを代わりに記入する」自動化を作らせたよ。\n\n1日2回動くんだ。ポイントを確実にもらうために、ノートPCが起動中か開いているときにね。\n\n自分でアンケートに答えたのは、もう2年近くないよ。",
+   "19u0m9enmoo5d": "最初の一歩にちょうどいいのは、繰り返しの多い退屈な作業だね。たとえば、ごちゃごちゃしたメモを整理された管理表にしたり、ファイルの書式を一括で整えたりとか。ミスに気づきやすいし、効果もすぐ出るからさ。\n\n小さな単機能の自動化から始めて、確実に動くようになってから広げていくほうが、最初から大きな多段階の仕組みを作るより長続きすることが多いよ。毎週繰り返すタスクをひとつ書き出して、そこから始めるのもいいかもね。",
+   "19u0mhe0r5u11": "俺のマシンに入っているアプリを記録するリポジトリがあるんだ。新しいPCをセットアップするときに、自分が好きなアプリ、そうでもないアプリを思い出さなくて済むようにね。毎週スクリプトが動くよ。\n\nMac上の自分のマシンの統計情報を、SwiftBar経由で表示するスクリプトも設定してあるよ。\n\n既存の公開ソフトを使っていくつかのサイトの変更を監視するサービスも書いたし、オプション（選択肢）を監視するための専用ツールもあるよ。\n\n地元の国立公園の状況のお知らせをチェックするスクリプトも書かせたよ。何かが開いたり閉まったり、空きが出たりしたら、予約できるからさ。\n\nTelegramボットも動かしているんだ。出先でセットアップから離れているときにメッセージを送ってくれるし、モバイルでセッションを開始させて、プロジェクトにアクセスすることもできるよ。/rc セッションをやっていなくてもね。\n\nこれでも半分にも満たないよ。小さなツールを作らせたものだけでね。\n\n俺はソフトウェア開発者じゃないけど、何年もスクリプトや小さなツール、DB、簡単なウェブサイトを書いてきたんだ。ソフトウェアの原則を知っていれば大きな違いが出るよ。知らなくても動くかもしれないけど、すぐ壊れるだろうね。\n\nいきなり深みに飛び込まないで、自分がやったことのあるものをやり直させてみなよ。Excelの数式でもいい。自作の複雑なExcelファイルを渡して、もっと効率のいいものを作れるか見てみるんだ。そうするとアイデアが出てくるし、その後に「なぜ？」と聞けるからね。\n\nサーバーについてはこうだよ。\n\nProxmoxのノードが2台。\n\nコントロール用サーバーが1台。\n\nNASが1台。\n\nqwadasda\n\nその上で動かしているのはこれだよ。\n\n* Home Assistant\n* Ollama\n* n8n\n* Paperless-ngx\n* Uptime Kuma\n\n* Syncthing\n* GitHub Actionsのランナー\n* Pi-hole\n* ホームページ（ダッシュボード）\n* Jellyfin\n\n* 写真のバックアップ\n* Tailscale\n* MeTube\n* Node-RED\n* 定期ジョブ\n\n* 自作ツール",
+   "19u0r39a0g7k3": "俺も開発者じゃなくて、本業は会社員だよ。実際に定着したのはこんなところだね。\n\n- **朝のブリーフィング。** 午前10時にClaude Codeの定期実行が、メールとTeamsと会議メモを読んで、Notionに To Do リストを作り、Telegramに短い要約を送ってくれるんだ。間違いなく一番の時間節約だね。\n\n- **自宅PCのClaude Codeにつないだ Telegram ボット。** レシートでも、レシピでも、名刺でも、ふと思いついたことでも転送すると、しかるべき場所に整理してくれるんだ。一番よく使ってるよ。\n\n- **夜の「やり残し」メッセージ。** その日WhatsAppで人に約束したのに、まだやっていないことを教えてくれるんだ。恥ずかしいくらい役に立つよ（笑）\n\n- **Claudeが管理するMarkdownのウィキ。** 俺のプロジェクトや人物についてまとめてあって、新しいセッションを始めても最初から状況を分かってくれているんだ。\n\n一番のコツは、好みをCLAUDE.mdに書いておくこと。それと、何か壊れたら自分のスキルファイルを自分で直すように言っておくこと。週ごとに目に見えて良くなっていくよ。\n\n俺にとって週末を使う価値がなかったのは、ボット対策のあるサイト（一部の銀行やSNS）でブラウザを操作させるものだね。不安定で、数週間おきに壊れるんだ。APIがあるなら、APIを使うべきだよ。",
+   "19u0tdkj8c0n8": "俺は、過去1週間の仕事の成果を、Slackのやりとり、会議メモ、Figmaでの共同作業から全部集めて、新しいMarkdownファイルにまとめさせているよ。\n\n人事評価の時期になると、評価ポータルに直接下書きを入れてくれるんだ。俺はそれを確認して、手直しして、提出するだけ。昇進を狙うのが本当にラクになるよ！",
+   "19u0stmroy1xh": "家族用プランナーアプリを作ったよ。みんなのカレンダーを重ねて表示して、イベントや習い事の調整ができるんだ。学校関係では、宿題と提出期限を表で管理して、登校前にやることのチェック表もあるよ。\n\nお手伝いとごほうびの表もあって、子どもたちが終わったらチェックして、大人が確認する仕組みだよ。食事の計画や、1週間分の買い物の計画にもこのアプリを使っているんだ。\n\nレシピを集めてあって、1週間分の献立をまるごと作ってあるんだ。だからひとつ選ぶだけで、翌週の食事が決まって、買い物リストも自動で作られるよ。それに普通のTo Doの調整機能もある。\n\nホームサーバーとPi-holeも設定したよ。ルーターの設定は全部Claudeに調整してもらって、速度とチャンネルの配分を最大化したんだ。\n\nそれからClaudeをテレビにつないで、余計なプリインストールアプリを削除して、プライバシー設定も直したよ。\n\n休日になると、古いテレビを使って、ウィンドウ用のオリジナルの展示を作るんだ。Claudeにグラフィックや対話できる要素を作ってもらって、画面同士の距離も考慮に入れているよ。\n\nたとえばハロウィンのときは、2Dの漫画風のおばけがたくさんいて、ゲームをしたり、お互いにジョークを言い合ったりしてたんだ。\n\nウェブカメラで人を検知してね。誰かが近づくと、おばけたちはやっていることを止めるんだ。子どもだったらハロウィンのジョークを言うし、大人だったら気のない感じで怖がらせようとするのさ。大人の場合はスクービー・ドゥー風に逃げ出して、画面の角から様子をのぞいたりするんだよ。\n\n作っていてすごく楽しかったよ。\n\nマーダーミステリーのパーティーも企画したよ。脚本、役、小道具を作ったんだ。それから、ゲーム中の受信トレイを再現するアプリもコーディングしたんだ。会場にいない登場人物が、夜のあいだにメッセージを送ったり手がかりを落としたりできるようにね。\n\nRokuにセキュリティカメラのチャンネルも作ったよ。テレビからそのまま映像を見られるんだ。これをピクチャー・イン・ピクチャーの形に広げたいんだけど、時間がなくてね。",
+   "19u0x300916wz": "まだ実際にはやってないんだけど、新しい街への引っ越しを考えているんだ。\n\n引っ越したら、Claudeに専用のメールアドレスを持たせて、面白そうなものには何でもかんでも登録させるつもりだよ。そうしたら、僕がどんなことを探しているかをClaudeに伝えて、毎日そのメールを全部分析させて、僕がやりたくなりそうなことを見つけてもらうのさ。",
+   "19u0m06n5jo75": "俺が作った純粋なPythonスクリプトは、継続的にデータを集めてダウンロードするウェブスクレイパーだよ。\n\nそれ以外には、「スケジュール」機能を使って、定期的に地元自治体の会議の議題を取得させているよ。そして、俺が強い思いを持っている退役軍人の支援活動のために、毎日の投稿を作っているんだ。"
+  },
+  "notes": {
+   "title": [
+    "Need ideas … アイデアが欲しい（Iが省略された口語的な書き方）"
+   ],
+   "19u0m808f808y": [
+    "I was tired of 〜ing … 〜するのにうんざりしていた",
+    "over and over … 何度も繰り返し",
+    "struggle to 〜 … 〜するのに苦労する",
+    "rewind … 巻き戻す",
+    "figure out … 把握する、突き止める"
+   ],
+   "19u0nlpowtf7m": [
+    "format … ここではレシピの見せ方、レイアウトのこと",
+    "forgot where I saw it first … 最初にどこで見たか忘れた（forgot の後ろに疑問詞節が続く形）"
+   ],
+   "19u0tj4cpf8ld": [
+    "Looks awesome … (It) looks awesome の省略。主語を省く口語表現",
+    "maybe offer 〜 … 〜を提供してはどうだろう（提案の言い方）",
+    "metric measurements … メートル法の計量単位（グラム、ミリリットルなど。アメリカはカップなどを使う）",
+    "us Europeans … 僕らヨーロッパ人は（us + 名詞で「私たち〜は」）"
+   ],
+   "19u0n5x2b6o1x": [
+    "I love this … これいいね（強い共感・称賛）"
+   ],
+   "19u0m2izmd64k": [
+    "what's app … WhatsApp（原文の表記ゆれ）",
+    "DM me … 私にダイレクトメッセージを送る（DM は動詞としても使う）",
+    "UFC … 総合格闘技の大会（Ultimate Fighting Championship）",
+    "about to 〜 … 今にも〜しようとしている"
+   ],
+   "19u0r39a0g7k3": [
+    "day job … 本業",
+    "corporate … 企業勤めの、会社員の",
+    "stick … 定着する、続く（ここでは stuck は過去形）",
+    "briefing … 状況説明、要点のまとめ",
+    "scheduled … 予定された、定期的な",
+    "turn A into B … AをBに変える",
+    "easily the biggest 〜 … 間違いなく一番の〜（easily は最上級を強調）",
+    "hooked to 〜 … 〜につながれている",
+    "forward … 転送する",
+    "files it where it belongs … 然るべき場所にしまう（file は「ファイルに整理する」の意味の動詞）",
+    "a random thought … ふと浮かんだ考え",
+    "loose ends … やり残し、片付いていないこと",
+    "embarrassingly useful … 恥ずかしいほど役に立つ（自分の抜けが多いことへの自虐）",
+    "lol … （笑）",
+    "markdown wiki … Markdown形式のテキストで書かれた情報の集まり",
+    "maintain … 管理・更新し続ける",
+    "every new session already knows the context … 新しい会話のたびに、もう背景を知っている状態になる",
+    "CLAUDE.md … Claude Codeが毎回読み込む、指示や好みを書いておくファイル",
+    "skill files … Claudeに特定の作業のやり方を教えるファイル",
+    "noticeably better … 目に見えて良くなる",
+    "week over week … 週ごとに、毎週",
+    "not worth the weekend … 週末を使うほどの価値がない",
+    "drives a browser … ブラウザを自動操作する",
+    "bot checks … ボットかどうかを判定する仕組み",
+    "flaky … 不安定な、動作がたまに失敗する"
+   ]
+  },
+  "parts": {
+   "body": [
+    {
+     "en": "I've been using Claude a ton lately and I'm ready to actually build some stuff instead of just chatting with it. Not a developer but I can follow along in Claude Code and figure things out.",
+     "ja": "最近Claudeをめちゃくちゃ使っていて、チャットするだけじゃなくて、そろそろ実際に何か作ってみたいんだ。開発者じゃないけど、Claude Codeなら見よう見まねでなんとか進められるよ。",
+     "notes": [
+      "a ton … たくさん（副詞的に使う）",
+      "be ready to 〜 … 〜する準備ができている、〜したい気分である",
+      "instead of just 〜ing … ただ〜するだけでなく",
+      "follow along … 付いていく、ついて行って理解する",
+      "figure things out … 自分で何とか理解する、解決する"
+     ]
+    },
+    {
+     "en": "So what are you all using it for? Daily life, work, side projects, whatever.",
+     "ja": "みんなは何に使ってるの？ 日常生活でも、仕事でも、個人プロジェクトでも、何でもいいんだ。",
+     "notes": [
+      "side project … 本業とは別の個人的な開発プロジェクト",
+      "whatever … 何でも（文末に添えて「何でもいい」の意味）"
+     ]
+    },
+    {
+     "en": "I'm curious what's actually saving people time.",
+     "ja": "実際に時間の節約になってるものが知りたいんだよね。",
+     "notes": [
+      "I'm curious what's 〜 … 〜が何なのか気になる"
+     ]
+    },
+    {
+     "en": "What's the best thing you've built with Claude? Any tools or MCP servers you swear by?",
+     "ja": "Claudeで作った中で一番のものは何？ 絶対おすすめっていうツールやMCPサーバーはある？",
+     "notes": [
+      "swear by 〜 … 〜を絶対的に信頼する、強く薦める",
+      "MCP servers … ClaudeなどのAIを外部ツールにつなぐための仕組み（Model Context Protocol）のサーバー"
+     ]
+    },
+    {
+     "en": "If you've got a home server, what's worth running on it?\nAlso open to hearing about stuff that wasn't worth the effort so I don't waste a weekend on it lol",
+     "ja": "ホームサーバーを持ってる人は、何を動かす価値がある？\nあと、手間をかけるほどじゃなかった話も聞きたいな。週末を無駄にしたくないからさ（笑）",
+     "notes": [
+      "worth the effort … 手間をかける価値がある",
+      "open to 〜ing … 〜を聞く（受け入れる）つもりがある",
+      "so I don't waste ... … 〜を無駄にしないように",
+      "lol … （笑）"
+     ]
+    }
+   ],
+   "19u0mcajknps3": [
+    {
+     "en": "I have a daily “wellness” survey we have to do each day. If we accrue enough points, we get 6% off our healthcare.",
+     "ja": "毎日やらなきゃいけない「ウェルネス」アンケートがあるんだ。十分なポイントがたまると、医療保険料が6%割引になるのさ。",
+     "notes": [
+      "wellness survey … 健康状態などを答える従業員向けアンケート。アメリカでは企業の健康保険の割引と結びついていることがある",
+      "accrue … （ポイントなどが）たまる、累積する",
+      "healthcare … ここでは医療保険（の費用）のこと"
+     ]
+    },
+    {
+     "en": "Just doing the survey fills me with rage. I’ve had Claude build a daily “fill in the survey for me” automation on my laptop.",
+     "ja": "そのアンケートに答えるだけで怒りがこみ上げてくるんだ。だからClaudeに、ノートPCで毎日「アンケートを代わりに記入する」自動化を作らせたよ。",
+     "notes": [
+      "fills me with rage … 怒りでいっぱいになる",
+      "have Claude build 〜 … Claudeに〜を作らせる（have + 人 + 動詞の原形）",
+      "automation … 自動化（の仕組み）"
+     ]
+    },
+    {
+     "en": "If fires 2x a day (to ensure I get the points) when my laptop is on/open.",
+     "ja": "1日2回動くんだ。ポイントを確実にもらうために、ノートPCが起動中か開いているときにね。",
+     "notes": [
+      "If fires 2x a day … 原文の「If」は「It」のタイプミス。2x は twice（2回）",
+      "to ensure 〜 … 〜を確実にするために",
+      "on/open … 電源が入っている／開いている"
+     ]
+    },
+    {
+     "en": "I haven completed a survey myself in nearly 2 years.",
+     "ja": "自分でアンケートに答えたのは、もう2年近くないよ。",
+     "notes": [
+      "I haven completed … 原文は haven't のアポストロフィと t が抜けたタイプミス",
+      "nearly 2 years … ほぼ2年（nearly = ほとんど）"
+     ]
+    }
+   ],
+   "19u0m9enmoo5d": [
+    {
+     "en": "A good low-risk starting point is something repetitive and boring, like turning messy notes into a structured tracker or batch-formatting files, since mistakes are easy to spot and the payoff shows up quickly.",
+     "ja": "最初の一歩にちょうどいいのは、繰り返しの多い退屈な作業だね。たとえば、ごちゃごちゃしたメモを整理された管理表にしたり、ファイルの書式を一括で整えたりとか。ミスに気づきやすいし、効果もすぐ出るからさ。",
+     "notes": [
+      "low-risk … リスクが低い",
+      "starting point … 出発点",
+      "repetitive … 繰り返しの多い",
+      "turning A into B … AをBに変える",
+      "tracker … 進捗や記録を管理する表やツール",
+      "batch-formatting … 一括で書式を整える",
+      "payoff … 見返り、成果",
+      "shows up … 現れる"
+     ]
+    },
+    {
+     "en": "Starting with one small, single-purpose automation and only expanding once it works reliably is usually more sustainable than building a big multi-step setup right away. It might also help to write down one task that repeats every week and begin there.",
+     "ja": "小さな単機能の自動化から始めて、確実に動くようになってから広げていくほうが、最初から大きな多段階の仕組みを作るより長続きすることが多いよ。毎週繰り返すタスクをひとつ書き出して、そこから始めるのもいいかもね。",
+     "notes": [
+      "single-purpose … 単一の目的のための",
+      "only expanding once 〜 … 〜してからはじめて拡張する",
+      "reliably … 確実に、安定して",
+      "sustainable … 持続可能な、長続きする",
+      "multi-step … 複数の手順からなる",
+      "right away … すぐに",
+      "write down … 書き留める"
+     ]
+    }
+   ],
+   "19u0mhe0r5u11": [
+    {
+     "en": "i have a repo that tracks the apps installed on my machine so if i setup a new computer i dont have recall what apps i like or not. it has a script that runs weekly",
+     "ja": "俺のマシンに入っているアプリを記録するリポジトリがあるんだ。新しいPCをセットアップするときに、自分が好きなアプリ、そうでもないアプリを思い出さなくて済むようにね。毎週スクリプトが動くよ。",
+     "notes": [
+      "repo … repository（リポジトリ）の略。コードや設定を保管する場所",
+      "tracks … 記録・追跡する",
+      "have to recall … 思い出さなければならない（原文は have recall で to が抜けている）"
+     ]
+    },
+    {
+     "en": "i have it setup scripts that display stats on my machine (mac) via the swiftbar",
+     "ja": "Mac上の自分のマシンの統計情報を、SwiftBar経由で表示するスクリプトも設定してあるよ。",
+     "notes": [
+      "stats … statistics（統計、各種数値）の略",
+      "via 〜 … 〜経由で",
+      "SwiftBar … Macのメニューバーにスクリプトの出力を表示できるアプリ"
+     ]
+    },
+    {
+     "en": "i have a service written to monitor a few websites for changes via some public software already and some tools specifically to monitor for options",
+     "ja": "既存の公開ソフトを使っていくつかのサイトの変更を監視するサービスも書いたし、オプション（選択肢）を監視するための専用ツールもあるよ。",
+     "notes": [
+      "monitor 〜 for changes … 〜に変更がないか監視する",
+      "some public software already … すでにある公開ソフト",
+      "options … ここでは何を指すか不明瞭。原文は誤字や言葉足らずの可能性がある"
+     ]
+    },
+    {
+     "en": "i have it write scripts to check local national parks messages on conditions so if something / opens / closes / frees up i can book",
+     "ja": "地元の国立公園の状況のお知らせをチェックするスクリプトも書かせたよ。何かが開いたり閉まったり、空きが出たりしたら、予約できるからさ。",
+     "notes": [
+      "conditions … （天候や道路などの）現地の状況",
+      "opens / closes / frees up … 開く／閉まる／空きが出る（free up は「空く」）",
+      "book … 予約する"
+     ]
+    },
+    {
+     "en": "i have it running a telegram bot to message me on the go when i am away from my setup and it can start a session on mobile for me to have access to a project even if i didnt do a /rc session.",
+     "ja": "Telegramボットも動かしているんだ。出先でセットアップから離れているときにメッセージを送ってくれるし、モバイルでセッションを開始させて、プロジェクトにアクセスすることもできるよ。/rc セッションをやっていなくてもね。",
+     "notes": [
+      "on the go … 外出中で、移動中で",
+      "away from my setup … 自分の作業環境から離れて",
+      "/rc … Claude Codeのリモート操作（Remote Control）用のコマンドと思われる"
+     ]
+    },
+    {
+     "en": "this is not even half of it these are the small tools i have had it build",
+     "ja": "これでも半分にも満たないよ。小さなツールを作らせたものだけでね。",
+     "notes": [
+      "not even half of it … その半分にも満たない",
+      "these are the small tools … 原文は文がつながっていない口語的な書き方"
+     ]
+    },
+    {
+     "en": "i am not a software developer but have been writing scripts and small tools, db, and simple websites for years. if you know software principals it will make a difference if you dont it may work but will break quickly",
+     "ja": "俺はソフトウェア開発者じゃないけど、何年もスクリプトや小さなツール、DB、簡単なウェブサイトを書いてきたんだ。ソフトウェアの原則を知っていれば大きな違いが出るよ。知らなくても動くかもしれないけど、すぐ壊れるだろうね。",
+     "notes": [
+      "software principals … 原文は principles（原則）のスペルミス",
+      "make a difference … 違いを生む、効果がある",
+      "it may work but will break quickly … 動くかもしれないがすぐ壊れる"
+     ]
+    },
+    {
+     "en": "dont just jump in the deep end have it redo something you have done. even an excel formulas. give it a complex excel file you have done and see if it can make a more efficient one. it will give you ideas and you can then ask why",
+     "ja": "いきなり深みに飛び込まないで、自分がやったことのあるものをやり直させてみなよ。Excelの数式でもいい。自作の複雑なExcelファイルを渡して、もっと効率のいいものを作れるか見てみるんだ。そうするとアイデアが出てくるし、その後に「なぜ？」と聞けるからね。",
+     "notes": [
+      "jump in the deep end … いきなり難しいことに飛び込む（プールの深い方に飛び込むイメージ）",
+      "have it redo 〜 … それに〜をやり直させる",
+      "give it 〜 … それに〜を渡す",
+      "more efficient … より効率的な"
+     ]
+    },
+    {
+     "en": "as for servers i have:",
+     "ja": "サーバーについてはこうだよ。",
+     "notes": [
+      "as for 〜 … 〜に関しては"
+     ]
+    },
+    {
+     "en": "2 proxmox nodes",
+     "ja": "Proxmoxのノードが2台。",
+     "notes": [
+      "Proxmox … 仮想マシンを管理するためのオープンソースのプラットフォーム",
+      "node … クラスター内のサーバー1台"
+     ]
+    },
+    {
+     "en": "1 control server",
+     "ja": "コントロール用サーバーが1台。",
+     "notes": [
+      "control server … 全体の管理用に使うサーバー"
+     ]
+    },
+    {
+     "en": "1 nas",
+     "ja": "NASが1台。",
+     "notes": [
+      "NAS … Network Attached Storage。ネットワーク経由で使うファイル保存用の機器"
+     ]
+    },
+    {
+     "en": "qwadasda",
+     "ja": "qwadasda",
+     "notes": [
+      "qwadasda … 意味のない文字列。キーボードの打ち間違いか、適当に打ったもの"
+     ]
+    },
+    {
+     "en": "On them I run:",
+     "ja": "その上で動かしているのはこれだよ。",
+     "notes": [
+      "On them I run … 「それらの上で私は〜を動かしている」（倒置気味の言い方）"
+     ]
+    },
+    {
+     "en": "* home assistant\n* ollama\n* n8n\n* Paperless-ngx\n* Uptime Kuma",
+     "ja": "* Home Assistant\n* Ollama\n* n8n\n* Paperless-ngx\n* Uptime Kuma",
+     "notes": [
+      "Home Assistant … スマートホームを一括管理するオープンソースのソフト",
+      "Ollama … ローカルでAIモデルを動かすためのツール",
+      "n8n … ノーコードで作業を自動化できるツール",
+      "Paperless-ngx … 書類をスキャンして整理・検索できる文書管理ソフト",
+      "Uptime Kuma … サイトやサービスが動いているかを監視するツール"
+     ]
+    },
+    {
+     "en": "* syncthings\n* github actions runner\n* pihole\n* homepage\n* jellyfin",
+     "ja": "* Syncthing\n* GitHub Actionsのランナー\n* Pi-hole\n* ホームページ（ダッシュボード）\n* Jellyfin",
+     "notes": [
+      "syncthings … 正式名は Syncthing。端末間でファイルを同期するソフト",
+      "github actions runner … GitHub Actionsの処理を自前のマシンで実行するための仕組み",
+      "pihole … Pi-hole。ネットワーク全体で広告をブロックするDNSソフト",
+      "homepage … サービス一覧をまとめて表示するダッシュボード用ソフト",
+      "jellyfin … 自宅用のメディアサーバー（動画や音楽の配信）"
+     ]
+    },
+    {
+     "en": "* photo backup\n* tailscale\n* metube\n* node red\n* scheduled jobs",
+     "ja": "* 写真のバックアップ\n* Tailscale\n* MeTube\n* Node-RED\n* 定期ジョブ",
+     "notes": [
+      "tailscale … 外出先から自宅のネットワークに安全につなげるVPNサービス",
+      "metube … 動画をダウンロードするためのウェブ画面付きツール",
+      "node red … ブロックをつないで処理の流れを作れるツール",
+      "scheduled jobs … 決まった時間に自動で動く処理"
+     ]
+    },
+    {
+     "en": "* custom tools",
+     "ja": "* 自作ツール",
+     "notes": [
+      "custom tools … 自分で作ったツール"
+     ]
+    }
+   ],
+   "19u0tdkj8c0n8": [
+    {
+     "en": "I have it pull all of my work wins from the past week across slack convos, meetings notes and figma collab into a new markdown file. When performance reviews come around, it drafts for me directly into our review portal, I review, edit and submit.",
+     "ja": "俺は、過去1週間の仕事の成果を、Slackのやりとり、会議メモ、Figmaでの共同作業から全部集めて、新しいMarkdownファイルにまとめさせているよ。",
+     "notes": [
+      "work wins … 仕事での成果、うまくいったこと",
+      "pull 〜 from … 〜を集めてくる",
+      "Figma collab … Figmaでの共同作業（collab は collaboration の略）"
+     ]
+    },
+    {
+     "en": "Really makes gunning for a promotion easier!",
+     "ja": "人事評価の時期になると、評価ポータルに直接下書きを入れてくれるんだ。俺はそれを確認して、手直しして、提出するだけ。昇進を狙うのが本当にラクになるよ！",
+     "notes": [
+      "performance review … 人事評価",
+      "come around … 時期が巡ってくる",
+      "draft … 下書きを作る",
+      "gun for 〜 … 〜を狙う、目指す（gunning for は進行形）",
+      "promotion … 昇進"
+     ]
+    }
+   ],
+   "19u0stmroy1xh": [
+    {
+     "en": "Family planner app - All of our calendars are overlaid for coordinating events, classes, etc. For school, the app tracks homework and due dates in a table and a morning before school to do chart.",
+     "ja": "家族用プランナーアプリを作ったよ。みんなのカレンダーを重ねて表示して、イベントや習い事の調整ができるんだ。学校関係では、宿題と提出期限を表で管理して、登校前にやることのチェック表もあるよ。",
+     "notes": [
+      "overlay … 重ねて表示する",
+      "coordinate … 調整する",
+      "classes … 習い事、授業",
+      "due dates … 提出期限"
+     ]
+    },
+    {
+     "en": "The app includes chore and rewards charts the kids can clock they have completed and the adults verify. We also use the app to plan meals and grocery shopping for the week.",
+     "ja": "お手伝いとごほうびの表もあって、子どもたちが終わったらチェックして、大人が確認する仕組みだよ。食事の計画や、1週間分の買い物の計画にもこのアプリを使っているんだ。",
+     "notes": [
+      "chore … 家事、お手伝い",
+      "clock … ここでは「記録する、チェックを入れる」くらいの意味",
+      "verify … 確認する"
+     ]
+    },
+    {
+     "en": "I have a collection of recipes and we created full weeks of meal.llans so we can just select one and the next week's meals are done and the grocery list is auto-generated. Plus the usual To Do task coordination.",
+     "ja": "レシピを集めてあって、1週間分の献立をまるごと作ってあるんだ。だからひとつ選ぶだけで、翌週の食事が決まって、買い物リストも自動で作られるよ。それに普通のTo Doの調整機能もある。",
+     "notes": [
+      "meal.llans … meal plans のタイプミス",
+      "auto-generated … 自動生成される",
+      "the usual 〜 … いつもの〜、お決まりの〜"
+     ]
+    },
+    {
+     "en": "Home server and pi-hole set up. Used Claude to adjust all the setting on my router to maximize speed and channel distribution.",
+     "ja": "ホームサーバーとPi-holeも設定したよ。ルーターの設定は全部Claudeに調整してもらって、速度とチャンネルの配分を最大化したんだ。",
+     "notes": [
+      "pi-hole … ネットワーク全体で広告をブロックするソフト",
+      "channel distribution … Wi-Fiのチャンネルの割り当て",
+      "maximize … 最大化する"
+     ]
+    },
+    {
+     "en": "Then connected Claude to the TV to debloat and fix privacy settings.",
+     "ja": "それからClaudeをテレビにつないで、余計なプリインストールアプリを削除して、プライバシー設定も直したよ。",
+     "notes": [
+      "debloat … 余計なプリインストールアプリや機能を取り除く",
+      "fix privacy settings … プライバシー設定を直す"
+     ]
+    },
+    {
+     "en": "For the holidays I create custom window displays using old TVs. I use Claude to generate graphics and interactive elements that take the distance between screens I to account.",
+     "ja": "休日になると、古いテレビを使って、ウィンドウ用のオリジナルの展示を作るんだ。Claudeにグラフィックや対話できる要素を作ってもらって、画面同士の距離も考慮に入れているよ。",
+     "notes": [
+      "window displays … 店や家の窓に飾る展示",
+      "interactive elements … 対話的に反応する要素",
+      "take 〜 into account … 〜を考慮に入れる"
+     ]
+    },
+    {
+     "en": "For example, during Halloween we had a bunch of 2D cartoon ghosts that were playing games and telling jokes amongst themselves.",
+     "ja": "たとえばハロウィンのときは、2Dの漫画風のおばけがたくさんいて、ゲームをしたり、お互いにジョークを言い合ったりしてたんだ。",
+     "notes": [
+      "a bunch of 〜 … たくさんの〜",
+      "amongst themselves … 彼ら同士で"
+     ]
+    },
+    {
+     "en": "Using a webcam to scan for people, when someone approached, the ghosts would stop what they were doing and tell Halloween jokes of it was a child or try half heartedly to scare them, if it was an adult the ghosts would run away Scooby Doo style and peer out from around the corner of their screen.",
+     "ja": "ウェブカメラで人を検知してね。誰かが近づくと、おばけたちはやっていることを止めるんだ。子どもだったらハロウィンのジョークを言うし、大人だったら気のない感じで怖がらせようとするのさ。大人の場合はスクービー・ドゥー風に逃げ出して、画面の角から様子をのぞいたりするんだよ。",
+     "notes": [
+      "scan for 〜 … 〜を探して検知する",
+      "half heartedly … 気乗りしない感じで、中途半端に",
+      "Scooby Doo style … 『スクービー・ドゥー』のアニメによくある、おばけに驚いて大げさに逃げ出す場面のようなやり方",
+      "peer out … のぞき見る",
+      "around the corner … 角の向こうから"
+     ]
+    },
+    {
+     "en": "This was a lot of fun to create.",
+     "ja": "作っていてすごく楽しかったよ。",
+     "notes": [
+      "a lot of fun … とても楽しい"
+     ]
+    },
+    {
+     "en": "Murder mystery party - developed a scrip, roles, and props for a murder mystery party. Then coded an app that mimicked an inbox during the game so an off premises character could send messages and drop clues through the evening.",
+     "ja": "マーダーミステリーのパーティーも企画したよ。脚本、役、小道具を作ったんだ。それから、ゲーム中の受信トレイを再現するアプリもコーディングしたんだ。会場にいない登場人物が、夜のあいだにメッセージを送ったり手がかりを落としたりできるようにね。",
+     "notes": [
+      "murder mystery party … 参加者が役を演じて犯人を推理するパーティー",
+      "scrip … script（脚本）のタイプミス",
+      "props … 小道具",
+      "mimic … 真似る、再現する",
+      "off premises … 会場の外にいる",
+      "drop clues … 手がかりをそれとなく出す"
+     ]
+    },
+    {
+     "en": "Created a security camera channel on my Roku so we could just watch them from the TVs. I want to expand this into a picture in picture setup but don't have the time.",
+     "ja": "Rokuにセキュリティカメラのチャンネルも作ったよ。テレビからそのまま映像を見られるんだ。これをピクチャー・イン・ピクチャーの形に広げたいんだけど、時間がなくてね。",
+     "notes": [
+      "Roku … テレビにつなぐストリーミング機器・サービス",
+      "picture in picture … 小さな画面を大きな画面の上に重ねて同時に表示する機能"
+     ]
+    }
+   ],
+   "19u0x300916wz": [
+    {
+     "en": "I haven't actually done this yet, but I'm considering moving to a new city.",
+     "ja": "まだ実際にはやってないんだけど、新しい街への引っ越しを考えているんだ。",
+     "notes": [
+      "actually … 実際には",
+      "considering 〜ing … 〜しようかと考えている"
+     ]
+    },
+    {
+     "en": "If I do, I plan to give claude its own email address and sign up for anything and everything that looks interesting to me, then have claude analyze all the emails daily to see what all I might be interested in doing, once I tell it the sort of things I'm looking for.",
+     "ja": "引っ越したら、Claudeに専用のメールアドレスを持たせて、面白そうなものには何でもかんでも登録させるつもりだよ。そうしたら、僕がどんなことを探しているかをClaudeに伝えて、毎日そのメールを全部分析させて、僕がやりたくなりそうなことを見つけてもらうのさ。",
+     "notes": [
+      "its own email address … Claude専用の自分のメールアドレス",
+      "sign up for 〜 … 〜に登録する",
+      "anything and everything … 何もかも全部",
+      "once I tell it 〜 … 〜を伝えたらすぐ",
+      "the sort of things … そういった種類のこと"
+     ]
+    }
+   ],
+   "19u0m06n5jo75": [
+    {
+     "en": "Pure python scripts I have made are web scrapers to download on going data accumulation.",
+     "ja": "俺が作った純粋なPythonスクリプトは、継続的にデータを集めてダウンロードするウェブスクレイパーだよ。",
+     "notes": [
+      "pure python scripts … Pythonだけで書いたスクリプト",
+      "web scraper … ウェブサイトから情報を自動で集めるプログラム",
+      "on going … ongoing（継続中の）の表記ゆれ",
+      "accumulation … 蓄積"
+     ]
+    },
+    {
+     "en": "Other than that, I’ve used the “Schedule” to have recurring tasks of pulling my local government’s agenda for their meetings and building daily posts for veteran advocacy work I feel strongly about.",
+     "ja": "それ以外には、「スケジュール」機能を使って、定期的に地元自治体の会議の議題を取得させているよ。そして、俺が強い思いを持っている退役軍人の支援活動のために、毎日の投稿を作っているんだ。",
+     "notes": [
+      "Schedule … Claudeの定期実行機能",
+      "recurring tasks … 繰り返し行うタスク",
+      "agenda … 議題",
+      "veteran advocacy … 退役軍人の権利を守るための支援活動",
+      "feel strongly about 〜 … 〜に強い思いがある"
+     ]
+    }
+   ]
+  }
+ },
+ "published": "2026-12-13T00:00:07+00:00"
+}
