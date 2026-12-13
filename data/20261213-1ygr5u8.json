@@ -1,0 +1,532 @@
+{
+ "id": "1ygr5u8",
+ "subreddit": "trueantiAI",
+ "title": "I despise vibecoders",
+ "selftext": "Why the fuck am I even grinding through a computer science degree when people with zero fundamentals can literally just prompt claude and ship a closed-source app in like 2 days? It's killing my motivation. The whole industry feels like it's racing toward the bottom and nobody fucking cares. Here I am actually learning systems architecture and low level debugging, while my professors actually encourage us to use LLMs for everything. what even is the point of building real engineering intuition anymore? AI is completely ruining the craft. I fucking hate all of this. I fucking hate vibecoders :/ sorry for the rant, I just needed to put it somewhere out there",
+ "author": "Possible-Elk-919",
+ "score": 849,
+ "num_comments": 764,
+ "created_utc": 1796826066,
+ "image": "",
+ "over_18": false,
+ "media": [],
+ "video": false,
+ "link": "",
+ "permalink": "https://www.reddit.com/r/trueantiAI/comments/1ygr5u8/",
+ "comments": [
+  {
+   "id": "19tv7cktd8yo1",
+   "author": "municar",
+   "score": 41,
+   "is_op": false,
+   "body": "it will be a huge advantage to actually understand how everything works so you can debug it, that will separate professionals with management careers over replaceable computer-touchers. you will also need to learn how to do some work in the product manager, project manager and legal job hats. everyone letting their skills erode are the first to be unemployed",
+   "replies": [
+    {
+     "id": "19tv8ank02ao5",
+     "author": "gokkai",
+     "score": 14,
+     "is_op": false,
+     "body": "debugging: \"claude pls fix\""
+    },
+    {
+     "id": "19tv9xz6mtvgj",
+     "author": "cstough",
+     "score": 11,
+     "is_op": false,
+     "body": "Yeah, I'm not working as a developer atm, but my job has \"developers\" who just 100% Claude code all of our tools and they suck absolute shit. It really shows that just using AI is not a golden ticket if you don't actually understand the problem domain or the technical side."
+    }
+   ]
+  },
+  {
+   "id": "19tv89k4qi7wg",
+   "author": "ZeusGameAssets",
+   "score": 15,
+   "is_op": false,
+   "body": "Ignore your professors, don't use AI when learning, it will kill any chance you have to develop the critical thinking required to be a good engineer.\n\nVibecoding will never work, because the technical dept accumulated is too great, it may seem like you get fast results at first, but it doesn't last long.\n\nYour critical thinking skills are still valuable, they'll be rarer in the future, however, in the next couple of years maybe no one will care about this, and companies will hire more AI babysitters than actual engineers, but it won't last. \n\nDo what you have to do to put food on your plate, embrace AI for the job, but on the side, keep those manual skills alive on side projects.",
+   "replies": []
+  },
+  {
+   "id": "19tv7j1gljts2",
+   "author": "ThirteenHills",
+   "score": 12,
+   "is_op": false,
+   "body": "\"Why the fuck am I even grinding through a computer science degree when people with zero fundamentals can literally just prompt claude and ship a closed-source app in like 2 days? It's killing my motivation.\"\n\nThat's like saying there is no point in doing a degree in film production because anyone can pick up a camera and film.\n\nThe idea is by doing the degree you get to a high level of skill and can do things people who vibe code can't.",
+   "replies": []
+  },
+  {
+   "id": "19tv7ctj6hqit",
+   "author": "Miserable_Ad2837",
+   "score": 7,
+   "is_op": false,
+   "body": "because no matter what tool you give that guy, he will not reach a professional level. it will be one more slop app. how can you build something real when you dont know the basics or how the thing works inside? it ships in 2 days and falls apart on day 3, and he cant fix it because he doesnt know what he is looking at.\n\nthe tool is never above the person holding it. you will hold the same tool, plus you will know what its doing.",
+   "replies": []
+  },
+  {
+   "id": "19tv7oe9nefsz",
+   "author": "thedarph",
+   "score": 7,
+   "is_op": false,
+   "body": "You’ll get it when you’re in the industry. \n\nCompare it to the WYSIWYG website builders of like 15 or so years ago. Lots of devs shat their pants because an application took over their whole job. But the ones who survived understood that there’s a market out there for people who need something that goes beyond Squarespace and Wix. \n\nYeah, a vibecoder can make a wish and get a decent working application fast. But the value of a dev in the real world is in your knowledge of how to design and architect systems. It’s in the decisions you know to make and not make. The AI will make a lot of assumptions but you’re still the only one who understands the big picture. No one is writing requirements that will capture everything the AI needs to know.\n\nEven when you do use AI to write code, which you should avoid at the start of your career, you still need to know the fundamentals to instruct the AI properly, to know to break down instructions by feature, test it manually, inspect the code, not allow it to build an entire application, or to specify the exact toolchain, framework, and dependencies you may want to use for specific reasons. \n\nThe existence of people who know nothing and vibecode does not negate the need for developers. \n\nThere is so much more that matters in real world software development and you just need to adapt to how the environment is now. The real important things are dealing with people and understanding the fundamentals. It takes more time up front to become a good developer than a vibecoder but once you get there you’ll run circles around the vibecoders. You’ll also find that allowing AI to write some of your code isn’t always a negative thing so long as you know what the fuck it is you’re doing and can understand what it’s doing. ",
+   "replies": []
+  },
+  {
+   "id": "19tv7jl4v0dc2",
+   "author": "SLAMMERisONLINE",
+   "score": 6,
+   "is_op": false,
+   "body": "> Why the fuck am I even grinding through a computer science degree when people with zero fundamentals can literally just prompt claude and ship a closed-source app in like 2 days? It's killing my motivation\n\nVibe coders couldn't possibly produce anything that even remotely resembles the quality and complexity that a software engineer could produce with the same tools.  They will produce permutations of the same slop that other vibe coders produced and thereby flooding the market with low quality clones.\n\nThe value of a software engineer is the ability to build on top of AI and make something far larger and grander than vibe coders ever could.",
+   "replies": []
+  },
+  {
+   "id": "19tv7jqmb8fb4",
+   "author": "okruina",
+   "score": 6,
+   "is_op": false,
+   "body": "I got you, I hate all this ai slop, I have been producing but not posting anything online, they are lowlife scum, who have to parasite real artists works to create slop, they are like little kids who see a shiny jewel and don't even cross their undeveloped minds why the shapes and forms of said jewel, are the way they are, they are just like, \"look shiny\" ",
+   "replies": []
+  },
+  {
+   "id": "19tv7d83twz2b",
+   "author": "RikkLock5510",
+   "score": 5,
+   "is_op": false,
+   "body": "I feel you bro, I loved coding, loved the grind. I find prompting very boring, lkks yeah it can do it faster but it's so boring man",
+   "replies": []
+  },
+  {
+   "id": "19tv7hhw6m6ww",
+   "author": "BonkBreadfruit",
+   "score": 5,
+   "is_op": false,
+   "body": "Everything you learn is not yet useless. Yes AI does many things very well for us software engineers, but you might face situations AI can't help or fully help you with. Of course, the more the time passes, and the less knowledge you actually need because the models are improving, but I'm convinced it will still be important to master the fundamentals ",
+   "replies": []
+  },
+  {
+   "id": "19tvahe2f3kox",
+   "author": "RearTireOnIce",
+   "score": 5,
+   "is_op": false,
+   "body": "Those of us who don't want a 40% security error rate in the apps we use definitely care. My husband has been a systems engineer for 20 years, and we talk about this a lot. I run a small business and have gone back to using pen and paper rather than using any of the currently available software/apps for booking and business management in my field, mostly because I don't want my clients' health and financial data being left to the mercy of software coded by teams who have no idea how to fix errors. \n\nEven the software platforms that used to be solid (cough... Square... cough) have fired almost all (if not all) of their tech teams, out of a delusion that any non-specialist customer service rep using Claude will be able to vibe-solve errors indefinitely. That mentality is going to have a very short shelf life in the actual market. \n\nThe future belongs to those who can still code, and code well, and review code, while using AI-assisted task management. ",
+   "replies": []
+  }
+ ],
+ "ja": {
+  "title": "コンピュータサイエンスの学位を取ろうとしているのに、バイブコーダーが憎くてたまらない",
+  "context": "「バイブコーディング」は、AIに指示を出すだけで、コードをほとんど自分で読み書きせずにアプリを作るやり方のこと。Claudeは対話型のAIの名前。",
+  "tags": [
+   "テック",
+   "仕事"
+  ],
+  "body": "何だってこんなにクソ真面目にコンピュータサイエンスの学位を取ろうと頑張ってるんだ？ 基礎がゼロの連中が、Claudeに指示を出すだけで、2日くらいでクローズドソースのアプリをリリースできる時代なのに。やる気が削がれるよ。\n\n業界全体が底辺への競争に突き進んでる気がするし、誰も気にしちゃいない。\n\n俺はここでシステムアーキテクチャや低レイヤーのデバッグを真面目に学んでるっていうのに、教授たちはなんでもLLMを使えと勧めてくる。本物のエンジニアの勘を身につける意味なんて、もうどこにあるんだ？ AIは職人の技を完全に台無しにしてる。\n\nこんなこと全部、心底うんざりだ。バイブコーダーが大嫌いだよ :/ 愚痴ってごめん、どこかに吐き出したかっただけなんだ。",
+  "comments": {
+   "19tv7cktd8yo1": "実際にすべてがどう動いてるかを理解してるのは、とんでもない強みになるよ。デバッグができるからね。それが、管理職までいくプロと、代わりのきくコンピューターいじりの連中を分けることになる。それに、プロダクトマネージャーやプロジェクトマネージャー、法務の仕事も多少はこなせるように学ぶ必要が出てくるだろうね。スキルを錆びつかせてる連中は、真っ先に失業するのさ。",
+   "19tv8ank02ao5": "デバッグ中の画面：「Claude、直しといて」",
+   "19tv7jqmb8fb4": "気持ちは分かるよ。俺もこのAIのゴミは大嫌いだ。俺は作品を作ってるけど、ネットには何も投稿してない。あいつらは人間のアーティストの作品に寄生しないとゴミを作れない、最低のクズだ。ピカピカの宝石を見つけた小さな子どもみたいなもんさ。その宝石がなぜあの形をしているのか、未発達な頭では考えもしない。ただ「わあ、ピカピカ」って言ってるだけなのさ。",
+   "19tv7d83twz2b": "気持ちは分かるぜ、兄弟。俺はコーディングが大好きだったし、地道に頑張るのも好きだった。プロンプトを打つのは、すごく退屈なんだ。確かにそのほうが速くできるのは分かるよ。でも、とにかく退屈なんだよ、本当に。",
+   "19tv9xz6mtvgj": "ああ、俺は今は開発者として働いてないんだけど、職場にいる「開発者」たちが、ツールを全部100%Claudeのコードで作ってるんだ。そいつらのツールが本当にひどいのなんの。\n\n問題の領域や技術的な部分を実際に理解してなきゃ、AIを使うだけじゃ黄金のチケットにはならないってことがよく分かるよ。",
+   "19tv89k4qi7wg": "教授の言うことは無視しなよ。学んでる間はAIを使っちゃだめだ。いいエンジニアに必要な批判的思考を身につけるチャンスを、潰すことになる。\n\nバイブコーディングは絶対にうまくいかない。積み上がる技術的負債があまりにも大きいからね。最初は早く結果が出るように見えるけど、長くは続かない。\n\n君の批判的思考のスキルには、今でも価値がある。将来はもっと希少になるだろうしね。ただ、この先数年は、誰も気にしないかもしれない。会社は本物のエンジニアより、AIのお守り役をたくさん雇うだろう。でも、それも長くは続かないさ。\n\n食っていくために必要なことはやりなよ。仕事ではAIを受け入れてさ。ただ、その裏では、個人プロジェクトで手作業のスキルを保っておくんだ。",
+   "19tv7j1gljts2": "「何だってこんなにクソ真面目にコンピュータサイエンスの学位を取ろうと頑張ってるんだ？ 基礎がゼロの連中が、Claudeに指示を出すだけで、2日くらいでクローズドソースのアプリをリリースできる時代なのに。やる気が削がれるよ。」\n\nそれは、誰でもカメラを持って撮影できるんだから映画制作の学位なんて意味がない、と言うようなものだよ。\n\n学位を取る狙いは、高いレベルのスキルに到達して、バイブコーディングをする連中にはできないことができるようになることなんだ。",
+   "19tv7ctj6hqit": "そいつにどんなツールを渡したところで、プロの域には届かないからさ。結局もう一つ、ゴミみたいなアプリが増えるだけだよ。基本も中身の仕組みも知らないで、どうやって本物を作るんだい？ 2日でリリースしても、3日目にはガタガタになるのさ。しかも彼には直せない。何を見てるのかが分かってないからね。\n\nツールが、それを握る人間より上に立つことは決してない。君も同じツールを握るけど、そのうえ、それが何をしてるのかも分かってるってわけさ。",
+   "19tv7oe9nefsz": "業界に入れば分かるさ。\n\n15年くらい前の、WYSIWYG のウェブサイトビルダーと比べてみなよ。アプリケーションが自分の仕事を丸ごと奪うと思って、多くの開発者がビビってたんだ。\n\nでも生き残った連中は、SquarespaceやWixでは足りないものを必要とする人たちの市場が、ちゃんとあると分かってたんだ。\n\nそりゃ、バイブコーダーは願いを唱えれば、それなりに動くアプリが手早く手に入るよ。でも現実の世界での開発者の価値は、システムをどう設計して組み立てるかを知ってるところにあるんだ。\n\n何をして何をしないか、その判断ができるところにも価値がある。AIは勝手な思い込みをたくさんするけど、全体像を分かってるのは結局あんただけなのさ。\n\nAIが知るべきことを全部カバーした要件を書ける人なんて、誰もいないんだぜ。\n\nキャリアの最初のうちは避けたほうがいいけど、AIでコードを書くときでも、基礎は必要になる。AIにちゃんと指示を出すためにね。機能ごとに指示を分けたり、手作業でテストしたり、コードを点検したりする必要がある。アプリ全体をAIに作らせちゃいけないし、特定の理由で使いたいツールチェーンやフレームワーク、依存ライブラリがあれば、それも細かく指定しなきゃならない。\n\n何も知らない人間がバイブコーディングをしてるからって、開発者が要らなくなるわけじゃない。\n\n現実のソフトウェア開発では、それ以外にも大事なことがずっとたくさんある。あとは、今の環境に合わせて適応していくだけさ。本当に大事なのは、人とのやり取りと、基礎を理解していることだよ。\n\nいい開発者になるには、バイブコーダーになるより最初に時間がかかる。でも、そこに到達したら、バイブコーダーなんて目じゃなくなるよ。\n\nそれに、自分が何をやってるのか分かってて、AIが何をしてるのか理解できるなら、コードの一部をAIに書かせるのも、必ずしも悪いことじゃないって気づくはずさ。",
+   "19tv7jl4v0dc2": "> 何だってこんなにクソ真面目にコンピュータサイエンスの学位を取ろうと頑張ってるんだ？ 基礎がゼロの連中が、Claudeに指示を出すだけで、2日くらいでクローズドソースのアプリをリリースできる時代なのに。やる気が削がれるよ。\n\nバイブコーダーには、同じツールを使うソフトウェアエンジニアが作れるレベルの品質も複雑さも、まず出せっこないよ。\n\n彼らが作るのは、ほかのバイブコーダーが作ったのと同じゴミの焼き直しさ。そのせいで、市場に質の低いコピー品があふれかえることになる。\n\nソフトウェアエンジニアの価値は、AIの上に積み上げて、バイブコーダーには到底作れない、はるかに大きくて立派なものを作れることにあるんだ。",
+   "19tv7hhw6m6ww": "学んだことが全部まだ無駄になるわけじゃないよ。確かに、AIは僕らソフトウェアエンジニアのために多くのことをうまくやってくれる。でも、AIでは助けにならない、あるいは十分には助けにならない場面にぶつかることもあるさ。\n\nもちろん、時間が経つにつれて、モデルが良くなるから、必要な知識は減っていく。それでも、基礎を極めることは大事なままだと、僕は確信してるよ。",
+   "19tvahe2f3kox": "アプリのセキュリティエラー率が40％もあるなんて、私たちみたいに嫌だと思う人間は、間違いなく気にしてるわ。うちの夫はシステムエンジニアを20年やってるから、このことはよく話すの。\n\n私は小さな商売をやってるんだけど、予約や経営管理に使える今のソフトやアプリは、どれも使うのをやめて、紙とペンに戻したの。理由の大半は、お客さんの健康や金融の情報を、エラーの直し方も分からないチームが書いたソフトに任せたくないから。\n\n以前はしっかりしてたソフトのプラットフォームでさえ（ゴホン…Square…ゴホン…）、技術チームのほとんど（全員かも）をクビにしたのよ。専門知識のない顧客対応の担当者が、Claudeを使えばエラーを永遠に「バイブ解決」できるっていう妄想のせいでね。\n\nそんな考え方が市場で通用する期間は、ものすごく短いわよ。\n\n未来は、今もコードが書けて、しかもうまく書けて、コードをレビューできる人たちのものよ。AIを使ったタスク管理を使いながらね。"
+  },
+  "notes": {
+   "19tv7cktd8yo1": [
+    "huge advantage … 大きなアドバンテージ",
+    "separate A over B … AとBを分ける（ここでは、Bではなく A になれる人を選り分ける、の意味）",
+    "replaceable … 代わりがきく",
+    "computer-touchers … コンピューターを触っているだけの人（皮肉の造語）",
+    "wear / job hats … 役割（「帽子をかぶる」は役割を兼ねるという言い方。hats は役割の意味）",
+    "let one's skills erode … スキルが衰えるのを放っておく（erode は浸食される）",
+    "the first to be unemployed … 真っ先に失業する人"
+   ],
+   "19tv8ank02ao5": [
+    "debugging: \"claude pls fix\" … 皮肉。デバッグといっても、AIに「直して」と頼むだけだという冗談",
+    "pls … please の略"
+   ],
+   "19tv7jqmb8fb4": [
+    "I got you … 気持ちは分かる、味方だよ（相手に寄り添う口語）",
+    "lowlife scum … 最低のクズ",
+    "parasite … 寄生する（ここでは動詞として使われている）",
+    "undeveloped minds … 未発達な頭",
+    "shapes and forms … 形や姿",
+    "look shiny … 「ピカピカだ」と言っている様子"
+   ],
+   "19tv7d83twz2b": [
+    "I feel you bro … 気持ちは分かるよ（相手に共感するときの口語）",
+    "the grind … 地道な努力、つらい作業の積み重ね",
+    "lkks … looks のタイプミス",
+    "man … 呼びかけの間投詞（「なあ」「本当に」）"
+   ]
+  },
+  "parts": {
+   "body": [
+    {
+     "en": "Why the fuck am I even grinding through a computer science degree when people with zero fundamentals can literally just prompt claude and ship a closed-source app in like 2 days? It's killing my motivation.",
+     "ja": "何だってこんなにクソ真面目にコンピュータサイエンスの学位を取ろうと頑張ってるんだ？ 基礎がゼロの連中が、Claudeに指示を出すだけで、2日くらいでクローズドソースのアプリをリリースできる時代なのに。やる気が削がれるよ。",
+     "notes": [
+      "grinding through … 〜をひたすら頑張ってこなす（つらい作業を地道にやる）",
+      "Why the fuck am I even 〜 … 一体なんで俺は〜してるんだ（fuck は強調の悪態）",
+      "zero fundamentals … 基礎知識がゼロ",
+      "prompt claude … Claudeにプロンプト（指示）を入力する。prompt は動詞で使われている",
+      "ship an app … アプリをリリースする（ship は「出荷する」から転じた IT 業界の言い方）",
+      "closed-source … ソースコードを公開しない（オープンソースの反対）",
+      "like 2 days … 2日くらい（like は「だいたい」の口語）",
+      "It's killing my motivation. … やる気がなくなる（kill は「台無しにする」）"
+     ]
+    },
+    {
+     "en": "The whole industry feels like it's racing toward the bottom and nobody fucking cares.",
+     "ja": "業界全体が底辺への競争に突き進んでる気がするし、誰も気にしちゃいない。",
+     "notes": [
+      "racing toward the bottom … 底辺に向かって競争している（race to the bottom は品質や条件が悪くなる一方の競争のこと）",
+      "nobody fucking cares … 誰もまったく気にしない（fucking は強調）"
+     ]
+    },
+    {
+     "en": "Here I am actually learning systems architecture and low level debugging, while my professors actually encourage us to use LLMs for everything. what even is the point of building real engineering intuition anymore? AI is completely ruining the craft.",
+     "ja": "俺はここでシステムアーキテクチャや低レイヤーのデバッグを真面目に学んでるっていうのに、教授たちはなんでもLLMを使えと勧めてくる。本物のエンジニアの勘を身につける意味なんて、もうどこにあるんだ？ AIは職人の技を完全に台無しにしてる。",
+     "notes": [
+      "Here I am 〜ing … こうして俺は〜してるのに（不満や皮肉を込めた言い方）",
+      "low level debugging … 低レベル（ハードウェアに近い層）のデバッグ",
+      "LLM … 大規模言語モデル（ChatGPTやClaudeなどのAIのこと）",
+      "what even is the point of 〜 … そもそも〜する意味って何だ？",
+      "intuition … 直感、勘どころ",
+      "the craft … 職人技、ものづくりの技術",
+      "ruining … 台無しにする"
+     ]
+    },
+    {
+     "en": "I fucking hate all of this. I fucking hate vibecoders :/ sorry for the rant, I just needed to put it somewhere out there",
+     "ja": "こんなこと全部、心底うんざりだ。バイブコーダーが大嫌いだよ :/ 愚痴ってごめん、どこかに吐き出したかっただけなんだ。",
+     "notes": [
+      "rant … 愚痴、まくし立てること",
+      "put it somewhere out there … どこかに出す、吐き出す",
+      ":/ … 困った・微妙な顔の顔文字"
+     ]
+    }
+   ],
+   "19tv9xz6mtvgj": [
+    {
+     "en": "Yeah, I'm not working as a developer atm, but my job has \"developers\" who just 100% Claude code all of our tools and they suck absolute shit.",
+     "ja": "ああ、俺は今は開発者として働いてないんだけど、職場にいる「開発者」たちが、ツールを全部100%Claudeのコードで作ってるんだ。そいつらのツールが本当にひどいのなんの。",
+     "notes": [
+      "atm … at the moment の略。今のところ",
+      "100% Claude code … 全部Claudeが書いたコード",
+      "they suck absolute shit … 最悪にひどい（suck は「出来が悪い」、absolute shit は強調）"
+     ]
+    },
+    {
+     "en": "It really shows that just using AI is not a golden ticket if you don't actually understand the problem domain or the technical side.",
+     "ja": "問題の領域や技術的な部分を実際に理解してなきゃ、AIを使うだけじゃ黄金のチケットにはならないってことがよく分かるよ。",
+     "notes": [
+      "golden ticket … 黄金のチケット（『チャーリーとチョコレート工場』から。成功が約束される切符）",
+      "problem domain … 問題領域（解こうとしている課題の分野）",
+      "It really shows that 〜 … 〜ということがはっきり表れている"
+     ]
+    }
+   ],
+   "19tv89k4qi7wg": [
+    {
+     "en": "Ignore your professors, don't use AI when learning, it will kill any chance you have to develop the critical thinking required to be a good engineer.",
+     "ja": "教授の言うことは無視しなよ。学んでる間はAIを使っちゃだめだ。いいエンジニアに必要な批判的思考を身につけるチャンスを、潰すことになる。",
+     "notes": [
+      "Ignore your professors … 教授の言うことは無視しろ",
+      "kill any chance 〜 … 〜する可能性を潰す",
+      "critical thinking … 批判的思考"
+     ]
+    },
+    {
+     "en": "Vibecoding will never work, because the technical dept accumulated is too great, it may seem like you get fast results at first, but it doesn't last long.",
+     "ja": "バイブコーディングは絶対にうまくいかない。積み上がる技術的負債があまりにも大きいからね。最初は早く結果が出るように見えるけど、長くは続かない。",
+     "notes": [
+      "technical dept … 正しくは technical debt（技術的負債）。後回しにした設計やコードの問題が、あとで返済の負担になること。原文のスペルミス",
+      "accumulated … 積み重なった",
+      "at first … 最初は"
+     ]
+    },
+    {
+     "en": "Your critical thinking skills are still valuable, they'll be rarer in the future, however, in the next couple of years maybe no one will care about this, and companies will hire more AI babysitters than actual engineers, but it won't last.",
+     "ja": "君の批判的思考のスキルには、今でも価値がある。将来はもっと希少になるだろうしね。ただ、この先数年は、誰も気にしないかもしれない。会社は本物のエンジニアより、AIのお守り役をたくさん雇うだろう。でも、それも長くは続かないさ。",
+     "notes": [
+      "rarer … rare（希少な）の比較級",
+      "AI babysitters … AIのお守り役（AIの出力を見張るだけの人の皮肉）",
+      "actual engineers … 本物の（実際の）エンジニア",
+      "won't last … 長続きしない"
+     ]
+    },
+    {
+     "en": "Do what you have to do to put food on your plate, embrace AI for the job, but on the side, keep those manual skills alive on side projects.",
+     "ja": "食っていくために必要なことはやりなよ。仕事ではAIを受け入れてさ。ただ、その裏では、個人プロジェクトで手作業のスキルを保っておくんだ。",
+     "notes": [
+      "put food on your plate … 食べていく、生活費を稼ぐ（put food on the table とも言う）",
+      "embrace … 受け入れる、積極的に取り入れる",
+      "on the side … 副業として、本業の傍らで",
+      "side projects … 趣味や個人での開発プロジェクト"
+     ]
+    }
+   ],
+   "19tv7j1gljts2": [
+    {
+     "en": "\"Why the fuck am I even grinding through a computer science degree when people with zero fundamentals can literally just prompt claude and ship a closed-source app in like 2 days? It's killing my motivation.\"",
+     "ja": "「何だってこんなにクソ真面目にコンピュータサイエンスの学位を取ろうと頑張ってるんだ？ 基礎がゼロの連中が、Claudeに指示を出すだけで、2日くらいでクローズドソースのアプリをリリースできる時代なのに。やる気が削がれるよ。」",
+     "notes": [
+      "スレ主の本文を引用している部分。解説は本文を参照"
+     ]
+    },
+    {
+     "en": "That's like saying there is no point in doing a degree in film production because anyone can pick up a camera and film.",
+     "ja": "それは、誰でもカメラを持って撮影できるんだから映画制作の学位なんて意味がない、と言うようなものだよ。",
+     "notes": [
+      "That's like saying 〜 … それは〜と言うようなものだ（たとえ話の定番の入り方）",
+      "film production … 映画制作",
+      "pick up a camera … カメラを手に取る"
+     ]
+    },
+    {
+     "en": "The idea is by doing the degree you get to a high level of skill and can do things people who vibe code can't.",
+     "ja": "学位を取る狙いは、高いレベルのスキルに到達して、バイブコーディングをする連中にはできないことができるようになることなんだ。",
+     "notes": [
+      "The idea is 〜 … 狙いは〜だ、考え方としては〜だ",
+      "get to a high level of skill … 高いスキルのレベルに達する"
+     ]
+    }
+   ],
+   "19tv7ctj6hqit": [
+    {
+     "en": "because no matter what tool you give that guy, he will not reach a professional level. it will be one more slop app. how can you build something real when you dont know the basics or how the thing works inside? it ships in 2 days and falls apart on day 3, and he cant fix it because he doesnt know what he is looking at.",
+     "ja": "そいつにどんなツールを渡したところで、プロの域には届かないからさ。結局もう一つ、ゴミみたいなアプリが増えるだけだよ。基本も中身の仕組みも知らないで、どうやって本物を作るんだい？ 2日でリリースしても、3日目にはガタガタになるのさ。しかも彼には直せない。何を見てるのかが分かってないからね。",
+     "notes": [
+      "reach a professional level … プロのレベルに達する",
+      "slop app … 質の低いAI生成のアプリ。slop は AI が量産する低品質な成果物を指すネットスラング",
+      "falls apart … ばらばらに崩れる、うまくいかなくなる",
+      "what he is looking at … 自分が何を見ているのか（コードを見ても意味が分からない、ということ）"
+     ]
+    },
+    {
+     "en": "the tool is never above the person holding it. you will hold the same tool, plus you will know what its doing.",
+     "ja": "ツールが、それを握る人間より上に立つことは決してない。君も同じツールを握るけど、そのうえ、それが何をしてるのかも分かってるってわけさ。",
+     "notes": [
+      "the tool is never above the person holding it … ツールは使う人以上にはならない",
+      "plus … 加えて"
+     ]
+    }
+   ],
+   "19tv7oe9nefsz": [
+    {
+     "en": "You’ll get it when you’re in the industry.",
+     "ja": "業界に入れば分かるさ。",
+     "notes": [
+      "You'll get it … 分かるようになる（get it は「理解する」）",
+      "in the industry … 業界で働くようになったら"
+     ]
+    },
+    {
+     "en": "Compare it to the WYSIWYG website builders of like 15 or so years ago. Lots of devs shat their pants because an application took over their whole job.",
+     "ja": "15年くらい前の、WYSIWYG のウェブサイトビルダーと比べてみなよ。アプリケーションが自分の仕事を丸ごと奪うと思って、多くの開発者がビビってたんだ。",
+     "notes": [
+      "WYSIWYG … What You See Is What You Get の略。見たままを編集できるツール",
+      "shat their pants … ビビった、ひどく怖がった（直訳は「ズボンの中で漏らした」）",
+      "took over … 〜を乗っ取った、引き継いだ",
+      "like 15 or so years ago … 15年かそこら前（like は口語の「だいたい」）"
+     ]
+    },
+    {
+     "en": "But the ones who survived understood that there’s a market out there for people who need something that goes beyond Squarespace and Wix.",
+     "ja": "でも生き残った連中は、SquarespaceやWixでは足りないものを必要とする人たちの市場が、ちゃんとあると分かってたんだ。",
+     "notes": [
+      "Squarespace, Wix … 簡単にホームページが作れるサービス",
+      "go beyond 〜 … 〜を超える、〜では足りない",
+      "the ones who survived … 生き残った人たち"
+     ]
+    },
+    {
+     "en": "Yeah, a vibecoder can make a wish and get a decent working application fast. But the value of a dev in the real world is in your knowledge of how to design and architect systems.",
+     "ja": "そりゃ、バイブコーダーは願いを唱えれば、それなりに動くアプリが手早く手に入るよ。でも現実の世界での開発者の価値は、システムをどう設計して組み立てるかを知ってるところにあるんだ。",
+     "notes": [
+      "make a wish … 願い事をする（AIに頼むだけの様子の皮肉）",
+      "decent … まずまずの、そこそこの",
+      "design and architect systems … システムを設計する（architect は動詞で「設計する」）"
+     ]
+    },
+    {
+     "en": "It’s in the decisions you know to make and not make. The AI will make a lot of assumptions but you’re still the only one who understands the big picture.",
+     "ja": "何をして何をしないか、その判断ができるところにも価値がある。AIは勝手な思い込みをたくさんするけど、全体像を分かってるのは結局あんただけなのさ。",
+     "notes": [
+      "decisions you know to make and not make … するべき判断とするべきでない判断を分かっていること",
+      "make assumptions … 思い込みで決めつける、前提を置く",
+      "the big picture … 全体像"
+     ]
+    },
+    {
+     "en": "No one is writing requirements that will capture everything the AI needs to know.",
+     "ja": "AIが知るべきことを全部カバーした要件を書ける人なんて、誰もいないんだぜ。",
+     "notes": [
+      "requirements … 要件（システムに求める条件）",
+      "capture … 〜をもれなく捉える、押さえる"
+     ]
+    },
+    {
+     "en": "Even when you do use AI to write code, which you should avoid at the start of your career, you still need to know the fundamentals to instruct the AI properly, to know to break down instructions by feature, test it manually, inspect the code, not allow it to build an entire application, or to specify the exact toolchain, framework, and dependencies you may want to use for specific reasons.",
+     "ja": "キャリアの最初のうちは避けたほうがいいけど、AIでコードを書くときでも、基礎は必要になる。AIにちゃんと指示を出すためにね。機能ごとに指示を分けたり、手作業でテストしたり、コードを点検したりする必要がある。アプリ全体をAIに作らせちゃいけないし、特定の理由で使いたいツールチェーンやフレームワーク、依存ライブラリがあれば、それも細かく指定しなきゃならない。",
+     "notes": [
+      "which you should avoid at the start of your career … キャリアの初めには避けるべきだが（挿入された補足）",
+      "break down 〜 by feature … 〜を機能ごとに分解する",
+      "inspect … 点検する、調べる",
+      "toolchain … 開発で使うツール一式",
+      "framework … フレームワーク（開発の土台になる枠組み）",
+      "dependencies … 依存ライブラリ（そのソフトが使う他の部品）",
+      "for specific reasons … 特定の理由で"
+     ]
+    },
+    {
+     "en": "The existence of people who know nothing and vibecode does not negate the need for developers.",
+     "ja": "何も知らない人間がバイブコーディングをしてるからって、開発者が要らなくなるわけじゃない。",
+     "notes": [
+      "negate the need for 〜 … 〜の必要性を打ち消す"
+     ]
+    },
+    {
+     "en": "There is so much more that matters in real world software development and you just need to adapt to how the environment is now. The real important things are dealing with people and understanding the fundamentals.",
+     "ja": "現実のソフトウェア開発では、それ以外にも大事なことがずっとたくさんある。あとは、今の環境に合わせて適応していくだけさ。本当に大事なのは、人とのやり取りと、基礎を理解していることだよ。",
+     "notes": [
+      "adapt to 〜 … 〜に適応する",
+      "dealing with people … 人とうまくやる、人に対応すること",
+      "fundamentals … 基礎、基本"
+     ]
+    },
+    {
+     "en": "It takes more time up front to become a good developer than a vibecoder but once you get there you’ll run circles around the vibecoders.",
+     "ja": "いい開発者になるには、バイブコーダーになるより最初に時間がかかる。でも、そこに到達したら、バイブコーダーなんて目じゃなくなるよ。",
+     "notes": [
+      "up front … 最初に、前払いで",
+      "run circles around 〜 … 〜よりはるかに上手にやる、〜を圧倒する",
+      "once you get there … そこまで行けば"
+     ]
+    },
+    {
+     "en": "You’ll also find that allowing AI to write some of your code isn’t always a negative thing so long as you know what the fuck it is you’re doing and can understand what it’s doing.",
+     "ja": "それに、自分が何をやってるのか分かってて、AIが何をしてるのか理解できるなら、コードの一部をAIに書かせるのも、必ずしも悪いことじゃないって気づくはずさ。",
+     "notes": [
+      "so long as 〜 … 〜でさえあれば",
+      "what the fuck it is you're doing … 自分がいったい何をやっているのか（fuck は強調）",
+      "not always a negative thing … 必ずしも悪いことではない（部分否定）"
+     ]
+    }
+   ],
+   "19tv7jl4v0dc2": [
+    {
+     "en": "> Why the fuck am I even grinding through a computer science degree when people with zero fundamentals can literally just prompt claude and ship a closed-source app in like 2 days? It's killing my motivation",
+     "ja": "> 何だってこんなにクソ真面目にコンピュータサイエンスの学位を取ろうと頑張ってるんだ？ 基礎がゼロの連中が、Claudeに指示を出すだけで、2日くらいでクローズドソースのアプリをリリースできる時代なのに。やる気が削がれるよ。",
+     "notes": [
+      "> … 引用を示す記号。スレ主の本文の引用"
+     ]
+    },
+    {
+     "en": "Vibe coders couldn't possibly produce anything that even remotely resembles the quality and complexity that a software engineer could produce with the same tools.",
+     "ja": "バイブコーダーには、同じツールを使うソフトウェアエンジニアが作れるレベルの品質も複雑さも、まず出せっこないよ。",
+     "notes": [
+      "couldn't possibly 〜 … 〜できるはずがない",
+      "even remotely resembles … ほんの少しでも似ている",
+      "with the same tools … 同じツールを使って"
+     ]
+    },
+    {
+     "en": "They will produce permutations of the same slop that other vibe coders produced and thereby flooding the market with low quality clones.",
+     "ja": "彼らが作るのは、ほかのバイブコーダーが作ったのと同じゴミの焼き直しさ。そのせいで、市場に質の低いコピー品があふれかえることになる。",
+     "notes": [
+      "permutations of 〜 … 〜の組み合わせ違い、バリエーション",
+      "slop … 質の低いAI生成物",
+      "thereby flooding 〜 … それによって〜をあふれさせる",
+      "clones … 似たようなコピー品"
+     ]
+    },
+    {
+     "en": "The value of a software engineer is the ability to build on top of AI and make something far larger and grander than vibe coders ever could.",
+     "ja": "ソフトウェアエンジニアの価値は、AIの上に積み上げて、バイブコーダーには到底作れない、はるかに大きくて立派なものを作れることにあるんだ。",
+     "notes": [
+      "build on top of 〜 … 〜の上に積み上げる、〜を土台にして作る",
+      "far larger and grander … はるかに大きくて壮大な"
+     ]
+    }
+   ],
+   "19tv7hhw6m6ww": [
+    {
+     "en": "Everything you learn is not yet useless. Yes AI does many things very well for us software engineers, but you might face situations AI can't help or fully help you with.",
+     "ja": "学んだことが全部まだ無駄になるわけじゃないよ。確かに、AIは僕らソフトウェアエンジニアのために多くのことをうまくやってくれる。でも、AIでは助けにならない、あるいは十分には助けにならない場面にぶつかることもあるさ。",
+     "notes": [
+      "Everything you learn is not yet useless. … 学んだことが全部無駄になったわけではない（not yet で「まだ」という含み）",
+      "face situations … 場面に直面する",
+      "fully help … 完全に助ける"
+     ]
+    },
+    {
+     "en": "Of course, the more the time passes, and the less knowledge you actually need because the models are improving, but I'm convinced it will still be important to master the fundamentals",
+     "ja": "もちろん、時間が経つにつれて、モデルが良くなるから、必要な知識は減っていく。それでも、基礎を極めることは大事なままだと、僕は確信してるよ。",
+     "notes": [
+      "the more the time passes, and the less 〜 … 時間が経つほど、〜は少なくなる（the 比較級, the 比較級 の形）",
+      "I'm convinced (that) 〜 … 〜だと確信している",
+      "master the fundamentals … 基礎をマスターする"
+     ]
+    }
+   ],
+   "19tvahe2f3kox": [
+    {
+     "en": "Those of us who don't want a 40% security error rate in the apps we use definitely care. My husband has been a systems engineer for 20 years, and we talk about this a lot.",
+     "ja": "アプリのセキュリティエラー率が40％もあるなんて、私たちみたいに嫌だと思う人間は、間違いなく気にしてるわ。うちの夫はシステムエンジニアを20年やってるから、このことはよく話すの。",
+     "notes": [
+      "Those of us who 〜 … 私たちのうち〜な人たち",
+      "40% security error rate … 40％のセキュリティエラー率（AI生成コードの脆弱性の割合を指す）",
+      "definitely care … 間違いなく気にしている",
+      "systems engineer … システムエンジニア"
+     ]
+    },
+    {
+     "en": "I run a small business and have gone back to using pen and paper rather than using any of the currently available software/apps for booking and business management in my field, mostly because I don't want my clients' health and financial data being left to the mercy of software coded by teams who have no idea how to fix errors.",
+     "ja": "私は小さな商売をやってるんだけど、予約や経営管理に使える今のソフトやアプリは、どれも使うのをやめて、紙とペンに戻したの。理由の大半は、お客さんの健康や金融の情報を、エラーの直し方も分からないチームが書いたソフトに任せたくないから。",
+     "notes": [
+      "gone back to 〜 … 〜に戻った",
+      "booking and business management … 予約と経営管理",
+      "in my field … 私の業界で",
+      "at the mercy of 〜 … 〜のなすがままで",
+      "have no idea how to 〜 … 〜のやり方がまるで分からない"
+     ]
+    },
+    {
+     "en": "Even the software platforms that used to be solid (cough... Square... cough) have fired almost all (if not all) of their tech teams, out of a delusion that any non-specialist customer service rep using Claude will be able to vibe-solve errors indefinitely.",
+     "ja": "以前はしっかりしてたソフトのプラットフォームでさえ（ゴホン…Square…ゴホン…）、技術チームのほとんど（全員かも）をクビにしたのよ。専門知識のない顧客対応の担当者が、Claudeを使えばエラーを永遠に「バイブ解決」できるっていう妄想のせいでね。",
+     "notes": [
+      "cough … わざとらしい咳払いの表現。名指しするときの皮肉な言い方",
+      "Square … 小規模事業者向けの決済・店舗管理サービスの会社",
+      "fired … クビにした",
+      "delusion … 妄想、思い込み",
+      "non-specialist … 専門家ではない人",
+      "customer service rep … 顧客サービス担当者（rep は representative の略）",
+      "vibe-solve … 「バイブ」で解決する（vibe coding をもじった造語）",
+      "indefinitely … 無期限に"
+     ]
+    },
+    {
+     "en": "That mentality is going to have a very short shelf life in the actual market.",
+     "ja": "そんな考え方が市場で通用する期間は、ものすごく短いわよ。",
+     "notes": [
+      "shelf life … 賞味期限、通用する期間",
+      "mentality … ものの考え方"
+     ]
+    },
+    {
+     "en": "The future belongs to those who can still code, and code well, and review code, while using AI-assisted task management.",
+     "ja": "未来は、今もコードが書けて、しかもうまく書けて、コードをレビューできる人たちのものよ。AIを使ったタスク管理を使いながらね。",
+     "notes": [
+      "belongs to 〜 … 〜のものである",
+      "AI-assisted … AIの支援を受けた",
+      "review code … コードをレビューする（点検して問題を指摘する）"
+     ]
+    }
+   ]
+  }
+ },
+ "published": "2026-12-13T08:52:08+00:00"
+}
