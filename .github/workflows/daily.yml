@@ -89,3 +89,13 @@ jobs:
         env:
           RAINDROP_TOKEN: ${{ secrets.RAINDROP_TOKEN }}
         run: python tool/matome.py --raindrop "${{ steps.make.outputs.post_id }}"
+
+      # 失敗したら、Raindrop に「⚠ 記事が保存されませんでした」を残す（2026-12-23 ユーザー指定。
+      # それまでは失敗しても何も出ず、作られていないことに気づけなかった）。make の結果には頼らない（そこで落ちるため）
+      - name: 失敗を Raindrop に知らせる
+        if: failure() && inputs.url != ''
+        env:
+          RAINDROP_TOKEN: ${{ secrets.RAINDROP_TOKEN }}
+          THREAD_URL: ${{ inputs.url }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: python tool/matome.py --raindrop-failed "$THREAD_URL" "$RUN_URL"
