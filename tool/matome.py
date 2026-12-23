@@ -775,7 +775,8 @@ def build_thread(p, cfg):
               "permalink": f"https://www.reddit.com/r/{p['subreddit']}/comments/{p['id']}/"}
     if thread["selftext"] in ("[deleted]", "[removed]"):
         thread["selftext"] = ""
-    thread["comments"] = fetch_thread(p, cfg)
+    # ブラウザで読んだスレはコメントも読み済み（reddit_page.fetch）。Arctic Shift のときだけ取りに行く
+    thread["comments"] = p["_comments"] if "_comments" in p else fetch_thread(p, cfg)
     return thread
 
 
@@ -852,6 +853,26 @@ def save_to_raindrop(pid, cfg):
         log(f"Raindrop に保存した: {json.load(r).get('result')} {body['link']}")
 
 
+def fetch_post(pid, cfg):
+    """スレ1本を読む。まずこの PC のブラウザ（reddit_page.py）、だめなら Arctic Shift。
+    2026-12-22 に Arctic Shift が止まったため、ブラウザを先にした（点数・コメントも新しい）。
+    GitHub の上では Playwright が無い・Reddit に 403 で弾かれるので、Arctic Shift だけになる。"""
+    try:
+        import reddit_page
+        p, comments = reddit_page.fetch(pid, cfg)
+        p["_comments"] = comments
+        log(f"  ブラウザで読んだ（コメント {len(comments)} 件）")
+        return p
+    except ImportError:
+        log("  Playwright が無いので Arctic Shift で読む")
+    except Exception as e:
+        log(f"  ブラウザで読めなかった（{type(e).__name__} {str(e)[:120]}）→ Arctic Shift で読む")
+    posts = api_get("/posts/ids", ids=pid)["data"]
+    if not posts:
+        raise SystemExit(f"Arctic Shift にまだ無い（立って数分〜数時間はかかる）: {pid}")
+    return posts[0]
+
+
 def make_from_url(url, cfg):
     ARTICLES.mkdir(parents=True, exist_ok=True)
     pid = post_id_of(url.strip())
@@ -866,10 +887,7 @@ def make_from_url(url, cfg):
         if os.environ.get("GITHUB_OUTPUT"):
             with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as g:
                 g.write("rerun=true\n")
-    posts = api_get("/posts/ids", ids=pid)["data"]
-    if not posts:
-        raise SystemExit(f"Arctic Shift にまだ無い（立って数分〜数時間はかかる）: {pid}")
-    p = posts[0]
+    p = fetch_post(pid, cfg)
     log(f"r/{p['subreddit']}: {p['title'][:60]}")
     ja = make_article(p, cfg, force=True)
     if ja is None:

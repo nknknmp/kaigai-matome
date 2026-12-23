@@ -1,6 +1,10 @@
 // HTTP Shortcuts（Android）用スクリプト。Reddit の共有ボタンから呼ぶ。
 // 流れ: 共有された文章から URL を取り出す → 短縮リンク（/s/xxx）ならスマホから開いてスレ ID を取る
-//       → GitHub に「このスレを訳して」と送って終わる（記事は2〜3分後。Raindrop に自動保存される）
+//       → GitHub に「このスレを訳して」と送って終わる（GitHub は PC への依頼箱に置くだけ）
+//       → PC の受け取り役（pc_worker.py）が記事にする（数分後。Raindrop に自動保存される）
+// 2026-12-23〜: Reddit を読めるのが PC だけになった。送る前に gist（PC が5分ごとに書く生存の知らせ）を読み、
+//   PC が付いていなければ「保存されませんでした」と出す（依頼は残るので、次に PC を付けたときに作られる）。
+//   PC で何度やっても作れなかったスレも gist に載るので、次に共有したときに知らせる。
 // 必要な変数: shared_url（共有から受け取る）、github_token（GitHub のトークン）
 // 注: アプリの JS では、変数・レスポンスの値が JS の文字列でないことがあり、.match が
 //     "not a function" になった（2026-11-28）。受け取った値はすべて String() で包む。
@@ -22,6 +26,22 @@ function idOf(text) {
 function header(res, name) {
   const h = res.headers || {};
   return str(h[name] || h[name.toLowerCase()]);
+}
+
+const GIST = 'https://api.github.com/gists/fd0b41f5b60f0a2847c14351f608ff77';
+
+// PC の様子を読む。{ alive: 最後に生きていた時刻からの分数（読めなければ -1）, failed: 最近作れなかったスレ }
+function pcStatus() {
+  try {
+    const r = sendHttpRequest(GIST, { headers: { 'Accept': 'application/vnd.github+json' } });
+    if (!r.response || r.response.statusCode != 200) return { alive: -1, failed: [] };
+    const files = JSON.parse(str(r.response.body)).files || {};
+    const pc = JSON.parse(str((files['pc.json'] || {}).content || '{}'));
+    const t = Date.parse(str(pc.alive));
+    return { alive: isNaN(t) ? 99999 : (Date.now() - t) / 60000, failed: pc.failed || [] };
+  } catch (e) {
+    return { alive: -1, failed: [] };
+  }
 }
 
 function main() {
@@ -76,8 +96,22 @@ function main() {
   }
 
   // ページができるまで待たずに終わる（待つと、その間 Reddit を操作できなかった）。
-  // 記事は2〜3分で公開され、Raindrop にも自動で保存される。
-  showToast('記事を作っています。2〜3分後に Raindrop かフィードで読めます（読み取り ' + tResolved + '・送信まで ' + sec() + '）');
+  step = 'PC の様子を見る';
+  const pc = pcStatus();
+  let msg;
+  if (pc.alive < 0) {
+    msg = '記事を頼みました（PC が付いているかは分かりませんでした）';
+  } else if (pc.alive > 15) {
+    msg = 'PC が付いていないので、記事は保存されませんでした。次に PC を付けたときに作ります';
+  } else {
+    msg = '記事を作っています。3〜5分後にフィードと Raindrop で読めます';
+  }
+  // PC で何度やっても作れなかったスレ（最近 24 時間）
+  const ng = pc.failed.filter(f => Date.now() - Date.parse(str(f.at)) < 24 * 3600 * 1000);
+  if (ng.length) {
+    msg += '\n※前に共有したスレ ' + ng.map(f => str(f.id)).join('・') + ' は保存されませんでした（' + str(ng[ng.length - 1].reason) + '）';
+  }
+  showToast(msg);
 }
 
 try {

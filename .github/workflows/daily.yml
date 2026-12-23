@@ -34,18 +34,43 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # 2026-12-23〜: url を渡されたら、ここでは訳さず queue/<ID>.txt に置くだけにする。
+      # Arctic Shift が止まり、Reddit は GitHub の IP を 403 で弾くため。記事は PC の受け取り役（pc_worker.py）が作る
+      - name: PC に頼む（queue に置く）
+        if: inputs.url != ''
+        env:
+          THREAD_URL: ${{ inputs.url }}
+        run: |
+          id=$(printf '%s' "$THREAD_URL" | grep -oiE '(comments/|redd\.it/)[a-z0-9]+' | head -1 | sed -E 's#.*/##' | tr 'A-Z' 'a-z')
+          [ -n "$id" ] || id="u$(date +%s)"
+          mkdir -p queue
+          echo "$THREAD_URL" > "queue/$id.txt"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add queue
+          git commit -q -m "queue: $id"
+          for i in 1 2 3 4 5; do
+            git push -q && exit 0
+            sleep $((i * 3)); git pull --rebase -q
+          done
+          exit 1
+
       - uses: actions/setup-python@v5
+        if: inputs.url == ''
         with:
           python-version: "3.11"
 
       - uses: actions/setup-node@v4
+        if: inputs.url == ''
         with:
           node-version: "20"
 
       - name: Claude Code を入れる
+        if: inputs.url == ''
         run: npm install -g @anthropic-ai/claude-code
 
       - name: 記事を作る
+        if: inputs.url == ''
         id: make
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
@@ -54,9 +79,11 @@ jobs:
         run: python tool/matome.py "${THREAD_URL:-$THREAD_COUNT}"
 
       - name: ページとフィードを作る
+        if: inputs.url == ''
         run: python tool/build.py
 
       - name: 公開する
+        if: inputs.url == ''
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -81,11 +108,4 @@ jobs:
             git commit -m "update $(TZ=Asia/Tokyo date +%Y-%m-%d)"
           done
           exit 1
-
-      # URL を渡したときだけ、できたページを Raindrop.io に保存する（失敗しても記事は公開済みなので止めない）
-      - name: Raindrop に保存する
-        if: inputs.url != '' && steps.make.outputs.post_id != '' && steps.make.outputs.rerun != 'true'
-        continue-on-error: true
-        env:
-          RAINDROP_TOKEN: ${{ secrets.RAINDROP_TOKEN }}
-        run: python tool/matome.py --raindrop "${{ steps.make.outputs.post_id }}"
+      # Raindrop への保存は PC の受け取り役がする（2026-12-23〜）
