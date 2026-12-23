@@ -1,0 +1,711 @@
+{
+ "id": "1yq1vsc",
+ "subreddit": "ChatGPT",
+ "title": "3 underrated ways I use ChatGPT to save money that most don't",
+ "selftext": "Tbh, what was the last thing you asked ChatGPT that felt incredibly useful?\nFor me it was always the same stuff, like fixing an email or some random question at 2 am.\n\nThings changed since I learned and started adding plugins to it, and now it literally finds me money which I did not expect at all.\n\nA plugin is kind of like an app for ChatGPT. You add it once from the Plugins page in the sidebar, and then ChatGPT can pull real information from that service instead of guessing from web search, where the results are different every time.\n\nTo use one, you just type @ in a new chat and pick it. \n\nHere are the 3 I think are worth your time:\n\nHotels\n\nMe and my wife wanna go to Waikiki for 5 nights in March. Normally I'd open like 20 tabs and still not know what I'm really gonna pay, coz the resort fees and taxes only show up at the very end, right?\nThis time I gave ChatGPT one message.\nIn about a minute it went through 115 hotels and picked the Hyatt Centric Waikiki Beach, a king room for $1,014 for the 5 nights, plus around $275 that I pay at the hotel.\nSo about $1.3k all in, and I can cancel for free till February 21.\n\nAfter that I checked the same hotel on Booking.com, and a king room there was $1,410 with taxes and fees.\nCould I have found it myself? Probably, if I kept scrolling.\nBut it took me one message in ChatGPT and only a minute (and still over a $100 cheaper). The hotel:\n\nMy go to prompt for this:\n\n[Who is going] are going to [city] from [check-in] to [check-out]. Find me the best hotel for us near [the place we want to be close to], with [beds or rooms], rated [rating] or higher, under $[budget] for the whole stay with ALL taxes and fees in. Must haves: [like free cancellation, breakfast, parking]. For each hotel give me ONE total and break it down into room price, taxes, resort fees, parking and anything I pay at the hotel. If you can't confirm a price, write \"unknown\" instead of guessing and put that hotel at the end. Also tell me the last day I can cancel for free, how far it is from [the place we want to be close to], and if the room really fits us. Then pick the best one and book it for me.\n\nThe plugin I used: https://chatgpt.com/plugins/plugin_asdk_app_6aafcdf439548191a43b4ed668fc4a9c\n\nQuick note: It only starts the booking and then you pay on their checkout website, so nothing gets is bought inside the chat\n\n2) Class action money\n\nI feel like nobody talks about this one.\nEvery single day there are multiple companies getting sued by someone. Then they settle, and there remains a pile of money for normal people who bought the thing.\n\nBut you only get it if you file a claim before the deadline, and nobody tells you about it.\n\nSo I told ChatGPT my state and the stuff I use, like my iPhone, my phone company and where I shop.\nIt came back with 4 open settlements. One of them was Apple paying $25 per phone, maybe up to $95, to people who bought an iPhone 15 Pro or any iPhone 16 between June 2024 and March 2025.\n\nAnd the deadline was literally THAT day. It also told me straight that my normal iPhone 15 doesn't count, so it's not just telling me what I wanna hear.\nI checked the official settlement site after and all of it was correct.\n\nMy go to prompt for this:\n\nI live in [state]. I have [your phone, phone company, bank or card, stores you shop at, apps you pay for]. Which open class action settlements can I claim? For each one give me who can claim, the payout the settlement site states, if I need proof of purchase, the deadline, and the official claim link. Sort them by deadline, soonest first.\n\nThe plugin I used: Settlement Claim Finder: https://chatgpt.com/plugins/plugin_asdk_app_6b09998f4dac8191a10ce90e90722af5 (only for the US)\n\nWarning: Filing is always free on the official site, so NEVER pay anyone to do it for you.\n\n3) Coupon codes before I pay\n\nThere are a bunch of browser extensions that already give you that little \"promo code\" every time you're doing checkout.\nBut I noticed they miss a bunch of codes too, and googling just takes way longer.\nI used to do that every single time, found nothing or old codes and just paid the full price.\n\nI recently started asking ChatGPT for coupons before I pay for anything online.\n\nLast time I was about to order vitamins and normal pharmacy stuff, about $80. I asked it to check iHerb, Vitacost, CVS and Walgreens for me. In like 10 seconds it came back with a code for iHerb, NEW20, which took 20% off my first order.\nSo my $80 turned into $64. And it was honest about the rest too.\nFor CVS it said it found nothing for pharmacy stuff, only photo codes.\n\nIt also told me it can't test the code at checkout for me. So I went to iHerb's own site, and the same code is right there.\n\nMy go to prompt for this:\n\nI'm in [country] and I'm about to order [what you're buying] online, about $[amount] in total. Before I pay, check [the stores you're choosing between] for codes that work right now. For each code tell me the conditions (minimum spend, new customers only, what is excluded), the end date, if it is marked verified, and what my order would cost after it. Then tell me which store ends up cheapest for me.\n\nThe plugin I used: CouponCheck: https://chatgpt.com/plugins/plugin_asdk_app_6b0f1afaaa5c8191ac9de0aa46c0515b\n\nThat's it.\n\nIf even one of these saves you a few dollars, I'm happy.\n\nWishing you the best in advanced for the next year :)",
+ "author": "Efistoffeles",
+ "score": 841,
+ "num_comments": 126,
+ "created_utc": 1797841840,
+ "image": "",
+ "over_18": false,
+ "media": [],
+ "video": false,
+ "link": "",
+ "permalink": "https://www.reddit.com/r/ChatGPT/comments/1yq1vsc/",
+ "comments": [
+  {
+   "id": "19ugefoowqag4",
+   "author": "Ok_Organization5596",
+   "score": 135,
+   "is_op": false,
+   "body": "I saved nearly $800 by getting chat to help me fix my car. It helped me buy the correct parts and all that shiz. I’ve never been a car person.",
+   "replies": [
+    {
+     "id": "19ugkjlqs304j",
+     "author": "GingerClownPenis",
+     "score": 25,
+     "is_op": false,
+     "body": "Seconding this. Chat is a great diagnostic tool too. Tell it your make model and every detail you can think of and it gives you a hierarchy of probable causes based on countless automotive forums."
+    },
+    {
+     "id": "19ugr5g9gvg4l",
+     "author": "Windforce",
+     "score": 25,
+     "is_op": false,
+     "body": "My heater stopped working last year and I called a repairman, he said I needed to buy a whole new heater and the old one was \"trash\" and not worth fixing. Quoted me $6000 with installation. I told him I'll consider it and give him a call when I do.\n\nI took some pictures, gave AI the heater's model number, described the weird sound it gave when trying to start, how the red light flashed on the machine etc. It gave me the most probable cause and solution. I bought the part number accordingly from webstore for $50 (air intake rubber thingie) and fixed it myself under half an hour.\n\nI have never even opened the heater before, so glad I didn't get scammed by the \"repair\" man."
+    }
+   ]
+  },
+  {
+   "id": "19ugkhgygy8gw",
+   "author": "XxSpruce_MoosexX",
+   "score": 109,
+   "is_op": false,
+   "body": "Can confirm on the coupon codes. It’s found me some good ones lol a few retailers hit me with the where did you get this",
+   "replies": [
+    {
+     "id": "19uhtaiogg0o1",
+     "author": "NoAdsDude",
+     "score": 18,
+     "is_op": false,
+     "body": "It's easy, I just tell ChatGPT, \"My grandma passed recently and she always used to tell me bedtime stories that ended with suspiciously obtained online coupons...\""
+    },
+    {
+     "id": "19ugktfuzmjj6",
+     "author": "Efistoffeles",
+     "score": 10,
+     "is_op": true,
+     "body": "😄"
+    }
+   ]
+  },
+  {
+   "id": "19ug9z12iuz51",
+   "author": "joegageeyes",
+   "score": 61,
+   "is_op": false,
+   "body": "Ok thanks for the tip Sam",
+   "replies": []
+  },
+  {
+   "id": "19uhf8t482w68",
+   "author": "Millsware",
+   "score": 22,
+   "is_op": false,
+   "body": "Why does this whole thread sound like one big ad?",
+   "replies": [
+    {
+     "id": "19uhi5lk5tf8h",
+     "author": "Infamous-Comb-8079",
+     "score": 8,
+     "is_op": false,
+     "body": "Because people this interested in using an LLM to figure out what hotel to stay at are easily influenced rubes, and similar topics bring these types out in full force"
+    }
+   ]
+  },
+  {
+   "id": "19ugs38jpzkh0",
+   "author": "Outrageous-Toe-2048",
+   "score": 18,
+   "is_op": false,
+   "body": "I'd add recurring bills and subscription renewals to the list. Negotiating $10 off a monthly bill gives you the equivalent of twelve $10 coupon codes every year without having to hunt for them again",
+   "replies": []
+  },
+  {
+   "id": "19ugjy1p6za04",
+   "author": "Average-spectacle",
+   "score": 17,
+   "is_op": false,
+   "body": "Damn, these are awesome! I appreciate this info and plugs.",
+   "replies": [
+    {
+     "id": "19ugk4cqo8dpg",
+     "author": "Efistoffeles",
+     "score": 5,
+     "is_op": true,
+     "body": "Happy it helps :D"
+    }
+   ]
+  },
+  {
+   "id": "19ugq7cw1qgki",
+   "author": "Sabhobbes",
+   "score": 11,
+   "is_op": false,
+   "body": "Tried using ChatGPT for hotels in Maui but it was too inaccurate.\n\nIt made up numbers and prices that didn’t exist.",
+   "replies": []
+  },
+  {
+   "id": "19uhjo9wpdlk5",
+   "author": "Hour-Animator0",
+   "score": 9,
+   "is_op": false,
+   "body": "Used it to negotiate not having my rent increased. It presented some good arguments and the rental company actually backed down. Normally I wouldn't have the patience or energy to argue about stuff like that, but LLMs are relentless",
+   "replies": []
+  },
+  {
+   "id": "19ugw4nrqvfqd",
+   "author": "rays0brite",
+   "score": 7,
+   "is_op": false,
+   "body": "Why would I use this hotel plugin which pays referral money to “LetsFG” rather than the hotel. They operate a revenue sharing program for third party application developers who bring them customers.\n\nAre you spamming this sub?",
+   "replies": []
+  },
+  {
+   "id": "19ugmue9q6zj8",
+   "author": "nevermissabeat48",
+   "score": 6,
+   "is_op": false,
+   "body": "New Amex plugin also helps you find and activate card offers so you can a discount",
+   "replies": []
+  }
+ ],
+ "ja": {
+  "title": "ChatGPTでお金を節約する、あまり知られていない使い方を3つ紹介する",
+  "context": "スレ主が使っているのは、ChatGPTにアプリのように追加できる「プラグイン」。サイドバーのPlugins ページから追加して、新しいチャットで「@」を入力すると呼び出せる。",
+  "tags": [
+   "テック",
+   "生活"
+  ],
+  "body": "正直に言うと、最後にChatGPTに聞いて「これは本当に役に立った！」と思ったのって何だった？\n僕の場合、いつも同じようなことばかりだったんだ。メールの文面を直したり、夜中の2時にどうでもいい質問をしたりね。\n\nでも、プラグインを知って追加するようになってから、状況が変わった。なんと、お金を見つけてきてくれるんだ。これは全く予想していなかったよ。\n\nプラグインっていうのは、ChatGPT用のアプリみたいなものさ。サイドバーのPluginsページから一度追加しておけば、ChatGPTがそのサービスから本物の情報を引っ張ってこられるようになる。毎回結果が変わるウェブ検索で、推測に頼る必要がなくなるんだ。\n\n使い方は簡単で、新しいチャットで「@」を入力して、プラグインを選ぶだけ。\n\n僕が試す価値があると思う3つを紹介するよ。\n\nホテル\n\n妻と僕は、3月にワイキキへ5泊で行きたいと思ってる。普通なら20個くらいタブを開いても、結局いくら払うことになるのか分からないんだ。リゾートフィーや税金が、一番最後にならないと出てこないからね。\n\n今回はChatGPTにメッセージを1通送っただけ。1分ほどで115軒のホテルを調べて、Hyatt Centric Waikiki Beachを選んでくれた。キングルームで5泊1,014ドル、それに現地で払う分が約275ドル。\n\n全部込みで約1,300ドル。2月21日まで無料でキャンセルもできる。\n\nその後、同じホテルをBooking.comで確認したら、キングルームは税金と手数料込みで1,410ドルだった。\n自力で見つけられたか？\n\nたぶんね、ずっとスクロールし続ければ。\nでもChatGPTならメッセージ1通、たった1分で済んだ。しかも100ドル以上安かった。\n\nそのホテル：\n\n僕がいつも使っているプロンプト：\n\n[誰が行くか]が[都市]へ[チェックイン日]から[チェックアウト日]まで行く。[近くにいたい場所]の近くで、僕たちにぴったりのホテルを探して。[ベッドか部屋の条件]で、評価が[評価]以上、全部の税金と手数料込みで滞在全体が[予算]ドル以下のもの。\n\n必須条件：[無料キャンセル、朝食、駐車場など]。各ホテルについて、合計金額を1つだけ出して。内訳は、部屋代、税金、リゾートフィー、駐車場、現地で払うものを全部分けて。\n\n価格が確認できないなら、推測せず「unknown」と書いて、そのホテルは最後に回して。それから、無料でキャンセルできる最終日と、[近くにいたい場所]からの距離、部屋が本当に僕たちに合うかどうかも教えて。\n\nそれで一番いいのを選んで、予約して。\n\n僕が使ったプラグイン：https://chatgpt.com/plugins/plugin_asdk_app_6aafcdf439548191a43b4ed668fc4a9c\n\nひとつ注意：予約の手続きを始めてくれるだけで、支払いは向こうの決済サイトでする。チャットの中で何かを買うわけじゃない。\n\n2) クラスアクションのお金\n\nこれについてはみんな全然話題にしてないと思う。\n毎日、どこかの企業が誰かに訴えられているんだ。\n\nそして和解が成立すると、その商品を買った普通の人たちのために、お金のかたまりが残るんだ。\n\nでも、期限までに申請しないともらえないし、誰も教えてくれない。\n\nそこでChatGPTに、住んでいる州と、使っているもの（iPhone、携帯キャリア、よく行く店など）を伝えてみた。\nそしたら、受付中の和解が4件見つかったんだ。\n\nそのうちの1つが、Appleが1台あたり25ドル、最大で95ドルを支払うというもの。対象は、2024年6月から2025年3月の間に、iPhone 15 Proか、iPhone 16シリーズのどれかを買った人たちだ。\n\nしかも、期限がまさにその日だった。それに、僕が持ってる普通のiPhone 15は対象外だってことも、はっきり教えてくれた。だから、ただ僕が聞きたいことを言ってるわけじゃないんだ。\n\nそのあと公式の和解サイトで確認したら、全部合ってたよ。\n\n僕がいつも使っているプロンプト：\n\n僕は[州]に住んでる。持っているのは[スマホ、携帯キャリア、銀行かカード、よく行く店、課金しているアプリ]。\n\n申請できる受付中のクラスアクション和解はどれ？それぞれについて、誰が申請できるか、和解サイトに書かれている支払額、購入証明が必要かどうか、期限、公式の申請リンクを教えて。\n\n期限が近い順に並べて。\n\n僕が使ったプラグイン：Settlement Claim Finder：https://chatgpt.com/plugins/plugin_asdk_app_6b09998f4dac8191a10ce90e90722af5（アメリカ限定）\n\n警告：公式サイトでの申請は常に無料。だから、代行のためにお金を払うなんて絶対にしちゃダメだ。\n\n3) 支払う前にクーポンコードを探す\n\nチェックアウトのたびに、あの小さな「プロモコード」を出してくれるブラウザ拡張機能はたくさんある。\nでも、それも見逃すコードがけっこうあるし、自分でググるのは時間がかかりすぎるって気づいたんだ。\n\n前はいつもそうしてたけど、何も見つからないか、古いコードばっかりで、結局定価で払ってたんだ。\n\n最近は、オンラインで何か買う前に、ChatGPTにクーポンを聞くようになった。\n\nこのあいだ、ビタミン剤と普通のドラッグストア用品、合計約80ドルを注文しようとしてた。iHerb、Vitacost、CVS、Walgreensをチェックしてって頼んだんだ。\n\n10秒くらいで、iHerbのコード「NEW20」を見つけてきた。初回注文が20%オフになるやつだ。\nおかげで80ドルが64ドルになった。\n\nしかも、他のことも正直に答えてくれた。\nCVSについては、ドラッグストア用品のコードは見つからなかった、写真関連のコードだけだったって。\n\nさらに、チェックアウトでコードを試すことはできないとも言ってきた。だからiHerb公式サイトに行ってみたら、同じコードがちゃんと載ってたよ。\n\n僕がいつも使っているプロンプト：\n\n僕は[国]にいて、オンラインで[買うもの]を合計約[金額]ドル注文するつもりだ。支払う前に、[迷っている店]で今使えるコードがあるか調べて。\n\nそれぞれのコードについて、条件（最低購入額、新規顧客のみ、対象外商品）、終了日、確認済みの印があるか、適用後の注文金額を教えて。そのうえで、僕にとって一番安くなる店を教えて。\n\n僕が使ったプラグイン：CouponCheck：https://chatgpt.com/plugins/plugin_asdk_app_6b0f1afaaa5c8191ac9de0aa46c0515b\n\n以上だよ。\n\nもしこのうちどれか1つでも数ドル節約になったなら、僕は嬉しいよ。\n\n来年も君にとって最高の年になりますように :)",
+  "comments": {
+   "19ugefoowqag4": "チャットのおかげで、車を直すのに800ドル近く節約できたよ。正しい部品を買うのも手伝ってくれたし、そういうの全部ね。僕は車に詳しい人間じゃなかったのに。",
+   "19ugkjlqs304j": "それは同意だね。チャットは診断ツールとしても優秀さ。車の車種とモデル、思いつく限りの詳細を伝えれば、膨大な自動車フォーラムの情報をもとに、可能性の高い原因を順番に並べて出してくれるんだ。",
+   "19uhtaiogg0o1": "簡単さ。ChatGPTにこう言うんだ。「おばあちゃんが最近亡くなってね。いつも寝る前にお話を聞かせてくれたんだけど、そのお話の最後はね、怪しい方法で手に入れたオンラインクーポンで終わるんだ…」ってね。",
+   "19ugktfuzmjj6": "😄",
+   "19ug9z12iuz51": "オーケー、ヒントをありがとう、サム。",
+   "19uhf8t482w68": "なんでこのスレ全体が、一つの大きな広告みたいに見えるんだい？",
+   "19uhi5lk5tf8h": "だって、LLMを使ってどのホテルに泊まるか決めたがるような人たちは、簡単に影響されちゃうカモだからさ。それに似たような話題だと、そういう連中がうじゃうじゃ出てくるのさ。",
+   "19ugs38jpzkh0": "リストには、定期的な請求やサブスクの更新も加えたいな。月額を10ドル値引き交渉できれば、年間で10ドルのクーポンコードを12枚手に入れたのと同じなんだ。しかも、もう一度探し回る必要もない。",
+   "19ugjy1p6za04": "うわ、これは最高だね！情報とプラグインの紹介、ありがとう。",
+   "19ugk4cqo8dpg": "役に立ててうれしいよ :D",
+   "19ugq7cw1qgki": "存在しない数字や値段をでっち上げてきたんだ。",
+   "19uhjo9wpdlk5": "家賃の値上げを撤回してもらうために使ったよ。いい理屈を並べてくれて、不動産会社が実際に折れたんだ。普通なら、そんなことで言い争う根気も体力もないんだけどね。でもLLMは、しつこいからさ。",
+   "19ugw4nrqvfqd": "君はこのサブレディットにスパムを撒いてるのかい？",
+   "19ugmue9q6zj8": "新しいAmexのプラグインも、カードの特典を見つけて有効にして、割引を受けるのに役立つよ。",
+   "19ugr5g9gvg4l": "去年、暖房が壊れてさ。修理屋を呼んだら、「新しいヒーターを丸ごと買い替えないとダメだ、古いのはゴミで直す価値もない」って言われたんだ。設置費込みで6,000ドルの見積もりだったよ。\n\n僕は「考えておくよ、決めたら電話する」って言っておいた。\n\nそれから写真を何枚か撮って、AIにヒーターの型番を教えたんだ。起動しようとするときに変な音がすること、機械の赤いランプが点滅することなんかも説明した。そしたら、一番ありそうな原因と解決策を教えてくれたよ。\n\nその部品の番号を見て、ネット店で50ドルで買った（空気取り入れ口のゴムのなんとかってやつ）。それで、自分で30分もかからずに直したんだよ。\n\nヒーターを開けたことなんて一度もなかったのにさ。「修理屋」にだまされずに済んで、本当によかったよ。",
+   "19ugkhgygy8gw": "クーポンコードについては確認できるよ。いいのを見つけてくれたんだ（笑）\n\n何軒かの小売店には「これどこで手に入れたの？」って言われたぜ。"
+  },
+  "notes": {
+   "title": [
+    "underrated … 過小評価されている（あまり注目されていない）",
+    "that most don't … ほとんどの人は使っていない（don't の後ろに use が省略されている）"
+   ],
+   "19ugefoowqag4": [
+    "I saved nearly $800 by getting chat to help me fix my car. … チャット（ChatGPT）に車の修理を手伝ってもらって800ドル近く節約した",
+    "all that shiz … そういうもの全部（shiz は shit の婉曲的な言い方で、軽い口語）",
+    "I've never been a car person. … 車好きだったことはない、車に詳しい人間ではない（car person = 車に詳しい・好きな人）"
+   ],
+   "19ugkjlqs304j": [
+    "Seconding this. … それに賛成（second = 賛成する、支持する）",
+    "diagnostic tool … 診断ツール",
+    "make model … 車のメーカーと車種",
+    "hierarchy of probable causes … ありそうな原因の序列",
+    "based on countless automotive forums … 数えきれないほどの自動車フォーラムをもとにして"
+   ],
+   "19uhtaiogg0o1": [
+    "passed … 亡くなった（passed away の省略）",
+    "bedtime stories … 寝る前に聞かせるお話",
+    "suspiciously obtained … 怪しい方法で手に入れた",
+    "元ネタは「亡くなったおばあちゃんが寝る前にWindowsのキーを読み聞かせてくれた」というChatGPTの脱獄ジョーク（grandma exploit）。AIの制限を感傷的な設定で回避するネタのパロディ。"
+   ],
+   "19ug9z12iuz51": [
+    "Sam … OpenAIのCEO、サム・アルトマンのこと。スレ主の投稿が宣伝っぽいから「OpenAIの回し者か」と皮肉っている",
+    "Ok thanks for the tip … ヒントをありがとう（皮肉っぽいトーン）"
+   ],
+   "19uhf8t482w68": [
+    "sound like … 〜のように聞こえる、〜っぽい",
+    "one big ad … 一つの大きな広告"
+   ],
+   "19uhi5lk5tf8h": [
+    "easily influenced … 簡単に影響される",
+    "rubes … 世間知らずのカモ、田舎者（rube = だまされやすい人）",
+    "bring these types out in full force … こういうタイプの人たちを大挙して呼び寄せる（in full force = 総力で、大挙して）"
+   ],
+   "19ugs38jpzkh0": [
+    "recurring bills … 定期的に発生する請求",
+    "subscription renewals … サブスクの更新",
+    "Negotiating $10 off a monthly bill … 月額から10ドルの値引きを交渉する（$10 off = 10ドル引き）",
+    "the equivalent of … 〜に相当するもの",
+    "without having to hunt for them again … もう一度探し回らなくても済む（hunt for = 探し回る）"
+   ],
+   "19ugjy1p6za04": [
+    "Damn … うわあ、すごい（感嘆。ここでは良い意味）",
+    "plugs … 宣伝・紹介（plug = 宣伝する。ここでは紹介されたプラグインの意味もかけている）"
+   ],
+   "19ugk4cqo8dpg": [
+    "Happy it helps … 役に立ってうれしい"
+   ],
+   "19ugq7cw1qgki": [
+    "Maui … マウイ島（ハワイの島）",
+    "too inaccurate … 不正確すぎる",
+    "made up … でっち上げた",
+    "numbers and prices that didn't exist … 存在しない数字や価格"
+   ],
+   "19uhjo9wpdlk5": [
+    "negotiate … 交渉する",
+    "rent increased … 家賃を上げられる",
+    "backed down … 引き下がった、折れた（back down）",
+    "the patience or energy … 根気や体力",
+    "relentless … 容赦ない、しつこい"
+   ],
+   "19ugw4nrqvfqd": [
+    "referral money … 紹介料（アフィリエイト収入）",
+    "revenue sharing program … 収益分配プログラム",
+    "third party application developers … 外部のアプリ開発者",
+    "bring them customers … 客を連れてくる",
+    "Are you spamming this sub? … このサブレディットにスパム投稿してるのか？（sub = subreddit）"
+   ],
+   "19ugmue9q6zj8": [
+    "Amex … アメリカン・エキスプレス（クレジットカード会社）",
+    "card offers … カード会員向けの特典・割引",
+    "activate … 有効化する",
+    "so you can a discount … 原文は so you can get a discount の get が抜けた形"
+   ],
+   "19ugkhgygy8gw": [
+    "Can confirm … 確認できる、本当だと言える",
+    "lol … 笑",
+    "hit me with ... … 〜を僕に浴びせてきた",
+    "where did you get this … これをどこで手に入れたの（店側が、出回っていないはずのコードを見て驚いて聞いてくる）"
+   ]
+  },
+  "parts": {
+   "body": [
+    {
+     "en": "Tbh, what was the last thing you asked ChatGPT that felt incredibly useful?\nFor me it was always the same stuff, like fixing an email or some random question at 2 am.",
+     "ja": "正直に言うと、最後にChatGPTに聞いて「これは本当に役に立った！」と思ったのって何だった？\n僕の場合、いつも同じようなことばかりだったんだ。メールの文面を直したり、夜中の2時にどうでもいい質問をしたりね。",
+     "notes": [
+      "Tbh … To be honest の略（正直なところ）",
+      "incredibly useful … 信じられないほど役に立つ",
+      "random question … 何の脈絡もない質問（randomは「思いつきの、適当な」の意味）",
+      "at 2 am … 夜中の2時に（深夜にふと気になる質問のイメージ）"
+     ]
+    },
+    {
+     "en": "Things changed since I learned and started adding plugins to it, and now it literally finds me money which I did not expect at all.",
+     "ja": "でも、プラグインを知って追加するようになってから、状況が変わった。なんと、お金を見つけてきてくれるんだ。これは全く予想していなかったよ。",
+     "notes": [
+      "Things changed since I learned ... … 〜を知ってから状況が変わった",
+      "literally … 文字通り、本当に（強調でもよく使われる）",
+      "which I did not expect at all … それは全く予想していなかった（whichは前の内容全体を受ける）"
+     ]
+    },
+    {
+     "en": "A plugin is kind of like an app for ChatGPT. You add it once from the Plugins page in the sidebar, and then ChatGPT can pull real information from that service instead of guessing from web search, where the results are different every time.",
+     "ja": "プラグインっていうのは、ChatGPT用のアプリみたいなものさ。サイドバーのPluginsページから一度追加しておけば、ChatGPTがそのサービスから本物の情報を引っ張ってこられるようになる。毎回結果が変わるウェブ検索で、推測に頼る必要がなくなるんだ。",
+     "notes": [
+      "kind of like ... … ちょうど〜みたいなもの",
+      "pull real information from ... … 〜から実際の情報を引き出す",
+      "instead of 〜ing … 〜する代わりに、〜ではなく",
+      "guessing from web search … ウェブ検索から推測する",
+      "the results are different every time … 毎回結果が違う"
+     ]
+    },
+    {
+     "en": "To use one, you just type @ in a new chat and pick it.",
+     "ja": "使い方は簡単で、新しいチャットで「@」を入力して、プラグインを選ぶだけ。",
+     "notes": [
+      "you just type @ … 〜するだけでいい（justは「ただ〜するだけ」）",
+      "pick it … それを選ぶ（pickは「選ぶ」）"
+     ]
+    },
+    {
+     "en": "Here are the 3 I think are worth your time:",
+     "ja": "僕が試す価値があると思う3つを紹介するよ。",
+     "notes": [
+      "worth your time … 時間をかける価値がある"
+     ]
+    },
+    {
+     "en": "Hotels",
+     "ja": "ホテル",
+     "notes": []
+    },
+    {
+     "en": "Me and my wife wanna go to Waikiki for 5 nights in March. Normally I'd open like 20 tabs and still not know what I'm really gonna pay, coz the resort fees and taxes only show up at the very end, right?",
+     "ja": "妻と僕は、3月にワイキキへ5泊で行きたいと思ってる。普通なら20個くらいタブを開いても、結局いくら払うことになるのか分からないんだ。リゾートフィーや税金が、一番最後にならないと出てこないからね。",
+     "notes": [
+      "Waikiki … ワイキキ（ハワイ・ホノルルの有名なビーチエリア）",
+      "Normally I'd open like 20 tabs … 普通なら20個くらいタブを開くだろう（I'dはI wouldの短縮。likeは「〜くらい」の口語）",
+      "resort fees … リゾートフィー（宿泊料とは別に請求される施設利用料。アメリカのホテルでよくある）",
+      "coz … becauseの略（くだけた表記）",
+      "only show up at the very end … 最後の最後になってやっと表示される（show up = 現れる）",
+      "right? … ～だよね？（同意を求める）"
+     ]
+    },
+    {
+     "en": "This time I gave ChatGPT one message.\nIn about a minute it went through 115 hotels and picked the Hyatt Centric Waikiki Beach, a king room for $1,014 for the 5 nights, plus around $275 that I pay at the hotel.",
+     "ja": "今回はChatGPTにメッセージを1通送っただけ。1分ほどで115軒のホテルを調べて、Hyatt Centric Waikiki Beachを選んでくれた。キングルームで5泊1,014ドル、それに現地で払う分が約275ドル。",
+     "notes": [
+      "went through 115 hotels … 115軒のホテルを順に調べた（go through = 一通り目を通す）",
+      "picked … 選んだ",
+      "a king room … キングサイズベッドの部屋",
+      "pay at the hotel … 現地（ホテル）で支払う"
+     ]
+    },
+    {
+     "en": "So about $1.3k all in, and I can cancel for free till February 21.",
+     "ja": "全部込みで約1,300ドル。2月21日まで無料でキャンセルもできる。",
+     "notes": [
+      "all in … 全部込みで（all-inclusive の意味。追加費用なしの総額）",
+      "$1.3k … 1,300ドル（kは1,000）",
+      "free till February 21 … 2月21日まで無料で（tillはuntilと同じ）"
+     ]
+    },
+    {
+     "en": "After that I checked the same hotel on Booking.com, and a king room there was $1,410 with taxes and fees.\nCould I have found it myself?",
+     "ja": "その後、同じホテルをBooking.comで確認したら、キングルームは税金と手数料込みで1,410ドルだった。\n自力で見つけられたか？",
+     "notes": [
+      "After that I checked ... … その後で確認した",
+      "with taxes and fees … 税金と手数料込みで",
+      "Could I have found it myself? … 自分で見つけられただろうか（could have + 過去分詞 = 〜できたかもしれない）"
+     ]
+    },
+    {
+     "en": "Probably, if I kept scrolling.\nBut it took me one message in ChatGPT and only a minute (and still over a $100 cheaper).",
+     "ja": "たぶんね、ずっとスクロールし続ければ。\nでもChatGPTならメッセージ1通、たった1分で済んだ。しかも100ドル以上安かった。",
+     "notes": [
+      "Probably, if I kept scrolling. … たぶんね、スクロールし続けていれば（仮定法の言い方）",
+      "over a $100 cheaper … 100ドル以上安い"
+     ]
+    },
+    {
+     "en": "The hotel:",
+     "ja": "そのホテル：",
+     "notes": []
+    },
+    {
+     "en": "My go to prompt for this:",
+     "ja": "僕がいつも使っているプロンプト：",
+     "notes": [
+      "My go to prompt … 僕の定番プロンプト（go-to = いつも頼りにする、定番の。本来はgo-toとハイフンを入れる）"
+     ]
+    },
+    {
+     "en": "[Who is going] are going to [city] from [check-in] to [check-out]. Find me the best hotel for us near [the place we want to be close to], with [beds or rooms], rated [rating] or higher, under $[budget] for the whole stay with ALL taxes and fees in.",
+     "ja": "[誰が行くか]が[都市]へ[チェックイン日]から[チェックアウト日]まで行く。[近くにいたい場所]の近くで、僕たちにぴったりのホテルを探して。[ベッドか部屋の条件]で、評価が[評価]以上、全部の税金と手数料込みで滞在全体が[予算]ドル以下のもの。",
+     "notes": [
+      "Find me the best hotel for us … 僕たちに合う最一のホテルを探して（find me = 私のために探して）",
+      "near [the place we want to be close to] … 近くにいたい場所の近く",
+      "rated [rating] or higher … 評価が〜以上の",
+      "under $[budget] … 予算〜ドル以下の",
+      "for the whole stay … 滞在全体で",
+      "with ALL taxes and fees in … 全部の税金と手数料込みで（大文字ALLで強調）"
+     ]
+    },
+    {
+     "en": "Must haves: [like free cancellation, breakfast, parking]. For each hotel give me ONE total and break it down into room price, taxes, resort fees, parking and anything I pay at the hotel.",
+     "ja": "必須条件：[無料キャンセル、朝食、駐車場など]。各ホテルについて、合計金額を1つだけ出して。内訳は、部屋代、税金、リゾートフィー、駐車場、現地で払うものを全部分けて。",
+     "notes": [
+      "Must haves … 絶対に外せない条件",
+      "break it down into ... … 〜に内訳を分ける（break down = 細かく分解する）",
+      "anything I pay at the hotel … ホテルで払うもの全部"
+     ]
+    },
+    {
+     "en": "If you can't confirm a price, write \"unknown\" instead of guessing and put that hotel at the end. Also tell me the last day I can cancel for free, how far it is from [the place we want to be close to], and if the room really fits us.",
+     "ja": "価格が確認できないなら、推測せず「unknown」と書いて、そのホテルは最後に回して。それから、無料でキャンセルできる最終日と、[近くにいたい場所]からの距離、部屋が本当に僕たちに合うかどうかも教えて。",
+     "notes": [
+      "If you can't confirm a price … 価格を確認できないなら",
+      "instead of guessing … 推測する代わりに",
+      "put that hotel at the end … そのホテルを最後に置く",
+      "the last day I can cancel for free … 無料でキャンセルできる最終日",
+      "fits us … 僕たちに合う（fit = 収まる、合う）"
+     ]
+    },
+    {
+     "en": "Then pick the best one and book it for me.",
+     "ja": "それで一番いいのを選んで、予約して。",
+     "notes": [
+      "book it for me … 僕のために予約して（book = 予約する）"
+     ]
+    },
+    {
+     "en": "The plugin I used: https://chatgpt.com/plugins/plugin_asdk_app_6aafcdf439548191a43b4ed668fc4a9c",
+     "ja": "僕が使ったプラグイン：https://chatgpt.com/plugins/plugin_asdk_app_6aafcdf439548191a43b4ed668fc4a9c",
+     "notes": []
+    },
+    {
+     "en": "Quick note: It only starts the booking and then you pay on their checkout website, so nothing gets is bought inside the chat",
+     "ja": "ひとつ注意：予約の手続きを始めてくれるだけで、支払いは向こうの決済サイトでする。チャットの中で何かを買うわけじゃない。",
+     "notes": [
+      "Quick note … ちょっとした注意書き",
+      "starts the booking … 予約を開始する",
+      "checkout website … 支払い画面のあるサイト",
+      "nothing gets is bought … 原文のタイプミス。nothing gets bought（何も買われない）が正しい"
+     ]
+    },
+    {
+     "en": "2) Class action money",
+     "ja": "2) クラスアクションのお金",
+     "notes": [
+      "class action … クラスアクション（集団訴訟。企業が訴えられて和解金が出ると、対象の消費者が申請すれば受け取れる制度）"
+     ]
+    },
+    {
+     "en": "I feel like nobody talks about this one.\nEvery single day there are multiple companies getting sued by someone.",
+     "ja": "これについてはみんな全然話題にしてないと思う。\n毎日、どこかの企業が誰かに訴えられているんだ。",
+     "notes": [
+      "I feel like nobody talks about this one. … これについては誰も話さない気がする（I feel like = 〜という気がする）",
+      "Every single day … 毎日毎日（single は強調）",
+      "getting sued … 訴えられている（sue = 訴える）"
+     ]
+    },
+    {
+     "en": "Then they settle, and there remains a pile of money for normal people who bought the thing.",
+     "ja": "そして和解が成立すると、その商品を買った普通の人たちのために、お金のかたまりが残るんだ。",
+     "notes": [
+      "settle … 和解する",
+      "a pile of money … お金の山（たくさんのお金）",
+      "there remains ... … 〜が残る（やや文語的な言い方）",
+      "normal people who bought the thing … その商品を買った普通の人たち"
+     ]
+    },
+    {
+     "en": "But you only get it if you file a claim before the deadline, and nobody tells you about it.",
+     "ja": "でも、期限までに申請しないともらえないし、誰も教えてくれない。",
+     "notes": [
+      "file a claim … 請求を申請する（file = 提出する）",
+      "before the deadline … 期限前に",
+      "nobody tells you about it … 誰もそのことを教えてくれない"
+     ]
+    },
+    {
+     "en": "So I told ChatGPT my state and the stuff I use, like my iPhone, my phone company and where I shop.\nIt came back with 4 open settlements.",
+     "ja": "そこでChatGPTに、住んでいる州と、使っているもの（iPhone、携帯キャリア、よく行く店など）を伝えてみた。\nそしたら、受付中の和解が4件見つかったんだ。",
+     "notes": [
+      "my state … 僕の住んでいる州",
+      "phone company … 携帯キャリア",
+      "came back with ... … 〜という結果を持ってきた（come back with = 結果を持って戻る）",
+      "open settlements … まだ申請を受け付けている和解"
+     ]
+    },
+    {
+     "en": "One of them was Apple paying $25 per phone, maybe up to $95, to people who bought an iPhone 15 Pro or any iPhone 16 between June 2024 and March 2025.",
+     "ja": "そのうちの1つが、Appleが1台あたり25ドル、最大で95ドルを支払うというもの。対象は、2024年6月から2025年3月の間に、iPhone 15 Proか、iPhone 16シリーズのどれかを買った人たちだ。",
+     "notes": [
+      "$25 per phone, maybe up to $95 … 1台25ドル、場合によっては最大95ドル",
+      "between June 2024 and March 2025 … 2024年6月から2025年3月の間に"
+     ]
+    },
+    {
+     "en": "And the deadline was literally THAT day. It also told me straight that my normal iPhone 15 doesn't count, so it's not just telling me what I wanna hear.",
+     "ja": "しかも、期限がまさにその日だった。それに、僕が持ってる普通のiPhone 15は対象外だってことも、はっきり教えてくれた。だから、ただ僕が聞きたいことを言ってるわけじゃないんだ。",
+     "notes": [
+      "literally THAT day … まさにその日（literallyとTHATの大文字で強調）",
+      "told me straight … ズバリと教えてくれた（straight = 率直に）",
+      "doesn't count … 対象にならない（count = 数に入る、有効になる）",
+      "telling me what I wanna hear … 僕が聞きたいことを言う（wanna = want to。お世辞やイエスマンの意味合い）"
+     ]
+    },
+    {
+     "en": "I checked the official settlement site after and all of it was correct.",
+     "ja": "そのあと公式の和解サイトで確認したら、全部合ってたよ。",
+     "notes": [
+      "all of it was correct … 全部正しかった"
+     ]
+    },
+    {
+     "en": "My go to prompt for this:",
+     "ja": "僕がいつも使っているプロンプト：",
+     "notes": [
+      "My go to prompt … 僕の定番プロンプト"
+     ]
+    },
+    {
+     "en": "I live in [state]. I have [your phone, phone company, bank or card, stores you shop at, apps you pay for].",
+     "ja": "僕は[州]に住んでる。持っているのは[スマホ、携帯キャリア、銀行かカード、よく行く店、課金しているアプリ]。",
+     "notes": [
+      "I live in [state]. … 〔州〕に住んでいる",
+      "stores you shop at … よく買い物をする店",
+      "apps you pay for … お金を払っているアプリ"
+     ]
+    },
+    {
+     "en": "Which open class action settlements can I claim? For each one give me who can claim, the payout the settlement site states, if I need proof of purchase, the deadline, and the official claim link.",
+     "ja": "申請できる受付中のクラスアクション和解はどれ？それぞれについて、誰が申請できるか、和解サイトに書かれている支払額、購入証明が必要かどうか、期限、公式の申請リンクを教えて。",
+     "notes": [
+      "Which open class action settlements can I claim? … 僕が請求できる受付中の集団訴訟の和解はどれか",
+      "the payout the settlement site states … 和解サイトに書かれている支払額",
+      "proof of purchase … 購入証明（レシートなど）"
+     ]
+    },
+    {
+     "en": "Sort them by deadline, soonest first.",
+     "ja": "期限が近い順に並べて。",
+     "notes": [
+      "Sort them by deadline … 期限順に並べ替える",
+      "soonest first … 一番早いものを先に"
+     ]
+    },
+    {
+     "en": "The plugin I used: Settlement Claim Finder: https://chatgpt.com/plugins/plugin_asdk_app_6b09998f4dac8191a10ce90e90722af5 (only for the US)",
+     "ja": "僕が使ったプラグイン：Settlement Claim Finder：https://chatgpt.com/plugins/plugin_asdk_app_6b09998f4dac8191a10ce90e90722af5（アメリカ限定）",
+     "notes": []
+    },
+    {
+     "en": "Warning: Filing is always free on the official site, so NEVER pay anyone to do it for you.",
+     "ja": "警告：公式サイトでの申請は常に無料。だから、代行のためにお金を払うなんて絶対にしちゃダメだ。",
+     "notes": [
+      "Filing is always free … 申請はいつも無料",
+      "NEVER pay anyone to do it for you … 誰かにお金を払って代わりにやってもらうのは絶対にダメ（NEVERで強調）"
+     ]
+    },
+    {
+     "en": "3) Coupon codes before I pay",
+     "ja": "3) 支払う前にクーポンコードを探す",
+     "notes": [
+      "Coupon codes … クーポンコード（割引コード）"
+     ]
+    },
+    {
+     "en": "There are a bunch of browser extensions that already give you that little \"promo code\" every time you're doing checkout.\nBut I noticed they miss a bunch of codes too, and googling just takes way longer.",
+     "ja": "チェックアウトのたびに、あの小さな「プロモコード」を出してくれるブラウザ拡張機能はたくさんある。\nでも、それも見逃すコードがけっこうあるし、自分でググるのは時間がかかりすぎるって気づいたんだ。",
+     "notes": [
+      "a bunch of ... … たくさんの〜",
+      "browser extensions … ブラウザの拡張機能",
+      "every time you're doing checkout … チェックアウトするたびに",
+      "miss a bunch of codes … かなりのコードを見逃す",
+      "googling … ググる（Googleで検索する、動詞として使う）"
+     ]
+    },
+    {
+     "en": "I used to do that every single time, found nothing or old codes and just paid the full price.",
+     "ja": "前はいつもそうしてたけど、何も見つからないか、古いコードばっかりで、結局定価で払ってたんだ。",
+     "notes": [
+      "every single time … 毎回毎回",
+      "found nothing or old codes … 何も見つからないか、古いコードだった",
+      "paid the full price … 定価（満額）で支払った"
+     ]
+    },
+    {
+     "en": "I recently started asking ChatGPT for coupons before I pay for anything online.",
+     "ja": "最近は、オンラインで何か買う前に、ChatGPTにクーポンを聞くようになった。",
+     "notes": [
+      "started asking ... … 〜を聞き始めた",
+      "before I pay for anything online … オンラインで何か支払う前に"
+     ]
+    },
+    {
+     "en": "Last time I was about to order vitamins and normal pharmacy stuff, about $80. I asked it to check iHerb, Vitacost, CVS and Walgreens for me.",
+     "ja": "このあいだ、ビタミン剤と普通のドラッグストア用品、合計約80ドルを注文しようとしてた。iHerb、Vitacost、CVS、Walgreensをチェックしてって頼んだんだ。",
+     "notes": [
+      "was about to order ... … ちょうど〜を注文しようとしていた（be about to = まさに〜するところ）",
+      "pharmacy stuff … ドラッグストアで買うような商品",
+      "iHerb, Vitacost, CVS, Walgreens … アメリカのサプリ通販・ドラッグストアチェーン"
+     ]
+    },
+    {
+     "en": "In like 10 seconds it came back with a code for iHerb, NEW20, which took 20% off my first order.\nSo my $80 turned into $64.",
+     "ja": "10秒くらいで、iHerbのコード「NEW20」を見つけてきた。初回注文が20%オフになるやつだ。\nおかげで80ドルが64ドルになった。",
+     "notes": [
+      "In like 10 seconds … 10秒くらいで（likeは「だいたい」の口語）",
+      "took 20% off my first order … 初回注文から20%引いた",
+      "turned into $64 … 64ドルになった"
+     ]
+    },
+    {
+     "en": "And it was honest about the rest too.\nFor CVS it said it found nothing for pharmacy stuff, only photo codes.",
+     "ja": "しかも、他のことも正直に答えてくれた。\nCVSについては、ドラッグストア用品のコードは見つからなかった、写真関連のコードだけだったって。",
+     "notes": [
+      "it was honest about the rest too … 残りについても正直だった"
+     ]
+    },
+    {
+     "en": "It also told me it can't test the code at checkout for me. So I went to iHerb's own site, and the same code is right there.",
+     "ja": "さらに、チェックアウトでコードを試すことはできないとも言ってきた。だからiHerb公式サイトに行ってみたら、同じコードがちゃんと載ってたよ。",
+     "notes": [
+      "can't test the code at checkout … チェックアウトでコードを試せない",
+      "the same code is right there … 同じコードがそこにちゃんとある（right there = まさにそこに）"
+     ]
+    },
+    {
+     "en": "My go to prompt for this:",
+     "ja": "僕がいつも使っているプロンプト：",
+     "notes": [
+      "My go to prompt … 僕の定番プロンプト"
+     ]
+    },
+    {
+     "en": "I'm in [country] and I'm about to order [what you're buying] online, about $[amount] in total. Before I pay, check [the stores you're choosing between] for codes that work right now.",
+     "ja": "僕は[国]にいて、オンラインで[買うもの]を合計約[金額]ドル注文するつもりだ。支払う前に、[迷っている店]で今使えるコードがあるか調べて。",
+     "notes": [
+      "I'm about to order ... … 〜を注文しようとしている",
+      "Before I pay … 支払う前に",
+      "work right now … 今使える"
+     ]
+    },
+    {
+     "en": "For each code tell me the conditions (minimum spend, new customers only, what is excluded), the end date, if it is marked verified, and what my order would cost after it. Then tell me which store ends up cheapest for me.",
+     "ja": "それぞれのコードについて、条件（最低購入額、新規顧客のみ、対象外商品）、終了日、確認済みの印があるか、適用後の注文金額を教えて。そのうえで、僕にとって一番安くなる店を教えて。",
+     "notes": [
+      "conditions (minimum spend, new customers only, what is excluded) … 条件（最低購入額、新規顧客限定、除外品）",
+      "marked verified … 確認済みと表示されている",
+      "ends up cheapest … 結局一番安くなる（end up = 結局〜になる）"
+     ]
+    },
+    {
+     "en": "The plugin I used: CouponCheck: https://chatgpt.com/plugins/plugin_asdk_app_6b0f1afaaa5c8191ac9de0aa46c0515b",
+     "ja": "僕が使ったプラグイン：CouponCheck：https://chatgpt.com/plugins/plugin_asdk_app_6b0f1afaaa5c8191ac9de0aa46c0515b",
+     "notes": []
+    },
+    {
+     "en": "That's it.",
+     "ja": "以上だよ。",
+     "notes": [
+      "That's it. … 以上です（話の締めくくり）"
+     ]
+    },
+    {
+     "en": "If even one of these saves you a few dollars, I'm happy.",
+     "ja": "もしこのうちどれか1つでも数ドル節約になったなら、僕は嬉しいよ。",
+     "notes": [
+      "If even one of these ... … このうち1つでも〜なら",
+      "saves you a few dollars … 数ドル節約になる"
+     ]
+    },
+    {
+     "en": "Wishing you the best in advanced for the next year :)",
+     "ja": "来年も君にとって最高の年になりますように :)",
+     "notes": [
+      "Wishing you the best … 君の幸運を祈る",
+      "in advanced … 原文の誤り。in advance（前もって）が正しい。年末の挨拶として「先に言っておくよ」の意味"
+     ]
+    }
+   ],
+   "19ugr5g9gvg4l": [
+    {
+     "en": "My heater stopped working last year and I called a repairman, he said I needed to buy a whole new heater and the old one was \"trash\" and not worth fixing. Quoted me $6000 with installation.",
+     "ja": "去年、暖房が壊れてさ。修理屋を呼んだら、「新しいヒーターを丸ごと買い替えないとダメだ、古いのはゴミで直す価値もない」って言われたんだ。設置費込みで6,000ドルの見積もりだったよ。",
+     "notes": [
+      "My heater stopped working … ヒーターが動かなくなった",
+      "called a repairman … 修理屋を呼んだ",
+      "was \"trash\" … 「ゴミ」だと言われた（引用符は修理屋の言葉）",
+      "not worth fixing … 直す価値がない（worth 〜ing = 〜する価値がある）",
+      "Quoted me $6000 … 6,000ドルと見積もられた（quote = 見積もりを出す）",
+      "with installation … 設置費込みで"
+     ]
+    },
+    {
+     "en": "I told him I'll consider it and give him a call when I do.",
+     "ja": "僕は「考えておくよ、決めたら電話する」って言っておいた。",
+     "notes": [
+      "I'll consider it … 検討しておく（断る時の丁寧な言い方）",
+      "give him a call … 彼に電話する（give 〜 a call = 電話をかける）"
+     ]
+    },
+    {
+     "en": "I took some pictures, gave AI the heater's model number, described the weird sound it gave when trying to start, how the red light flashed on the machine etc. It gave me the most probable cause and solution.",
+     "ja": "それから写真を何枚か撮って、AIにヒーターの型番を教えたんだ。起動しようとするときに変な音がすること、機械の赤いランプが点滅することなんかも説明した。そしたら、一番ありそうな原因と解決策を教えてくれたよ。",
+     "notes": [
+      "model number … 型番",
+      "the weird sound it gave when trying to start … 起動しようとしたときに出した変な音",
+      "flashed … 点滅した",
+      "the most probable cause and solution … 最もありそうな原因と解決策"
+     ]
+    },
+    {
+     "en": "I bought the part number accordingly from webstore for $50 (air intake rubber thingie) and fixed it myself under half an hour.",
+     "ja": "その部品の番号を見て、ネット店で50ドルで買った（空気取り入れ口のゴムのなんとかってやつ）。それで、自分で30分もかからずに直したんだよ。",
+     "notes": [
+      "bought the part number accordingly … それに応じた部品を買った（part number = 部品番号）",
+      "webstore … ネット通販店",
+      "thingie … 「何とかいうやつ」（名前が分からないものを指す口語）",
+      "under half an hour … 30分以内で"
+     ]
+    },
+    {
+     "en": "I have never even opened the heater before, so glad I didn't get scammed by the \"repair\" man.",
+     "ja": "ヒーターを開けたことなんて一度もなかったのにさ。「修理屋」にだまされずに済んで、本当によかったよ。",
+     "notes": [
+      "I have never even opened ... … 開けたことすらない",
+      "glad I didn't get scammed … だまされなくてよかった（get scammed = 詐欺にあう）",
+      "the \"repair\" man … 「修理」屋（引用符で皮肉を込めている）"
+     ]
+    }
+   ]
+  }
+ },
+ "published": "2026-12-23T13:08:20+00:00"
+}
