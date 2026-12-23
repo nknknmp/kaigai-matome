@@ -1,0 +1,33 @@
+# 一時的な試験（2026-12-23）: GitHub の上で、画面を出すブラウザ（仮想画面）で Reddit のスレを読めるか。確かめたら消す。
+name: probe
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - run: |
+          cat > p.py <<'PY'
+          from playwright.sync_api import sync_playwright
+          import urllib.request
+          for u in ["https://www.reddit.com/comments/1yra0wq.json", "https://old.reddit.com/comments/1yra0wq.json"]:
+              try:
+                  r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=20)
+                  print("urllib", u, r.status)
+              except Exception as e:
+                  print("urllib", u, "ERR", str(e)[:80])
+          with sync_playwright() as p:
+              for headless in (True, False):
+                  b = p.chromium.launch(headless=headless); pg = b.new_page(locale="en-US")
+                  r = pg.goto("https://www.reddit.com/comments/1yra0wq/", timeout=45000); pg.wait_for_timeout(3000)
+                  n = pg.locator("shreddit-comment").count()
+                  t = pg.locator("shreddit-post").first.get_attribute("post-title") if pg.locator("shreddit-post").count() else None
+                  body = pg.inner_text("body")[:160].replace("\n", " ")
+                  print("headless", headless, "status", r.status if r else None, "title", t, "comments", n, "|", body)
+                  b.close()
+          PY
+          xvfb-run -a python p.py
