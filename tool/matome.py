@@ -861,7 +861,7 @@ def fetch_post(pid, cfg):
         import reddit_page
         p, comments = reddit_page.fetch(pid, cfg)
         p["_comments"] = comments
-        log(f"  ブラウザで読んだ（コメント {len(comments)} 件）")
+        log(f"  ブラウザで読んだ（コメント {len(comments)} 件・画像や動画 {len(media_of(p))} 件）")
         return p
     except ImportError:
         log("  Playwright が無いので Arctic Shift で読む")
