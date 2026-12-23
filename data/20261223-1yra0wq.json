@@ -4,8 +4,8 @@
  "title": "I think I just lost my job",
  "selftext": "So, not quite right now, because I am the most \"techy\" person at my workplace, so I maybe have a year or two until my bosses realize it. Opus 5.6 just managed to do my primary \"ToDo\" that would usually take 1-2 months in maybe 2 hours and needed 15% of my weekly usage.\n\nThere are still a few kinks to iron out, but even if it goes well I am maybe two weeks of skill development for Claude away from being obsolete.",
  "author": "DeltaViriginae",
- "score": 2214,
- "num_comments": 847,
+ "score": 2216,
+ "num_comments": 850,
  "created_utc": 1797970153,
  "image": "",
  "over_18": false,
@@ -17,14 +17,14 @@
   {
    "id": "19uitsw4f3551",
    "author": "OverratedMacaron",
-   "score": 1019,
+   "score": 1027,
    "is_op": false,
    "body": "Your boss is going to prompt it ? I doubt so",
    "replies": [
     {
      "id": "19uiu4m1xn4jo",
      "author": "AlexRescueDotCom",
-     "score": 443,
+     "score": 448,
      "is_op": false,
      "body": "This is the thing that people don't realize.\n\nAssume you have a company pyramid of 100 people. You remove 20, now you're at 80, and the one level above the lowest level is getting Claude to do the work. They remove another 20, and now you have the 3rd level prompting Claude for the 2 lower levels.\n\nAt one point it has to stop because you will end up, with the extreme example, of having CEO, in a company of 1, doing everything."
     },
@@ -40,14 +40,14 @@
   {
    "id": "19uiu1ipktvb5",
    "author": "nomadicstory",
-   "score": 739,
+   "score": 742,
    "is_op": false,
    "body": "Well don't tell anyone. Let Claude do your job, and spend the rest of your time learning new soft skills.",
    "replies": [
     {
      "id": "19uiuo2zbf4jm",
      "author": "Abject-Kitchen3198",
-     "score": 123,
+     "score": 125,
      "is_op": false,
      "body": "By talking to Claude?"
     },
@@ -63,7 +63,7 @@
   {
    "id": "19uitr9kf0y4k",
    "author": "EconomyDoctor3287",
-   "score": 452,
+   "score": 454,
    "is_op": false,
    "body": "Rule: do not mention this to anyone. \n\nFind out, if you can develop new skills and/or where you could find a new job.",
    "replies": [
@@ -125,7 +125,7 @@
   {
    "id": "19uitxezwhn7m",
    "author": "ilias_from_ilios",
-   "score": 49,
+   "score": 51,
    "is_op": false,
    "body": "Every automation system needs an admin for maintenance. Your boss would be stupid to replace you with something designed to enhance your capabilities.",
    "replies": []
@@ -133,7 +133,7 @@
   {
    "id": "19uiu9640bav7",
    "author": "Holiday-Macaroon7711",
-   "score": 42,
+   "score": 43,
    "is_op": false,
    "body": "No, you just 100x’d what you’re able to do.",
    "replies": []
@@ -141,7 +141,7 @@
   {
    "id": "19uitt32hf7b4",
    "author": "ExoticCardiologist46",
-   "score": 41,
+   "score": 42,
    "is_op": false,
    "body": "My take: bigger teams may downside down to 1 but no matter how good AI becomes, in a corporate environment, there will always be at least 1 human to own it & be responsible.\n\nIf you are the 1 you may be safe.",
    "replies": []
@@ -164,113 +164,114 @@
   }
  ],
  "ja": {
-  "title": "たぶん仕事を失うと思う",
-  "context": "スレ主が言う「Opus 5.6」はAnthropicのAIモデル「Claude Opus」の最新版。ここはClaudeのファンが集まるサブレディットで、AIに仕事を奪われるかどうかはよく出る話題。",
+  "title": "たぶん仕事を失ったかもしれない",
+  "context": "Opus 5.6はAnthropicのAI「Claude」の最新モデル。Redditのr/ClaudeAIは、Claudeユーザーが集まるコミュニティ。",
   "tags": [
    "テック",
    "仕事"
   ],
-  "body": "正確にはまだ今すぐじゃない。職場で一番「テクい」のは僕だから、上司たちが気づくまであと1、2年はあると思う。\n\nOpus 5.6が、普段なら1〜2か月かかる僕のメインの「やることリスト」を、2時間ほどで片づけた。しかも週の使用枠の15%しか使わなかった。\n\nまだ細かい不具合を直す必要はある。でもうまくいったとしても、Claudeがあと2週間ぶんスキルを磨いたら、僕はお役御免になる。",
+  "body": "実は、今すぐというわけじゃないんだ。職場で一番「テクい」のは僕だから、上司たちが気づくまでには、あと1、2年くらいあるかもしれない。\n\nOpus 5.6が、普段なら1〜2か月かかる僕の主要な「ToDo」を、2時間くらいで片づけてしまった。しかも週の使用量の15%しか使わなかったんだ。\n\n細かい不具合はまだいくつか直す必要がある。でも、うまくいったとしても、Claudeにあと2週間分のスキルを身につけさせれば、僕はお払い箱になりそうなんだ。",
   "comments": {
-   "19uitsw4f3551": "君の上司がAIに指示を出すっていうのかい？ それはないだろ。",
-   "19uivij2tnwzm": "だってIT業界の俺たちの大半は、エラーメッセージをググって食ってきたようなもんだろ。",
-   "19uiu1ipktvb5": "誰にも言うなよ。Claudeに仕事をやらせて、空いた時間で新しいソフトスキルを身につけるんだ。",
-   "19uiuo2zbf4jm": "Claudeと話しながらかい？",
-   "19uj2wgprjzy8": "この投稿の要点は、いずれそれができなくなるってことだ。Claudeは秘密でも何でもない。ほかの社員だって使うし、誰か1人が上司にチクればおしまいなんだよ。",
-   "19uitr9kf0y4k": "ルールその1。このことは誰にも言うな。新しいスキルが身につけられるか、どこに新しい仕事があるか探すんだ。",
-   "19uiv0gsripc5": "ルールその1は、AIを使う全員がいつでも守るべきだな。",
-   "19uits9fpab40": "できるだけたくさんのことに食い込んで、周りが何が来るか気づく前に、自分をいちばん替えのきかない人間にしておくべきだよ。",
-   "19uiubk0wl800": "そのとおり。時間が空いたなら、ほかの分野で価値を足す方法を探すんだ。それが生き残る唯一の道さ。",
-   "19uiupd6tjsg2": "まさにそうさ。俺は電子工作、カーボンファイバーの製造、塗装や仕上げ、木工、金属加工を勉強してるところだ。AIに本業を奪われるかもしれないが、俺がやってることを全部置き換えられるなんてことは絶対に許さない。",
-   "19uiv027dvj5w": "問題は、数年後でも住居費と食費はかかるってことだよ。",
-   "19uitxezwhn7m": "自動化システムには、どれも保守をする管理者が必要だ。君を、君の能力を高めるために作られたものと入れ替える上司がいたら、そいつはバカだよ。",
-   "19uiu9640bav7": "いや、君は自分にできることを100倍にしただけだよ。",
-   "19uitt32hf7b4": "僕の考えはこうだ。大きなチームは1人まで縮むかもしれない。でも、AIがどれだけ進化しても、企業には責任を持つ人間が最低1人は必ず残る。君がその1人なら安全かもしれないよ。",
-   "19uiv4vgelepv": "僕は大手テック企業で働いてる（名前は聞いたことあるはずだ）。うちは間違いなくエンジニアを減らして、AIで補う方向に進んでるよ。ただ面白いのは、エンジニアが減っても、前より生産性は高いし、いいソフトを作れてるんだ。",
-   "19uiu36ryohc2": "僕が見たなかで一番いい例えはこれだ。飛行機にはオートパイロットがあるけど、パイロットは要らなくならない。責任や安全がからむ専門職なら、当面はAIを監督する仕事が残るはずさ。それまでは、この黄金時代を楽しむんだね。",
-   "19uiu4m1xn4jo": "みんなここに気づいてないんだ。\n\n100人のピラミッド型の会社があるとするだろ。20人を切る。残りは80人で、最下層のひとつ上の層がClaudeに仕事をやらせることになる。\n\nさらに20人切ったら、今度は3層目が下の2層ぶんの仕事をClaudeに指示することになる。\n\nどこかで止まるはずさ。だって極端な話、社員1人の会社でCEOが全部やってるなんてことになるんだから。",
-   "19uivrxoqng76": "こいつの言うとおりだ。黙っておけよ。\n\n前にも話したけど、ここでも関係があるから。\n\nAIが無かった昔の話だ。俺とチームは、古い大きな組織をデジタル時代に移行させるシステムを作っていた。\n\nあるとき、上司の一人がうちのオフィスに来て、ある情報を取れないかと聞いてきた。\n\n仲間の一人が、ちょっとしたSQLクエリを書いて、すぐに情報を出した。\n\n上司は腰を抜かして、俺たちは組織の魔法使いになった。\n\n急にどの会議にも呼ばれて、出張に行って、酒を飲んで、偉いさんのテーブルに座って、ボーナスも予算もポジションももらえた。\n\n報告書も、地図も、欲しがるものは何でも作った。ただし一度に一つずつな。\n\n仲間の一人が会議に出るのが大嫌いでな。それで「いいエンジニア」ぶって、上司たちが自分で報告書やら何やらを作れるシステムを作ったんだ。\n\nそいつは俺たちに見せてくれた。俺たちは「黙ってろ、社内ツールのままにしておけ」と言ったんだ。\n\nそいつは結局、上司たちに発表しちまった。そのとき法務のやつらが「何してくれたんだ？」って顔で俺たちを見てたのを覚えてる。法務部長も「お前ら、やっちまったな」と言ってたよ。\n\nそれで俺たちは用済みになった。会議はどんどん減って、ボーナスも出張も予算も全部消えて、部署はまた縮小された。",
-   "19uiu6ti2mnr7": "自分にこう聞いてみなよ。君の仕事を知らない人がOpusに君のToDoリストを任せたら、2時間でできるかい？\n\nガイドすればできるのは君も知ってるだろ。つまり、Opusは優秀だけど、導いてやってはじめて真価を発揮するんだ。\n\nうまく立ち回れば、あと数年は安泰さ。"
+   "19uitsw4f3551": "君の上司がClaudeに指示を出すのかい？ それはないと思うね。",
+   "19uivij2tnwzm": "いや、IT業界の俺たちの大半は、エラーメッセージをググることでキャリアを築いてきたようなもんだろ。",
+   "19uiu1ipktvb5": "誰にも言うなよ。Claudeに仕事をやらせておいて、空いた時間で新しいソフトスキルを身につけるんだ。",
+   "19uiuo2zbf4jm": "Claudeと話すことでかい？",
+   "19uj2wgprjzy8": "この投稿のポイントは、いずれそれが選択肢ですらなくなるってことさ。Claudeは秘密でも何でもない。他の社員だって使うようになるし、上司にチクる奴が1人いれば終わりなんだよ。",
+   "19uitr9kf0y4k": "ルールその1。このことは誰にも言うな。\n新しいスキルを身につけられるか、どこで新しい仕事が見つかるか、探っておくんだ。",
+   "19uiv0gsripc5": "ルールその1は、AIを使う全員が常に守らなきゃいけないな。",
+   "19uits9fpab40": "できるだけ多くの仕事に食い込んで、みんなが何が来るか気づく前に、自分を一番代わりのきかない人間にするんだ。",
+   "19uiubk0wl800": "その通りだ。時間に余裕ができたなら、他の分野で価値を生み出す方法を探すことだ。生き残る道はそれしかない。",
+   "19uiupd6tjsg2": "まさにそれだよ。今は電子工作、カーボンファイバーの製造、塗装や仕上げ、木工、金属加工を勉強してるんだ。\nAIに本業を奪われるかもしれない。でも、俺がやってること全部を置き換えられるなんて、ありえないね。",
+   "19uiv027dvj5w": "問題は、数年後も家賃と食費はかかるってことだな。",
+   "19uitxezwhn7m": "自動化システムには、メンテナンスする管理者が必ず必要だ。君の能力を高めるために作られたものと君を入れ替えるなんて、君の上司はバカだよ。",
+   "19uiu9640bav7": "いや、君は単純にできることが100倍になっただけさ。",
+   "19uitt32hf7b4": "僕の見方だとこうだね。大きなチームは1人まで縮小されるかもしれない。でもAIがどれだけ優秀になっても、企業の中には、それを管理して責任を負う人間が最低1人は必ずいるはずさ。君がその1人なら、安全かもしれないよ。",
+   "19uiv4vgelepv": "僕は大手テック企業で働いてる（名前を言えば、君も知ってるはずの会社さ）。うちは間違いなくエンジニアを減らして、AIで補っている。ただ面白いのは、エンジニアが減ったのに、前より生産性が上がって、いいソフトを作れてるってことなんだ。",
+   "19uiu36ryohc2": "僕が見た中で一番いい例えはこうだ。飛行機には自動操縦があるけど、パイロットは不要にならないだろ。責任や安全が絡む専門職なら、当分はAIを監督する役割が残るはずさ。それまでは、この黄金時代を楽しむことだね。",
+   "19uiu4m1xn4jo": "みんなそこに気づいてないんだよな。\n\n100人のピラミッド型の会社があるとしよう。20人を削れば80人になる。そして最下層の一つ上の層が、Claudeに仕事をさせるようになる。\n\nさらに20人が切られて、今度は3段目の層が、下の2つの層の分までClaudeに指示を出すことになる。\n\nどこかで止まるはずさ。だって極端な例を挙げれば、最後は社員1人の会社で、CEOが全部の仕事をやってることになるんだから。",
+   "19uivrxoqng76": "おい、お前。黙ってろよ、頼むから。\n\n前にも話したことがあるけど、ここでも関係あるから話すよ。\n\nAIが登場するずっと前の話さ。俺はチームで、古くて大きな組織をデジタル時代に移行させるシステムを作ってたんだ。\n\nあるとき、上司の一人が俺たちのオフィスにやって来て、ある情報を手に入れられないかと聞いてきた。\n\n仲間の一人が、さっとSQLクエリを書いて、その情報を出したんだ。\n\n上司はびっくり仰天して、俺たちは組織の中で魔法使い扱いされるようになった。\n\n急にどの会議にも呼ばれて、出張にも行けて、酒も飲めて、お偉いさんのテーブルに座れて、ボーナスも予算もポジションももらえるようになったんだ。\n\n俺たちは、レポートも地図も、連中が欲しがるありとあらゆるものを作ってやった。ただし、一つずつ手作業でね。\n\n仲間の一人は会議に出るのが大嫌いでね。それで、いい技術者ぶって、上司たちが自分でレポートを作れるシステムを作っちまったんだ。俺たちがやってきたこと全部をね。\n\nそいつは俺たちにそれを見せた。俺たちは「黙ってろ、社内ツールのままにしておけ」と言ったんだ。\n\nでもそいつは、結局それを上司たちに発表しちまった。そのとき、法務部の連中が「お前ら何てことをしてくれたんだ」って顔で俺たちを見てたのを覚えてるよ。法務部長なんか「お前らやらかしたな」とまで言ってきた。\n\nそうして俺たちはお役御免になった。会議はどんどん減って、ボーナスも出張も予算も消えて、部署はまた縮小されたのさ。",
+   "19uiu6ti2mnr7": "自分に問いかけてみなよ。君の仕事を知らない人がOpusにToDoリストを渡したとして、2時間で終わらせられるかい？\n\n君が導いてやれば、できるのは分かってるだろ。つまり、Opusは優秀だけど、ガイドがあって初めて本領を発揮するのさ。\n\nうまく立ち回れば、あと数年は安泰だよ。"
   },
   "notes": {
+   "title": [
+    "lose one's job … 職を失う（I think I just lost ... は「今まさに失ったかも」という大げさな言い方）"
+   ],
    "19uitsw4f3551": [
-    "prompt it … AIに指示（プロンプト）を入力する（promptが動詞）",
-    "I doubt so … そうは思わない（正しくは I doubt it / I don't think so が普通）"
+    "prompt it … それ（AI）に指示（プロンプト）を入力する（promptは動詞で使われている）",
+    "I doubt so … そうは思わない（標準的にはI doubt it / I don't think so）"
    ],
    "19uivij2tnwzm": [
-    "I mean … いやつまり（前の話を補足する口語の前置き）",
-    "made careers out of 〜 … 〜でキャリアを築いた（make a career out of 〜）",
-    "googling the error message … エラー文をググること。ITの仕事は「調べるのがうまい人」だという自虐ネタ。上の「上司にプロンプトが打てるのか」への返しで、「プロンプトを打つのも検索と同じで、慣れた人が強い」という含みがある"
+    "make a career out of 〜 … 〜でキャリアを築く",
+    "googling the error message … エラーメッセージを検索すること（ITの仕事のあるあるネタ。「結局やっていることはググることだけ」という自虐的ジョーク）",
+    "I mean … いや、つまり（前置きの口語表現）"
    ],
    "19uiu1ipktvb5": [
-    "Well don't tell anyone. … まあ、誰にも言うなよ（Wellは話の切り出し）",
-    "soft skills … コミュニケーション力や交渉力など、技術以外の対人スキル"
+    "Well don't tell anyone. … まあ、誰にも言うなよ（Wellは軽い前置き）",
+    "soft skills … ソフトスキル（コミュニケーション力、交渉力など、技術以外の対人・社会的な能力）",
+    "the rest of your time … 残りの時間"
    ],
    "19uiuo2zbf4jm": [
-    "By talking to Claude? … 「ソフトスキル（対人スキル）をClaudeと話して身につけるのか？」というツッコミ。人と話さないとソフトスキルは育たないのに、というオチ"
+    "By talking to Claude? … Claudeと話して身につけるってこと？（ソフトスキルを学ぶ相手もAIだというオチの皮肉）"
    ],
    "19uj2wgprjzy8": [
-    "The point of this post is that 〜 … この投稿の要点は〜ということ",
+    "The point of this post is that … この投稿の要点は〜だ",
     "at some point … いつかの時点で",
-    "It's not like 〜 … 別に〜ってわけじゃない",
-    "some kind of secret … 何か秘密のようなもの",
-    "snitch to the boss … 上司にチクる（snitch = 密告する、口語）"
+    "It's not like 〜 … 別に〜というわけじゃない",
+    "snitch … 告げ口する、チクる（snitch to the boss = 上司に密告する）",
+    "it only takes one guy to 〜 … 〜するのは1人いれば十分だ"
    ],
    "19uitr9kf0y4k": [
-    "Rule: do not mention this to anyone. … ルール：誰にも話すな",
-    "Find out, if you can 〜 … 〜できるかどうか調べろ",
-    "and/or … 〜および／または"
+    "Rule: do not mention this to anyone. … 「このことは誰にも話すな」という鉄則（映画『ファイト・クラブ』の「第一のルール」を思わせる言い方）",
+    "find out if 〜 … 〜かどうかを調べる"
    ],
    "19uiv0gsripc5": [
-    "Rule number 1 … 上のコメントの「ルールその1」（誰にも言うな）を受けている",
-    "must at all times be adhered to … いつでも守られなければならない（adhere to = 従う、守る）"
+    "Rule number 1 … 前のコメントの「誰にも言うな」を指す",
+    "must at all times be adhered to … 常に守られなければならない（adhere to = 守る、固守する）"
    ],
    "19uits9fpab40": [
-    "sink your teeth into 〜 … 〜に本気で取り組む、食らいつく",
-    "make yourself the least replaceable person … 自分を一番替えのきかない人にする",
-    "before other people realize what's coming … 周りが何が来るか気づく前に"
+    "sink your teeth into 〜 … 〜に本腰を入れて取り組む（歯を食い込ませる）",
+    "replaceable … 代わりがきく",
+    "before other people realize what's coming … 周りが何が起きるか気づく前に"
    ],
    "19uiubk0wl800": [
-    "Exactly. … そのとおり",
-    "add value … 価値を加える",
-    "the only way to survive … 生き残る唯一の方法"
+    "Exactly. … その通り",
+    "add value … 価値を加える"
    ],
    "19uiupd6tjsg2": [
-    "Precisely, … まさに（Exactly の少し改まった言い方）",
-    "figuring out 〜 … 〜を理解しようとしている、習得しようとしている（figure out）",
-    "carbon fibre manufacture … カーボンファイバーの製造（fibre は英国式の綴り）",
-    "day job … 本業、生活のための仕事",
-    "I'll be damned if it can 〜 … 直訳は「〜できたら俺は呪われてもいい」。つまり「絶対に〜させない／〜できるはずがない」という強い否定の言い回し"
+    "Precisely … まさにその通り（Exactlyより少し改まった言い方）",
+    "figure out 〜 … 〜を理解する、見つけ出す",
+    "day job … 本業、昼間の仕事",
+    "I'll be damned if 〜 … 〜なんて絶対ありえない（直訳は「〜なら地獄に落ちてもいい」）"
    ],
    "19uiv027dvj5w": [
-    "housing + food will still cost money … 住居と食べ物にはまだお金がかかる",
-    "in a few years … 数年後には（仕事が無くなっても、生活費は変わらずかかるという皮肉）"
+    "the problem is … 問題は〜だ",
+    "housing + food … 住居費と食費"
    ],
    "19uitxezwhn7m": [
     "admin … 管理者（administratorの略）",
-    "maintenance … 保守、メンテナンス",
-    "designed to enhance your capabilities … 君の能力を高めるように設計された",
-    "would be stupid to 〜 … 〜するなんて愚かだろう"
+    "designed to 〜 … 〜するよう設計された",
+    "enhance your capabilities … 君の能力を高める"
    ],
    "19uiu9640bav7": [
-    "100x'd … 100倍にした（100x を動詞として使った口語。「ひゃくばいした」と読む）"
+    "100x'd … 100倍にした（100xを動詞のように使う口語。x'dは「〜倍にした」）"
    ],
    "19uitt32hf7b4": [
-    "My take: … 僕の意見は（take = 見解）",
-    "downside down to 1 … 「downsize down to 1」の打ち間違い。1人にまで縮小する",
-    "own it & be responsible … それの所有者となり責任を負う"
+    "My take: … 僕の意見は〜（takeは「見解」）",
+    "downside down to 1 … 1人まで縮小する（downsizeの言い間違いと思われる）",
+    "own it … それを担当する、責任を持つ（ownは「責任を持って受け持つ」の意味）",
+    "be responsible … 責任を負う"
    ],
    "19uiv4vgelepv": [
-    "a major tech company (you've heard of them) … 大手テック企業（「名前を聞いたことあるでしょ」と暗に伝える決まり文句）",
-    "lean into 〜 … 〜に力を入れる、〜に寄っていく",
-    "compensate … 埋め合わせる",
-    "The thing is … 大事なのは（話の核心を切り出す前置き）"
+    "you've heard of them … 君も名前を聞いたことがある（有名企業だとほのめかす決まり文句）",
+    "lean into 〜 … 〜に力を入れる、〜を積極的に活用する",
+    "compensate … 埋め合わせをする",
+    "the thing is … 実は〜なんだ"
    ],
    "19uiu36ryohc2": [
-    "analogy … 例え、類推",
     "autopilot … 自動操縦",
-    "you don't replace pilots … パイロットを置き換えたりしない（youは一般の人）",
-    "for the foreseeable … 当面は（for the foreseeable future の省略）",
+    "skilled industry … 熟練が必要な業界",
+    "oversee … 監督する",
+    "for the foreseeable (future) … 当面は、見通せる範囲では",
     "golden era … 黄金時代"
    ]
   },
@@ -278,60 +279,63 @@
    "body": [
     {
      "en": "So, not quite right now, because I am the most \"techy\" person at my workplace, so I maybe have a year or two until my bosses realize it.",
-     "ja": "正確にはまだ今すぐじゃない。職場で一番「テクい」のは僕だから、上司たちが気づくまであと1、2年はあると思う。",
+     "ja": "実は、今すぐというわけじゃないんだ。職場で一番「テクい」のは僕だから、上司たちが気づくまでには、あと1、2年くらいあるかもしれない。",
      "notes": [
-      "not quite right now … 正確には今すぐではない（「完全に今ってわけじゃない」という言い方）",
-      "techy … 技術に強い、IT好きな（tech + -y。口語）"
+      "techy … 技術に詳しい（tech + -y。口語）",
+      "not quite right now … 今すぐというわけではない（not quite = 完全には〜ない）"
      ]
     },
     {
      "en": "Opus 5.6 just managed to do my primary \"ToDo\" that would usually take 1-2 months in maybe 2 hours and needed 15% of my weekly usage.",
-     "ja": "Opus 5.6が、普段なら1〜2か月かかる僕のメインの「やることリスト」を、2時間ほどで片づけた。しかも週の使用枠の15%しか使わなかった。",
+     "ja": "Opus 5.6が、普段なら1〜2か月かかる僕の主要な「ToDo」を、2時間くらいで片づけてしまった。しかも週の使用量の15%しか使わなかったんだ。",
      "notes": [
-      "ToDo … やるべき作業（ここでは仕事の主要タスクのこと）",
-      "weekly usage … 週あたりの使用量の上限（Claudeなどには使用量の枠がある）"
+      "primary \"ToDo\" … 主要な「やることリスト」（引用符で、本来の仕事の中身を大まかに指している）",
+      "manage to do … 何とか〜やり遂げる（ここでは「あっさりやってのけた」という驚きのニュアンス）",
+      "weekly usage … 週あたりの利用上限（Claudeの有料プランには週ごとの使用枠がある）"
      ]
     },
     {
      "en": "There are still a few kinks to iron out, but even if it goes well I am maybe two weeks of skill development for Claude away from being obsolete.",
-     "ja": "まだ細かい不具合を直す必要はある。でもうまくいったとしても、Claudeがあと2週間ぶんスキルを磨いたら、僕はお役御免になる。",
+     "ja": "細かい不具合はまだいくつか直す必要がある。でも、うまくいったとしても、Claudeにあと2週間分のスキルを身につけさせれば、僕はお払い箱になりそうなんだ。",
      "notes": [
-      "kinks to iron out … 解決すべき細かい問題（iron out a kink = しわを伸ばす→不具合をならす）",
-      "even if it goes well … たとえうまくいっても",
-      "be away from being obsolete … 「obsolete（時代遅れ・不要）になるまでmaybe two weeks」の形。be two weeks away from 〜 = 〜まであと2週間"
+      "kinks to iron out … 解消すべき細かい問題（iron out the kinks = しわを伸ばす→不具合をなくす）",
+      "even if it goes well … うまくいったとしても",
+      "away from being obsolete … 時代遅れ（不要）になるまであと〜（two weeks away from 〜 = 〜まであと2週間）",
+      "obsolete … 時代遅れの、用済みの"
      ]
     }
    ],
    "19uiu4m1xn4jo": [
     {
      "en": "This is the thing that people don't realize.",
-     "ja": "みんなここに気づいてないんだ。",
+     "ja": "みんなそこに気づいてないんだよな。",
      "notes": [
-      "This is the thing that people don't realize. … 多くの人が気づいていない点だ（thing = 肝心なところ）"
+      "This is the thing that people don't realize. … 人々が気づいていないのはまさにこれだ（強調の言い回し）"
      ]
     },
     {
      "en": "Assume you have a company pyramid of 100 people. You remove 20, now you're at 80, and the one level above the lowest level is getting Claude to do the work.",
-     "ja": "100人のピラミッド型の会社があるとするだろ。20人を切る。残りは80人で、最下層のひとつ上の層がClaudeに仕事をやらせることになる。",
+     "ja": "100人のピラミッド型の会社があるとしよう。20人を削れば80人になる。そして最下層の一つ上の層が、Claudeに仕事をさせるようになる。",
      "notes": [
-      "Assume you have 〜 … 〜があると仮定しよう",
-      "company pyramid … 会社の階層構造（下に現場、上に管理職）",
-      "You remove 20 … ここでのyouは「一般の人」。20人を減らす（削減する）"
+      "company pyramid … ピラミッド型の組織（下が現場、上が管理職）",
+      "Assume (that) … 〜と仮定しよう",
+      "remove 20 … 20人を減らす（ここでは解雇・削減の意味）"
      ]
     },
     {
      "en": "They remove another 20, and now you have the 3rd level prompting Claude for the 2 lower levels.",
-     "ja": "さらに20人切ったら、今度は3層目が下の2層ぶんの仕事をClaudeに指示することになる。",
+     "ja": "さらに20人が切られて、今度は3段目の層が、下の2つの層の分までClaudeに指示を出すことになる。",
      "notes": [
-      "the 3rd level prompting Claude for the 2 lower levels … 3層目が、下の2層のためにClaudeへ指示を出す"
+      "the 3rd level … 下から3番目の層",
+      "for the 2 lower levels … 下の2つの層の代わりに"
      ]
     },
     {
      "en": "At one point it has to stop because you will end up, with the extreme example, of having CEO, in a company of 1, doing everything.",
-     "ja": "どこかで止まるはずさ。だって極端な話、社員1人の会社でCEOが全部やってるなんてことになるんだから。",
+     "ja": "どこかで止まるはずさ。だって極端な例を挙げれば、最後は社員1人の会社で、CEOが全部の仕事をやってることになるんだから。",
      "notes": [
-      "At one point it has to stop … どこかの時点で止まらざるを得ない",
-      "end up 〜ing … 結局〜することになる",
+      "At one point … ある時点で（at some pointの意味で使われている）",
+      "end up with 〜 … 結局〜になる",
       "with the extreme example … 極端な例で言えば"
      ]
     }
@@ -339,131 +343,134 @@
    "19uivrxoqng76": [
     {
      "en": "This dude, take a big cup of shut the fuck up.",
-     "ja": "こいつの言うとおりだ。黙っておけよ。",
+     "ja": "おい、お前。黙ってろよ、頼むから。",
      "notes": [
-      "This dude, take a big cup of shut the fuck up. … 直訳は「このやつ、特大カップの『黙れ』を飲め」。上のコメントを書いた人を指して「黙ってろ」と言っているが、文脈上は「このことは黙っておくべき」という賛成の意味。take a cup of 〜 は「〜でも飲んで落ち着け」風の言い回し",
-      "dude … やつ、おまえ（男性への口語）"
+      "take a big cup of shut the fuck up … 「黙れ」を強調した言い方（take a cup of 〜 は「〜を飲んで落ち着け」という皮肉な決まり文句の変形。下品な表現）",
+      "This dude … おい、お前（dudeは男への呼びかけ）"
      ]
     },
     {
      "en": "I already shared this before but is relevant here.",
-     "ja": "前にも話したけど、ここでも関係があるから。",
+     "ja": "前にも話したことがあるけど、ここでも関係あるから話すよ。",
      "notes": [
-      "I already shared this before but is relevant here. … 前にも話したが、ここに関係がある（but is の前に it が省略されている）"
+      "relevant … 関連がある、当てはまる",
+      "I already shared this before but … 前にも共有したけど〜"
      ]
     },
     {
      "en": "Long time ago before AI, me and a team were making a system to move an old big organization to the digital age.",
-     "ja": "AIが無かった昔の話だ。俺とチームは、古い大きな組織をデジタル時代に移行させるシステムを作っていた。",
+     "ja": "AIが登場するずっと前の話さ。俺はチームで、古くて大きな組織をデジタル時代に移行させるシステムを作ってたんだ。",
      "notes": [
-      "Long time ago … ずっと昔（冠詞 A が省略された口語）",
-      "move 〜 to the digital age … 〜をデジタル化する"
+      "Long time ago … ずっと昔（a が抜けた口語）",
+      "the digital age … デジタル時代"
      ]
     },
     {
      "en": "At a point one of the bosses came to our offices to see if we could help obtain some information.",
-     "ja": "あるとき、上司の一人がうちのオフィスに来て、ある情報を取れないかと聞いてきた。",
+     "ja": "あるとき、上司の一人が俺たちのオフィスにやって来て、ある情報を手に入れられないかと聞いてきた。",
      "notes": [
-      "came to our offices to see if we could 〜 … 〜できるか確かめにうちのオフィスに来た",
-      "obtain some information … 情報を入手する"
+      "At a point … あるとき",
+      "obtain … 手に入れる",
+      "see if we could help … 手伝えるかどうか確かめる"
      ]
     },
     {
      "en": "One of the guys did a quick sql query and got the info.",
-     "ja": "仲間の一人が、ちょっとしたSQLクエリを書いて、すぐに情報を出した。",
+     "ja": "仲間の一人が、さっとSQLクエリを書いて、その情報を出したんだ。",
      "notes": [
-      "SQL query … データベースから情報を取り出すための命令文"
+      "SQL query … データベースから情報を取り出すための命令文",
+      "did a quick sql query … さっとSQLを書いて実行した（do a queryは口語的な言い方）"
      ]
     },
     {
      "en": "Boss shit its pants and we became wizards at the organization.",
-     "ja": "上司は腰を抜かして、俺たちは組織の魔法使いになった。",
+     "ja": "上司はびっくり仰天して、俺たちは組織の中で魔法使い扱いされるようになった。",
      "notes": [
-      "Boss shit its pants … 直訳は「上司がパンツにうんこを漏らした」。ものすごく驚いた、のスラング。ここでは感動して仰天した意味。its は性別を特定しない書き方",
-      "wizards … 魔法使い。ここでは「すごい技術を持つ人たち」"
+      "shit its pants … ビビってちびった→腰を抜かすほど驚いた（下品な表現。正しくはshit its pants / their pantsで、ここは主語の人称が崩れている）",
+      "wizards … 魔法使い、天才（ここでは「何でもできる凄腕」扱いされること）"
      ]
     },
     {
      "en": "Suddenly we were at every meet, started traveling, taking shots, sitting at the big boys table, bonuses, budget, positions etc.",
-     "ja": "急にどの会議にも呼ばれて、出張に行って、酒を飲んで、偉いさんのテーブルに座って、ボーナスも予算もポジションももらえた。",
+     "ja": "急にどの会議にも呼ばれて、出張にも行けて、酒も飲めて、お偉いさんのテーブルに座れて、ボーナスも予算もポジションももらえるようになったんだ。",
      "notes": [
-      "at every meet … どの会議にも（meetはmeetingの略）",
-      "taking shots … 酒のショットを飲む、つまり接待や飲み会に参加する",
-      "the big boys table … 偉い人たちが座るテーブル（子供用テーブルの反対）",
-      "bonuses, budget, positions etc. … ボーナス、予算、役職など"
+      "taking shots … 酒（ショット）を飲む（接待や飲み会に参加する意味）",
+      "sit at the big boys table … 大物たちの席に着く（big boys' table = 重役・実力者の席）",
+      "at every meet … どの会議にも（meetはmeetingの略）"
      ]
     },
     {
      "en": "We made them reports, maps and all the shit they wanted but one at a time.",
-     "ja": "報告書も、地図も、欲しがるものは何でも作った。ただし一度に一つずつな。",
+     "ja": "俺たちは、レポートも地図も、連中が欲しがるありとあらゆるものを作ってやった。ただし、一つずつ手作業でね。",
      "notes": [
-      "all the shit they wanted … 彼らが欲しがるものは何でも（shit = 「もの」を指す下品な口語）",
-      "but one at a time … ただし一度に一つずつ（わざと時間をかけて見せ場を作る）"
+      "all the shit they wanted … 連中が欲しがったあれこれ全部（shitは「物・もの」を指す下品な口語）",
+      "one at a time … 一つずつ"
      ]
     },
     {
      "en": "One of the guys hated going to meetings, so he played good engineer and made a system where the bosses could create their own reports and all the shit we did.",
-     "ja": "仲間の一人が会議に出るのが大嫌いでな。それで「いいエンジニア」ぶって、上司たちが自分で報告書やら何やらを作れるシステムを作ったんだ。",
+     "ja": "仲間の一人は会議に出るのが大嫌いでね。それで、いい技術者ぶって、上司たちが自分でレポートを作れるシステムを作っちまったんだ。俺たちがやってきたこと全部をね。",
      "notes": [
-      "played good engineer … いいエンジニアを演じた（皮肉。本当は会議から逃げたかっただけ）",
-      "all the shit we did … 俺たちがやっていた作業の全部"
+      "played good engineer … 「いい技術者」を演じた（ここでは善意で効率化をやってのけたという皮肉）",
+      "hated going to meetings … 会議に行くのが嫌いだった",
+      "create their own reports … 自分たちでレポートを作る"
      ]
     },
     {
      "en": "He showed it to us and we told him to shut the fuck up and leave it as an internal tool.",
-     "ja": "そいつは俺たちに見せてくれた。俺たちは「黙ってろ、社内ツールのままにしておけ」と言ったんだ。",
+     "ja": "そいつは俺たちにそれを見せた。俺たちは「黙ってろ、社内ツールのままにしておけ」と言ったんだ。",
      "notes": [
-      "leave it as an internal tool … 社内ツールのままにしておく（上司に見せるな、の意味）"
+      "tell someone to shut the fuck up … 「黙れ」と言う（強い口調）",
+      "leave it as an internal tool … 社内ツールのままにしておく（上司には見せない）"
      ]
     },
     {
      "en": "He ended up presenting it to the bosses, when he did i remember the guys from legal looking at us like wtf did you just do, the head of legal even told us, you just fucked up.",
-     "ja": "そいつは結局、上司たちに発表しちまった。そのとき法務のやつらが「何してくれたんだ？」って顔で俺たちを見てたのを覚えてる。法務部長も「お前ら、やっちまったな」と言ってたよ。",
+     "ja": "でもそいつは、結局それを上司たちに発表しちまった。そのとき、法務部の連中が「お前ら何てことをしてくれたんだ」って顔で俺たちを見てたのを覚えてるよ。法務部長なんか「お前らやらかしたな」とまで言ってきた。",
      "notes": [
-      "He ended up presenting it to 〜 … 結局〜に発表してしまった",
-      "looking at us like wtf did you just do … 「何してくれたんだ」という顔で見る（wtf = what the fuck）",
-      "you just fucked up … やらかしたな（fuck up = 大失敗する）"
+      "end up 〜ing … 結局〜することになる",
+      "wtf did you just do … 「今いったい何をしたんだ」（wtf = what the fuck）",
+      "you just fucked up … お前らはやらかした（fuck up = 大失敗する）",
+      "the guys from legal … 法務部の連中"
      ]
     },
     {
      "en": "So we became redundant, we went to less and less meetings, bonuses, traveling, budget all dissappeared and our department got downsized again.",
-     "ja": "それで俺たちは用済みになった。会議はどんどん減って、ボーナスも出張も予算も全部消えて、部署はまた縮小された。",
+     "ja": "そうして俺たちはお役御免になった。会議はどんどん減って、ボーナスも出張も予算も消えて、部署はまた縮小されたのさ。",
      "notes": [
-      "redundant … 余剰人員の、不要になった（英国・米国でも解雇の婉曲表現）",
-      "less and less … だんだん少なく",
-      "downsized … 人員削減された"
+      "redundant … 余剰人員の（英国式。「不要になって解雇対象」の意味）",
+      "downsize … 人員・規模を縮小する",
+      "less and less … だんだん少なくなる"
      ]
     }
    ],
    "19uiu6ti2mnr7": [
     {
      "en": "Ask yourself this. If someone who does not know your job tasks Opus your to-do list, can it do it in two hours?",
-     "ja": "自分にこう聞いてみなよ。君の仕事を知らない人がOpusに君のToDoリストを任せたら、2時間でできるかい？",
+     "ja": "自分に問いかけてみなよ。君の仕事を知らない人がOpusにToDoリストを渡したとして、2時間で終わらせられるかい？",
      "notes": [
-      "Ask yourself this. … 自分にこう問いかけてみて",
-      "someone who does not know your job … 君の仕事を知らない人",
-      "task Opus your to-do list … Opusにやることリストを任せる（taskが動詞）"
+      "Ask yourself this. … 自分にこう聞いてみて",
+      "task someone with 〜 … 人に〜を任せる（tasks Opus your to-do list = OpusにToDoリストを任せる）"
      ]
     },
     {
      "en": "You know it can if you guide it. So... opus is good but it's only great when guided.",
-     "ja": "ガイドすればできるのは君も知ってるだろ。つまり、Opusは優秀だけど、導いてやってはじめて真価を発揮するんだ。",
+     "ja": "君が導いてやれば、できるのは分かってるだろ。つまり、Opusは優秀だけど、ガイドがあって初めて本領を発揮するのさ。",
      "notes": [
-      "if you guide it … 導いてやれば",
-      "So... … つまり…（話をまとめる前置き）",
-      "only great when guided … 導かれたときだけ素晴らしい（when が省略されずに残っている形）"
+      "guide it … それを導く、誘導する",
+      "good but only great when guided … 優秀だが、導かれて初めて素晴らしくなる"
      ]
     },
     {
      "en": "You are good for a few years if you play your cards right.",
-     "ja": "うまく立ち回れば、あと数年は安泰さ。",
+     "ja": "うまく立ち回れば、あと数年は安泰だよ。",
      "notes": [
-      "are good for a few years … 数年は大丈夫だ",
-      "play your cards right … うまく立ち回る（カードゲームの手札の比喩）"
+      "play your cards right … うまく立ち回る（カードゲームから）",
+      "be good for a few years … 数年は大丈夫だ"
      ]
     }
    ]
   }
  },
- "published": "2026-12-23T13:09:19+00:00"
+ "published": "2026-12-23T13:15:29+00:00"
 }
