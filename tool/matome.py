@@ -636,9 +636,6 @@ def main():
     if len(sys.argv) == 3 and sys.argv[1] == "--raindrop":  # 例: python matome.py --raindrop 1y6i5ip
         save_to_raindrop(sys.argv[2], cfg)
         return
-    if len(sys.argv) == 4 and sys.argv[1] == "--raindrop-failed":  # 例: python matome.py --raindrop-failed URL 実行のURL
-        save_failure_to_raindrop(sys.argv[2], sys.argv[3])
-        return
     if len(sys.argv) > 1 and re.search(r"reddit\.com|redd\.it", sys.argv[1]):
         # 例: python matome.py https://www.reddit.com/r/xxx/comments/abc123/... （そのスレだけ作る）
         make_from_url(sys.argv[1], cfg)
@@ -853,24 +850,6 @@ def save_to_raindrop(pid, cfg):
                                           "User-Agent": UA})
     with urllib.request.urlopen(req, timeout=30) as r:
         log(f"Raindrop に保存した: {json.load(r).get('result')} {body['link']}")
-
-
-def save_failure_to_raindrop(url, run_url):
-    """記事を作れなかったとき、Raindrop に「⚠ 記事が保存されませんでした」を残す（スマホで気づけるように）。
-    リンク先は元の Reddit のスレ。メモに失敗の記録（GitHub の実行ページ）を入れる。"""
-    token = os.environ.get("RAINDROP_TOKEN")
-    if not token:
-        log("RAINDROP_TOKEN が無いので失敗の知らせを Raindrop に保存しない")
-        return
-    body = {"link": url, "title": "⚠ 記事が保存されませんでした",
-            "excerpt": "まとめ記事を作れませんでした。もう一度共有するとやり直せます。",
-            "note": f"失敗の記録: {run_url}", "tags": ["海外まとめ", "失敗"], "pleaseParse": {}}
-    req = urllib.request.Request("https://api.raindrop.io/rest/v1/raindrop",
-                                 data=json.dumps(body).encode("utf-8"), method="POST",
-                                 headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json",
-                                          "User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        log(f"Raindrop に失敗の知らせを保存した: {json.load(r).get('result')} {url}")
 
 
 def make_from_url(url, cfg):
