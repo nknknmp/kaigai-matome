@@ -1,0 +1,932 @@
+{
+ "id": "1yqwgg0",
+ "subreddit": "PromptEngineering",
+ "title": "turns out there's 40+ hours of free ai education and it's kind of embarrassing how good it is",
+ "selftext": "been going down a rabbit hole for the past three weeks.\n\nno paid courses. no bootcamps. no youtube tutorials where you sit through 40 minutes of intro before anything useful shows up.\n\njust actual free certifications and courses from the companies building this stuff. the people who understand it best. right there, completely free.\n\nhere's what i came across:\n\ngoogle has a full generative ai learning path on their cloud platform. it's structured, it gives you a certificate, and it goes from fundamentals all the way to practical implementation. the prompt engineering course alone changed how i think about inputs.\n\nmicrosoft put out ai fundamentals on their learn platform. it pairs nicely with azure if that's already your stack. honestly thorough for something that costs nothing.\n\nibm has a whole ai engineering professional certificate track on coursera. you can audit it for free. the content is genuinely better than some courses i've paid for.\n\ndeeplearning ai, andrew ng's short courses, are the hidden gem nobody talks about enough. each one is an hour or two. very focused. covers agents, rag, prompt engineering, fine-tuning. no filler, just the good stuff.\n\nanthropic published a prompt engineering guide that reads like an internal playbook. it's public, and most people haven't read it. it beats a lot of paid courses on the topic.\n\ncoursium is free to audit. the academic angle gives you foundations that most tool-focused courses skip completely.\n\nwhat nobody tells you about free ai education:\n\naccess to information was never the bottleneck.\n\nknowing what to do with it always was.\n\nyou can finish every course on this list and still get mediocre outputs if you don't have a system for applying what you learned. somewhere to store what works. a way to build on it instead of starting from scratch every session. when you need current examples to build on, a web search tool like ateve is one option some people try, though it's just one of many.\n\nmost people learn in courses and practice in isolation. the two never connect.\n\nthe people pulling ahead right now aren't the ones learning the most.\n\nthey're the ones who built a system around what they learned.\n\nwhat's the best free ai resource you've actually finished and applied, not just bookmarked?",
+ "author": "Amazing_Skill_6080",
+ "score": 3763,
+ "num_comments": 255,
+ "created_utc": 1797932836,
+ "image": "",
+ "over_18": false,
+ "media": [],
+ "video": false,
+ "link": "",
+ "permalink": "https://www.reddit.com/r/PromptEngineering/comments/1yqwgg0/",
+ "comments": [
+  {
+   "id": "19ui4eil85tk4",
+   "author": "jayy308",
+   "score": 715,
+   "is_op": false,
+   "body": "And the literal result of this is you being able to generate this post and replace all uppercase letters with lowercase so it reads less AI lol",
+   "replies": [
+    {
+     "id": "19ui5iu7uvn4z",
+     "author": "superschmunk",
+     "score": 166,
+     "is_op": false,
+     "body": "This is actually hilarious but i respect the effort."
+    },
+    {
+     "id": "19uibbqplar4z",
+     "author": "PrettyCombination6",
+     "score": 64,
+     "is_op": false,
+     "body": "Clocked that instantly lmao"
+    }
+   ]
+  },
+  {
+   "id": "19uicpj97djvm",
+   "author": "MyGoldfishGotLoose",
+   "score": 652,
+   "is_op": false,
+   "body": "RESOURCES MENTIONED IN THE ORIGINAL POST\n\nGoogle Cloud — Generative AI\n\nGenerative AI learning path:\nhttps://www.cloudskillsboost.google/paths/118\n\nIntroduction to Generative AI:\nhttps://www.cloudskillsboost.google/course_templates/536\n\nPrompt Design in Vertex AI:\nhttps://www.cloudskillsboost.google/course_templates/976\n\nSome introductory material is free, but not all hands-on labs and credentials necessarily are.\n\n2. Microsoft — AI Fundamentals\n\nAI Fundamentals training:\nhttps://learn.microsoft.com/en-us/training/paths/get-started-with-artificial-intelligence-on-azure/\n\nExplore AI Basics:\nhttps://learn.microsoft.com/en-us/training/modules/explore-ai-basics\n\nAI-900 certification:\nhttps://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/\n\nLearning materials are free. Professional certification exams generally aren't.\n\n3. IBM — AI Engineering Professional Certificate\n\nhttps://www.coursera.org/professional-certificates/ai-engineer/\n\nCovers machine learning, deep learning, and practical implementation. Free auditing of the entire track is unconfirmed.\n\n4. DeepLearning.AI — Andrew Ng and collaborators\n\nShort course catalog:\nhttps://www.deeplearning.ai/short-courses/\n\nChatGPT Prompt Engineering for Developers:\nhttps://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/\n\nBuilding and Evaluating Advanced RAG Applications:\nhttps://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag/\n\nFinetuning Large Language Models:\nhttps://www.deeplearning.ai/short-courses/finetuning-large-language-models/\n\nFunctions, Tools and Agents with LangChain:\nhttps://www.deeplearning.ai/short-courses/functions-tools-agents-langchain/\n\nCourse videos are available for free, but interactive labs, assessments, and certificates require Pro membership.\n\n5. Anthropic — Prompt Engineering\n\nOfficial prompting best practices:\nhttps://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices\n\nInteractive prompt engineering tutorial:\nhttps://github.com/anthropics/prompt-eng-interactive-tutorial\n\nFree documentation and exercises. Much of the material is transferable to other model families.\n\n6. Harvard — CS50's Introduction to Artificial Intelligence with Python\n\nDirect Harvard course website:\nhttps://cs50.harvard.edu/ai/\n\nedX course:\nhttps://www.edx.org/learn/artificial-intelligence/harvard-university-cs50-s-introduction-to-artificial-intelligence-with-python\n\nFree certificate requirements:\nhttps://cs50.harvard.edu/ai/certificate/\n\nHarvard offers a free CS50 certificate if you score at least 70% on every required project. You do not need to purchase the verified edX certificate.\n\nADDITIONAL RESOURCES WORTH MENTIONING\n\nThese are particularly useful for people interested in building AI systems rather than simply consuming AI services.\n\n• Hugging Face — LLM Course\n\nhttps://huggingface.co/learn/llm-course\n\nTransformers, tokenization, fine-tuning, and working with open models.\n\n• Hugging Face — Agents Course\n\nhttps://huggingface.co/learn/agents-course\n\nAgent architecture, reasoning, and tool use.\n\n• Hugging Face — MCP Course\n\nhttps://huggingface.co/learn/mcp-course\n\nModel Context Protocol and connecting models to external tools and resources.\n\n• fast.ai — Practical Deep Learning\n\nhttps://course.fast.ai/\n\nHands-on deep learning with an emphasis on practical implementation.\n\n• Full Stack Deep Learning\n\nhttps://fullstackdeeplearning.com/\n\nBuilding, evaluating, deploying, and maintaining production AI systems.\n\n• MIT — Introduction to Deep Learning\n\nhttps://introtodeeplearning.com/\n\nNeural network fundamentals and modern deep learning architectures.\n\n• Andrej Karpathy — Neural Networks: Zero to Hero\n\nhttps://karpathy.ai/zero-to-hero.html\n\nBuilding neural networks and language models from scratch.\n\n• Microsoft — Generative AI for Beginners\n\nhttps://github.com/microsoft/generative-ai-for-beginners\n\nPractical generative AI development with lessons and code examples.\n\n• Microsoft — AI Agents for Beginners\n\nhttps://github.com/microsoft/ai-agents-for-beginners\n\nAgentic architectures, design patterns, and implementation.\n\n• OpenAI Cookbook\n\nhttps://cookbook.openai.com/\n\nPractical implementation examples and techniques.\n\n• Made With ML\n\nhttps://madewithml.com/\n\nMachine learning engineering, testing, reproducibility, and deployment.\n\n• Stanford CS336 — Language Modeling from Scratch\n\nhttps://stanford-cs336.github.io/spring2025/\n\nA substantially more technical exploration of language models, including architecture, training, data preparation, and optimization.\n\nA distinction worth making: free educational content, free hands-on exercises, free certificates of completion, and free professional certifications are four different things.\n\nSome of these resources may charge for certificates, hosted compute, API usage, or interactive labs while making the educational material freely available.\n\nThe additional resources are established offerings, but their individual URLs and current access conditions have not all been independently revalidated.\n\nAnd, yes, AI was used in this comment.\n\nEDIT (by a human): To all of y'all throwing thanks my way, you're very welcome and, to quote Keanu Reeves, \"YOU'RE BREATHTAKING!\"\n\nI genuinely appreciate the appreciation, the updoots, and the awards.\n\nIf you want to copy this list, share it around, change it, print it, wad it up, soak it in lighter fluid, or use it to roll a big ol' doobie: please do. No need to reference me. There is no secret knowledge here, and I'm not claiming ownership of any of it.\n\nIf it's helpful to somebody, that gives me the warm'n'fuzzies.",
+   "replies": [
+    {
+     "id": "19uie763uk540",
+     "author": "JMicheal289",
+     "score": 68,
+     "is_op": false,
+     "body": "This should be its own post. Thank you for putting it together."
+    },
+    {
+     "id": "19uigqtl06axs",
+     "author": "VimFleed",
+     "score": 10,
+     "is_op": false,
+     "body": "You are the real mvp"
+    }
+   ]
+  },
+  {
+   "id": "19ui7yfxx1ale",
+   "author": "SidJag",
+   "score": 94,
+   "is_op": false,
+   "body": "Good job formatting and linking these courses",
+   "replies": [
+    {
+     "id": "19ui8gz0bv3z7",
+     "author": "akolomf",
+     "score": 17,
+     "is_op": false,
+     "body": "Yeah op would hve been the goat doing so but ofc he didnt"
+    },
+    {
+     "id": "19uiccwi2lq02",
+     "author": "nanobot001",
+     "score": 10,
+     "is_op": false,
+     "body": "A job so easy for ai to do too"
+    }
+   ]
+  },
+  {
+   "id": "19ui5wxds7dnk",
+   "author": "PhysVolume",
+   "score": 63,
+   "is_op": false,
+   "body": "“here’s what nobody tells you about ai: “",
+   "replies": [
+    {
+     "id": "19ui60l7y9xpc",
+     "author": "HoraceAndTheRest",
+     "score": 23,
+     "is_op": false,
+     "body": "On par with \"What if i told you that ...\""
+    },
+    {
+     "id": "19ui7782d7sgz",
+     "author": "alprazolame",
+     "score": 15,
+     "is_op": false,
+     "body": "Doctors hate this one weird trick…"
+    }
+   ]
+  },
+  {
+   "id": "19ui8bqcyxfxh",
+   "author": "Alauzhen",
+   "score": 25,
+   "is_op": false,
+   "body": "The fastest and I mean absolutely fastest way to learn, is to pick something you want to do, then build towards it. E.g. you want to build an indie game that doesn't suck? You learn real skills along the way. More importantly I ended up designing my stack to be platform agnostic.\n\nThat's probably my advice to everyone, plan your AI journey to be modular, don't let your work and plans get locked to a single platform or ecosystem. Models not working? Switch. Harness started regressing? Switch. Server can't support the next step of your AI needs? Switch.\n\nNothing should be tied down to any single vendor or solution, things change so fast, dependence becomes baggage you don't need. Ensure migration is at most an hour or two. It's honestly easier as tools mature and improve at the rate they are going. Even \"growing pains\" don't last the same duration as the solutions of last year. Things get resolved in days now, not weeks or months.",
+   "replies": []
+  },
+  {
+   "id": "19ui4xqal6oyt",
+   "author": "ATyp3",
+   "score": 16,
+   "is_op": false,
+   "body": "Ok but why’d you use ai to write this post",
+   "replies": [
+    {
+     "id": "19ui7lgdqr55u",
+     "author": "Akarastio",
+     "score": 10,
+     "is_op": false,
+     "body": "Just to play devils advocate. Why write something per hand when you just want to help people out.\n\nDo you demand people taking the extra mile to hand you information about something that is free?"
+    }
+   ]
+  },
+  {
+   "id": "19ui3ksdesm3p",
+   "author": "heyheni",
+   "score": 10,
+   "is_op": false,
+   "body": "Out of all of these which one would you recommend for someone who's already somewhat knowledgeable but wants to learn new expert tricks?",
+   "replies": [
+    {
+     "id": "19ui6wjq1nkkk",
+     "author": "ryan_basil",
+     "score": 10,
+     "is_op": false,
+     "body": "anthropic's prompt guide"
+    }
+   ]
+  },
+  {
+   "id": "19ui85epd2pya",
+   "author": "Decent_Ad_5393",
+   "score": 9,
+   "is_op": false,
+   "body": "Why would you publish this? From the title its already clear its unpolished, vapid, hollow slop. Ironically, it’s embarrassing how bad your post is",
+   "replies": []
+  }
+ ],
+ "ja": {
+  "title": "無料のAI教育が40時間以上もあって、出来が良すぎて逆に恥ずかしくなる",
+  "context": "",
+  "tags": [
+   "テック",
+   "雑学"
+  ],
+  "body": "ここ3週間、ずっと沼にハマってたんだ。\n\n有料講座なし。ブートキャンプなし。役に立つ話が出てくるまで40分も前置きを聞かされるYouTubeのチュートリアルもなし。\n\nこれを作っている企業が出した、本物の無料の認定資格と講座があるんだ。いちばんよく分かっている人たちが、全部無料で提供してる。\n\n僕が見つけたのはこんな感じ：\n\nGoogleはクラウドプラットフォーム上に、生成AIの学習パスを丸ごと用意してる。体系的に作られていて、修了証も出るし、基礎から実践まで一通りカバーしてる。プロンプトエンジニアリングの講座だけでも、入力についての考え方が変わったよ。\n\nMicrosoftは学習プラットフォームでAIの基礎講座を出してる。すでにAzureを使ってるなら相性もいいよ。タダにしては正直かなり充実してる。\n\nIBMはCourseraで、AIエンジニアリングのプロフェッショナル認定コースを丸ごと出してる。無料で聴講できるんだ。中身は、僕が実際にお金を払った講座のいくつかよりも本当に上だよ。\n\nDeepLearning.AI、つまりアンドリュー・ング先生の短期講座は、みんなが話題にしなさすぎる隠れた名作だよ。1本1〜2時間で、内容はかなり絞られてる。エージェント、RAG、プロンプトエンジニアリング、ファインチューニングまでカバー。無駄がなくて、いいところだけ詰まってる。\n\nAnthropicが出したプロンプトエンジニアリングのガイドは、社内マニュアルみたいな内容なんだ。公開されてるのに、ほとんどの人は読んでない。このテーマの有料講座の多くより上だよ。\n\nCourseraは聴講なら無料。アカデミックな視点があるから、ツール中心の講座がまるごと飛ばしがちな基礎が身につくよ。\n\n無料のAI教育について、誰も教えてくれないこと：\n\n情報へのアクセスが壁だったことは一度もない。\n\nそれをどう使えばいいか分かってるかどうか、ずっとそこが壁だったんだ。\n\nこのリストの講座を全部終えても、学んだことを活かす仕組みがなければ、出てくる結果は平凡なままだ。うまくいったものを保存しておく場所とか。毎回ゼロからやり直すんじゃなくて、積み上げていく方法とか。最新の例が必要なときは、ateveみたいなウェブ検索ツールも選択肢のひとつだよ。ただ、たくさんある中のひとつでしかないけどね。\n\nほとんどの人は講座で学んで、バラバラに練習する。その2つが結びつかないんだ。\n\n今、抜け出してる人たちは、いちばん多く学んでる人じゃない。\n\n学んだことを軸に、自分の仕組みを作った人たちなんだ。\n\nみんなに聞きたい。ブックマークしただけじゃなくて、実際に最後までやって、実践で使えた無料のAI教材で、一番よかったのは何？",
+  "comments": {
+   "19ui4eil85tk4": "その結果がこれだろ。この投稿を生成して、AIっぽく見えないように大文字を全部小文字にしたってわけだ（笑）",
+   "19ui5iu7uvn4z": "笑えるね、でもその努力には敬意を表するよ。",
+   "19uibbqplar4z": "一瞬で気づいたよ（笑）",
+   "19uie763uk540": "これは独立した投稿にするべきだよ。まとめてくれてありがとう。",
+   "19uigqtl06axs": "君こそ真のMVPだね。",
+   "19ui7yfxx1ale": "講座を整理してリンクまで貼ってくれたのは助かるよ。",
+   "19ui8gz0bv3z7": "本当ならスレ主がやれば最高だったのにね。でももちろんやらなかったけど。",
+   "19uiccwi2lq02": "AIにやらせれば超簡単な仕事なのにね。",
+   "19ui5wxds7dnk": "「ここでAIについて誰も教えてくれないこと：」",
+   "19ui60l7y9xpc": "「もし僕が〜だって言ったらどうする？」と同じレベルだな。",
+   "19ui7782d7sgz": "「医者が嫌がるたった1つの変なコツ…」",
+   "19ui4xqal6oyt": "でも、なんでこの投稿をAIで書いたんだい？",
+   "19ui7lgdqr55u": "あえて反対の立場で言わせてもらうけど。人を助けたいだけなのに、なんでわざわざ手で書く必要があるんだい？\nタダの情報を渡すのに、わざわざ手間をかけろって求めるのかい？",
+   "19ui3ksdesm3p": "この中で、もうそこそこ詳しい人が新しい上級テクニックを学びたいなら、どれがおすすめ？",
+   "19ui6wjq1nkkk": "Anthropicのプロンプトガイドだね。",
+   "19ui85epd2pya": "なんでこんなの公開するんだ？タイトルからして、未完成で中身のない、空っぽのゴミだって分かるだろ。皮肉なことに、君の投稿のほうが恥ずかしいくらい出来が悪いよ。",
+   "19uicpj97djvm": "投稿で挙げられていたリソース一覧\n\nGoogle Cloud — 生成AI\n\n生成AI学習パス：\nhttps://www.cloudskillsboost.google/paths/118\n\n生成AI入門：\nhttps://www.cloudskillsboost.google/course_templates/536\n\nVertex AIでのプロンプト設計：\nhttps://www.cloudskillsboost.google/course_templates/976\n\n入門レベルの教材は無料だけど、ハンズオンのラボや認定がすべて無料とは限らない。\n\n2. Microsoft — AIの基礎\n\nAI基礎トレーニング：\nhttps://learn.microsoft.com/en-us/training/paths/get-started-with-artificial-intelligence-on-azure/\n\nAIの基本を知る：\nhttps://learn.microsoft.com/en-us/training/modules/explore-ai-basics\n\nAI-900認定：\nhttps://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/\n\n学習教材は無料。ただし、プロの認定試験は基本的に無料じゃない。\n\n3. IBM — AIエンジニアリング・プロフェッショナル認定\n\nhttps://www.coursera.org/professional-certificates/ai-engineer/\n\n機械学習、ディープラーニング、実践的な実装をカバーしてる。コース全体を無料で聴講できるかどうかは確認が取れていない。\n\n4. DeepLearning.AI — アンドリュー・ングと共同制作者たち\n\n短期講座カタログ：\nhttps://www.deeplearning.ai/short-courses/\n\n開発者向けChatGPTプロンプトエンジニアリング：\nhttps://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/\n\n高度なRAGアプリケーションの構築と評価：\nhttps://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag/\n\n大規模言語モデルのファインチューニング：\nhttps://www.deeplearning.ai/short-courses/finetuning-large-language-models/\n\nLangChainでの関数、ツール、エージェント：\nhttps://www.deeplearning.ai/short-courses/functions-tools-agents-langchain/\n\n講座の動画は無料で見られるけど、インタラクティブなラボ、評価テスト、修了証にはProメンバーシップが必要。\n\n5. Anthropic — プロンプトエンジニアリング\n\n公式のプロンプト作成ベストプラクティス：\nhttps://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices\n\nインタラクティブなプロンプトエンジニアリングのチュートリアル：\nhttps://github.com/anthropics/prompt-eng-interactive-tutorial\n\nドキュメントと練習問題は無料。内容の多くは、ほかのモデルにも応用できる。\n\n6. ハーバード — CS50のPythonで学ぶ人工知能入門\n\nハーバード公式のコースサイト：\nhttps://cs50.harvard.edu/ai/\n\nedXのコース：\nhttps://www.edx.org/learn/artificial-intelligence/harvard-university-cs50-s-introduction-to-artificial-intelligence-with-python\n\n無料の修了証の条件：\nhttps://cs50.harvard.edu/ai/certificate/\n\nハーバードは、必須の課題すべてで70％以上を取れば、CS50の修了証を無料で出してくれる。edXの有料の認定証を買う必要はない。\n\nそのほかに紹介しておきたいリソース\n\nこれらは、AIサービスを使うだけじゃなくて、AIシステムを作ることに興味がある人にとくに役立つよ。\n\n• Hugging Face — LLMコース\n\nhttps://huggingface.co/learn/llm-course\n\nトランスフォーマー、トークン化、ファインチューニング、オープンモデルの扱い方。\n\n• Hugging Face — エージェントコース\n\nhttps://huggingface.co/learn/agents-course\n\nエージェントの設計、推論、ツールの使い方。\n\n• Hugging Face — MCPコース\n\nhttps://huggingface.co/learn/mcp-course\n\nモデル・コンテキスト・プロトコル（MCP）と、モデルを外部のツールや情報源につなぐ方法。\n\n• fast.ai — 実践ディープラーニング\n\nhttps://course.fast.ai/\n\n実際に手を動かして学ぶディープラーニング。実践を重視してる。\n\n• Full Stack Deep Learning\n\nhttps://fullstackdeeplearning.com/\n\n実運用のAIシステムを作り、評価し、デプロイして、保守する方法。\n\n• MIT — ディープラーニング入門\n\nhttps://introtodeeplearning.com/\n\nニューラルネットワークの基礎と、現代のディープラーニングのアーキテクチャ。\n\n• アンドレイ・カルパシー — ニューラルネットワーク：ゼロからヒーローへ\n\nhttps://karpathy.ai/zero-to-hero.html\n\nニューラルネットワークと言語モデルをゼロから作る。\n\n• Microsoft — 初心者向け生成AI\n\nhttps://github.com/microsoft/generative-ai-for-beginners\n\n実践的な生成AI開発。レッスンとコード例つき。\n\n• Microsoft — 初心者向けAIエージェント\n\nhttps://github.com/microsoft/ai-agents-for-beginners\n\nエージェント型のアーキテクチャ、設計パターン、実装。\n\n• OpenAI Cookbook\n\nhttps://cookbook.openai.com/\n\n実践的な実装例とテクニック。\n\n• Made With ML\n\nhttps://madewithml.com/\n\n機械学習エンジニアリング、テスト、再現性、デプロイ。\n\n• スタンフォード CS336 — 言語モデルをゼロから作る\n\nhttps://stanford-cs336.github.io/spring2025/\n\n言語モデルをかなり技術的に掘り下げる内容。アーキテクチャ、訓練、データの準備、最適化まで。\n\nひとつ区別しておく価値があるよ。無料の教育コンテンツ、無料のハンズオン演習、無料の修了証、無料のプロ認定は、4つの別物だ。\n\nこれらのうちいくつかは、教材そのものは無料で公開しつつ、修了証や計算資源、API利用、インタラクティブなラボには料金がかかるかもしれない。\n\n追加で挙げたリソースはどれも定評のあるものだけど、個々のURLと現在の利用条件は、すべてを独立に確認し直したわけじゃない。\n\nそれと、そう、このコメントにはAIを使ったよ。\n\n追記（人間が書いてる）：感謝してくれてるみんな、どういたしまして。キアヌ・リーブスの言葉を借りるなら、「君たちは最高に素晴らしい！」\n\n感謝の気持ちも、アップボートも、アワードも、本当にありがたいよ。\n\nこのリストをコピーするも、広めるも、変えるも、印刷するも、くしゃくしゃに丸めるも、ライター用オイルに浸すも、巨大なジョイントを巻くのに使うも、好きにしてくれ。僕の名前を出す必要もない。\n\nここに秘密の知識なんてない。それに、どれも自分のものだなんて主張するつもりもない。\n\n誰かの役に立てたなら、それだけで心がほっこりするよ。",
+   "19ui8bqcyxfxh": "いちばん速い、本当に最速の学び方は、自分がやりたいことを決めて、そこに向かって作っていくことだよ。たとえば、ダメじゃないインディーゲームを作りたいとするだろ？\n\nその過程で、本物のスキルが身につく。もっと大事なのは、僕は自分の構成をプラットフォームに依存しないように設計することになったってことだ。\n\n僕のアドバイスは、みんなにこれかな。AIの道のりをモジュール式に計画すること。自分の作業や計画を、ひとつのプラットフォームやエコシステムに縛られないようにするんだ。モデルの調子が悪い？\n\n乗り換えればいい。ハーネスの性能が落ちてきた？乗り換え。\n\nサーバーがAI関連の次の段階に対応できない？\n\n乗り換え。\n\n何ひとつ、特定の業者や解決策に縛られるべきじゃない。変化があまりに速いから、依存は不要な重荷になる。移行は長くても1〜2時間で済むようにしておくことだ。\n\nツールが成熟して、これだけの速さで良くなっていくんだから、実際どんどん楽になってる。「成長痛」だって、去年の解決策ほど長くは続かないよ。\n\n今は、問題は数日で片づく。数週間や数か月じゃなくてね。"
+  },
+  "notes": {
+   "19ui4eil85tk4": [
+    "the literal result of this … これの文字どおりの結果",
+    "replace all uppercase letters with lowercase … 大文字をすべて小文字に置き換える（投稿が全部小文字なのを皮肉っている）",
+    "reads less AI … AIっぽさが減って読める（read は「読める、印象を与える」の意味）",
+    "lol … 笑い（laughing out loud）"
+   ],
+   "19ui5iu7uvn4z": [
+    "respect the effort … その努力は認める"
+   ],
+   "19uibbqplar4z": [
+    "clock … 〜に気づく、見抜く（スラング）",
+    "lmao … 大笑い（laughing my ass off）"
+   ],
+   "19uie763uk540": [
+    "should be its own post … 単独の投稿にするべき",
+    "put together … まとめ上げる、作り上げる"
+   ],
+   "19uigqtl06axs": [
+    "real mvp … 本当の功労者（MVP = most valuable player）"
+   ],
+   "19ui7yfxx1ale": [
+    "Good job 〜ing … 〜してえらい、いい仕事だ（ここは皮肉ではなく、前のコメントを受けた称賛）"
+   ],
+   "19ui8gz0bv3z7": [
+    "hve … have の打ち間違い",
+    "the goat … 史上最高の存在（GOAT = greatest of all time）",
+    "ofc … of course の略"
+   ],
+   "19uiccwi2lq02": [
+    "A job so easy for ai to do too … AIには簡単な仕事なのにね（スレ主がAIで文章を作ったのに、リンク集めはやらなかったという皮肉）"
+   ],
+   "19ui5wxds7dnk": [
+    "here's what nobody tells you about 〜 … 「〜について誰も教えてくれないこと」。AIが書いた記事によくある煽り文句をネタにしている"
+   ],
+   "19ui60l7y9xpc": [
+    "On par with 〜 … 〜と同じレベルで",
+    "What if i told you that ... … 「もし〜だと言ったらどうする？」。映画『マトリックス』のモーフィアスの決めゼリフから広まった、使い古されたネットミーム"
+   ],
+   "19ui7782d7sgz": [
+    "Doctors hate this one weird trick … 「医者が嫌がる、たった1つの変なコツ」。怪しいネット広告の定番キャッチコピー"
+   ],
+   "19ui4xqal6oyt": [
+    "Ok but why'd you … でも、なんで〜したの（why'd = why did）"
+   ],
+   "19ui7lgdqr55u": [
+    "play devil's advocate … あえて反対の立場に立って意見を言う",
+    "by hand … 手で、手作業で",
+    "take the extra mile … 余計に頑張る（go the extra mile が一般的）",
+    "hand you information … 情報を渡す"
+   ],
+   "19ui3ksdesm3p": [
+    "somewhat knowledgeable … ある程度の知識がある",
+    "expert tricks … 上級者向けのコツ"
+   ],
+   "19ui6wjq1nkkk": [],
+   "19ui85epd2pya": [
+    "unpolished … 洗練されていない、粗削りな",
+    "vapid … 中身のない、退屈な",
+    "hollow slop … 空っぽのゴミ（slop = AIが量産する低品質コンテンツを指すネットスラング）",
+    "Ironically, … 皮肉なことに（タイトルの \"embarrassingly good\" をひっくり返して使っている）"
+   ],
+   "19ui8bqcyxfxh": [
+    "The fastest and I mean absolutely fastest way … いちばん速い、本当に最速のやり方（I mean は強調のために言い直す口調）",
+    "build towards it … それに向かって作り進める",
+    "indie game … 個人や小さなチームが作るゲーム",
+    "that doesn't suck … ダメじゃない、ちゃんとした（suck = ひどい、出来が悪い）",
+    "end up 〜ing … 結局〜することになる",
+    "stack … 使っている技術の組み合わせ",
+    "platform agnostic … 特定のプラットフォームに縛られない",
+    "modular … モジュール式の、部品のように入れ替えられる",
+    "locked to 〜 … 〜に縛られて",
+    "ecosystem … エコシステム（ひとつの企業を中心とした製品やサービスの集まり）",
+    "Switch. … 乗り換えろ",
+    "harness … AIモデルを動かす周辺の仕組みやツール",
+    "regress … 性能が後退する",
+    "support … 〜に対応する、支える",
+    "tied down to 〜 … 〜に縛りつけられる",
+    "vendor … 業者、提供元の企業",
+    "baggage … 荷物、重荷",
+    "migration … 移行",
+    "at most … 多くても",
+    "It's honestly easier as 〜 … 〜するにつれて本当に楽になる",
+    "growing pains … 成長痛。新しいものが成長する過程で起きる問題",
+    "don't last the same duration as 〜 … 〜と同じだけの期間は続かない",
+    "get resolved … 解決される",
+    "not weeks or months … 数週間や数か月ではなく"
+   ]
+  },
+  "parts": {
+   "body": [
+    {
+     "en": "been going down a rabbit hole for the past three weeks.",
+     "ja": "ここ3週間、ずっと沼にハマってたんだ。",
+     "notes": [
+      "go down a rabbit hole … 沼にハマる（夢中になって深入りする。『不思議の国のアリス』が由来）",
+      "for the past three weeks … この3週間ずっと（現在完了とセットで使う）"
+     ]
+    },
+    {
+     "en": "no paid courses. no bootcamps. no youtube tutorials where you sit through 40 minutes of intro before anything useful shows up.",
+     "ja": "有料講座なし。ブートキャンプなし。役に立つ話が出てくるまで40分も前置きを聞かされるYouTubeのチュートリアルもなし。",
+     "notes": [
+      "bootcamp … 短期集中の実践トレーニング講座",
+      "sit through … 退屈なものを最後まで我慢して見る",
+      "intro … introductionの略。前置き、導入部分",
+      "show up … 現れる、出てくる"
+     ]
+    },
+    {
+     "en": "just actual free certifications and courses from the companies building this stuff. the people who understand it best. right there, completely free.",
+     "ja": "これを作っている企業が出した、本物の無料の認定資格と講座があるんだ。いちばんよく分かっている人たちが、全部無料で提供してる。",
+     "notes": [
+      "the people who understand it best … 一番よく理解している人たち（直前の companies building this stuff を言い換えている）",
+      "right there … すぐそこに（手の届くところに）"
+     ]
+    },
+    {
+     "en": "here's what i came across:",
+     "ja": "僕が見つけたのはこんな感じ：",
+     "notes": [
+      "here's what i came across … 見つけたのはこれ（come across 〜 = 〜に偶然出会う、見つける）"
+     ]
+    },
+    {
+     "en": "google has a full generative ai learning path on their cloud platform. it's structured, it gives you a certificate, and it goes from fundamentals all the way to practical implementation. the prompt engineering course alone changed how i think about inputs.",
+     "ja": "Googleはクラウドプラットフォーム上に、生成AIの学習パスを丸ごと用意してる。体系的に作られていて、修了証も出るし、基礎から実践まで一通りカバーしてる。プロンプトエンジニアリングの講座だけでも、入力についての考え方が変わったよ。",
+     "notes": [
+      "learning path … 学習パス（順番に学ぶコースの並び）",
+      "from fundamentals all the way to practical implementation … 基礎から実践まで（all the way to 〜 = 〜に至るまでずっと）",
+      "changed how i think about inputs … 入力（プロンプト）の考え方を変えた"
+     ]
+    },
+    {
+     "en": "microsoft put out ai fundamentals on their learn platform. it pairs nicely with azure if that's already your stack. honestly thorough for something that costs nothing.",
+     "ja": "Microsoftは学習プラットフォームでAIの基礎講座を出してる。すでにAzureを使ってるなら相性もいいよ。タダにしては正直かなり充実してる。",
+     "notes": [
+      "pair nicely with 〜 … 〜と相性がいい",
+      "if that's already your stack … すでにそれを使っているなら（stack = 使っている技術の組み合わせ）",
+      "honestly thorough for something that costs nothing … 無料にしては本当に充実している（for something that 〜 = 〜のわりには）"
+     ]
+    },
+    {
+     "en": "ibm has a whole ai engineering professional certificate track on coursera. you can audit it for free. the content is genuinely better than some courses i've paid for.",
+     "ja": "IBMはCourseraで、AIエンジニアリングのプロフェッショナル認定コースを丸ごと出してる。無料で聴講できるんだ。中身は、僕が実際にお金を払った講座のいくつかよりも本当に上だよ。",
+     "notes": [
+      "audit … （講座を）聴講する。ここでは「修了証や採点なしで無料で受ける」こと",
+      "professional certificate … Courseraの認定コース群",
+      "genuinely better than some courses i've paid for … お金を払った講座よりも本当にいい"
+     ]
+    },
+    {
+     "en": "deeplearning ai, andrew ng's short courses, are the hidden gem nobody talks about enough. each one is an hour or two. very focused. covers agents, rag, prompt engineering, fine-tuning. no filler, just the good stuff.",
+     "ja": "DeepLearning.AI、つまりアンドリュー・ング先生の短期講座は、みんなが話題にしなさすぎる隠れた名作だよ。1本1〜2時間で、内容はかなり絞られてる。エージェント、RAG、プロンプトエンジニアリング、ファインチューニングまでカバー。無駄がなくて、いいところだけ詰まってる。",
+     "notes": [
+      "Andrew Ng … アンドリュー・ング。AI研究者で、機械学習のオンライン講座で有名な人物",
+      "hidden gem … 隠れた名作、穴場",
+      "nobody talks about enough … 誰も十分に話題にしない",
+      "RAG … Retrieval-Augmented Generation の略。外部の資料を検索して回答に使う技術",
+      "fine-tuning … ファインチューニング。既存のAIモデルを追加で学習させて調整すること",
+      "no filler … 水増しなし（filler = 中身のない埋め草）"
+     ]
+    },
+    {
+     "en": "anthropic published a prompt engineering guide that reads like an internal playbook. it's public, and most people haven't read it. it beats a lot of paid courses on the topic.",
+     "ja": "Anthropicが出したプロンプトエンジニアリングのガイドは、社内マニュアルみたいな内容なんだ。公開されてるのに、ほとんどの人は読んでない。このテーマの有料講座の多くより上だよ。",
+     "notes": [
+      "read like 〜 … 〜のような内容だ（文章の印象を言う）",
+      "playbook … 手引き、マニュアル（もとはスポーツの作戦集）",
+      "beats a lot of paid courses … 多くの有料講座に勝る（beat = 〜より優れている）"
+     ]
+    },
+    {
+     "en": "coursium is free to audit. the academic angle gives you foundations that most tool-focused courses skip completely.",
+     "ja": "Courseraは聴講なら無料。アカデミックな視点があるから、ツール中心の講座がまるごと飛ばしがちな基礎が身につくよ。",
+     "notes": [
+      "coursium … 原文の綴りのまま。おそらく Coursera の書き間違いと思われる",
+      "free to audit … 聴講は無料",
+      "skip completely … 完全に飛ばす、省く"
+     ]
+    },
+    {
+     "en": "what nobody tells you about free ai education:",
+     "ja": "無料のAI教育について、誰も教えてくれないこと：",
+     "notes": [
+      "what nobody tells you about 〜 … 〜について誰も教えてくれないこと（ネット記事の煽り文句の定番。コメントでネタにされている）"
+     ]
+    },
+    {
+     "en": "access to information was never the bottleneck.",
+     "ja": "情報へのアクセスが壁だったことは一度もない。",
+     "notes": [
+      "bottleneck … ボトルネック、全体の進みを妨げる一番の障害"
+     ]
+    },
+    {
+     "en": "knowing what to do with it always was.",
+     "ja": "それをどう使えばいいか分かってるかどうか、ずっとそこが壁だったんだ。",
+     "notes": [
+      "knowing what to do with it … それをどう使えばいいかを知っていること（what to do with 〜 = 〜をどうするか）"
+     ]
+    },
+    {
+     "en": "you can finish every course on this list and still get mediocre outputs if you don't have a system for applying what you learned. somewhere to store what works. a way to build on it instead of starting from scratch every session. when you need current examples to build on, a web search tool like ateve is one option some people try, though it's just one of many.",
+     "ja": "このリストの講座を全部終えても、学んだことを活かす仕組みがなければ、出てくる結果は平凡なままだ。うまくいったものを保存しておく場所とか。毎回ゼロからやり直すんじゃなくて、積み上げていく方法とか。最新の例が必要なときは、ateveみたいなウェブ検索ツールも選択肢のひとつだよ。ただ、たくさんある中のひとつでしかないけどね。",
+     "notes": [
+      "mediocre outputs … 平凡な出力結果",
+      "a system for applying … 活用するための仕組み",
+      "build on it … それを土台に積み上げる",
+      "starting from scratch … ゼロから始める",
+      "ateve … 原文に出てくる検索ツール名。さりげない宣伝（ステマ）っぽい書き方になっている",
+      "though it's just one of many … ただしそれは数ある中のひとつにすぎない（予防線を張る言い方）"
+     ]
+    },
+    {
+     "en": "most people learn in courses and practice in isolation. the two never connect.",
+     "ja": "ほとんどの人は講座で学んで、バラバラに練習する。その2つが結びつかないんだ。",
+     "notes": [
+      "in isolation … 切り離されて、孤立して"
+     ]
+    },
+    {
+     "en": "the people pulling ahead right now aren't the ones learning the most.",
+     "ja": "今、抜け出してる人たちは、いちばん多く学んでる人じゃない。",
+     "notes": [
+      "pull ahead … 先に抜け出す、リードする"
+     ]
+    },
+    {
+     "en": "they're the ones who built a system around what they learned.",
+     "ja": "学んだことを軸に、自分の仕組みを作った人たちなんだ。",
+     "notes": [
+      "build a system around 〜 … 〜を中心に仕組みを作る"
+     ]
+    },
+    {
+     "en": "what's the best free ai resource you've actually finished and applied, not just bookmarked?",
+     "ja": "みんなに聞きたい。ブックマークしただけじゃなくて、実際に最後までやって、実践で使えた無料のAI教材で、一番よかったのは何？",
+     "notes": [
+      "bookmarked … ブックマークした（保存しただけで満足して結局やらないことへの皮肉）",
+      "finished and applied … 最後までやり切って、実際に活用した"
+     ]
+    }
+   ],
+   "19uicpj97djvm": [
+    {
+     "en": "RESOURCES MENTIONED IN THE ORIGINAL POST",
+     "ja": "投稿で挙げられていたリソース一覧",
+     "notes": [
+      "mentioned … 言及された"
+     ]
+    },
+    {
+     "en": "Google Cloud — Generative AI",
+     "ja": "Google Cloud — 生成AI",
+     "notes": []
+    },
+    {
+     "en": "Generative AI learning path:\nhttps://www.cloudskillsboost.google/paths/118",
+     "ja": "生成AI学習パス：\nhttps://www.cloudskillsboost.google/paths/118",
+     "notes": []
+    },
+    {
+     "en": "Introduction to Generative AI:\nhttps://www.cloudskillsboost.google/course_templates/536",
+     "ja": "生成AI入門：\nhttps://www.cloudskillsboost.google/course_templates/536",
+     "notes": []
+    },
+    {
+     "en": "Prompt Design in Vertex AI:\nhttps://www.cloudskillsboost.google/course_templates/976",
+     "ja": "Vertex AIでのプロンプト設計：\nhttps://www.cloudskillsboost.google/course_templates/976",
+     "notes": [
+      "Vertex AI … Googleのクラウド上のAI開発プラットフォーム"
+     ]
+    },
+    {
+     "en": "Some introductory material is free, but not all hands-on labs and credentials necessarily are.",
+     "ja": "入門レベルの教材は無料だけど、ハンズオンのラボや認定がすべて無料とは限らない。",
+     "notes": [
+      "hands-on labs … 実際に手を動かす演習",
+      "credentials … 資格、認定",
+      "not all ... necessarily are … 必ずしもすべてが〜とは限らない（部分否定）"
+     ]
+    },
+    {
+     "en": "2. Microsoft — AI Fundamentals",
+     "ja": "2. Microsoft — AIの基礎",
+     "notes": []
+    },
+    {
+     "en": "AI Fundamentals training:\nhttps://learn.microsoft.com/en-us/training/paths/get-started-with-artificial-intelligence-on-azure/",
+     "ja": "AI基礎トレーニング：\nhttps://learn.microsoft.com/en-us/training/paths/get-started-with-artificial-intelligence-on-azure/",
+     "notes": []
+    },
+    {
+     "en": "Explore AI Basics:\nhttps://learn.microsoft.com/en-us/training/modules/explore-ai-basics",
+     "ja": "AIの基本を知る：\nhttps://learn.microsoft.com/en-us/training/modules/explore-ai-basics",
+     "notes": []
+    },
+    {
+     "en": "AI-900 certification:\nhttps://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/",
+     "ja": "AI-900認定：\nhttps://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/",
+     "notes": [
+      "AI-900 … MicrosoftのAI基礎認定試験の名前"
+     ]
+    },
+    {
+     "en": "Learning materials are free. Professional certification exams generally aren't.",
+     "ja": "学習教材は無料。ただし、プロの認定試験は基本的に無料じゃない。",
+     "notes": [
+      "generally … 一般的には、たいてい"
+     ]
+    },
+    {
+     "en": "3. IBM — AI Engineering Professional Certificate",
+     "ja": "3. IBM — AIエンジニアリング・プロフェッショナル認定",
+     "notes": []
+    },
+    {
+     "en": "https://www.coursera.org/professional-certificates/ai-engineer/",
+     "ja": "https://www.coursera.org/professional-certificates/ai-engineer/",
+     "notes": []
+    },
+    {
+     "en": "Covers machine learning, deep learning, and practical implementation. Free auditing of the entire track is unconfirmed.",
+     "ja": "機械学習、ディープラーニング、実践的な実装をカバーしてる。コース全体を無料で聴講できるかどうかは確認が取れていない。",
+     "notes": [
+      "unconfirmed … 確認されていない",
+      "auditing … 聴講"
+     ]
+    },
+    {
+     "en": "4. DeepLearning.AI — Andrew Ng and collaborators",
+     "ja": "4. DeepLearning.AI — アンドリュー・ングと共同制作者たち",
+     "notes": [
+      "collaborators … 共同制作者"
+     ]
+    },
+    {
+     "en": "Short course catalog:\nhttps://www.deeplearning.ai/short-courses/",
+     "ja": "短期講座カタログ：\nhttps://www.deeplearning.ai/short-courses/",
+     "notes": []
+    },
+    {
+     "en": "ChatGPT Prompt Engineering for Developers:\nhttps://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/",
+     "ja": "開発者向けChatGPTプロンプトエンジニアリング：\nhttps://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/",
+     "notes": []
+    },
+    {
+     "en": "Building and Evaluating Advanced RAG Applications:\nhttps://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag/",
+     "ja": "高度なRAGアプリケーションの構築と評価：\nhttps://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag/",
+     "notes": []
+    },
+    {
+     "en": "Finetuning Large Language Models:\nhttps://www.deeplearning.ai/short-courses/finetuning-large-language-models/",
+     "ja": "大規模言語モデルのファインチューニング：\nhttps://www.deeplearning.ai/short-courses/finetuning-large-language-models/",
+     "notes": [
+      "LLM … Large Language Model（大規模言語モデル）の略"
+     ]
+    },
+    {
+     "en": "Functions, Tools and Agents with LangChain:\nhttps://www.deeplearning.ai/short-courses/functions-tools-agents-langchain/",
+     "ja": "LangChainでの関数、ツール、エージェント：\nhttps://www.deeplearning.ai/short-courses/functions-tools-agents-langchain/",
+     "notes": [
+      "LangChain … AIアプリを作るためのフレームワーク（開発用の枠組み）"
+     ]
+    },
+    {
+     "en": "Course videos are available for free, but interactive labs, assessments, and certificates require Pro membership.",
+     "ja": "講座の動画は無料で見られるけど、インタラクティブなラボ、評価テスト、修了証にはProメンバーシップが必要。",
+     "notes": [
+      "assessments … 評価、テスト",
+      "require … 〜を必要とする"
+     ]
+    },
+    {
+     "en": "5. Anthropic — Prompt Engineering",
+     "ja": "5. Anthropic — プロンプトエンジニアリング",
+     "notes": []
+    },
+    {
+     "en": "Official prompting best practices:\nhttps://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+     "ja": "公式のプロンプト作成ベストプラクティス：\nhttps://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+     "notes": [
+      "best practices … 最善のやり方、ベストプラクティス"
+     ]
+    },
+    {
+     "en": "Interactive prompt engineering tutorial:\nhttps://github.com/anthropics/prompt-eng-interactive-tutorial",
+     "ja": "インタラクティブなプロンプトエンジニアリングのチュートリアル：\nhttps://github.com/anthropics/prompt-eng-interactive-tutorial",
+     "notes": []
+    },
+    {
+     "en": "Free documentation and exercises. Much of the material is transferable to other model families.",
+     "ja": "ドキュメントと練習問題は無料。内容の多くは、ほかのモデルにも応用できる。",
+     "notes": [
+      "transferable … 応用がきく、他に転用できる",
+      "model families … モデルのシリーズ（GPT系、Claude系など）"
+     ]
+    },
+    {
+     "en": "6. Harvard — CS50's Introduction to Artificial Intelligence with Python",
+     "ja": "6. ハーバード — CS50のPythonで学ぶ人工知能入門",
+     "notes": [
+      "CS50 … ハーバード大学の有名なコンピュータサイエンス入門講座シリーズ"
+     ]
+    },
+    {
+     "en": "Direct Harvard course website:\nhttps://cs50.harvard.edu/ai/",
+     "ja": "ハーバード公式のコースサイト：\nhttps://cs50.harvard.edu/ai/",
+     "notes": []
+    },
+    {
+     "en": "edX course:\nhttps://www.edx.org/learn/artificial-intelligence/harvard-university-cs50-s-introduction-to-artificial-intelligence-with-python",
+     "ja": "edXのコース：\nhttps://www.edx.org/learn/artificial-intelligence/harvard-university-cs50-s-introduction-to-artificial-intelligence-with-python",
+     "notes": [
+      "edX … 大学の講座をオンラインで提供するプラットフォーム"
+     ]
+    },
+    {
+     "en": "Free certificate requirements:\nhttps://cs50.harvard.edu/ai/certificate/",
+     "ja": "無料の修了証の条件：\nhttps://cs50.harvard.edu/ai/certificate/",
+     "notes": [
+      "certificate requirements … 修了証の取得条件"
+     ]
+    },
+    {
+     "en": "Harvard offers a free CS50 certificate if you score at least 70% on every required project. You do not need to purchase the verified edX certificate.",
+     "ja": "ハーバードは、必須の課題すべてで70％以上を取れば、CS50の修了証を無料で出してくれる。edXの有料の認定証を買う必要はない。",
+     "notes": [
+      "score at least 70% … 少なくとも70％を取る",
+      "verified … 本人確認つきの（有料の）"
+     ]
+    },
+    {
+     "en": "ADDITIONAL RESOURCES WORTH MENTIONING",
+     "ja": "そのほかに紹介しておきたいリソース",
+     "notes": [
+      "worth mentioning … 触れる価値がある"
+     ]
+    },
+    {
+     "en": "These are particularly useful for people interested in building AI systems rather than simply consuming AI services.",
+     "ja": "これらは、AIサービスを使うだけじゃなくて、AIシステムを作ることに興味がある人にとくに役立つよ。",
+     "notes": [
+      "rather than simply consuming … ただ消費するのではなく"
+     ]
+    },
+    {
+     "en": "• Hugging Face — LLM Course",
+     "ja": "• Hugging Face — LLMコース",
+     "notes": [
+      "Hugging Face … AIモデルやツールを共有する有名なプラットフォーム"
+     ]
+    },
+    {
+     "en": "https://huggingface.co/learn/llm-course",
+     "ja": "https://huggingface.co/learn/llm-course",
+     "notes": []
+    },
+    {
+     "en": "Transformers, tokenization, fine-tuning, and working with open models.",
+     "ja": "トランスフォーマー、トークン化、ファインチューニング、オープンモデルの扱い方。",
+     "notes": [
+      "transformers … 現在の主流のAIモデルの基本構造",
+      "tokenization … 文章をAIが扱う細かい単位に分けること",
+      "open models … 公開されているAIモデル"
+     ]
+    },
+    {
+     "en": "• Hugging Face — Agents Course",
+     "ja": "• Hugging Face — エージェントコース",
+     "notes": []
+    },
+    {
+     "en": "https://huggingface.co/learn/agents-course",
+     "ja": "https://huggingface.co/learn/agents-course",
+     "notes": []
+    },
+    {
+     "en": "Agent architecture, reasoning, and tool use.",
+     "ja": "エージェントの設計、推論、ツールの使い方。",
+     "notes": [
+      "tool use … AIが外部ツールを使うこと"
+     ]
+    },
+    {
+     "en": "• Hugging Face — MCP Course",
+     "ja": "• Hugging Face — MCPコース",
+     "notes": []
+    },
+    {
+     "en": "https://huggingface.co/learn/mcp-course",
+     "ja": "https://huggingface.co/learn/mcp-course",
+     "notes": []
+    },
+    {
+     "en": "Model Context Protocol and connecting models to external tools and resources.",
+     "ja": "モデル・コンテキスト・プロトコル（MCP）と、モデルを外部のツールや情報源につなぐ方法。",
+     "notes": [
+      "Model Context Protocol (MCP) … AIを外部ツールにつなぐための共通規格"
+     ]
+    },
+    {
+     "en": "• fast.ai — Practical Deep Learning",
+     "ja": "• fast.ai — 実践ディープラーニング",
+     "notes": []
+    },
+    {
+     "en": "https://course.fast.ai/",
+     "ja": "https://course.fast.ai/",
+     "notes": []
+    },
+    {
+     "en": "Hands-on deep learning with an emphasis on practical implementation.",
+     "ja": "実際に手を動かして学ぶディープラーニング。実践を重視してる。",
+     "notes": [
+      "hands-on … 実際に手を動かす",
+      "with an emphasis on 〜 … 〜に重点を置いて"
+     ]
+    },
+    {
+     "en": "• Full Stack Deep Learning",
+     "ja": "• Full Stack Deep Learning",
+     "notes": []
+    },
+    {
+     "en": "https://fullstackdeeplearning.com/",
+     "ja": "https://fullstackdeeplearning.com/",
+     "notes": []
+    },
+    {
+     "en": "Building, evaluating, deploying, and maintaining production AI systems.",
+     "ja": "実運用のAIシステムを作り、評価し、デプロイして、保守する方法。",
+     "notes": [
+      "deploying … デプロイ、実際に使える状態にして公開すること",
+      "production … 本番環境、実運用"
+     ]
+    },
+    {
+     "en": "• MIT — Introduction to Deep Learning",
+     "ja": "• MIT — ディープラーニング入門",
+     "notes": []
+    },
+    {
+     "en": "https://introtodeeplearning.com/",
+     "ja": "https://introtodeeplearning.com/",
+     "notes": []
+    },
+    {
+     "en": "Neural network fundamentals and modern deep learning architectures.",
+     "ja": "ニューラルネットワークの基礎と、現代のディープラーニングのアーキテクチャ。",
+     "notes": [
+      "neural network … ニューラルネットワーク（脳の神経細胞を模した仕組み）",
+      "architectures … 設計、構造"
+     ]
+    },
+    {
+     "en": "• Andrej Karpathy — Neural Networks: Zero to Hero",
+     "ja": "• アンドレイ・カルパシー — ニューラルネットワーク：ゼロからヒーローへ",
+     "notes": [
+      "Andrej Karpathy … AI研究者・教育者。元OpenAI、元Tesla。講義動画で有名",
+      "Zero to Hero … 「ゼロからヒーローへ」。初心者から達人になるという意味の決まり文句"
+     ]
+    },
+    {
+     "en": "https://karpathy.ai/zero-to-hero.html",
+     "ja": "https://karpathy.ai/zero-to-hero.html",
+     "notes": []
+    },
+    {
+     "en": "Building neural networks and language models from scratch.",
+     "ja": "ニューラルネットワークと言語モデルをゼロから作る。",
+     "notes": [
+      "from scratch … ゼロから"
+     ]
+    },
+    {
+     "en": "• Microsoft — Generative AI for Beginners",
+     "ja": "• Microsoft — 初心者向け生成AI",
+     "notes": []
+    },
+    {
+     "en": "https://github.com/microsoft/generative-ai-for-beginners",
+     "ja": "https://github.com/microsoft/generative-ai-for-beginners",
+     "notes": []
+    },
+    {
+     "en": "Practical generative AI development with lessons and code examples.",
+     "ja": "実践的な生成AI開発。レッスンとコード例つき。",
+     "notes": [
+      "code examples … コードの例"
+     ]
+    },
+    {
+     "en": "• Microsoft — AI Agents for Beginners",
+     "ja": "• Microsoft — 初心者向けAIエージェント",
+     "notes": []
+    },
+    {
+     "en": "https://github.com/microsoft/ai-agents-for-beginners",
+     "ja": "https://github.com/microsoft/ai-agents-for-beginners",
+     "notes": []
+    },
+    {
+     "en": "Agentic architectures, design patterns, and implementation.",
+     "ja": "エージェント型のアーキテクチャ、設計パターン、実装。",
+     "notes": [
+      "agentic … エージェント的な（AIが自分で判断して動く）",
+      "design patterns … 設計パターン（よくある設計の型）"
+     ]
+    },
+    {
+     "en": "• OpenAI Cookbook",
+     "ja": "• OpenAI Cookbook",
+     "notes": [
+      "cookbook … 料理本。転じて、すぐ使えるレシピ集のような実用的な手引き書"
+     ]
+    },
+    {
+     "en": "https://cookbook.openai.com/",
+     "ja": "https://cookbook.openai.com/",
+     "notes": []
+    },
+    {
+     "en": "Practical implementation examples and techniques.",
+     "ja": "実践的な実装例とテクニック。",
+     "notes": [
+      "techniques … 技術、やり方"
+     ]
+    },
+    {
+     "en": "• Made With ML",
+     "ja": "• Made With ML",
+     "notes": []
+    },
+    {
+     "en": "https://madewithml.com/",
+     "ja": "https://madewithml.com/",
+     "notes": []
+    },
+    {
+     "en": "Machine learning engineering, testing, reproducibility, and deployment.",
+     "ja": "機械学習エンジニアリング、テスト、再現性、デプロイ。",
+     "notes": [
+      "reproducibility … 再現性（同じ結果をもう一度出せること）"
+     ]
+    },
+    {
+     "en": "• Stanford CS336 — Language Modeling from Scratch",
+     "ja": "• スタンフォード CS336 — 言語モデルをゼロから作る",
+     "notes": [
+      "CS336 … スタンフォード大学の講座番号"
+     ]
+    },
+    {
+     "en": "https://stanford-cs336.github.io/spring2025/",
+     "ja": "https://stanford-cs336.github.io/spring2025/",
+     "notes": []
+    },
+    {
+     "en": "A substantially more technical exploration of language models, including architecture, training, data preparation, and optimization.",
+     "ja": "言語モデルをかなり技術的に掘り下げる内容。アーキテクチャ、訓練、データの準備、最適化まで。",
+     "notes": [
+      "substantially more technical … ずっと技術的に高度な",
+      "optimization … 最適化"
+     ]
+    },
+    {
+     "en": "A distinction worth making: free educational content, free hands-on exercises, free certificates of completion, and free professional certifications are four different things.",
+     "ja": "ひとつ区別しておく価値があるよ。無料の教育コンテンツ、無料のハンズオン演習、無料の修了証、無料のプロ認定は、4つの別物だ。",
+     "notes": [
+      "a distinction worth making … 区別しておく価値のあること",
+      "certificates of completion … 修了証"
+     ]
+    },
+    {
+     "en": "Some of these resources may charge for certificates, hosted compute, API usage, or interactive labs while making the educational material freely available.",
+     "ja": "これらのうちいくつかは、教材そのものは無料で公開しつつ、修了証や計算資源、API利用、インタラクティブなラボには料金がかかるかもしれない。",
+     "notes": [
+      "hosted compute … 提供される計算環境",
+      "API usage … APIの利用（プログラムからサービスを使うこと）",
+      "charge for 〜 … 〜に料金を請求する"
+     ]
+    },
+    {
+     "en": "The additional resources are established offerings, but their individual URLs and current access conditions have not all been independently revalidated.",
+     "ja": "追加で挙げたリソースはどれも定評のあるものだけど、個々のURLと現在の利用条件は、すべてを独立に確認し直したわけじゃない。",
+     "notes": [
+      "established … 定評のある、確立した",
+      "revalidated … 再確認された",
+      "independently … 独立して、個別に"
+     ]
+    },
+    {
+     "en": "And, yes, AI was used in this comment.",
+     "ja": "それと、そう、このコメントにはAIを使ったよ。",
+     "notes": [
+      "and, yes, … それと、そう、〜（自分で先回りして認める言い方）"
+     ]
+    },
+    {
+     "en": "EDIT (by a human): To all of y'all throwing thanks my way, you're very welcome and, to quote Keanu Reeves, \"YOU'RE BREATHTAKING!\"",
+     "ja": "追記（人間が書いてる）：感謝してくれてるみんな、どういたしまして。キアヌ・リーブスの言葉を借りるなら、「君たちは最高に素晴らしい！」",
+     "notes": [
+      "EDIT … 追記（Redditで投稿後に書き足すときの表記）",
+      "y'all … you all の短縮形（みんな）",
+      "you're very welcome … どういたしまして",
+      "to quote Keanu Reeves, \"YOU'RE BREATHTAKING!\" … キアヌ・リーブスが2019年のゲーム発表イベントで観客に言った有名なセリフ。ネットミームになった",
+      "breathtaking … 息をのむほど素晴らしい"
+     ]
+    },
+    {
+     "en": "I genuinely appreciate the appreciation, the updoots, and the awards.",
+     "ja": "感謝の気持ちも、アップボートも、アワードも、本当にありがたいよ。",
+     "notes": [
+      "updoots … upvotes（賛成票）をふざけて言ったスラング",
+      "awards … Redditで投稿に贈る有料の賞"
+     ]
+    },
+    {
+     "en": "If you want to copy this list, share it around, change it, print it, wad it up, soak it in lighter fluid, or use it to roll a big ol' doobie: please do. No need to reference me.",
+     "ja": "このリストをコピーするも、広めるも、変えるも、印刷するも、くしゃくしゃに丸めるも、ライター用オイルに浸すも、巨大なジョイントを巻くのに使うも、好きにしてくれ。僕の名前を出す必要もない。",
+     "notes": [
+      "wad it up … くしゃくしゃに丸める",
+      "soak it in lighter fluid … ライター用オイルに浸す（燃やすことを示すジョーク）",
+      "roll a big ol' doobie … 大きなマリファナ巻きたばこを巻く（doobie = マリファナのジョイント。ol' = old の口語でくだけた強調）"
+     ]
+    },
+    {
+     "en": "There is no secret knowledge here, and I'm not claiming ownership of any of it.",
+     "ja": "ここに秘密の知識なんてない。それに、どれも自分のものだなんて主張するつもりもない。",
+     "notes": [
+      "claim ownership of 〜 … 〜の所有権を主張する"
+     ]
+    },
+    {
+     "en": "If it's helpful to somebody, that gives me the warm'n'fuzzies.",
+     "ja": "誰かの役に立てたなら、それだけで心がほっこりするよ。",
+     "notes": [
+      "warm'n'fuzzies … ほっこりした温かい気持ち（warm and fuzzy feelings の口語）"
+     ]
+    }
+   ]
+  }
+ },
+ "published": "2026-12-27T09:51:21+00:00"
+}
