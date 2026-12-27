@@ -1,0 +1,895 @@
+{
+ "id": "1yt0i22",
+ "subreddit": "ThinkingDeeplyAI",
+ "title": "The guy who built Claude Code just shared 12 tips for 2027. Most of us are still using it the old way.",
+ "selftext": "TLDR: Boris Cherny, the guy who built Claude Code, shared 12 tips for 2027. The theme running through all of them: stop handing Claude steps and start handing it whole jobs, then give it a way to prove the work is right. If you only do two, do #4 and #6.\n\nBoris is doing some interesting things. Big jobs, running in the cloud, with Claude checking and reviewing its own output. Here's the full list.\n\n1. Do most of your work in Projects\n\nGive a project one big job. Claude hands the pieces to helper Claudes itself.\n\nRun a few projects at a time. Each one comes back to you only when it needs help.\n\nTo try it: Claude desktop app > Code tab > create a project.\n\n2. Run everything in the cloud\n\nCloud is Claude's own computer (to work even when your laptop is closed).\n\nIt takes a bit of setup once. After that, there is nothing to keep open or clean up.\n\nKeep local sessions for jobs that live on your computer, like cleaning up your hard drive.\n\n3. Use Auto mode for everything\n\nA second Claude decides if each action is allowed, so you stop clicking yes, yes, yes.\n\nIt is included in every plan, and it gets smarter the more you use it.\n\nIf it blocks something it shouldn't, type /permissions and allow it this time or every time.\n\n4. Give Claude a way to check its work\n\nBefore it starts, tell Claude how to test the result from start to finish.\n\nLet it click around like a person would. The Chrome extension does this for websites.\n\nWrite the checking steps once & save them as a skill called \"verify\".\n\nFor example: \"when you're done, open the file & check every number from the source.\"\n\n5. Put the weekly chores on a schedule\n\nA routine is Claude doing a job on a schedule, without you checking in.\n\nPick the upkeep nobody wants: clearing out what's dead, keeping docs up to date.\n\nTo start one, just ask. You don't need the perfect prompt.\n\n6. Say what you want, not how to do it\n\nPrompt like you'd brief a coworker: result, where the data is, how thorough to be.\n\nHis good prompt is four short sentences. It ends with \"be exhaustive. do it weekly.\"\n\nDrop the steps & \"show me so I can confirm\" checkpoints. Older models needed them.\n\nFor example: \"find every unpaid invoice from this year. use the finance folder. be exhaustive. do it weekly.\"\n\n7. Connect the apps you work in\n\nWhen it makes the wrong call, ask: what would it have needed to see to do this better?\n\nThen connect that app. His include Slack, Google Docs and his company's data.\n\nConnect them once so they are there in every session. Claude should see what you see.\n\n8. Write your principles down\n\nKeep three docs: how the end goal should work, how it should look, and what you care about for security.\n\nWithout them, Claude builds the way it assumes things should work, not your way.\n\nSpell out which risks matter to you. Otherwise Claude assumes the worst and gets overly cautious.\n\nShare the same docs with your team, so people and Claude follow one set of principles.\n\n9. Let Claude review the work\n\nAt Anthropic, Claude does most of the reviews, the fix-ups after them, and the approvals.\n\nThe surprise for him: quality went up, because Claude's reviews are more thorough than a person's.\n\nChoose the effort. Low is cheap and fast.\n\n10. Give Claude a number to hit\n\nGive it a target, tell it to keep iterating and testing until it actually gets there with the final results.\n\nEg: a page that loads in under 500ms (pretty fast)\n\n11. Ask for a video or an interactive page\n\nWhen something is new or complex, ask Claude to explain it visually first.\n\nThen ask follow-up questions: the tradeoffs, the key decisions, how the main parts fit together.\n\nAttach the explainer when you share the work with coworkers.\n\n12. Ask for things you think are too hard\n\nClaude got way smarter than before and it will keep getting smarter than what it is today.\n\nBe more delusional with your prompts. Push and test its limit. Be ambitious with the kind of tasks you want it to do.\n\nInstead of a small part, have it design & build the whole thing, and check with you on key decisions.\n\nI use Wispr flow to get in the flow state of me being delusional while prompting. It helps me not (over)think while typing. i just press shift on my keyboard, using my voice.\n\nWhere I'd start\n\nDon't try all 12 this week. Take one job you already do every Friday. Write it as a four-sentence prompt (#6), add one line on how to check the result (#4), and once it's right twice in a row, put it on a schedule (#5).\n\nI think #4 is the one that makes the rest safe. Auto mode, cloud runs and routines all mean you're watching less. If Claude can't check its own work, you've just automated making mistakes faster.\n\nFAQ\n\nIsn't Auto mode for everything risky?\nIt can be. A second Claude checking each action is a filter, not a guarantee. I'd keep a human on anything you can't undo: production deploys, deleting data, sending money.\n\nDo I need to be a developer for this?\nNo. The invoice prompt in #6 has nothing to do with code. Weekly reports, file cleanup and research all fit the same pattern.\n\nWon't this burn through my usage?\nBigger jobs and scheduled runs do use more. Start with one project and one routine, use low effort for reviews, and see what your week looks like before adding more.\n\nWhich of the 12 are you already doing, and which one do you think is wrong?",
+ "author": "Beginning-Willow-801",
+ "score": 2637,
+ "num_comments": 205,
+ "created_utc": 1798163688,
+ "image": "https://i.redd.it/y9q0i68h3m9i1.png",
+ "over_18": false,
+ "media": [
+  {
+   "type": "image",
+   "url": "https://i.redd.it/y9q0i68h3m9i1.png",
+   "ocr": "12 Claude Code tips for 2027\nFrom Boris Cherny, the creator of Claude Code\n\n1\nDo most of your work in Projects\nGive a project one big job. Claude hands the pieces to helper Claudes itself.\n\n2\nRun everything in the cloud\nCloud is Claude's own computer (to work even when your laptop is closed).\n\n3\nUse Auto mode for everything\nA second Claude decides if each action is allowed, so you stop clicking yes, yes, yes.\n\n4\nGive Claude a way to check its work\nBefore it starts, tell Claude how to test the result from start to finish.\n\n5\nPut the weekly chores on a schedule\nA routine is Claude doing a job on a schedule, without you checking in.\n\n6\nSay what you want, not how to do it\nPrompt like you'd brief a coworker: result, where the data is, how thorough to be.\n\n7\nConnect the apps you work in\nConnect them once so they are there in every session. Claude should see what you see.\n\n8\nWrite your principles down\nWithout them, Claude builds the way it assumes things should work, not your way.\n\n9\nLet Claude review the work\nQuality went up, because Claude's reviews are more thorough than a person's.\n\n10\nGive Claude a number to hit\nEg: a page that loads in under 500ms (pretty fast)\n\n11\nAsk for a video or an interactive page\nWhen something is new or complex, ask Claude to explain it visually first.\n\n12\nAsk for things you think are too hard\nBe more delusional with your prompts. Push and test its limit."
+  }
+ ],
+ "video": false,
+ "link": "",
+ "permalink": "https://www.reddit.com/r/ThinkingDeeplyAI/comments/1yt0i22/",
+ "comments": [
+  {
+   "id": "19umvhiz9m8u9",
+   "author": "Relative_Cattle_8884",
+   "score": 29,
+   "is_op": false,
+   "body": "You can just wait for another month and everything will be different again",
+   "replies": [
+    {
+     "id": "19unsvs97ylad",
+     "author": "No-Competition4788",
+     "score": 5,
+     "is_op": false,
+     "body": "Upload that screenshot into your Claude and ask where can I improve. Rinse and repeat"
+    }
+   ]
+  },
+  {
+   "id": "19umylf2mqo90",
+   "author": "dendrobates___",
+   "score": 8,
+   "is_op": false,
+   "body": "The world is going to be such a mess of random artefacts, unmaintained codebases (https://www.reddit.com/search/?q=unmaintained+codebases+AI&cId=e582e8da-0965-45ce-869a-3ebaaa9ffb9e&iId=c98d9222-a909-46c6-ab0f-3520c8f8298e), generated content (https://www.reddit.com/search/?q=AI+generated+content+issues&cId=1dad2041-70d8-440a-8277-c89998428728&iId=5fa73cd5-5239-4c5f-b4ce-1969d54cfc4b) and random agents messing up production systems (https://www.reddit.com/search/?q=AI+production+systems+risks&cId=077a53b3-52af-4cbc-9d15-6db5a51219f9&iId=aa7ce75c-0254-4193-a4b1-44e018c36c00). I'm sure Claude van catch quite a few mistakes, but there's absolutely no governance (https://www.reddit.com/search/?q=AI+governance+companies&cId=5ef972df-0a9f-4df8-b44c-f58d7be231d4&iId=6e515670-51ab-4ae7-aaf1-3829595b1199) in most companies on any of this, and most people have no clue how to define, maintain and manage a project properly.",
+   "replies": []
+  },
+  {
+   "id": "19umux79cegjp",
+   "author": "wiser1802",
+   "score": 5,
+   "is_op": false,
+   "body": "Point 2 - how to run everything in the cloud?",
+   "replies": []
+  },
+  {
+   "id": "19unflvn5ttfm",
+   "author": "iFarmGolems",
+   "score": 5,
+   "is_op": false,
+   "body": "He has unlimited tokens to spend, keep that in mind.",
+   "replies": []
+  },
+  {
+   "id": "19un2lqiml54y",
+   "author": "anhtuanle84",
+   "score": 3,
+   "is_op": false,
+   "body": "Sounds like giving it access to lots of private data unintended or not",
+   "replies": []
+  },
+  {
+   "id": "19undxszbmerl",
+   "author": "Careful_Vanilla_2747",
+   "score": 2,
+   "is_op": false,
+   "body": "No single \"the guy\" built something like Claude Code, I'm sure he was part of a team - perhaps the head of the team, but just a part.",
+   "replies": []
+  },
+  {
+   "id": "19unl43iwbvb5",
+   "author": "lucas1853",
+   "score": 2,
+   "is_op": false,
+   "body": "Do most of your work in Projects\n\nNo thank you...\n\n2. Run everything in [Anthropic's] cloud\n\nYeah of course Anthropic employees would love if you did this LOL.",
+   "replies": []
+  },
+  {
+   "id": "19uno5x0ddrur",
+   "author": "Perfect-Bot-381",
+   "score": 2,
+   "is_op": false,
+   "body": "He doesn't pay for his own Claude usage.",
+   "replies": []
+  },
+  {
+   "id": "19uq2jrpazw3p",
+   "author": "mckekwjdnckksncndj",
+   "score": 2,
+   "is_op": false,
+   "body": "Ja, er scheint Interesse daran zu haben, dass Kontrolle und Einfluss abgegeben werden und Verbesserungen so querfinanziert und „geschenkt“ werden, damit anhand dieser Daten später alle profitieren (und ganz vorn ANT). Solange das Projekt nichts mit Geld zu tun hat und euch Kontrollverlust bei Daten, Ausführung und Kosten egal ist, und man auf Bevormundung steht, kann man das so spielen. Bei Lex meinte er sinngemäß ja auch, dass er gern Claude Code einstellen würde (warum wohl)… Nein, danke: Ich gebe meine Kontrolle nicht freiwillig für eine Abhängigkeit ab, aus der am Ende nur teurere Abos werden und jegliche reale Wertschöpfung mit Erschaffung zeitgleich verpufft… #DECLAUDE (nach 2 Jahren)",
+   "replies": []
+  },
+  {
+   "id": "19umuk479qjpc",
+   "author": "NachosforDachos",
+   "score": 1,
+   "is_op": false,
+   "body": "Yeah I’m not so sure on step 6 in production workflows",
+   "replies": []
+  }
+ ],
+ "ja": {
+  "title": "Claude Codeを作った人が語る「2027年に向けた12のコツ」、俺たちのほとんどはまだ古い使い方のままだった",
+  "context": "Boris Chernyは、Anthropicのコーディング用AIツール「Claude Code」の生みの親として知られる人物。Redditの「Claude Code」界隈では、彼の発信がよく話題になる。",
+  "tags": [
+   "テック",
+   "仕事"
+  ],
+  "body": "要約: Claude Codeを作ったBoris Chernyが、2027年に向けた12のコツを共有した。全体を貫くテーマはこれだ。Claudeに「手順」を渡すのをやめて「仕事まるごと」を渡そう。そして、その仕事が正しいと証明する手段も持たせよう。\n\n2つだけやるなら、#4と#6をやってほしい。\n\nBorisは面白いことをやっている。大きな仕事をクラウドで走らせて、Claudeに自分の出力をチェックさせ、レビューさせているんだ。\n\n以下が全リストだ。\n\n1. 作業の大半を「Projects」でやる\n\n1つのプロジェクトに、大きな仕事を1つ与える。Claudeが自分で、その細かい部分を助っ人のClaudeたちに割り振ってくれる。\n\n同時に数個のプロジェクトを回そう。どれも、助けが必要になったときだけ君のところに戻ってくる。\n\n試すなら: Claudeのデスクトップアプリ > Codeタブ > プロジェクトを作る。\n\n2. 何でもクラウドで動かす\n\nクラウドとはClaude自身のコンピューターのこと（君のノートPCを閉じていても動く）。\n\n最初に一度だけ少し設定が要る。その後は、開きっぱなしにしておくものも、後片付けも要らない。\n\nローカルのセッションは、ハードドライブの整理のような「自分のコンピューター上にある仕事」のためにとっておこう。\n\n3. 何でもAutoモードで\n\n2つ目のClaudeが、各アクションを許可していいか判断してくれる。だから「はい、はい、はい」とクリックし続けなくてよくなる。\n\nどのプランにも含まれていて、使うほど賢くなる。\n\n本来ブロックしてはいけないものを止められたら、/permissionsと入力して、今回だけ許可するか、毎回許可するかを選ぼう。\n\n4. Claudeに、自分の仕事を確認する方法を与える\n\n始める前に、最初から最後まで結果をどうテストするかをClaudeに伝えておく。\n\n人間がやるように、あちこちクリックして試させよう。ウェブサイトなら、Chrome拡張機能がそれをやってくれる。\n\n確認の手順は一度だけ書いて、「verify」というスキルとして保存しておく。\n\n例: 「終わったら、ファイルを開いて、すべての数字を元データと照らし合わせて確認して」\n\n5. 毎週の雑用をスケジュールに載せる\n\nルーティンとは、Claudeが君の確認なしに、スケジュールどおりに仕事をこなすことだ。\n\n誰もやりたがらない保守作業を選ぼう。使われなくなったものの掃除や、ドキュメントを最新に保つことなんかだ。\n\n始め方は、頼むだけでいい。完璧なプロンプトは要らない。\n\n6. やり方ではなく、やってほしいことを言う\n\n同僚に依頼するようにプロンプトを書こう。結果、データの場所、どこまで徹底してほしいか、だ。\n\n彼のいいプロンプトは、短い4文でできている。最後は「be exhaustive. do it weekly.（漏れなくやること。毎週やること）」で終わる。\n\n手順の指示や、「確認できるように見せて」というチェックポイントは削ろう。古いモデルには必要だったけどね。\n\n例: 「今年の未払いの請求書を全部見つけて。financeフォルダを使うこと。漏れなくやること。毎週やること」\n\n7. 仕事で使っているアプリをつなぐ\n\nClaudeが間違った判断をしたら、こう自問しよう。「これをもっとうまくやるには、何を見る必要があっただろう？」\n\nそうしたら、そのアプリをつなぐ。彼の場合はSlackやGoogleドキュメント、会社のデータなどだ。\n\n一度つなげば、どのセッションでも使える状態になる。Claudeは、君が見ているものを見られるべきなんだ。\n\n8. 自分の原則を書き出す\n\n3つのドキュメントを持っておこう。最終的な目標がどう機能すべきか、どう見えるべきか、セキュリティで何を重視するか、だ。\n\nそれがないと、Claudeは君のやり方ではなく、Claude自身が「こうあるべき」と思い込んだやり方で作ってしまう。\n\nどのリスクが自分にとって重要かをはっきり書いておこう。そうしないと、Claudeは最悪の場合を想定して、慎重になりすぎる。\n\n同じドキュメントをチームにも共有して、人もClaudeも同じ原則に従うようにしよう。\n\n9. レビューはClaudeにやらせる\n\nAnthropicでは、レビューの大半も、その後の修正も、承認も、Claudeがやっている。\n\n彼にとって意外だったのは、品質が上がったことだ。Claudeのレビューは、人間のものより徹底しているからだという。\n\n努力量（effort）は選べる。lowなら安くて速い。\n\n10. Claudeに、達成すべき数字を与える\n\n目標を与えて、最終結果で実際にそこに届くまで、反復してテストし続けるように伝える。\n\n例: 500ms未満で読み込まれるページ（かなり速い）\n\n11. 動画やインタラクティブなページを頼む\n\n新しいことや複雑なことは、まずClaudeに視覚的に説明してもらおう。\n\nそのあとで、追加の質問をする。トレードオフ、重要な決定事項、主要な部分がどうかみ合っているか、などだ。\n\n同僚に仕事を共有するときは、その解説も添えておこう。\n\n12. 難しすぎると思うことを頼む\n\nClaudeは以前よりずっと賢くなったし、今日の姿よりこれからもっと賢くなっていく。\n\nプロンプトでは、もっと「妄想的」になろう。限界まで押して試してみる。\n\nやらせたい仕事の規模は、野心的にいこう。\n\n一部分だけやらせるのではなく、全体を設計して作らせる。そして、重要な決定のところだけ君に確認させるんだ。\n\n僕は妄想プロンプトのフロー状態に入るために、Wispr Flowを使っている。入力中にあれこれ（考えすぎて）悩まずに済むんだ。キーボードのShiftキーを押して、声で入力しているよ。\n\n僕ならここから始める\n\n今週中に12個全部を試そうとしないで。毎週金曜にもうやっている仕事を1つ選ぼう。\n\nそれを4文のプロンプト（#6）にして、結果を確認する方法を1行足し（#4）、2回続けて正しくできたら、スケジュールに載せる（#5）。\n\n#4が、残りを安全にしてくれるものだと思う。Autoモードもクラウド実行もルーティンも、全部「自分が見る量が減る」ということだからね。\n\nClaudeが自分の仕事をチェックできないなら、君はミスをもっと速く自動化しただけになる。\n\nFAQ\n\nAutoモードって、何でもやらせるのは危険じゃない？\n危険なこともある。2つ目のClaudeが各アクションをチェックするのは「フィルター」であって、「保証」ではない。\n\n取り消せないものには、人間を残しておくだろうね。本番環境へのデプロイ、データの削除、送金などだ。\n\n開発者じゃなくても使える？\n使える。#6の請求書のプロンプトは、コードとは何の関係もない。\n\n週次レポート、ファイル整理、リサーチも、同じパターンに当てはまる。\n\n使用量を食いつぶさない？\n大きな仕事や定期実行は、確かにより多く使う。\n\nまずプロジェクト1つとルーティン1つから始めて、レビューにはlowの努力設定を使って、1週間がどうなるか見てから増やすといい。\n\n12個のうち、すでにやっているのはどれ？そして、間違っていると思うのはどれ？",
+  "comments": {
+   "19umvhiz9m8u9": "もう1か月待てば、また全部変わってるさ。",
+   "19unsvs97ylad": "そのスクリーンショットをClaudeにアップロードして、どこを改善できるか聞けばいい。あとはその繰り返しさ。",
+   "19umux79cegjp": "ポイント2について。「何でもクラウドで動かす」って、どうやるんだい？",
+   "19unflvn5ttfm": "彼はトークンを使い放題なんだぜ。そこは忘れないでくれよ。",
+   "19un2lqiml54y": "意図してであれ、そうでなくても、大量の個人データへのアクセスを与えることになりそうだね。",
+   "19undxszbmerl": "Claude Codeのようなものを「たった1人の男」が作ったわけじゃないだろ。彼はチームの一員だったはずだ。チームのリーダーだったかもしれないけど、あくまで一部だよ。",
+   "19unl43iwbvb5": "「作業の大半をProjectsでやる」\nいや、結構だ…\n\n2. 何でも[Anthropicの]クラウドで動かす\nそりゃAnthropicの社員は、みんなにそうしてほしいだろうさ（笑）",
+   "19uno5x0ddrur": "彼は自分でClaudeの利用料金を払ってないんだよ。",
+   "19umuk479qjpc": "うーん、本番のワークフローでステップ6はどうなんだろう。あまり自信がないな。",
+   "19umylf2mqo90": "世界は、ランダムな成果物や、メンテされないコードベース（URL）、生成されたコンテンツ（URL）、そして本番システムをめちゃくちゃにするランダムなエージェント（URL）だらけの、とんでもない混乱状態になるだろうね。\n\nClaudeがかなりのミスを見つけられるのは間違いないと思う。でも、これについてのガバナンス（URL）なんて、ほとんどの会社にはまったく存在しないんだ。それに、プロジェクトをきちんと定義して、維持して、管理する方法を分かっている人もほとんどいない。",
+   "19uq2jrpazw3p": "そうだね、彼は、コントロールや影響力を手放させたがっているように見える。そして改善は他の資金で補われて「贈り物」にされる。そのデータを元に、あとで全員が得をする仕組みさ（しかも一番得をするのはANT）。\n\nプロジェクトがお金と無関係で、データや実行やコストの管理を失ってもかまわなくて、さらに子供扱いされるのが好きな人なら、こういう使い方もできるだろう。\n\nLexのインタビューでも、彼はだいたいこんなことを言っていた。Claude Codeを採用したい、と。（なぜだろうね）…\n\nいや、結構だ。僕は自分のコントロールを、自発的に手放して依存関係に差し出したりしない。最後に残るのは高くなったサブスクだけだ。実際に何かを生み出す価値も、作り出すと同時に消えてしまう…。#DECLAUDE（2年使ってやめた）",
+   "img1": "2027年に向けたClaude Codeのコツ12選\nClaude Codeの作者、Boris Chernyより\n\n1\n作業の大半をProjectsでやる\n1つのプロジェクトに、大きな仕事を1つ与える。\n\nClaudeが自分で、細かい部分を助っ人のClaudeたちに割り振る。\n\n2\n何でもクラウドで動かす\nクラウドとはClaude自身のコンピューターのこと（ノートPCを閉じていても動く）。\n\n3\n何でもAutoモードで\n2つ目のClaudeが、各アクションを許可していいか判断する。だから「はい、はい、はい」とクリックしなくてよくなる。\n\n4\nClaudeに、自分の仕事を確認する方法を与える\n始める前に、最初から最後まで結果をどうテストするかをClaudeに伝える。\n\n5\n毎週の雑用をスケジュールに載せる\nルーティンとは、Claudeが君の確認なしに、スケジュールどおりに仕事をこなすことだ。\n\n6\nやり方ではなく、やってほしいことを言う\n同僚に依頼するようにプロンプトを書こう。結果、データの場所、どこまで徹底してほしいか、だ。\n\n7\n仕事で使っているアプリをつなぐ\n一度つなげば、どのセッションでも使える状態になる。\n\nClaudeは、君が見ているものを見られるべきなんだ。\n\n8\n自分の原則を書き出す\nそれがないと、Claudeは君のやり方ではなく、Claude自身が「こうあるべき」と思い込んだやり方で作ってしまう。\n\n9\nレビューはClaudeにやらせる\n品質が上がった。Claudeのレビューは、人間のものより徹底しているからだ。\n\n10\nClaudeに、達成すべき数字を与える\n例: 500ms未満で読み込まれるページ（かなり速い）\n\n11\n動画やインタラクティブなページを頼む\n新しいことや複雑なことは、まずClaudeに視覚的に説明してもらおう。\n\n12\n難しすぎると思うことを頼む\nプロンプトでは、もっと「妄想的」になろう。\n\n限界を押して試そう。"
+  },
+  "notes": {
+   "title": [
+    "the guy who built … 〜を作った人",
+    "Most of us are still using it the old way. … 俺たちのほとんどは、まだ古いやり方で使っている",
+    "tips for 2027 … 2027年に向けたコツ"
+   ],
+   "19umvhiz9m8u9": [
+    "You can just wait for … 〜を待てばいいだけ（just が皮肉っぽいニュアンスを足す）",
+    "everything will be different again … また全部違うものになる（AIツールの進化が速すぎることへの皮肉）"
+   ],
+   "19unsvs97ylad": [
+    "Upload that screenshot into your Claude … 上のコメントが貼ったスクリーンショット（12のコツの画像）をClaudeに読ませる、という冗談",
+    "Rinse and repeat … 洗って繰り返す。同じ手順を繰り返せば済む、という決まり文句（シャンプーの説明書きが元ネタ）"
+   ],
+   "19umux79cegjp": [
+    "Point 2 … 2番目のポイント",
+    "how to run ... ? … どうやって〜するのか"
+   ],
+   "19unflvn5ttfm": [
+    "unlimited tokens … 使い放題のトークン（トークン＝AIの利用量の単位）",
+    "keep that in mind … それを頭に入れておく"
+   ],
+   "19un2lqiml54y": [
+    "Sounds like … 〜のように聞こえる",
+    "unintended or not … 意図したかどうかにかかわらず"
+   ],
+   "19undxszbmerl": [
+    "No single \"the guy\" … 「あの1人」なんていない。タイトルの \"The guy who built\" へのツッコミ",
+    "I'm sure … きっと〜だと思う",
+    "perhaps … たぶん、もしかすると",
+    "just a part … ほんの一部"
+   ],
+   "19unl43iwbvb5": [
+    "No thank you... … 丁寧に断る言い方。ここでは皮肉",
+    "[Anthropic's] cloud … 括弧は書き手の補足。「結局はAnthropicのクラウドじゃないか」という指摘",
+    "would love if you did this … 君がそうしてくれたら大喜びだろう"
+   ],
+   "19uno5x0ddrur": [
+    "pay for … 〜の代金を払う",
+    "Claude usage … Claudeの利用料金"
+   ],
+   "19umuk479qjpc": [
+    "production workflows … 本番の業務フロー",
+    "I'm not so sure on … 〜にはあまり確信がない（控えめな否定の言い方）"
+   ]
+  },
+  "parts": {
+   "body": [
+    {
+     "en": "TLDR: Boris Cherny, the guy who built Claude Code, shared 12 tips for 2027. The theme running through all of them: stop handing Claude steps and start handing it whole jobs, then give it a way to prove the work is right.",
+     "ja": "要約: Claude Codeを作ったBoris Chernyが、2027年に向けた12のコツを共有した。全体を貫くテーマはこれだ。Claudeに「手順」を渡すのをやめて「仕事まるごと」を渡そう。そして、その仕事が正しいと証明する手段も持たせよう。",
+     "notes": [
+      "TLDR … Too Long; Didn't Read の略。「長いので要約すると」と冒頭に置く",
+      "the theme running through all of them … それらすべてに通っているテーマ（run through ＝ 〜を貫く）",
+      "hand A B … AにBを渡す",
+      "prove … 証明する、（結果が）正しいと示す"
+     ]
+    },
+    {
+     "en": "If you only do two, do #4 and #6.",
+     "ja": "2つだけやるなら、#4と#6をやってほしい。",
+     "notes": [
+      "If you only do two … たった2つしかやらないなら（仮定の言い方）"
+     ]
+    },
+    {
+     "en": "Boris is doing some interesting things. Big jobs, running in the cloud, with Claude checking and reviewing its own output.",
+     "ja": "Borisは面白いことをやっている。大きな仕事をクラウドで走らせて、Claudeに自分の出力をチェックさせ、レビューさせているんだ。",
+     "notes": [
+      "Big jobs, running in the cloud … 大きな仕事を、クラウドで動かしている（文の形ではなく、状況を並べた言い方）",
+      "output … ここではClaudeが出した成果物のこと"
+     ]
+    },
+    {
+     "en": "Here's the full list.",
+     "ja": "以下が全リストだ。",
+     "notes": [
+      "the full list … 完全なリスト、全リスト"
+     ]
+    },
+    {
+     "en": "1. Do most of your work in Projects",
+     "ja": "1. 作業の大半を「Projects」でやる",
+     "notes": [
+      "Projects … Claude Codeのデスクトップ版にある機能。複数の作業をまとめて管理する単位"
+     ]
+    },
+    {
+     "en": "Give a project one big job. Claude hands the pieces to helper Claudes itself.",
+     "ja": "1つのプロジェクトに、大きな仕事を1つ与える。Claudeが自分で、その細かい部分を助っ人のClaudeたちに割り振ってくれる。",
+     "notes": [
+      "hand the pieces to … 〜に（仕事の）一部を任せる",
+      "helper Claudes … 手伝い役のClaude（Claudeを複数のサブ担当として並べた言い方）"
+     ]
+    },
+    {
+     "en": "Run a few projects at a time. Each one comes back to you only when it needs help.",
+     "ja": "同時に数個のプロジェクトを回そう。どれも、助けが必要になったときだけ君のところに戻ってくる。",
+     "notes": [
+      "a few … いくつかの",
+      "come back to you … 君のところに戻ってくる（確認を求めに来る）"
+     ]
+    },
+    {
+     "en": "To try it: Claude desktop app > Code tab > create a project.",
+     "ja": "試すなら: Claudeのデスクトップアプリ > Codeタブ > プロジェクトを作る。",
+     "notes": [
+      "To try it: … 試すには：（手順の前置きによく使う）"
+     ]
+    },
+    {
+     "en": "2. Run everything in the cloud",
+     "ja": "2. 何でもクラウドで動かす",
+     "notes": [
+      "Run everything in the cloud … 全部をクラウドで実行する"
+     ]
+    },
+    {
+     "en": "Cloud is Claude's own computer (to work even when your laptop is closed).",
+     "ja": "クラウドとはClaude自身のコンピューターのこと（君のノートPCを閉じていても動く）。",
+     "notes": [
+      "to work even when your laptop is closed … ノートPCを閉じていても動くように"
+     ]
+    },
+    {
+     "en": "It takes a bit of setup once. After that, there is nothing to keep open or clean up.",
+     "ja": "最初に一度だけ少し設定が要る。その後は、開きっぱなしにしておくものも、後片付けも要らない。",
+     "notes": [
+      "a bit of setup … 少しの設定作業",
+      "clean up … 後片付けをする"
+     ]
+    },
+    {
+     "en": "Keep local sessions for jobs that live on your computer, like cleaning up your hard drive.",
+     "ja": "ローカルのセッションは、ハードドライブの整理のような「自分のコンピューター上にある仕事」のためにとっておこう。",
+     "notes": [
+      "Keep A for B … AをBのために取っておく",
+      "jobs that live on your computer … 自分のPCの中にある作業（liveは「存在する」の意味）"
+     ]
+    },
+    {
+     "en": "3. Use Auto mode for everything",
+     "ja": "3. 何でもAutoモードで",
+     "notes": [
+      "Auto mode … 許可の確認を自動化するモード"
+     ]
+    },
+    {
+     "en": "A second Claude decides if each action is allowed, so you stop clicking yes, yes, yes.",
+     "ja": "2つ目のClaudeが、各アクションを許可していいか判断してくれる。だから「はい、はい、はい」とクリックし続けなくてよくなる。",
+     "notes": [
+      "decide if each action is allowed … 各行動が許されるかを判断する",
+      "stop clicking yes, yes, yes … 「はい」を連打するのをやめる（うんざりした感じを出す繰り返し）"
+     ]
+    },
+    {
+     "en": "It is included in every plan, and it gets smarter the more you use it.",
+     "ja": "どのプランにも含まれていて、使うほど賢くなる。",
+     "notes": [
+      "It is included in every plan … どのプランにも含まれている",
+      "the more you use it … 使えば使うほど（the more ～, the more … の構文）"
+     ]
+    },
+    {
+     "en": "If it blocks something it shouldn't, type /permissions and allow it this time or every time.",
+     "ja": "本来ブロックしてはいけないものを止められたら、/permissionsと入力して、今回だけ許可するか、毎回許可するかを選ぼう。",
+     "notes": [
+      "block … ここでは「実行を止める」",
+      "this time or every time … 今回だけ、あるいは毎回"
+     ]
+    },
+    {
+     "en": "4. Give Claude a way to check its work",
+     "ja": "4. Claudeに、自分の仕事を確認する方法を与える",
+     "notes": [
+      "a way to check its work … 自分の成果物を確認する手段"
+     ]
+    },
+    {
+     "en": "Before it starts, tell Claude how to test the result from start to finish.",
+     "ja": "始める前に、最初から最後まで結果をどうテストするかをClaudeに伝えておく。",
+     "notes": [
+      "from start to finish … 最初から最後まで通して"
+     ]
+    },
+    {
+     "en": "Let it click around like a person would. The Chrome extension does this for websites.",
+     "ja": "人間がやるように、あちこちクリックして試させよう。ウェブサイトなら、Chrome拡張機能がそれをやってくれる。",
+     "notes": [
+      "click around … あちこちクリックして回る",
+      "like a person would … 人間がするように（would は「そうするはずの」というニュアンス）"
+     ]
+    },
+    {
+     "en": "Write the checking steps once & save them as a skill called \"verify\".",
+     "ja": "確認の手順は一度だけ書いて、「verify」というスキルとして保存しておく。",
+     "notes": [
+      "skill … Claude Codeの機能。繰り返し使う手順を名前を付けて保存したもの"
+     ]
+    },
+    {
+     "en": "For example: \"when you're done, open the file & check every number from the source.\"",
+     "ja": "例: 「終わったら、ファイルを開いて、すべての数字を元データと照らし合わせて確認して」",
+     "notes": [
+      "For example … 例えば",
+      "check every number from the source … 元データ（source）と全部の数字を突き合わせる"
+     ]
+    },
+    {
+     "en": "5. Put the weekly chores on a schedule",
+     "ja": "5. 毎週の雑用をスケジュールに載せる",
+     "notes": [
+      "chores … 雑用、日々の細かい仕事",
+      "put A on a schedule … Aをスケジュールに載せる、定期実行にする"
+     ]
+    },
+    {
+     "en": "A routine is Claude doing a job on a schedule, without you checking in.",
+     "ja": "ルーティンとは、Claudeが君の確認なしに、スケジュールどおりに仕事をこなすことだ。",
+     "notes": [
+      "routine … ここではClaude Codeの定期実行機能の名前",
+      "check in … 様子を見に来る、確認する"
+     ]
+    },
+    {
+     "en": "Pick the upkeep nobody wants: clearing out what's dead, keeping docs up to date.",
+     "ja": "誰もやりたがらない保守作業を選ぼう。使われなくなったものの掃除や、ドキュメントを最新に保つことなんかだ。",
+     "notes": [
+      "upkeep … 保守、維持管理",
+      "what's dead … 死んだもの＝使われなくなったもの",
+      "keep A up to date … Aを最新に保つ"
+     ]
+    },
+    {
+     "en": "To start one, just ask. You don't need the perfect prompt.",
+     "ja": "始め方は、頼むだけでいい。完璧なプロンプトは要らない。",
+     "notes": [
+      "just ask … ただ頼むだけ",
+      "You don't need ... … 〜は要らない"
+     ]
+    },
+    {
+     "en": "6. Say what you want, not how to do it",
+     "ja": "6. やり方ではなく、やってほしいことを言う",
+     "notes": [
+      "Say what you want, not how to do it … 欲しい結果を言え、手順は言うな"
+     ]
+    },
+    {
+     "en": "Prompt like you'd brief a coworker: result, where the data is, how thorough to be.",
+     "ja": "同僚に依頼するようにプロンプトを書こう。結果、データの場所、どこまで徹底してほしいか、だ。",
+     "notes": [
+      "brief a coworker … 同僚に（仕事の）概要を伝える",
+      "how thorough to be … どれだけ徹底的にやるか"
+     ]
+    },
+    {
+     "en": "His good prompt is four short sentences. It ends with \"be exhaustive. do it weekly.\"",
+     "ja": "彼のいいプロンプトは、短い4文でできている。最後は「be exhaustive. do it weekly.（漏れなくやること。毎週やること）」で終わる。",
+     "notes": [
+      "exhaustive … 網羅的な、漏れのない"
+     ]
+    },
+    {
+     "en": "Drop the steps & \"show me so I can confirm\" checkpoints. Older models needed them.",
+     "ja": "手順の指示や、「確認できるように見せて」というチェックポイントは削ろう。古いモデルには必要だったけどね。",
+     "notes": [
+      "Drop … ここでは「やめる、省く」",
+      "checkpoints … 途中確認の場面",
+      "Older models needed them. … 古いモデルにはそれが必要だった（今は不要という含み）"
+     ]
+    },
+    {
+     "en": "For example: \"find every unpaid invoice from this year. use the finance folder. be exhaustive. do it weekly.\"",
+     "ja": "例: 「今年の未払いの請求書を全部見つけて。financeフォルダを使うこと。漏れなくやること。毎週やること」",
+     "notes": [
+      "unpaid invoice … 未払いの請求書"
+     ]
+    },
+    {
+     "en": "7. Connect the apps you work in",
+     "ja": "7. 仕事で使っているアプリをつなぐ",
+     "notes": [
+      "Connect the apps you work in … 自分が仕事で使うアプリを接続する"
+     ]
+    },
+    {
+     "en": "When it makes the wrong call, ask: what would it have needed to see to do this better?",
+     "ja": "Claudeが間違った判断をしたら、こう自問しよう。「これをもっとうまくやるには、何を見る必要があっただろう？」",
+     "notes": [
+      "make the wrong call … 判断を誤る（call ＝ 判断）",
+      "what would it have needed to see … 何を見ていれば（仮定法過去完了）"
+     ]
+    },
+    {
+     "en": "Then connect that app. His include Slack, Google Docs and his company's data.",
+     "ja": "そうしたら、そのアプリをつなぐ。彼の場合はSlackやGoogleドキュメント、会社のデータなどだ。",
+     "notes": [
+      "His include ... … 彼がつないでいるものには〜がある"
+     ]
+    },
+    {
+     "en": "Connect them once so they are there in every session. Claude should see what you see.",
+     "ja": "一度つなげば、どのセッションでも使える状態になる。Claudeは、君が見ているものを見られるべきなんだ。",
+     "notes": [
+      "in every session … どのセッションでも",
+      "Claude should see what you see. … Claudeにも自分と同じものを見せるべきだ、という考え方"
+     ]
+    },
+    {
+     "en": "8. Write your principles down",
+     "ja": "8. 自分の原則を書き出す",
+     "notes": [
+      "principles … 原則、信条",
+      "Write A down … Aを書き留める"
+     ]
+    },
+    {
+     "en": "Keep three docs: how the end goal should work, how it should look, and what you care about for security.",
+     "ja": "3つのドキュメントを持っておこう。最終的な目標がどう機能すべきか、どう見えるべきか、セキュリティで何を重視するか、だ。",
+     "notes": [
+      "end goal … 最終目標",
+      "what you care about … 自分が大事にしていること"
+     ]
+    },
+    {
+     "en": "Without them, Claude builds the way it assumes things should work, not your way.",
+     "ja": "それがないと、Claudeは君のやり方ではなく、Claude自身が「こうあるべき」と思い込んだやり方で作ってしまう。",
+     "notes": [
+      "Without them … それらがなければ",
+      "assume … 思い込む、想定する",
+      "not your way … 君のやり方ではなく"
+     ]
+    },
+    {
+     "en": "Spell out which risks matter to you. Otherwise Claude assumes the worst and gets overly cautious.",
+     "ja": "どのリスクが自分にとって重要かをはっきり書いておこう。そうしないと、Claudeは最悪の場合を想定して、慎重になりすぎる。",
+     "notes": [
+      "Spell out … はっきり説明する、詳しく書き出す",
+      "assume the worst … 最悪を想定する",
+      "overly cautious … 必要以上に慎重な"
+     ]
+    },
+    {
+     "en": "Share the same docs with your team, so people and Claude follow one set of principles.",
+     "ja": "同じドキュメントをチームにも共有して、人もClaudeも同じ原則に従うようにしよう。",
+     "notes": [
+      "follow one set of principles … 同じ一式の原則に従う"
+     ]
+    },
+    {
+     "en": "9. Let Claude review the work",
+     "ja": "9. レビューはClaudeにやらせる",
+     "notes": [
+      "Let Claude review the work … Claudeに成果物をレビューさせる"
+     ]
+    },
+    {
+     "en": "At Anthropic, Claude does most of the reviews, the fix-ups after them, and the approvals.",
+     "ja": "Anthropicでは、レビューの大半も、その後の修正も、承認も、Claudeがやっている。",
+     "notes": [
+      "fix-ups … 修正作業",
+      "approvals … 承認"
+     ]
+    },
+    {
+     "en": "The surprise for him: quality went up, because Claude's reviews are more thorough than a person's.",
+     "ja": "彼にとって意外だったのは、品質が上がったことだ。Claudeのレビューは、人間のものより徹底しているからだという。",
+     "notes": [
+      "The surprise for him … 彼にとっての驚きは",
+      "thorough … 徹底的な、漏れのない"
+     ]
+    },
+    {
+     "en": "Choose the effort. Low is cheap and fast.",
+     "ja": "努力量（effort）は選べる。lowなら安くて速い。",
+     "notes": [
+      "Choose the effort. … effort（思考の深さの設定）を選ぶ",
+      "Low is cheap and fast. … lowは安くて速い"
+     ]
+    },
+    {
+     "en": "10. Give Claude a number to hit",
+     "ja": "10. Claudeに、達成すべき数字を与える",
+     "notes": [
+      "a number to hit … 達成すべき数値目標（hit ＝ 目標に届く）"
+     ]
+    },
+    {
+     "en": "Give it a target, tell it to keep iterating and testing until it actually gets there with the final results.",
+     "ja": "目標を与えて、最終結果で実際にそこに届くまで、反復してテストし続けるように伝える。",
+     "notes": [
+      "keep iterating … 繰り返し改良し続ける",
+      "actually gets there … 本当にそこに到達する"
+     ]
+    },
+    {
+     "en": "Eg: a page that loads in under 500ms (pretty fast)",
+     "ja": "例: 500ms未満で読み込まれるページ（かなり速い）",
+     "notes": [
+      "Eg: … e.g. のこと。例えば",
+      "under 500ms … 500ミリ秒未満（0.5秒）"
+     ]
+    },
+    {
+     "en": "11. Ask for a video or an interactive page",
+     "ja": "11. 動画やインタラクティブなページを頼む",
+     "notes": [
+      "interactive page … 操作できるページ"
+     ]
+    },
+    {
+     "en": "When something is new or complex, ask Claude to explain it visually first.",
+     "ja": "新しいことや複雑なことは、まずClaudeに視覚的に説明してもらおう。",
+     "notes": [
+      "explain it visually … 視覚的に説明する"
+     ]
+    },
+    {
+     "en": "Then ask follow-up questions: the tradeoffs, the key decisions, how the main parts fit together.",
+     "ja": "そのあとで、追加の質問をする。トレードオフ、重要な決定事項、主要な部分がどうかみ合っているか、などだ。",
+     "notes": [
+      "follow-up questions … 追加の質問",
+      "tradeoffs … 何かを得る代わりに何かを失う関係",
+      "fit together … うまく組み合わさる"
+     ]
+    },
+    {
+     "en": "Attach the explainer when you share the work with coworkers.",
+     "ja": "同僚に仕事を共有するときは、その解説も添えておこう。",
+     "notes": [
+      "Attach A … Aを添付する",
+      "explainer … 説明用の資料（動画や解説ページ）"
+     ]
+    },
+    {
+     "en": "12. Ask for things you think are too hard",
+     "ja": "12. 難しすぎると思うことを頼む",
+     "notes": [
+      "too hard … 難しすぎる"
+     ]
+    },
+    {
+     "en": "Claude got way smarter than before and it will keep getting smarter than what it is today.",
+     "ja": "Claudeは以前よりずっと賢くなったし、今日の姿よりこれからもっと賢くなっていく。",
+     "notes": [
+      "way smarter … ずっと賢い（wayは強調。口語）",
+      "than what it is today … 今日の状態よりも"
+     ]
+    },
+    {
+     "en": "Be more delusional with your prompts. Push and test its limit.",
+     "ja": "プロンプトでは、もっと「妄想的」になろう。限界まで押して試してみる。",
+     "notes": [
+      "delusional … 妄想的な（ここでは「現実離れしたくらい大胆な」という意味で使っている）",
+      "Push and test its limit. … 限界を押して試す"
+     ]
+    },
+    {
+     "en": "Be ambitious with the kind of tasks you want it to do.",
+     "ja": "やらせたい仕事の規模は、野心的にいこう。",
+     "notes": [
+      "ambitious … 野心的な、大きな目標を持った"
+     ]
+    },
+    {
+     "en": "Instead of a small part, have it design & build the whole thing, and check with you on key decisions.",
+     "ja": "一部分だけやらせるのではなく、全体を設計して作らせる。そして、重要な決定のところだけ君に確認させるんだ。",
+     "notes": [
+      "Instead of a small part … 小さな一部分の代わりに",
+      "check with you on key decisions … 重要な決定について君に確認する"
+     ]
+    },
+    {
+     "en": "I use Wispr flow to get in the flow state of me being delusional while prompting. It helps me not (over)think while typing. i just press shift on my keyboard, using my voice.",
+     "ja": "僕は妄想プロンプトのフロー状態に入るために、Wispr Flowを使っている。入力中にあれこれ（考えすぎて）悩まずに済むんだ。キーボードのShiftキーを押して、声で入力しているよ。",
+     "notes": [
+      "Wispr flow … 音声入力アプリの名前",
+      "flow state … 没頭して集中している状態",
+      "(over)think … 考えすぎる（括弧は「over」があってもなくても通じる書き方）",
+      "i just press shift … スレ主の文は小文字始まり。ネットではよくある"
+     ]
+    },
+    {
+     "en": "Where I'd start",
+     "ja": "僕ならここから始める",
+     "notes": [
+      "Where I'd start … 私ならここから始める（I'd ＝ I would）"
+     ]
+    },
+    {
+     "en": "Don't try all 12 this week. Take one job you already do every Friday.",
+     "ja": "今週中に12個全部を試そうとしないで。毎週金曜にもうやっている仕事を1つ選ぼう。",
+     "notes": [
+      "Don't try all 12 … 12個全部は試すな",
+      "Take one job … 仕事を1つ選ぶ"
+     ]
+    },
+    {
+     "en": "Write it as a four-sentence prompt (#6), add one line on how to check the result (#4), and once it's right twice in a row, put it on a schedule (#5).",
+     "ja": "それを4文のプロンプト（#6）にして、結果を確認する方法を1行足し（#4）、2回続けて正しくできたら、スケジュールに載せる（#5）。",
+     "notes": [
+      "four-sentence prompt … 4文のプロンプト",
+      "twice in a row … 2回連続で"
+     ]
+    },
+    {
+     "en": "I think #4 is the one that makes the rest safe. Auto mode, cloud runs and routines all mean you're watching less.",
+     "ja": "#4が、残りを安全にしてくれるものだと思う。Autoモードもクラウド実行もルーティンも、全部「自分が見る量が減る」ということだからね。",
+     "notes": [
+      "makes the rest safe … 残りを安全にする",
+      "mean you're watching less … 自分が見張る量が減るということだ"
+     ]
+    },
+    {
+     "en": "If Claude can't check its own work, you've just automated making mistakes faster.",
+     "ja": "Claudeが自分の仕事をチェックできないなら、君はミスをもっと速く自動化しただけになる。",
+     "notes": [
+      "If Claude can't check its work … Claudeが自分の成果物を確認できないなら",
+      "automated making mistakes faster … ミスを作るのを、より速く自動化した（皮肉を込めた言い方）"
+     ]
+    },
+    {
+     "en": "FAQ",
+     "ja": "FAQ",
+     "notes": [
+      "FAQ … Frequently Asked Questions の略。よくある質問"
+     ]
+    },
+    {
+     "en": "Isn't Auto mode for everything risky?\nIt can be. A second Claude checking each action is a filter, not a guarantee.",
+     "ja": "Autoモードって、何でもやらせるのは危険じゃない？\n危険なこともある。2つ目のClaudeが各アクションをチェックするのは「フィルター」であって、「保証」ではない。",
+     "notes": [
+      "Isn't ... risky? … 〜は危険じゃないの？（否定疑問）",
+      "a filter, not a guarantee … フィルターであって、保証ではない"
+     ]
+    },
+    {
+     "en": "I'd keep a human on anything you can't undo: production deploys, deleting data, sending money.",
+     "ja": "取り消せないものには、人間を残しておくだろうね。本番環境へのデプロイ、データの削除、送金などだ。",
+     "notes": [
+      "keep a human on … 〜には人間を関わらせたままにする",
+      "production deploys … 本番環境へのリリース（deploy ＝ ソフトウェアを実際に動かす環境へ反映すること）"
+     ]
+    },
+    {
+     "en": "Do I need to be a developer for this?\nNo. The invoice prompt in #6 has nothing to do with code.",
+     "ja": "開発者じゃなくても使える？\n使える。#6の請求書のプロンプトは、コードとは何の関係もない。",
+     "notes": [
+      "has nothing to do with … 〜とは何の関係もない"
+     ]
+    },
+    {
+     "en": "Weekly reports, file cleanup and research all fit the same pattern.",
+     "ja": "週次レポート、ファイル整理、リサーチも、同じパターンに当てはまる。",
+     "notes": [
+      "fit the same pattern … 同じパターンに当てはまる"
+     ]
+    },
+    {
+     "en": "Won't this burn through my usage?\nBigger jobs and scheduled runs do use more.",
+     "ja": "使用量を食いつぶさない？\n大きな仕事や定期実行は、確かにより多く使う。",
+     "notes": [
+      "burn through … 〜を使い果たす、どんどん消費する",
+      "usage … 利用量（プランごとの使用枠）"
+     ]
+    },
+    {
+     "en": "Start with one project and one routine, use low effort for reviews, and see what your week looks like before adding more.",
+     "ja": "まずプロジェクト1つとルーティン1つから始めて、レビューにはlowの努力設定を使って、1週間がどうなるか見てから増やすといい。",
+     "notes": [
+      "see what your week looks like … 自分の1週間がどんな感じになるか見る",
+      "before adding more … さらに足す前に"
+     ]
+    },
+    {
+     "en": "Which of the 12 are you already doing, and which one do you think is wrong?",
+     "ja": "12個のうち、すでにやっているのはどれ？そして、間違っていると思うのはどれ？",
+     "notes": [
+      "Which of the 12 … 12個のうちどれ"
+     ]
+    }
+   ],
+   "19umylf2mqo90": [
+    {
+     "en": "The world is going to be such a mess of random artefacts, unmaintained codebases (https://www.reddit.com/search/?q=unmaintained+codebases+AI&cId=e582e8da-0965-45ce-869a-3ebaaa9ffb9e&iId=c98d9222-a909-46c6-ab0f-3520c8f8298e), generated content (https://www.reddit.com/search/?q=AI+generated+content+issues&cId=1dad2041-70d8-440a-8277-c89998428728&iId=5fa73cd5-5239-4c5f-b4ce-1969d54cfc4b) and random agents messing up production systems (https://www.reddit.com/search/?q=AI+production+systems+risks&cId=077a53b3-52af-4cbc-9d15-6db5a51219f9&iId=aa7ce75c-0254-4193-a4b1-44e018c36c00).",
+     "ja": "世界は、ランダムな成果物や、メンテされないコードベース（URL）、生成されたコンテンツ（URL）、そして本番システムをめちゃくちゃにするランダムなエージェント（URL）だらけの、とんでもない混乱状態になるだろうね。",
+     "notes": [
+      "such a mess of … とてつもない〜の混乱",
+      "artefacts … 成果物（英国式の綴り。米国式は artifacts）",
+      "unmaintained … 保守されていない",
+      "mess up … 〜をめちゃくちゃにする",
+      "production systems … 本番システム（実際に稼働しているシステム）"
+     ]
+    },
+    {
+     "en": "I'm sure Claude van catch quite a few mistakes, but there's absolutely no governance (https://www.reddit.com/search/?q=AI+governance+companies&cId=5ef972df-0a9f-4df8-b44c-f58d7be231d4&iId=6e515670-51ab-4ae7-aaf1-3829595b1199) in most companies on any of this, and most people have no clue how to define, maintain and manage a project properly.",
+     "ja": "Claudeがかなりのミスを見つけられるのは間違いないと思う。でも、これについてのガバナンス（URL）なんて、ほとんどの会社にはまったく存在しないんだ。それに、プロジェクトをきちんと定義して、維持して、管理する方法を分かっている人もほとんどいない。",
+     "notes": [
+      "Claude van catch … 「can catch」の打ち間違い",
+      "quite a few … かなり多くの（「少し」ではない）",
+      "absolutely no governance … ガバナンスが全くない（absolutely は強調）",
+      "have no clue how to … 〜のやり方がさっぱり分からない"
+     ]
+    }
+   ],
+   "19uq2jrpazw3p": [
+    {
+     "en": "Ja, er scheint Interesse daran zu haben, dass Kontrolle und Einfluss abgegeben werden und Verbesserungen so querfinanziert und „geschenkt“ werden, damit anhand dieser Daten später alle profitieren (und ganz vorn ANT).",
+     "ja": "そうだね、彼は、コントロールや影響力を手放させたがっているように見える。そして改善は他の資金で補われて「贈り物」にされる。そのデータを元に、あとで全員が得をする仕組みさ（しかも一番得をするのはANT）。",
+     "notes": [
+      "（ドイツ語の原文）Ja, er scheint Interesse daran zu haben, dass Kontrolle und Einfluss abgegeben werden … ドイツ語のコメント。内容はAnthropic（ANT）がユーザーに主導権を手放させ、データで得をしようとしている、という懐疑的な見方",
+      "ANT … Anthropicの略称",
+      "querfinanziert … 他の収入で資金を補う（ドイツ語）"
+     ]
+    },
+    {
+     "en": "Solange das Projekt nichts mit Geld zu tun hat und euch Kontrollverlust bei Daten, Ausführung und Kosten egal ist, und man auf Bevormundung steht, kann man das so spielen.",
+     "ja": "プロジェクトがお金と無関係で、データや実行やコストの管理を失ってもかまわなくて、さらに子供扱いされるのが好きな人なら、こういう使い方もできるだろう。",
+     "notes": [
+      "Bevormundung … 子供扱い、過保護な干渉（ドイツ語）",
+      "Kontrollverlust … 管理を失うこと（ドイツ語）"
+     ]
+    },
+    {
+     "en": "Bei Lex meinte er sinngemäß ja auch, dass er gern Claude Code einstellen würde (warum wohl)…",
+     "ja": "Lexのインタビューでも、彼はだいたいこんなことを言っていた。Claude Codeを採用したい、と。（なぜだろうね）…",
+     "notes": [
+      "Lex … ポッドキャスター、Lex Fridmanのこと。インタビュー番組で知られる",
+      "sinngemäß … だいたいの意味で（ドイツ語）",
+      "warum wohl … 「なぜだと思う？」という皮肉な問いかけ（ドイツ語）"
+     ]
+    },
+    {
+     "en": "Nein, danke: Ich gebe meine Kontrolle nicht freiwillig für eine Abhängigkeit ab, aus der am Ende nur teurere Abos werden und jegliche reale Wertschöpfung mit Erschaffung zeitgleich verpufft… #DECLAUDE (nach 2 Jahren)",
+     "ja": "いや、結構だ。僕は自分のコントロールを、自発的に手放して依存関係に差し出したりしない。最後に残るのは高くなったサブスクだけだ。実際に何かを生み出す価値も、作り出すと同時に消えてしまう…。#DECLAUDE（2年使ってやめた）",
+     "notes": [
+      "Nein, danke … いや、結構です（ドイツ語）",
+      "#DECLAUDE … 「Claudeをやめる」というハッシュタグ",
+      "Abhängigkeit … 依存（ドイツ語）",
+      "Wertschöpfung … 付加価値の創出（ドイツ語）"
+     ]
+    }
+   ],
+   "img1": [
+    {
+     "en": "12 Claude Code tips for 2027\nFrom Boris Cherny, the creator of Claude Code",
+     "ja": "2027年に向けたClaude Codeのコツ12選\nClaude Codeの作者、Boris Chernyより",
+     "notes": [
+      "creator … 作った人、生みの親"
+     ]
+    },
+    {
+     "en": "1\nDo most of your work in Projects\nGive a project one big job.",
+     "ja": "1\n作業の大半をProjectsでやる\n1つのプロジェクトに、大きな仕事を1つ与える。",
+     "notes": [
+      "Give a project one big job. … プロジェクトに大きな仕事を1つ与える"
+     ]
+    },
+    {
+     "en": "Claude hands the pieces to helper Claudes itself.",
+     "ja": "Claudeが自分で、細かい部分を助っ人のClaudeたちに割り振る。",
+     "notes": [
+      "Claude hands the pieces to helper Claudes itself. … Claudeが自分で、仕事の一部を助っ人Claudeに渡す"
+     ]
+    },
+    {
+     "en": "2\nRun everything in the cloud\nCloud is Claude's own computer (to work even when your laptop is closed).",
+     "ja": "2\n何でもクラウドで動かす\nクラウドとはClaude自身のコンピューターのこと（ノートPCを閉じていても動く）。",
+     "notes": [
+      "Cloud is Claude's own computer … クラウドはClaude自身のコンピューター"
+     ]
+    },
+    {
+     "en": "3\nUse Auto mode for everything\nA second Claude decides if each action is allowed, so you stop clicking yes, yes, yes.",
+     "ja": "3\n何でもAutoモードで\n2つ目のClaudeが、各アクションを許可していいか判断する。だから「はい、はい、はい」とクリックしなくてよくなる。",
+     "notes": [
+      "Auto mode … 自動で許可判断をするモード"
+     ]
+    },
+    {
+     "en": "4\nGive Claude a way to check its work\nBefore it starts, tell Claude how to test the result from start to finish.",
+     "ja": "4\nClaudeに、自分の仕事を確認する方法を与える\n始める前に、最初から最後まで結果をどうテストするかをClaudeに伝える。",
+     "notes": [
+      "test the result … 結果をテストする"
+     ]
+    },
+    {
+     "en": "5\nPut the weekly chores on a schedule\nA routine is Claude doing a job on a schedule, without you checking in.",
+     "ja": "5\n毎週の雑用をスケジュールに載せる\nルーティンとは、Claudeが君の確認なしに、スケジュールどおりに仕事をこなすことだ。",
+     "notes": [
+      "Put the weekly chores on a schedule … 毎週の雑用を定期実行にする"
+     ]
+    },
+    {
+     "en": "6\nSay what you want, not how to do it\nPrompt like you'd brief a coworker: result, where the data is, how thorough to be.",
+     "ja": "6\nやり方ではなく、やってほしいことを言う\n同僚に依頼するようにプロンプトを書こう。結果、データの場所、どこまで徹底してほしいか、だ。",
+     "notes": [
+      "brief a coworker … 同僚に依頼内容を伝える"
+     ]
+    },
+    {
+     "en": "7\nConnect the apps you work in\nConnect them once so they are there in every session.",
+     "ja": "7\n仕事で使っているアプリをつなぐ\n一度つなげば、どのセッションでも使える状態になる。",
+     "notes": [
+      "Connect them once … 一度つなぐ"
+     ]
+    },
+    {
+     "en": "Claude should see what you see.",
+     "ja": "Claudeは、君が見ているものを見られるべきなんだ。",
+     "notes": [
+      "Claude should see what you see. … Claudeにも自分と同じものを見せるべきだ"
+     ]
+    },
+    {
+     "en": "8\nWrite your principles down\nWithout them, Claude builds the way it assumes things should work, not your way.",
+     "ja": "8\n自分の原則を書き出す\nそれがないと、Claudeは君のやり方ではなく、Claude自身が「こうあるべき」と思い込んだやり方で作ってしまう。",
+     "notes": [
+      "Without them … それらがなければ"
+     ]
+    },
+    {
+     "en": "9\nLet Claude review the work\nQuality went up, because Claude's reviews are more thorough than a person's.",
+     "ja": "9\nレビューはClaudeにやらせる\n品質が上がった。Claudeのレビューは、人間のものより徹底しているからだ。",
+     "notes": [
+      "Quality went up … 品質が上がった"
+     ]
+    },
+    {
+     "en": "10\nGive Claude a number to hit\nEg: a page that loads in under 500ms (pretty fast)",
+     "ja": "10\nClaudeに、達成すべき数字を与える\n例: 500ms未満で読み込まれるページ（かなり速い）",
+     "notes": [
+      "pretty fast … かなり速い"
+     ]
+    },
+    {
+     "en": "11\nAsk for a video or an interactive page\nWhen something is new or complex, ask Claude to explain it visually first.",
+     "ja": "11\n動画やインタラクティブなページを頼む\n新しいことや複雑なことは、まずClaudeに視覚的に説明してもらおう。",
+     "notes": [
+      "When something is new or complex … 何か新しいことや複雑なことがあるとき"
+     ]
+    },
+    {
+     "en": "12\nAsk for things you think are too hard\nBe more delusional with your prompts.",
+     "ja": "12\n難しすぎると思うことを頼む\nプロンプトでは、もっと「妄想的」になろう。",
+     "notes": [
+      "Be more delusional … もっと妄想的になれ（現実離れしたくらい大胆に）"
+     ]
+    },
+    {
+     "en": "Push and test its limit.",
+     "ja": "限界を押して試そう。",
+     "notes": [
+      "Push and test its limit. … 限界まで押して試す"
+     ]
+    }
+   ]
+  }
+ },
+ "published": "2026-12-27T09:58:45+00:00"
+}
