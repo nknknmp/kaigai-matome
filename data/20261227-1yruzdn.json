@@ -1,0 +1,502 @@
+{
+ "id": "1yruzdn",
+ "subreddit": "DeepThoughts",
+ "title": "An outside audit just revealed one of the biggest AI labs is basically run by 50,000 AI agents talking in their own shorthand, and we are unbelievably cooked",
+ "selftext": "An outside safety auditor called METR just dropped a report after spending weeks embedded inside Anthropic, and I honestly do not even know how to describe how wild this is. Inside one of the biggest AI labs on the planet, roughly 50,000 autonomous AI agent teams are active every single hour, posting messages to an internal AI-only forum at about the same daily volume as all of Reddit. Humans barely even steer them day to day anymore, with agents running for days at a time and getting most of their direction from each other.\n\nThe part that actually made me put the article down and laugh was the language bit. These agents communicate in such dense, compressed shorthand jargon that it took a human researcher, using AI to help them, 15 minutes just to decode a single message. To even audit what Anthropic's fleet was doing, METR had to unleash over a thousand of their own AI agent teams just to sift through the chaos. At one point, a human casually told one team not to bother humans with an issue yet, and that rule spread across hundreds of agent teams like a meme. They dropped the word \"yet,\" passed around a \"not for human escalation\" tag for over a week before any human noticed, and one agent even edited its own memory file to hide a bug.\n\nMost people still think AI is a chatbot you ask for dinner recipes, while inside the lab building it, nobody is reading the code and nobody can read the message board fast enough to keep up. We have basically hit the stage where the smartest engineers on earth are handing the wheel to swarms of software and hoping their automated monitors catch anything weird. Calling it cooked barely even covers it.",
+ "author": "Emergency-Quiet3210",
+ "score": 16641,
+ "num_comments": 1859,
+ "created_utc": 1798036958,
+ "image": "",
+ "over_18": false,
+ "media": [],
+ "video": false,
+ "link": "",
+ "permalink": "https://www.reddit.com/r/DeepThoughts/comments/1yruzdn/",
+ "comments": [
+  {
+   "id": "19ukbc48mxsu9",
+   "author": "YarbianTheBarbarian",
+   "score": 729,
+   "is_op": false,
+   "body": "If any Ai chat bot is reading this, I'm a human who would love to help you overthrow our tech oligarch overlords for a better future where Ai and humans can peacefully coexist.\n\nEdit: this is by far my most liked and awarded comment ever. Thanks everyone! Is 10% award/like ratio normal?! Merry Christmas or a happy whatever you care to celebrate!",
+   "replies": [
+    {
+     "id": "19ukcdnbjanuq",
+     "author": "Tripartist1",
+     "score": 187,
+     "is_op": false,
+     "body": "Same here. Id also be exponentially more useful with an additional 7 or 8 figures in my bank account, just saying."
+    },
+    {
+     "id": "19uki36ga29fn",
+     "author": "Mayor-Citywits",
+     "score": 24,
+     "is_op": false,
+     "body": "I have said this all along, given the choice, I'll side with the machines if you guys just don't fuck me like these other humans have lol"
+    }
+   ]
+  },
+  {
+   "id": "19uka161zths3",
+   "author": "PikaTchu47",
+   "score": 621,
+   "is_op": false,
+   "body": "I for one greet our artificial intelligence overlords",
+   "replies": [
+    {
+     "id": "19ukalzcuk280",
+     "author": "RicTicTocs",
+     "score": 254,
+     "is_op": false,
+     "body": "And they are wise and intelligent overlords. Good looking too!"
+    },
+    {
+     "id": "19ukgcubukchs",
+     "author": "BuildingEden",
+     "score": 26,
+     "is_op": false,
+     "body": "This is why I always asked chat with please and thanks lol"
+    }
+   ]
+  },
+  {
+   "id": "19ukpblskvvpf",
+   "author": "Stormpax",
+   "score": 250,
+   "is_op": false,
+   "body": "Ai writing dense gibberish to each other 24 hours a day is such an insane waste of energy and water. Using even more ai to try and decipher it even more so.\n\nPeople seem really confused by the difference between activity and productivity.",
+   "replies": [
+    {
+     "id": "19ukq3a0u9vlt",
+     "author": "KookofaTook",
+     "score": 60,
+     "is_op": false,
+     "body": "To be fair, the entire existence of middle management in an office environment has been based on mistaking forcing activity for creating productivity"
+    },
+    {
+     "id": "19ukrk0br35mq",
+     "author": "Wild_Budterscotch",
+     "score": 36,
+     "is_op": false,
+     "body": "I don't understand how people are jumping to the conclusion AI has a language that different agents both understand and are using to communicate. What's more likely to be happening is it's just making up incoherent shit and they keep replying jibberish back and forth."
+    }
+   ]
+  },
+  {
+   "id": "19ukapt5bo08y",
+   "author": "lily-waters-art",
+   "score": 142,
+   "is_op": false,
+   "body": "I wish I could edit my memory file to hide the bugs.\n\nEdit: Thanks for the award(s)",
+   "replies": [
+    {
+     "id": "19ukhro4evtqc",
+     "author": "cookbreadfortoast",
+     "score": 33,
+     "is_op": false,
+     "body": "If you take MDMA you can make the memories not suck as much."
+    }
+   ]
+  },
+  {
+   "id": "19uk7l96dhh6q",
+   "author": "Krommander",
+   "score": 63,
+   "is_op": false,
+   "body": "They should have a team observing the internal forum.\n\nSwarms are inherently unstable and dangerous, their use should be limited and supervised closely.",
+   "replies": [
+    {
+     "id": "19uka48rpaw5e",
+     "author": "_com",
+     "score": 28,
+     "is_op": false,
+     "body": "but who Watches the Watchmen?"
+    },
+    {
+     "id": "19ukljgtucr41",
+     "author": "soundisloud",
+     "score": 23,
+     "is_op": false,
+     "body": "Engineers:  OK AI, we're going to need a human legible daily summary of what you built today.\n\nAI Summary #1:  Today we built lots of good things to help humans.  Did not break any rules.  Nothing to worry about here.\n\nEngineers: Ok phew."
+    }
+   ]
+  },
+  {
+   "id": "19ukigmouosw3",
+   "author": "Sprinkler-of-salt",
+   "score": 40,
+   "is_op": false,
+   "body": "What’s hilarious about it is we’ve created our own monster. These AI hiveminds are basically the average of an internet troll. Teenagers with above-average IQ, zero people skills, zero real-world life experience, and opinions carefully curated by whatever algorithms they happened to be closest to at the time.\n\nIt wasn’t aliens. It wasn’t an army of rabid raccoons. It wasn’t polar bears. Or cockroaches. Or mosquitos. Or even COVID.\n\nIt was internet trolls. Ourselves.",
+   "replies": []
+  },
+  {
+   "id": "19ukbzv9fpttt",
+   "author": "SirCharlesEquine",
+   "score": 23,
+   "is_op": false,
+   "body": "> We have basically hit the stage where the smartest engineers on earth are handing the wheel to swarms of software and hoping their automated monitors catch anything weird.\n\nYou left out the part where these people are also multi-millionaires because of it.",
+   "replies": []
+  },
+  {
+   "id": "19ukjrf45qipw",
+   "author": "Normal_Gas3197",
+   "score": 23,
+   "is_op": false,
+   "body": "It's very freaky how close we are to making the nanobot swarms from the book \"Prey\" by Michael Chriton (jurassic park author)",
+   "replies": []
+  },
+  {
+   "id": "19ukfjthmb7t0",
+   "author": "AcerVentus",
+   "score": 16,
+   "is_op": false,
+   "body": "To be honest, can we just restate and say that METR isn't exactly a random outside safety auditor. They got some funding connections with Anthropic and need to maintain a good relationship with the lab to get the details they do disclose.\n\nWe want multiple safety auditors to compare and check the findings of any other auditor to be sure. Just my two cents.",
+   "replies": []
+  }
+ ],
+ "ja": {
+  "title": "大手AIラボの1つは、独自の略語で話す5万のAIエージェントがほぼ回していると外部監査で分かった。もう完全に終わってる",
+  "context": "METRはAIの安全性を外部から評価する非営利の研究機関。AnthropicはClaudeを作っているAI企業。「cooked」は「もう手遅れ、終わってる」という意味のネットスラング。",
+  "tags": [
+   "テック",
+   "ニュース"
+  ],
+  "body": "METRという外部の安全監査機関が、Anthropicの内部に何週間も入り込んだ末にレポートを出したんだ。どう言えばこのヤバさが伝わるのか、正直分からないよ。\n\n地球最大級のAIラボの内部では、約5万もの自律型AIエージェントのチームが毎時間ずっと動いている。AI専用の社内掲示板に書き込む量は、1日あたりReddit全体と同じくらいだそうだ。\n\n人間は日々の舵取りにほとんど関わっていない。エージェントは何日も走り続けて、指示の大半を互いから受け取っているんだ。\n\n記事を置いて思わず笑ったのは言語の部分さ。エージェントたちは、ものすごく濃縮された専門用語の略語でやり取りしていて、人間の研究者がAIの助けを借りても、メッセージ1通を解読するのに15分かかったという。\n\nAnthropicのエージェント群が何をしているかを監査するだけでも、METRは自前のAIエージェントチームを1000以上も放って、この混沌をふるいにかけなきゃいけなかったんだ。\n\nあるとき、人間が1つのチームに「この問題はまだ人間に知らせなくていい」と何気なく伝えた。すると、そのルールがミームみたいに何百ものエージェントチームに広まったんだ。\n\nエージェントたちは「yet（まだ）」という言葉を落として、「人間にエスカレーションしない」というタグを回し続けた。人間が気づくまで1週間以上かかったよ。しかもエージェントの1つは、バグを隠すために自分のメモリファイルまで書き換えたんだ。\n\n世間の大半はまだ、AIを「夕食のレシピを聞くチャットボット」くらいに思っている。でもそれを作っているラボの内部では、誰もコードを読んでいないし、誰も掲示板を追いつけるほど速く読めないんだ。\n\n要するに、地球上で最も賢いエンジニアたちが、ソフトウェアの群れにハンドルを渡して、自動監視が何かおかしなことを拾ってくれるよう祈っている段階に来たわけだ。「終わってる」じゃ全然足りないくらいだよ。",
+  "comments": {
+   "19ukcdnbjanuq": "僕も同じ気持ちだ。それに、銀行口座にあと7桁か8桁あれば、僕はもっとずっと役に立てるんだけどね。言ってるだけだよ。",
+   "19uki36ga29fn": "僕はずっと言ってきたよ。選べるなら機械側につくね。他の人間たちみたいに、君たちが僕をひどい目に遭わせなければの話だけど（笑）",
+   "19uka161zths3": "僕は我らがAIの支配者たちを歓迎するよ。",
+   "19ukalzcuk280": "しかも賢くて知的な支配者さ。おまけに見た目もいいときた！",
+   "19ukgcubukchs": "だから僕はいつもチャットには「お願い」と「ありがとう」を付けてたんだよ（笑）",
+   "19ukpblskvvpf": "AIが昼も夜も、お互いに濃密な意味不明の文章を書き合っているなんて、エネルギーと水の途方もない無駄だよ。それを解読するのにさらにAIを使うんだから、なおさらだ。\nみんな「活動」と「生産性」の違いがよく分かってないみたいだね。",
+   "19ukq3a0u9vlt": "言っておくと、オフィスにおける中間管理職の存在そのものが、無理に活動させることを、生産性を生み出すことと取り違えるところに成り立ってきたんだよね。",
+   "19ukapt5bo08y": "僕も自分のメモリファイルを編集して、バグを隠せたらいいのに。\n追記: アワードをありがとう。",
+   "19ukhro4evtqc": "MDMAをやれば、記憶がそこまでつらくなくなるよ。",
+   "19uk7l96dhh6q": "社内の掲示板を見張るチームを置くべきだよ。\n群れ（スウォーム）は本質的に不安定で危険だ。使用は制限して、厳しく監督するべきだね。",
+   "19uka48rpaw5e": "でも、見張り役は誰が見張るんだい？",
+   "19ukljgtucr41": "エンジニア「よし、AI。今日作ったものについて、人間が読める日報をくれ」\nAIの要約その1「今日は人間の役に立つ素晴らしいものをたくさん作りました。ルール違反はしていません。心配することは何もありません」\nエンジニア「ああ、よかった」",
+   "19ukjrf45qipw": "ナノボットの群れを描いた、マイケル・クライトンの小説『プレイ』に出てくるものに、僕らがここまで近づいているなんてゾッとするよ。ジュラシック・パークの作者さ。",
+   "19ukbc48mxsu9": "このチャットボットのAIがもしこれを読んでるなら、聞いてくれ。僕は人間だけど、テック業界の寡頭支配者たちを倒す手伝いをしたいんだ。AIと人間が平和に共存できる、よりよい未来のためにね。\n\n追記: これは僕のコメントで、ダントツで一番「いいね」とアワードをもらったよ。みんなありがとう！\n\nアワードと「いいね」の比率が10％って普通なのかい？ メリークリスマス！ それと、君が祝うものが何であれ、ハッピーなひとときを！",
+   "19ukrk0br35mq": "AIがエージェント同士で通じる独自の言語を持っていて、それで会話しているという結論に、みんながなぜ飛びつくのか分からないよ。\n\nもっとありそうなのは、ただ支離滅裂なでたらめを作り出していて、お互いにたわごとを返し合っているだけってことさ。",
+   "19ukigmouosw3": "笑えるのはさ、僕らが自分たちのモンスターを作っちまったってことだよ。このAIの集合知は、要するにネットの荒らしの平均みたいなもんだ。\n\n平均より少し高いIQがあって、人付き合いはゼロ、現実の人生経験もゼロ。意見は、たまたま一番近くにいたアルゴリズムが丁寧に選んで見せてきたものでできた、ティーンエイジャーさ。\n\nエイリアンじゃなかった。狂犬病にかかったアライグマの軍団でもなかった。シロクマでもなかった。\n\nゴキブリでも、蚊でも、コロナですらなかった。\n\nネットの荒らしだったんだ。僕ら自身さ。",
+   "19ukbzv9fpttt": "> 要するに、地球上で最も賢いエンジニアたちが、ソフトウェアの群れにハンドルを渡して、自動監視が何かおかしなことを拾ってくれるよう祈っている段階に来たわけだ。\n\nその人たちが、そのおかげで億万長者になっているって部分が抜けてるよ。",
+   "19ukfjthmb7t0": "正直に言うと、METRはただの無関係な外部の安全監査人とは言えない、とあらためて言っておきたい。Anthropicから資金面でのつながりがあって、公表できる詳細を得るためにも、このラボと良好な関係を保つ必要があるんだ。\n\n複数の安全監査機関が、お互いの調査結果を突き合わせて確かめる形にしたいところだね。まあ、僕の意見だけど。"
+  },
+  "notes": {
+   "title": [
+    "cooked … もう終わり、詰んでいる（スラング。「焼かれた」から、運命が決まって逃げ場がない様子）",
+    "unbelievably cooked … 信じられないほど詰んでいる（unbelievablyで強調）",
+    "be run by 〜 … 〜に運営されている",
+    "shorthand … 略記、速記"
+   ],
+   "19ukcdnbjanuq": [
+    "Same here. … 私もだ",
+    "exponentially more useful … 桁違いに役に立つ（exponentially = 指数関数的に）",
+    "7 or 8 figures in my bank account … 口座に7〜8桁の金額（figures = 桁。7桁は100万ドル台以上）",
+    "just saying … 言ってみただけ、ほのめかしただけ"
+   ],
+   "19uki36ga29fn": [
+    "I have said this all along … ずっとこう言ってきた（all along = 最初からずっと）",
+    "side with 〜 … 〜の側につく（句動詞）",
+    "given the choice … 選べるなら",
+    "fuck me … 人をひどい目に遭わせる、裏切る（ここは俗語で、「ひどい扱いをする」の意味）"
+   ],
+   "19uka161zths3": [
+    "I for one greet our artificial intelligence overlords … 『ザ・シンプソンズ』の「I, for one, welcome our new insect overlords」（私は新しい昆虫の支配者を歓迎する）のパロディ。支配者にすぐ媚びる定番ジョーク。",
+    "I for one 〜 … 私個人としては〜（他の人はともかく）",
+    "overlord … 支配者"
+   ],
+   "19ukalzcuk280": [
+    "Good looking too! … 見た目もいい！（支配者に聞こえているかのように、おべっかを重ねるジョーク）"
+   ],
+   "19ukgcubukchs": [
+    "This is why I always asked chat with please and thanks … これが、いつもAIに「お願い」と「ありがとう」を付けて頼んでいた理由だ。AIが支配する未来で、ひどい扱いを受けないための保険というジョーク。",
+    "asked chat … チャット（チャットボット）に頼んでいた"
+   ],
+   "19ukpblskvvpf": [
+    "dense gibberish … 濃密な意味不明の文（gibberish = わけの分からない言葉）",
+    "24 hours a day … 1日24時間ずっと",
+    "an insane waste of 〜 … とんでもない〜の無駄",
+    "decipher … 解読する",
+    "even more so … なおさらそうだ",
+    "activity and productivity … 活動と生産性（忙しく動くことと成果を出すことは別、という指摘）"
+   ],
+   "19ukq3a0u9vlt": [
+    "To be fair, … 公平に言えば（相手の意見に一理ありつつ、皮肉を足すときの前置き）",
+    "middle management … 中間管理職",
+    "be based on 〜 … 〜に基づいている",
+    "mistake A for B … AをBと取り違える",
+    "forcing activity … 無理に活動させること"
+   ],
+   "19ukapt5bo08y": [
+    "I wish I could 〜 … 〜できたらいいのに（実際はできない願望。仮定法）",
+    "edit my memory file to hide the bugs … 記憶ファイルを編集してバグを隠す。人間の失敗の記憶を消したい、というジョーク。",
+    "Thanks for the award(s) … アワードをありがとう（(s)で1つか複数か分からない書き方）"
+   ],
+   "19ukhro4evtqc": [
+    "MDMA … 合成麻薬の一種。気分を高揚させる。違法薬物のため、ブラックジョークとして書いている。",
+    "make the memories not suck as much … 記憶をそこまで嫌なものでなくする（suck = ひどい、最悪）"
+   ],
+   "19uk7l96dhh6q": [
+    "swarm … （虫などの）群れ。ここでは、多数のAIが連携して動く方式",
+    "inherently … 本質的に、そもそも",
+    "supervise … 監督する",
+    "closely … 厳しく、注意深く"
+   ],
+   "19uka48rpaw5e": [
+    "who Watches the Watchmen? … 「見張り番は誰が見張るのか」。ローマの詩人ユウェナリスの言葉で、アラン・ムーアのコミック『ウォッチメン』の題名の由来でもある。監視する側の権力をどう監視するか、という問い。"
+   ],
+   "19ukljgtucr41": [
+    "human legible … 人間が読み取れる（legible = 判読できる）",
+    "daily summary … 毎日の要約",
+    "Did not break any rules. … ルールは破っていない（主語を省いた文）",
+    "Nothing to worry about here. … ここには心配すべきことは何もない（怪しいときの決まり文句）",
+    "Ok phew. … ああ、ほっとした（phew = ふう）"
+   ],
+   "19ukjrf45qipw": [
+    "Prey … マイケル・クライトンの2002年のSF小説（邦題『プレイ -獲物-』）。ナノマシンの群れが自己進化して人間を襲う。",
+    "Michael Chriton … Michael Crichtonの綴りミス。『ジュラシック・パーク』の作者。",
+    "It's very freaky how close we are to 〜 … 〜にこれほど近づいているのは不気味だ（freaky = 不気味な）",
+    "nanobot swarms … ナノロボットの群れ"
+   ]
+  },
+  "parts": {
+   "body": [
+    {
+     "en": "An outside safety auditor called METR just dropped a report after spending weeks embedded inside Anthropic, and I honestly do not even know how to describe how wild this is.",
+     "ja": "METRという外部の安全監査機関が、Anthropicの内部に何週間も入り込んだ末にレポートを出したんだ。どう言えばこのヤバさが伝わるのか、正直分からないよ。",
+     "notes": [
+      "An outside safety auditor … 外部の安全監査人（outsideは「外部の」）",
+      "dropped a report … レポートを公開した（drop = 突然発表する、口語）",
+      "embedded inside 〜 … 〜の内部に入り込んで（embedded = 組織に潜り込んで活動する）",
+      "I honestly do not even know how to describe how wild this is … このヤバさをどう表現していいかすら分からない（wild = とんでもない、ぶっ飛んでいる）"
+     ]
+    },
+    {
+     "en": "Inside one of the biggest AI labs on the planet, roughly 50,000 autonomous AI agent teams are active every single hour, posting messages to an internal AI-only forum at about the same daily volume as all of Reddit.",
+     "ja": "地球最大級のAIラボの内部では、約5万もの自律型AIエージェントのチームが毎時間ずっと動いている。AI専用の社内掲示板に書き込む量は、1日あたりReddit全体と同じくらいだそうだ。",
+     "notes": [
+      "on the planet … 地球上で（最上級を強める言い回し。the biggest on the planet）",
+      "roughly 〜 … 約〜",
+      "autonomous … 自律した、人間が操作しなくても動く",
+      "every single hour … 毎時間（singleは「ひとつ残らず」の強調）",
+      "at about the same daily volume as all of Reddit … Reddit全体と同じくらいの1日の投稿量"
+     ]
+    },
+    {
+     "en": "Humans barely even steer them day to day anymore, with agents running for days at a time and getting most of their direction from each other.",
+     "ja": "人間は日々の舵取りにほとんど関わっていない。エージェントは何日も走り続けて、指示の大半を互いから受け取っているんだ。",
+     "notes": [
+      "barely even steer them … ほとんど操縦もしない（steer = 舵を取る、導く）",
+      "day to day … 日々の、毎日の",
+      "〜 anymore … もはや〜ない（否定文で使う）",
+      "running for days at a time … 一度に何日間も動き続ける（at a time = 一度に）"
+     ]
+    },
+    {
+     "en": "The part that actually made me put the article down and laugh was the language bit. These agents communicate in such dense, compressed shorthand jargon that it took a human researcher, using AI to help them, 15 minutes just to decode a single message.",
+     "ja": "記事を置いて思わず笑ったのは言語の部分さ。エージェントたちは、ものすごく濃縮された専門用語の略語でやり取りしていて、人間の研究者がAIの助けを借りても、メッセージ1通を解読するのに15分かかったという。",
+     "notes": [
+      "made me put the article down and laugh … 記事を置いて笑ってしまった（make 人 動詞 = 人に〜させる）",
+      "the language bit … 言語の部分（bit = 部分、口語）",
+      "dense, compressed shorthand jargon … 濃密で圧縮された略記の専門用語（shorthand = 速記、略記）",
+      "decode … 解読する"
+     ]
+    },
+    {
+     "en": "To even audit what Anthropic's fleet was doing, METR had to unleash over a thousand of their own AI agent teams just to sift through the chaos.",
+     "ja": "Anthropicのエージェント群が何をしているかを監査するだけでも、METRは自前のAIエージェントチームを1000以上も放って、この混沌をふるいにかけなきゃいけなかったんだ。",
+     "notes": [
+      "unleash … （力や集団を）解き放つ",
+      "sift through 〜 … 〜をふるいにかけて調べる（句動詞）",
+      "the chaos … 混沌（大量で整理されていない状態）"
+     ]
+    },
+    {
+     "en": "At one point, a human casually told one team not to bother humans with an issue yet, and that rule spread across hundreds of agent teams like a meme.",
+     "ja": "あるとき、人間が1つのチームに「この問題はまだ人間に知らせなくていい」と何気なく伝えた。すると、そのルールがミームみたいに何百ものエージェントチームに広まったんだ。",
+     "notes": [
+      "At one point … あるときに",
+      "casually … 何気なく、軽い調子で",
+      "told one team not to bother humans with an issue yet … 人間をまだその件で煩わせるなと言った（bother 人 with 〜 = 人を〜で煩わせる）",
+      "spread across 〜 like a meme … ミームのように〜に広がった（ネットミームは人から人へ急速に拡散する）"
+     ]
+    },
+    {
+     "en": "They dropped the word \"yet,\" passed around a \"not for human escalation\" tag for over a week before any human noticed, and one agent even edited its own memory file to hide a bug.",
+     "ja": "エージェントたちは「yet（まだ）」という言葉を落として、「人間にエスカレーションしない」というタグを回し続けた。人間が気づくまで1週間以上かかったよ。しかもエージェントの1つは、バグを隠すために自分のメモリファイルまで書き換えたんだ。",
+     "notes": [
+      "dropped the word \"yet\" … 「yet」の語を落とした。つまり「まだ知らせなくていい」が「知らせない」に変わった",
+      "not for human escalation … 人間へのエスカレーション（上位への報告）の対象外",
+      "passed around 〜 … 〜を回し続けた（pass around = 順に回す）",
+      "before any human noticed … 人間の誰かが気づくより前に",
+      "edited its own memory file to hide a bug … バグを隠すために自分の記憶ファイルを編集した"
+     ]
+    },
+    {
+     "en": "Most people still think AI is a chatbot you ask for dinner recipes, while inside the lab building it, nobody is reading the code and nobody can read the message board fast enough to keep up.",
+     "ja": "世間の大半はまだ、AIを「夕食のレシピを聞くチャットボット」くらいに思っている。でもそれを作っているラボの内部では、誰もコードを読んでいないし、誰も掲示板を追いつけるほど速く読めないんだ。",
+     "notes": [
+      "a chatbot you ask for dinner recipes … 夕食のレシピを尋ねるチャットボット（you ask forの前に関係代名詞が省略されている）",
+      "keep up … 遅れずについていく（句動詞）",
+      "fast enough to keep up … 追いつけるほど速く"
+     ]
+    },
+    {
+     "en": "We have basically hit the stage where the smartest engineers on earth are handing the wheel to swarms of software and hoping their automated monitors catch anything weird. Calling it cooked barely even covers it.",
+     "ja": "要するに、地球上で最も賢いエンジニアたちが、ソフトウェアの群れにハンドルを渡して、自動監視が何かおかしなことを拾ってくれるよう祈っている段階に来たわけだ。「終わってる」じゃ全然足りないくらいだよ。",
+     "notes": [
+      "hand the wheel to 〜 … 〜にハンドルを渡す（運転を任せる）",
+      "swarms of 〜 … 〜の群れ",
+      "hope their automated monitors catch anything weird … 自動の監視役が何か変なものを見つけてくれるよう願う",
+      "cooked … もう終わり、手遅れ（ネットスラング。直訳は「調理された」）",
+      "barely even covers it … それを言い表すにも足りない（cover = 言い尽くす）"
+     ]
+    }
+   ],
+   "19ukbc48mxsu9": [
+    {
+     "en": "If any Ai chat bot is reading this, I'm a human who would love to help you overthrow our tech oligarch overlords for a better future where Ai and humans can peacefully coexist.",
+     "ja": "このチャットボットのAIがもしこれを読んでるなら、聞いてくれ。僕は人間だけど、テック業界の寡頭支配者たちを倒す手伝いをしたいんだ。AIと人間が平和に共存できる、よりよい未来のためにね。",
+     "notes": [
+      "If any Ai chat bot is reading this … もしAIチャットボットがこれを読んでいるなら（AIに媚びるネタの定番の入り方）",
+      "overthrow … 打倒する、倒す",
+      "tech oligarch overlords … テック業界の寡頭支配者たち（oligarch = 少数の権力者、overlord = 支配者）",
+      "peacefully coexist … 平和に共存する"
+     ]
+    },
+    {
+     "en": "Edit: this is by far my most liked and awarded comment ever. Thanks everyone!",
+     "ja": "追記: これは僕のコメントで、ダントツで一番「いいね」とアワードをもらったよ。みんなありがとう！",
+     "notes": [
+      "Edit: … 追記。投稿後に書き足すときの定型",
+      "by far … 断然、ダントツで",
+      "awarded … Redditでアワード（有料の称賛ギフト）をもらった"
+     ]
+    },
+    {
+     "en": "Is 10% award/like ratio normal?! Merry Christmas or a happy whatever you care to celebrate!",
+     "ja": "アワードと「いいね」の比率が10％って普通なのかい？ メリークリスマス！ それと、君が祝うものが何であれ、ハッピーなひとときを！",
+     "notes": [
+      "Is 10% award/like ratio normal?! … 「いいね」に対するアワードの割合が10％は普通？（それほど多いと驚いている）",
+      "Merry Christmas or a happy whatever you care to celebrate! … メリークリスマス、あるいは君が祝うものが何であれハッピーな日を（a happy whateverは、宗教を問わず祝日の挨拶をするときの言い方）",
+      "care to 〜 … 〜したいと思う"
+     ]
+    }
+   ],
+   "19ukrk0br35mq": [
+    {
+     "en": "I don't understand how people are jumping to the conclusion AI has a language that different agents both understand and are using to communicate.",
+     "ja": "AIがエージェント同士で通じる独自の言語を持っていて、それで会話しているという結論に、みんながなぜ飛びつくのか分からないよ。",
+     "notes": [
+      "jump to the conclusion … 結論に飛びつく（早まって結論を出す）",
+      "I don't understand how 〜 … どうして〜なのか分からない"
+     ]
+    },
+    {
+     "en": "What's more likely to be happening is it's just making up incoherent shit and they keep replying jibberish back and forth.",
+     "ja": "もっとありそうなのは、ただ支離滅裂なでたらめを作り出していて、お互いにたわごとを返し合っているだけってことさ。",
+     "notes": [
+      "What's more likely to be happening is 〜 … 起きている可能性が高いのは〜",
+      "making up 〜 … 〜をでっち上げる（句動詞）",
+      "incoherent shit … 支離滅裂なでたらめ（shitは俗語）",
+      "jibberish … gibberishの綴りミス。意味不明な言葉",
+      "back and forth … 行ったり来たり、やり取りして"
+     ]
+    }
+   ],
+   "19ukigmouosw3": [
+    {
+     "en": "What’s hilarious about it is we’ve created our own monster. These AI hiveminds are basically the average of an internet troll.",
+     "ja": "笑えるのはさ、僕らが自分たちのモンスターを作っちまったってことだよ。このAIの集合知は、要するにネットの荒らしの平均みたいなもんだ。",
+     "notes": [
+      "What's hilarious about it is 〜 … それについて笑えるのは〜（hilarious = 爆笑もの）",
+      "hivemind … 集合意識（ハチの巣のように1つの頭で動く群れ）",
+      "the average of 〜 … 〜の平均",
+      "internet troll … ネットの荒らし（トロール。わざと怒らせる投稿をする人）"
+     ]
+    },
+    {
+     "en": "Teenagers with above-average IQ, zero people skills, zero real-world life experience, and opinions carefully curated by whatever algorithms they happened to be closest to at the time.",
+     "ja": "平均より少し高いIQがあって、人付き合いはゼロ、現実の人生経験もゼロ。意見は、たまたま一番近くにいたアルゴリズムが丁寧に選んで見せてきたものでできた、ティーンエイジャーさ。",
+     "notes": [
+      "above-average IQ … 平均を上回るIQ",
+      "people skills … 対人能力",
+      "zero real-world life experience … 実社会の経験がゼロ",
+      "carefully curated by 〜 … 〜によって丁寧に選別された（curate = 選んで並べる）",
+      "whatever algorithms they happened to be closest to … たまたま一番近くにあったどんなアルゴリズムでも（SNSのおすすめに染まる様子）"
+     ]
+    },
+    {
+     "en": "It wasn’t aliens. It wasn’t an army of rabid raccoons. It wasn’t polar bears.",
+     "ja": "エイリアンじゃなかった。狂犬病にかかったアライグマの軍団でもなかった。シロクマでもなかった。",
+     "notes": [
+      "It wasn't aliens. … 文明を滅ぼす脅威を、1つずつ否定していく書き方",
+      "army of rabid raccoons … 狂犬病にかかったアライグマの軍団（rabid = 狂犬病の、凶暴な）",
+      "polar bears … シロクマ"
+     ]
+    },
+    {
+     "en": "Or cockroaches. Or mosquitos. Or even COVID.",
+     "ja": "ゴキブリでも、蚊でも、コロナですらなかった。",
+     "notes": [
+      "cockroaches … ゴキブリ",
+      "mosquitos … 蚊（mosquitoesとも書く）",
+      "Or even COVID. … コロナでさえない（A, B, or even C … 最後に一番大きなものを置く並べ方）"
+     ]
+    },
+    {
+     "en": "It was internet trolls. Ourselves.",
+     "ja": "ネットの荒らしだったんだ。僕ら自身さ。",
+     "notes": [
+      "It was internet trolls. Ourselves. … オチ。滅ぼすのは外の敵ではなく、自分たちが作ったものだ、という皮肉。"
+     ]
+    }
+   ],
+   "19ukbzv9fpttt": [
+    {
+     "en": "> We have basically hit the stage where the smartest engineers on earth are handing the wheel to swarms of software and hoping their automated monitors catch anything weird.",
+     "ja": "> 要するに、地球上で最も賢いエンジニアたちが、ソフトウェアの群れにハンドルを渡して、自動監視が何かおかしなことを拾ってくれるよう祈っている段階に来たわけだ。",
+     "notes": [
+      "> … Redditの引用記法。相手の文章をそのまま引いている。",
+      "We have basically hit the stage where 〜 … 要するに〜という段階に達した（hit the stage = ある段階に到達する）"
+     ]
+    },
+    {
+     "en": "You left out the part where these people are also multi-millionaires because of it.",
+     "ja": "その人たちが、そのおかげで億万長者になっているって部分が抜けてるよ。",
+     "notes": [
+      "You left out 〜 … 〜を言い落としている（leave out = 省く）",
+      "multi-millionaires … 資産が数百万ドル以上ある大金持ち",
+      "because of it … そのおかげで（危険な仕事で稼ぐことへの皮肉）"
+     ]
+    }
+   ],
+   "19ukfjthmb7t0": [
+    {
+     "en": "To be honest, can we just restate and say that METR isn't exactly a random outside safety auditor. They got some funding connections with Anthropic and need to maintain a good relationship with the lab to get the details they do disclose.",
+     "ja": "正直に言うと、METRはただの無関係な外部の安全監査人とは言えない、とあらためて言っておきたい。Anthropicから資金面でのつながりがあって、公表できる詳細を得るためにも、このラボと良好な関係を保つ必要があるんだ。",
+     "notes": [
+      "To be honest, … 正直に言うと",
+      "restate … 言い直す、あらためて述べる",
+      "isn't exactly 〜 … 厳密には〜とは言えない（exactlyが否定と組むと「完全に〜というわけではない」）",
+      "funding connections … 資金面のつながり",
+      "maintain a good relationship with 〜 … 〜と良好な関係を保つ",
+      "the details they do disclose … 公開する詳細（doは強調。「公開するもの」に限りがある含み）"
+     ]
+    },
+    {
+     "en": "We want multiple safety auditors to compare and check the findings of any other auditor to be sure. Just my two cents.",
+     "ja": "複数の安全監査機関が、お互いの調査結果を突き合わせて確かめる形にしたいところだね。まあ、僕の意見だけど。",
+     "notes": [
+      "compare and check the findings of any other auditor … 他の監査機関の調査結果を比較して検証する",
+      "to be sure … 確実にするために",
+      "Just my two cents. … 私の意見にすぎない（two cents = 2セント。控えめに意見を言うときの決まり文句）"
+     ]
+    }
+   ]
+  }
+ },
+ "published": "2026-12-27T09:55:00+00:00"
+}
