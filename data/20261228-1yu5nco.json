@@ -1,0 +1,543 @@
+{
+ "id": "1yu5nco",
+ "subreddit": "singularity",
+ "title": "I f*cking replaced myself",
+ "selftext": "So i think i did it at the end.\n\nWe are a small architecture company with 8 people that me and my dad co-own and we tried integrating AI since the better part of a year mostly for working through huge excel tables, calculations of masses etc. This summer my best friend who works at an AI company helped me build an API for Archicad that works a bit better than Tapir an i can basicly make small building from sketch with speech inside archicad at an amzing speed. Now with Opus 5.6 i was able to work through a huge laserscan of a historicall building and turn that into plans that are in the standard of the department of the protected historicall buildings and those standards are very hard. It turned a 20-30k Euro Job into something that cost us less than 300 Euros i cant bring myself to bill the 20k Euro yet dosent feel right. Now with the progress of the last year i cant see that i am still making plans myself past spring latest in july will be the last time i open my CAD-Software i think. The productivity gain is so big cant see why we need our guys and girls just for labor meaning the hard part of the job. I am very optimistic by summer we can work 90% on design by hand and customer talks which would be a dream come true.",
+ "author": "WachtmeisterSchmeer",
+ "score": 1028,
+ "num_comments": 436,
+ "created_utc": 1798306225,
+ "image": "",
+ "over_18": false,
+ "media": [],
+ "video": false,
+ "link": "",
+ "permalink": "https://www.reddit.com/r/singularity/comments/1yu5nco/",
+ "comments": [
+  {
+   "id": "19upt0yrfq482",
+   "author": "force_disturbance",
+   "score": 597,
+   "is_op": false,
+   "body": "You should bill the 20k euros because that's the reward for making the process more efficient. Over time, other companies will do the same and the equilibrium will come back at a cheaper cost.\n\nAlso, try Astra 6.3 and maybe skydive.",
+   "replies": [
+    {
+     "id": "19upt7c78pw4h",
+     "author": "WachtmeisterSchmeer",
+     "score": 202,
+     "is_op": true,
+     "body": "I did try Astra but the Laser Scan had 700 Million data points and Astra was slacking of an looking for more Short cuts. Opus 5.6 worked on it like an authist with 3 Monster Energy."
+    }
+   ]
+  },
+  {
+   "id": "19upska1nauao",
+   "author": "Successful_Net_2832",
+   "score": 363,
+   "is_op": false,
+   "body": "Yeah... this is gonna happen to a lot of industries. Software development obviously. All kinds of computer design: CAD for manufacturing, architecture, game assets... Any industry where people are mostly filling in excel files: finance/banking, logistics planning...\n\n2027 is gonna be a wild ride. Buckle up. The future is here.\n\nRight now you are in the weird \"in between\" where you figured out how to optimize your workflow, but your competitors and your customers don't know yet. This is a temporary situation. Later on your whole industry will figure it out and your market value will drop like a brick.",
+   "replies": [
+    {
+     "id": "19uptg99zv202",
+     "author": "WachtmeisterSchmeer",
+     "score": 76,
+     "is_op": true,
+     "body": "I think mindset is very important. I want to keep everybody here Not for their ability to work through endless amounts of red tape but because they are good architects and can judge quality."
+    },
+    {
+     "id": "19upsx9sik735",
+     "author": "Soggy_Ad7165",
+     "score": 10,
+     "is_op": false,
+     "body": "Later on your whole industry will figure it out and your market value will drop like a brick.\n\nThe economy is circular.... this in the end drops every value of every company. If a part of the industry is not immidiately impacted (actual manufacturing and production of physical products) it still will be collateral damage."
+    }
+   ]
+  },
+  {
+   "id": "19upu9zy7t97p",
+   "author": "RandomMonies",
+   "score": 86,
+   "is_op": false,
+   "body": "Take advantage of this very brief window where you can bill pre-AI prices while using AI tools. If a client is willing to pay, you are not cheating by charging. The market will catch up very soon.",
+   "replies": [
+    {
+     "id": "19uqefsng4fds",
+     "author": "skatetop3",
+     "score": 15,
+     "is_op": false,
+     "body": "Yep. It won’t last forever"
+    },
+    {
+     "id": "19uqiqg7lo8o0",
+     "author": "Lumpy-Criticism-2773",
+     "score": 12,
+     "is_op": false,
+     "body": "My client can pay the old prices but I have a very good relationship with him and it feels morally wrong to charge the same amount. I've been adjusting my invoices 10% at a time.\n\nMaybe next month my client can do it all himself without needing me. But if I use fair pricing, he might prefer delegating that work to me."
+    }
+   ]
+  },
+  {
+   "id": "19upst0jett5x",
+   "author": "specialsymbol",
+   "score": 75,
+   "is_op": false,
+   "body": "What do you think someone will bill who doesn't know how to use AI?\n\nAsk yourself: how many architects know how to integrate Claude into their workflow like you did?\n\nI can give you the answer: not many. Not even 1%.",
+   "replies": [
+    {
+     "id": "19uptaeu02lsz",
+     "author": "WachtmeisterSchmeer",
+     "score": 37,
+     "is_op": true,
+     "body": "Yes for now it feels Almost Like an infinite Money glitch. I also do estimations on damaged Houses mostly fires for insurances and Let Me Tell You you can do 2 weeks of work in 1 day easily. I send pictures Plans and promptes already when I leave the burned Place and I have my structure done when I sit on the desk."
+    },
+    {
+     "id": "19upt6kxn4cf6",
+     "author": "pilkingtonsbrain",
+     "score": 13,
+     "is_op": false,
+     "body": "This 20k job can be a 10k job and OP is still laughing and we will get all the work"
+    }
+   ]
+  },
+  {
+   "id": "19upsq8mjaehu",
+   "author": "mzinz",
+   "score": 66,
+   "is_op": false,
+   "body": "All of your competitors will do the same before long.\n\nReduce prices, grow your book, hire more staff (if needed) to accommodate the influx of business. Retire",
+   "replies": [
+    {
+     "id": "19uptboikgzc5",
+     "author": "WachtmeisterSchmeer",
+     "score": 35,
+     "is_op": true,
+     "body": "Most Offices have Bosses in their 60s for now they don’t adapt to shit and think Claude is a Chat bot."
+    }
+   ]
+  },
+  {
+   "id": "19upw752esijn",
+   "author": "nikadett",
+   "score": 19,
+   "is_op": false,
+   "body": "I’m a software developer and I feel the way you do about software.\n\nBut you know architecture inside out, to you this is scary and you think it will replace you.\n\nBut I don’t know anything about architecture, what it generates could be terrible and I wouldn’t know.\n\nEven though this can generate a lot of it, I wouldn’t trust myself still and I don’t see me ever building a new development without an architect.\n\nSoftware is probably the same.",
+   "replies": [
+    {
+     "id": "19upwendfqc4h",
+     "author": "Perse01",
+     "score": 15,
+     "is_op": false,
+     "body": "It might seem logical to think that, at least for a good few years, some senior software developers will be needed to validate the AI’s work or to properly guide it on how to do it.\n\nThe point here is that what used to be done by two senior developers and several junior developers can now be done by a single experienced developer.\n\nAnd this applies across all industries."
+    }
+   ]
+  },
+  {
+   "id": "19upuf84zx6n5",
+   "author": "manikfox",
+   "score": 14,
+   "is_op": false,
+   "body": "I just did my businesses taxes and AI found mistakes from my accountant in 2023 and 2025.\n\nMy accountant owned up to the mistake and then said its better to do X.  X is illegal but would zero out the books and fix their mistake.\n\nSo i was paying $2500/year for accounting that will now be part of my AI subscription instead.\n\nIts cheaper, faster and better.",
+   "replies": []
+  },
+  {
+   "id": "19upvil37mwv7",
+   "author": "nocturn99x",
+   "score": 10,
+   "is_op": false,
+   "body": "I used to feel bad using AI at work a few months ago. Felt too easy. Then I realized: the tech is just allowing me to do my job better and faster but it absolutely cannot replace me (as in, if my PM tried to do what I do they'd fuck it up, so I'm still providing SOMETHING of value to the company). Don't underestimate how many things you take for granted because you deeply understand your job and your role. A newbie would not be able to do what you're doing",
+   "replies": []
+  }
+ ],
+ "ja": {
+  "title": "自分自身をAIで置き換えてしまった",
+  "context": "スレ主は父親と共同経営する建築設計事務所（8人）の人。Archicad（建築用CADソフト）と、AIのClaude（Opus）を使った話。",
+  "tags": [
+   "テック",
+   "仕事"
+  ],
+  "body": "たぶん、ついに成し遂げたんだと思う。\n\nうちは8人の小さな建築事務所で、僕と親父が共同経営している。1年近く前からAIを導入しようとしてきたんだ。主に巨大なExcel表の処理とか、質量の計算とかに使ってた。今年の夏には、AI企業で働く親友の助けでArchicad用のAPIを作った。Tapirより少し出来がいいやつだよ。おかげで、Archicadの中で音声を使ってスケッチから小さな建物を作れる。しかもすごい速さでね。\n\nOpus 5.6を使ったら、歴史的建造物の巨大なレーザースキャンデータを処理して、それを図面にできたんだ。しかも歴史的建造物保護局の基準を満たすレベルでね。あの基準はものすごく厳しいんだ。\n\n2万〜3万ユーロの仕事が、300ユーロもかからずに済んでしまった。まだ2万ユーロを請求する気にはなれない。なんだか違う気がするんだ。\n\nこの1年の進歩を見ていると、春を過ぎても自分で図面を描いているとは思えない。遅くとも7月が、CADソフトを開く最後になると思う。\n\n生産性の向上があまりにも大きいから、うちのスタッフを「作業」のためだけに置いておく理由が見えない。作業っていうのは、仕事のきついほうの部分のことだよ。夏までには、仕事の9割を設計と顧客との話し合いに使えるようになると、かなり楽観してる。それが実現したら夢みたいだ。",
+  "comments": {
+   "19upt0yrfq482": "その2万ユーロは請求すべきだよ。プロセスを効率化した報酬なんだから。そのうち他の会社も同じことをして、相場は安いところに落ち着くさ。\n\nあと、Astra 6.3も試してみなよ。ついでにスカイダイビングもね。",
+   "19upt7c78pw4h": "Astraも試したよ。でもレーザースキャンは7億個のデータ点があってね。Astraは手を抜いて、近道ばかり探してた。Opus 5.6のほうは、モンスターエナジーを3本飲んだ自閉症の人みたいに働いてくれたよ。",
+   "19uptg99zv202": "考え方がすごく大事だと思う。僕はここの全員に残ってほしいんだ。お役所仕事を延々とこなす能力があるからじゃない。いい建築家で、質を見極められる人たちだからさ。",
+   "19upu9zy7t97p": "AI前の価格で請求しながらAIツールを使える、このごく短い期間を利用しなよ。客が払う気なら、請求したってズルじゃない。市場はすぐに追いついてくるんだから。",
+   "19uqefsng4fds": "そのとおり。ずっとは続かないからね。",
+   "19upst0jett5x": "AIの使い方を知らない人が、これからいくら請求することになると思う？\n\n自分に聞いてみなよ。君みたいにClaudeを仕事の流れに組み込める建築家が、どれだけいる？\n\n答えを教えよう。多くないよ。1%もいない。",
+   "19upt6kxn4cf6": "その2万の仕事が1万の仕事になっても、スレ主はまだ笑っていられる。それで仕事は全部こっちに来るよ。",
+   "19upsq8mjaehu": "君の競合も、そのうち全員が同じことをするよ。\n\n値下げして、顧客を増やして、必要なら人を増やして、増えた仕事をさばく。そして引退だ。",
+   "19uptboikgzc5": "たいていの事務所は、ボスが60代なんだ。今のところ、新しいものに適応しないし、Claudeはチャットボットだと思ってる。",
+   "19upska1nauao": "ああ……これは多くの業界で起きるだろうね。ソフトウェア開発は言うまでもなく。\n\nあらゆるコンピューター設計がそうだよ。製造業のCAD、建築、ゲームのアセット……。人がほとんどExcelファイルを埋めている業界もそうだ。金融や銀行、物流の計画とかね。\n\n2027年は荒れるぜ。シートベルトを締めとけよ。未来はもう来てるんだ。\n\n今の君は、変な「中間地点」にいるんだ。自分の仕事のやり方は最適化できたけど、競合も顧客もまだそれを知らない。この状況は一時的なものだよ。\n\nそのうち業界全体が気づく。そうなったら、君の市場価値はレンガみたいに急降下するよ。",
+   "19upsx9sik735": "そのうち業界全体が気づいて、君の市場価値はレンガみたいに急降下する。\n\n経済は循環してるんだ……。結局、すべての会社のすべての価値が下がる。業界の一部がすぐには影響を受けなくても（実際にモノを作る製造業とかね）、巻き添えは食らうさ。",
+   "19uqiqg7lo8o0": "客は昔の値段を払えるけど、彼とはすごくいい関係だから、同じ金額を取るのは道義的に間違ってる気がするんだ。請求は一度に10%ずつ調整してきたよ。\n\n来月には、客が僕なしで全部自分でやれるようになるかもしれない。でも、適正な価格にしておけば、彼はその仕事を僕に任せ続けたいと思うかもしれないね。",
+   "19uptaeu02lsz": "そうだね、今のところ無限にお金が増えるバグみたいな感覚だよ。保険会社向けに、損傷した家、主に火事の被害の見積もりもやってる。言わせてもらうけど、2週間分の仕事が1日で楽に終わるんだ。\n\n燃えた現場を出る時点で、もう写真と図面とプロンプトを送ってるんだ。デスクに座る頃には、構成がもうできあがってるよ。",
+   "19upw752esijn": "俺はソフトウェア開発者だから、ソフトウェアについては君と同じ気持ちだよ。\n\nでも君は建築を隅々まで知ってる。だから君にとっては恐ろしいことで、自分が置き換えられると思うんだ。\n\n俺は建築のことなんて何も知らない。AIが出したものがひどい出来でも、気づけないだろうね。\n\nたくさん生成できるとしても、やっぱり自分を信用しきれないよ。建築家なしで新しい建物を建てるなんて、この先もないだろうね。\n\nソフトウェアもたぶん同じさ。",
+   "19upwendfqc4h": "そう考えるのは筋が通ってるように見える。少なくとも数年は、シニアのソフトウェア開発者がAIの仕事を検証したり、やり方を正しく導いたりするのに必要だってね。\n\n肝心なのはここだ。昔はシニア2人と複数のジュニアでやっていた仕事が、今は経験豊富な開発者1人でできるんだ。\n\nしかもこれは、あらゆる業界に当てはまる。",
+   "19upuf84zx6n5": "自分の事業の税金の処理をAIでやってみたら、会計士が2023年と2025年にやらかしたミスを見つけたんだ。\n\n会計士はミスを認めた。そして「Xをやったほうがいい」と言ったんだ。Xは違法だけど、帳簿をゼロにして彼らのミスを帳消しにできるやつさ。\n\n僕は会計に年2,500ドル払ってたけど、それがこれからはAIのサブスクの一部になる。\n\n安いし、速いし、いい仕事をするんだ。",
+   "19upvil37mwv7": "数か月前は、仕事でAIを使うのに罪悪感があったんだ。簡単すぎる気がしてね。\n\nでもそのうち気づいた。この技術は、仕事をより良く速くしてくれるだけで、僕を置き換えることは絶対にできない。もし上司（PM）が僕の仕事をやろうとしても、台無しにするだろうしね。だから僕は、会社に何かしらの価値をまだ提供してるんだ。\n\n自分が仕事や役割を深く理解しているせいで、当たり前だと思ってしまっていることが、どれだけあるかを甘く見ないでほしい。新人には、君がやっていることはできないよ。"
+  },
+  "notes": {
+   "title": [
+    "replace oneself … 自分自身を置き換える",
+    "f*cking … fuck の伏せ字。強調として「マジで」くらいの意味"
+   ],
+   "19upt0yrfq482": [
+    "bill … 請求する",
+    "the equilibrium will come back … 均衡が戻る（需給が落ち着くところに落ち着く）",
+    "Astra 6.3 … 別のAIモデルの名前らしい",
+    "and maybe skydive … 「ついでにスカイダイビングも（して、そのまま落ちてしまえ）」という皮肉っぽい冗談。直前のAstraと並べて、おまけの提案として雑に付けている"
+   ],
+   "19upt7c78pw4h": [
+    "slack off … サボる、手を抜く（ここでは slacking of と書いている）",
+    "look for shortcuts … 近道を探す",
+    "data points … データ点",
+    "like an authist with 3 Monster Energy … 「モンスターエナジー3本飲んだ自閉症の人みたいに」。エナジードリンクで集中しまくる様子を例えた比喩。autist のスペルミスで、ネットの軽口。ここは原文どおりの訳で、いい表現ではない",
+    "Monster Energy … エナジードリンクのブランド"
+   ],
+   "19uptg99zv202": [
+    "mindset … 心構え、考え方",
+    "red tape … 煩雑なお役所的手続き",
+    "judge quality … 質を見極める"
+   ],
+   "19upu9zy7t97p": [
+    "take advantage of 〜 … 〜をうまく利用する",
+    "window … （チャンスの）期間",
+    "pre-AI prices … AI導入前の価格",
+    "cheat … ズルをする",
+    "catch up … 追いつく"
+   ],
+   "19uqefsng4fds": [
+    "Yep. … うん、そのとおり",
+    "last forever … 永遠に続く"
+   ],
+   "19upst0jett5x": [
+    "What do you think someone will bill who 〜? … 〜な人はいくら請求すると思う？（修辞的な問いかけ）",
+    "integrate A into B … AをBに組み込む",
+    "workflow … 作業の流れ",
+    "Not even 1%. … 1%さえもいない"
+   ],
+   "19upt6kxn4cf6": [
+    "can be a 10k job … 1万（ユーロ）の仕事になりうる",
+    "OP … original poster（スレ主）",
+    "we will get all the work … 「こっちが仕事を全部もらう」と言っていることから、書き手はAIを使いこなす側の立場とみられる"
+   ],
+   "19upsq8mjaehu": [
+    "before long … まもなく",
+    "grow your book … 顧客・受注を増やす（book = 顧客リスト、受注帳）",
+    "staff … 従業員",
+    "accommodate … （多くの量を）受け入れて対応する",
+    "influx … 流入、大量の流れ込み",
+    "Retire … 引退しろ（最後に一言だけ置いた締め）"
+   ],
+   "19uptboikgzc5": [
+    "Bosses in their 60s … 60代のボスたち",
+    "don't adapt to shit … 全然適応しない（shit は強調の下品な言い方）",
+    "think Claude is a Chat bot … Claudeをただのチャットボットだと思っている"
+   ]
+  },
+  "parts": {
+   "body": [
+    {
+     "en": "So i think i did it at the end.",
+     "ja": "たぶん、ついに成し遂げたんだと思う。",
+     "notes": [
+      "I think I did it at the end … 「ついにやった」ニュアンス。at the end は「最終的に」の意味で使っている（正しくは in the end）"
+     ]
+    },
+    {
+     "en": "We are a small architecture company with 8 people that me and my dad co-own and we tried integrating AI since the better part of a year mostly for working through huge excel tables, calculations of masses etc. This summer my best friend who works at an AI company helped me build an API for Archicad that works a bit better than Tapir an i can basicly make small building from sketch with speech inside archicad at an amzing speed.",
+     "ja": "うちは8人の小さな建築事務所で、僕と親父が共同経営している。1年近く前からAIを導入しようとしてきたんだ。主に巨大なExcel表の処理とか、質量の計算とかに使ってた。今年の夏には、AI企業で働く親友の助けでArchicad用のAPIを作った。Tapirより少し出来がいいやつだよ。おかげで、Archicadの中で音声を使ってスケッチから小さな建物を作れる。しかもすごい速さでね。",
+     "notes": [
+      "the better part of a year … 1年のうちの大半、1年近く",
+      "work through … （作業を）順に処理していく",
+      "Archicad … 建築設計用のBIM/CADソフト",
+      "Tapir … Archicad用の外部連携アドオン（APIツール）",
+      "basicly make 〜 from sketch … スケッチから〜を作る（basicly は basically のスペルミス）",
+      "amzing … amazing のスペルミス"
+     ]
+    },
+    {
+     "en": "Now with Opus 5.6 i was able to work through a huge laserscan of a historicall building and turn that into plans that are in the standard of the department of the protected historicall buildings and those standards are very hard.",
+     "ja": "Opus 5.6を使ったら、歴史的建造物の巨大なレーザースキャンデータを処理して、それを図面にできたんだ。しかも歴史的建造物保護局の基準を満たすレベルでね。あの基準はものすごく厳しいんだ。",
+     "notes": [
+      "laserscan … レーザースキャン（点群データで建物を測る技術）",
+      "turn A into B … AをBに変える",
+      "the department of the protected historical buildings … 歴史的建造物の保護を担当する役所"
+     ]
+    },
+    {
+     "en": "It turned a 20-30k Euro Job into something that cost us less than 300 Euros i cant bring myself to bill the 20k Euro yet dosent feel right.",
+     "ja": "2万〜3万ユーロの仕事が、300ユーロもかからずに済んでしまった。まだ2万ユーロを請求する気にはなれない。なんだか違う気がするんだ。",
+     "notes": [
+      "cant bring myself to 〜 … どうしても〜する気になれない（can't bring myself to ~）",
+      "dosent feel right … しっくりこない、正しいと思えない（dosent は doesn't のミス）"
+     ]
+    },
+    {
+     "en": "Now with the progress of the last year i cant see that i am still making plans myself past spring latest in july will be the last time i open my CAD-Software i think.",
+     "ja": "この1年の進歩を見ていると、春を過ぎても自分で図面を描いているとは思えない。遅くとも7月が、CADソフトを開く最後になると思う。",
+     "notes": [
+      "past spring latest … 遅くとも春以降には（latest = at the latest）"
+     ]
+    },
+    {
+     "en": "The productivity gain is so big cant see why we need our guys and girls just for labor meaning the hard part of the job. I am very optimistic by summer we can work 90% on design by hand and customer talks which would be a dream come true.",
+     "ja": "生産性の向上があまりにも大きいから、うちのスタッフを「作業」のためだけに置いておく理由が見えない。作業っていうのは、仕事のきついほうの部分のことだよ。夏までには、仕事の9割を設計と顧客との話し合いに使えるようになると、かなり楽観してる。それが実現したら夢みたいだ。",
+     "notes": [
+      "labor … 労働、手を動かす作業",
+      "by summer … 夏までに",
+      "by hand … ここでは「自分たちの手で（AIに任せず）」の意味",
+      "a dream come true … 夢がかなうこと"
+     ]
+    }
+   ],
+   "19upska1nauao": [
+    {
+     "en": "Yeah... this is gonna happen to a lot of industries. Software development obviously.",
+     "ja": "ああ……これは多くの業界で起きるだろうね。ソフトウェア開発は言うまでもなく。",
+     "notes": [
+      "Yeah... … 「ああ…」と、ため息まじりに同意する出だし",
+      "gonna … going to",
+      "obviously … 言うまでもなく"
+     ]
+    },
+    {
+     "en": "All kinds of computer design: CAD for manufacturing, architecture, game assets... Any industry where people are mostly filling in excel files: finance/banking, logistics planning...",
+     "ja": "あらゆるコンピューター設計がそうだよ。製造業のCAD、建築、ゲームのアセット……。人がほとんどExcelファイルを埋めている業界もそうだ。金融や銀行、物流の計画とかね。",
+     "notes": [
+      "All kinds of 〜 … あらゆる種類の〜",
+      "filling in … （書類や表に）記入する",
+      "logistics planning … 物流計画",
+      "assets … ゲーム用の素材（キャラ、背景など）"
+     ]
+    },
+    {
+     "en": "2027 is gonna be a wild ride. Buckle up. The future is here.",
+     "ja": "2027年は荒れるぜ。シートベルトを締めとけよ。未来はもう来てるんだ。",
+     "notes": [
+      "a wild ride … 波乱に満ちた展開、ジェットコースターのような体験",
+      "Buckle up. … シートベルトを締めろ。転じて「覚悟しろ」",
+      "The future is here. … 未来はもう来ている"
+     ]
+    },
+    {
+     "en": "Right now you are in the weird \"in between\" where you figured out how to optimize your workflow, but your competitors and your customers don't know yet. This is a temporary situation.",
+     "ja": "今の君は、変な「中間地点」にいるんだ。自分の仕事のやり方は最適化できたけど、競合も顧客もまだそれを知らない。この状況は一時的なものだよ。",
+     "notes": [
+      "the weird \"in between\" … 変な「どっちつかずの時期」",
+      "figure out … 理解する、方法を見つける",
+      "optimize your workflow … 作業の流れを最適化する"
+     ]
+    },
+    {
+     "en": "Later on your whole industry will figure it out and your market value will drop like a brick.",
+     "ja": "そのうち業界全体が気づく。そうなったら、君の市場価値はレンガみたいに急降下するよ。",
+     "notes": [
+      "Later on … あとになって",
+      "drop like a brick … レンガのように落ちる、急落する",
+      "market value … 市場価値"
+     ]
+    }
+   ],
+   "19upsx9sik735": [
+    {
+     "en": "Later on your whole industry will figure it out and your market value will drop like a brick.",
+     "ja": "そのうち業界全体が気づいて、君の市場価値はレンガみたいに急降下する。",
+     "notes": [
+      "（#1は、上のコメントの一文の引用）"
+     ]
+    },
+    {
+     "en": "The economy is circular.... this in the end drops every value of every company. If a part of the industry is not immidiately impacted (actual manufacturing and production of physical products) it still will be collateral damage.",
+     "ja": "経済は循環してるんだ……。結局、すべての会社のすべての価値が下がる。業界の一部がすぐには影響を受けなくても（実際にモノを作る製造業とかね）、巻き添えは食らうさ。",
+     "notes": [
+      "The economy is circular. … 経済は循環している（ある業界の変化が、他の業界の需要にも波及するという意味）",
+      "in the end … 結局は",
+      "immidiately … immediately のスペルミス",
+      "collateral damage … 巻き添え被害"
+     ]
+    }
+   ],
+   "19uqiqg7lo8o0": [
+    {
+     "en": "My client can pay the old prices but I have a very good relationship with him and it feels morally wrong to charge the same amount. I've been adjusting my invoices 10% at a time.",
+     "ja": "客は昔の値段を払えるけど、彼とはすごくいい関係だから、同じ金額を取るのは道義的に間違ってる気がするんだ。請求は一度に10%ずつ調整してきたよ。",
+     "notes": [
+      "feel morally wrong … 道徳的にまずい気がする",
+      "adjust 〜 … 〜を調整する",
+      "10% at a time … 一度に10%ずつ",
+      "invoice … 請求書"
+     ]
+    },
+    {
+     "en": "Maybe next month my client can do it all himself without needing me. But if I use fair pricing, he might prefer delegating that work to me.",
+     "ja": "来月には、客が僕なしで全部自分でやれるようになるかもしれない。でも、適正な価格にしておけば、彼はその仕事を僕に任せ続けたいと思うかもしれないね。",
+     "notes": [
+      "do it all himself … 全部自分でやる",
+      "without needing me … 僕を必要とせずに",
+      "fair pricing … 適正価格",
+      "delegate … 任せる"
+     ]
+    }
+   ],
+   "19uptaeu02lsz": [
+    {
+     "en": "Yes for now it feels Almost Like an infinite Money glitch. I also do estimations on damaged Houses mostly fires for insurances and Let Me Tell You you can do 2 weeks of work in 1 day easily.",
+     "ja": "そうだね、今のところ無限にお金が増えるバグみたいな感覚だよ。保険会社向けに、損傷した家、主に火事の被害の見積もりもやってる。言わせてもらうけど、2週間分の仕事が1日で楽に終わるんだ。",
+     "notes": [
+      "infinite money glitch … 無限にお金が増えるバグ。ゲームの不具合で金が無限に手に入る裏技にたとえている",
+      "Let Me Tell You … 言わせてもらうけど",
+      "estimation … 見積もり",
+      "insurance … 保険"
+     ]
+    },
+    {
+     "en": "I send pictures Plans and promptes already when I leave the burned Place and I have my structure done when I sit on the desk.",
+     "ja": "燃えた現場を出る時点で、もう写真と図面とプロンプトを送ってるんだ。デスクに座る頃には、構成がもうできあがってるよ。",
+     "notes": [
+      "Plans … ここでは「図面」",
+      "promptes … prompts のスペルミス",
+      "structure … 構成、骨組み",
+      "when I sit on the desk … デスクに座るときには"
+     ]
+    }
+   ],
+   "19upw752esijn": [
+    {
+     "en": "I’m a software developer and I feel the way you do about software.",
+     "ja": "俺はソフトウェア開発者だから、ソフトウェアについては君と同じ気持ちだよ。",
+     "notes": [
+      "feel the way you do about 〜 … 〜について君と同じように感じる"
+     ]
+    },
+    {
+     "en": "But you know architecture inside out, to you this is scary and you think it will replace you.",
+     "ja": "でも君は建築を隅々まで知ってる。だから君にとっては恐ろしいことで、自分が置き換えられると思うんだ。",
+     "notes": [
+      "inside out … 隅々まで、知り尽くして",
+      "replace … 置き換える"
+     ]
+    },
+    {
+     "en": "But I don’t know anything about architecture, what it generates could be terrible and I wouldn’t know.",
+     "ja": "俺は建築のことなんて何も知らない。AIが出したものがひどい出来でも、気づけないだろうね。",
+     "notes": [
+      "what it generates could be terrible … 出てきたものはひどいかもしれない",
+      "and I wouldn't know … それでも自分には分からない"
+     ]
+    },
+    {
+     "en": "Even though this can generate a lot of it, I wouldn’t trust myself still and I don’t see me ever building a new development without an architect.",
+     "ja": "たくさん生成できるとしても、やっぱり自分を信用しきれないよ。建築家なしで新しい建物を建てるなんて、この先もないだろうね。",
+     "notes": [
+      "Even though 〜 … 〜ではあるけれど",
+      "new development … 新しい開発物件、新築の建物"
+     ]
+    },
+    {
+     "en": "Software is probably the same.",
+     "ja": "ソフトウェアもたぶん同じさ。",
+     "notes": [
+      "probably the same … たぶん同じ"
+     ]
+    }
+   ],
+   "19upwendfqc4h": [
+    {
+     "en": "It might seem logical to think that, at least for a good few years, some senior software developers will be needed to validate the AI’s work or to properly guide it on how to do it.",
+     "ja": "そう考えるのは筋が通ってるように見える。少なくとも数年は、シニアのソフトウェア開発者がAIの仕事を検証したり、やり方を正しく導いたりするのに必要だってね。",
+     "notes": [
+      "It might seem logical to think that … そう考えるのは論理的に思えるかもしれない",
+      "at least for a good few years … 少なくともかなり数年は",
+      "validate … 検証する",
+      "properly guide … 適切に導く"
+     ]
+    },
+    {
+     "en": "The point here is that what used to be done by two senior developers and several junior developers can now be done by a single experienced developer.",
+     "ja": "肝心なのはここだ。昔はシニア2人と複数のジュニアでやっていた仕事が、今は経験豊富な開発者1人でできるんだ。",
+     "notes": [
+      "The point here is that … ここでのポイントは〜ということ",
+      "what used to be done by 〜 … かつて〜によってなされていたこと",
+      "experienced … 経験豊富な"
+     ]
+    },
+    {
+     "en": "And this applies across all industries.",
+     "ja": "しかもこれは、あらゆる業界に当てはまる。",
+     "notes": [
+      "apply across all industries … あらゆる業界に当てはまる"
+     ]
+    }
+   ],
+   "19upuf84zx6n5": [
+    {
+     "en": "I just did my businesses taxes and AI found mistakes from my accountant in 2023 and 2025.",
+     "ja": "自分の事業の税金の処理をAIでやってみたら、会計士が2023年と2025年にやらかしたミスを見つけたんだ。",
+     "notes": [
+      "did my business's taxes … 事業の税務をやった",
+      "find mistakes … ミスを見つける",
+      "accountant … 会計士"
+     ]
+    },
+    {
+     "en": "My accountant owned up to the mistake and then said its better to do X. X is illegal but would zero out the books and fix their mistake.",
+     "ja": "会計士はミスを認めた。そして「Xをやったほうがいい」と言ったんだ。Xは違法だけど、帳簿をゼロにして彼らのミスを帳消しにできるやつさ。",
+     "notes": [
+      "own up to 〜 … 〜を認める、白状する",
+      "zero out the books … 帳簿を相殺してゼロにする",
+      "fix their mistake … 自分たちのミスを直す"
+     ]
+    },
+    {
+     "en": "So i was paying $2500/year for accounting that will now be part of my AI subscription instead.",
+     "ja": "僕は会計に年2,500ドル払ってたけど、それがこれからはAIのサブスクの一部になる。",
+     "notes": [
+      "$2500/year … 年間2,500ドル",
+      "subscription … 定額課金サービス"
+     ]
+    },
+    {
+     "en": "Its cheaper, faster and better.",
+     "ja": "安いし、速いし、いい仕事をするんだ。",
+     "notes": [
+      "Its cheaper, faster and better. … Its は It's のミス。「安く、速く、より良い」"
+     ]
+    }
+   ],
+   "19upvil37mwv7": [
+    {
+     "en": "I used to feel bad using AI at work a few months ago. Felt too easy.",
+     "ja": "数か月前は、仕事でAIを使うのに罪悪感があったんだ。簡単すぎる気がしてね。",
+     "notes": [
+      "feel bad … 気がとがめる、後ろめたく感じる",
+      "a few months ago … 数か月前",
+      "too easy … 簡単すぎる"
+     ]
+    },
+    {
+     "en": "Then I realized: the tech is just allowing me to do my job better and faster but it absolutely cannot replace me (as in, if my PM tried to do what I do they'd fuck it up, so I'm still providing SOMETHING of value to the company).",
+     "ja": "でもそのうち気づいた。この技術は、仕事をより良く速くしてくれるだけで、僕を置き換えることは絶対にできない。もし上司（PM）が僕の仕事をやろうとしても、台無しにするだろうしね。だから僕は、会社に何かしらの価値をまだ提供してるんだ。",
+     "notes": [
+      "Then I realized: … そこで気づいた",
+      "absolutely cannot … 絶対にできない",
+      "as in, 〜 … つまり〜ということ（言い換えの前置き）",
+      "PM … project manager（プロジェクトマネージャー）",
+      "fuck it up … 台無しにする（fuck up）",
+      "SOMETHING of value … 何かしら価値のあるもの（大文字で強調）"
+     ]
+    },
+    {
+     "en": "Don't underestimate how many things you take for granted because you deeply understand your job and your role. A newbie would not be able to do what you're doing",
+     "ja": "自分が仕事や役割を深く理解しているせいで、当たり前だと思ってしまっていることが、どれだけあるかを甘く見ないでほしい。新人には、君がやっていることはできないよ。",
+     "notes": [
+      "underestimate … 過小評価する",
+      "take 〜 for granted … 〜を当たり前だと思う",
+      "deeply understand … 深く理解する",
+      "newbie … 新人、初心者"
+     ]
+    }
+   ]
+  }
+ },
+ "published": "2026-12-28T14:10:45+00:00"
+}
