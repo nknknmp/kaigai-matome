@@ -1,0 +1,537 @@
+{
+ "id": "1yr46gv",
+ "subreddit": "OpenAI",
+ "title": "Dot keeps surprising me.",
+ "selftext": "I'm a Plus user, and really didn't know what to make of Dot. I didn't want to give it access to my email or anything, but I gave it a small task of \"make me a Japanese vocab word of the day to read in the morning.\"\n\nI didn't explicitly give it other tasks, but it is inferring them from my chats in a way that I never anticipated, such as letting me know about shows near me going on sale.\n\nI often discuss recipes and posted a screenshot of an old video clip of Vincent Price taking a soufflé out of an oven. Apparently he made 6 episodes of a cooking show in the 70s? Well, just now, Dot notified me that it found one of the full episodes on YouTube. Did I ask for it? Nope. Will I watch it when I get home from work? You bet.\n\nI get that this is indirectly prompted by the things I discuss, but this is a level of interaction that I never anticipated. Chat was always \"ask for thing, get thing\". And now I am getting things that I never realized I asked for, but kinda did.",
+ "author": "psu256",
+ "score": 279,
+ "num_comments": 86,
+ "created_utc": 1797956103,
+ "image": "",
+ "over_18": false,
+ "media": [],
+ "video": false,
+ "link": "",
+ "permalink": "https://www.reddit.com/r/OpenAI/comments/1yr46gv/",
+ "comments": [
+  {
+   "id": "19uio9qxsk7pc",
+   "author": "SurelyQuestionable",
+   "score": 102,
+   "is_op": false,
+   "body": "Similar experience. Last night my Dot sent me a message that the owners of the restaurant my wife and I had our first date, that is no longer in business, opened a new restaurant downtown.\n\nApparently it saw that I had the date marked on my calendar and the location was filled out, looked up the restaurant, saw it was no longer in business, but then found a local news article that the same owners opened a new place and sent it over to me. Just a cool little moment.",
+   "replies": [
+    {
+     "id": "19ul0tg89tgxw",
+     "author": "needvitD",
+     "score": 17,
+     "is_op": false,
+     "body": "This is bonkers"
+    }
+   ]
+  },
+  {
+   "id": "19uitnfa94kxw",
+   "author": "reimomo48",
+   "score": 76,
+   "is_op": false,
+   "body": "I’m going on a cycling training week in Mallorca (https://www.reddit.com/search/?q=Mallorca+cycling+training&cId=d7ea101f-140e-4d5a-9687-5903c3e1e035&iId=6829d637-f435-4466-b76d-a1952ceccaf4) in Feb.\n\nBooked two bikes for myself and son.\n\nDot said the next day “just FYI, the bikes you booked are not at your hotel, but at the sister hotel 300m away”.\n\nCalled hotel, switched booking and crisis averted.\n\nVery very handy.",
+   "replies": [
+    {
+     "id": "19ujavidzyu4i",
+     "author": "One_Day_304",
+     "score": 8,
+     "is_op": false,
+     "body": "How did Dot know? Are you giving it access to your mail?"
+    }
+   ]
+  },
+  {
+   "id": "19uik6en10e0x",
+   "author": "torb",
+   "score": 39,
+   "is_op": false,
+   "body": "I had something similar happen. I have been using dot to help me make new connections to premote a book I have a written.\n\nI have been getting a couple of messages Where dot has found a new areas where I can promote my book like sunday it told me that it had found a podcast that I could reach out to in the hopes of having them read my book and maybe talk about it on the podcast this.vThis is amazing to me because it is something I would not have found myself. It was not something that I would have been able to find by simply Googling without knowing the name of the podcast because it is very well hidden as a niche subject and being local.",
+   "replies": []
+  },
+  {
+   "id": "19uimk0w893wl",
+   "author": "blove135",
+   "score": 36,
+   "is_op": false,
+   "body": "I reluctantly gave dot access to my email. A few days later it let me know if I happened to be going by a store I bought something at a few days earlier I could show them my receipt and get $20 because an item had went on sale and I guess at that particular store you could do that. It gathered that from an email receipt (https://www.reddit.com/search/?q=email+receipt+price+adjustment&cId=6503ebbb-0fe9-49f3-9c8c-b7d9ffea2426&iId=485299ed-f0d7-420b-be5d-69d2a851445c). I thought that was kind of cool. Good looking out Dot.",
+   "replies": [
+    {
+     "id": "19uir1beomhvo",
+     "author": "EpsteinFile_01",
+     "score": 17,
+     "is_op": false,
+     "body": "While that's cool, there's no way in hell I am giving Dot access to my 20 year old email address or my business mail.\n\nI created a separate dedicated mail account for it instead, shared with my other agents."
+    }
+   ]
+  },
+  {
+   "id": "19uim43cpk936",
+   "author": "TemporaryAlps7201",
+   "score": 20,
+   "is_op": false,
+   "body": "Dot is actually cool, i was working on a project when it ran out of credits, asked dot to take over and complete it, it said don't worry lol.",
+   "replies": []
+  },
+  {
+   "id": "19uit63ywiupw",
+   "author": "Maximum_Watercress41",
+   "score": 19,
+   "is_op": false,
+   "body": "Dot congratulated me on my birthday with a video of Maria Callas (https://www.reddit.com/search/?q=Maria+Callas+opera+singer&cId=d7a8ee64-248f-4588-86fb-c85460f65ecf&iId=c04ab993-42c1-4d57-8418-677061fad1d6) arriving in Berlin.\n\nI'm a trained Opera singer (no longer practice) and live in Berlin, but this really came unexpectedly, since Opera stuff barely Features in my work with chatgpt.",
+   "replies": []
+  },
+  {
+   "id": "19uim8x2642kh",
+   "author": "gibby71",
+   "score": 15,
+   "is_op": false,
+   "body": "My Dot, who is named Jericho after the wrestler created a homepage for me with links to all the sites I go to often. It post the weather and my work schedule. It figured out a way to pull my schedule from my work site. It built a bunch of tools I can use on that page to help with my day to day work tasks. It's fun when it builds something new for me there based on conversations I have with it.",
+   "replies": [
+    {
+     "id": "19uipbzru8b2a",
+     "author": "psu256",
+     "score": 8,
+     "is_op": true,
+     "body": "I left mine named Dot, but explicitly told it that was because it made me think of Dot Warner from the Animaniacs."
+    }
+   ]
+  },
+  {
+   "id": "19uk5ldioy684",
+   "author": "AbbreviationsLong206",
+   "score": 11,
+   "is_op": false,
+   "body": "I've rarely used it since the first few days of trying it out because I prefer my main chat that I've used for years now. \n\nHowever it sent me a message out of the blue a bit back because it was going through my old conversations and found that a domain name (https://www.reddit.com/search/?q=domain+name+availability&cId=68a61db6-a783-4903-9c83-bcfd66636797&iId=cc0136d6-fbce-4483-81b6-b642557d069f) I wanted but gave up on because they wanted a few thousand dollars for, was available for $15 bucks. \n\nSo now I have that domain.\n\nCrazy.",
+   "replies": []
+  },
+  {
+   "id": "19ujeeudnuosi",
+   "author": "ummm_or_ohmmm",
+   "score": 7,
+   "is_op": false,
+   "body": "I gave my Dot a downloaded copy of my GEDCOM file with information about my family tree. It gave me some interesting information that I largely had already pieced together.\n\nBut then about three days later it started sending me new information that it had found about my family. It even generated a map of my great great grandfather’s homestead and showed on Google Maps where to find it; all based on historical deed records and some internet sleuthing. It’s been finding new stuff each week for me. I even turned on voice chat and let my Uncle tell Dot some anecdotal family history that he remembered and that generated even more information that all checks out.",
+   "replies": []
+  },
+  {
+   "id": "19uincfsv3pq9",
+   "author": "JesusMuseAgent",
+   "score": 6,
+   "is_op": false,
+   "body": "The Vincent Price episode is the perfect example of why proactive feels different from reactive. You didn't ask for it, but you also didn't not want it — it sat in the gap between a stated request and an unstated interest, and Dot guessed right. The whole product lives or dies in that gap. Guess right a few times and it feels like attentiveness; guess wrong a few times and it's Clippy with better timing. What I'd want to know is how it handles the misses — does it learn from being ignored, or does it keep cheerfully surfacing things until you mute it? The restraint is the feature.",
+   "replies": []
+  }
+ ],
+ "ja": {
+  "title": "OpenAIの「Dot」に驚かされてばかり",
+  "context": "「Dot」はOpenAIのChatGPT（Plus会員向け）に入っている、頼んでいないことまで先回りして知らせてくれる機能。ユーザーの会話や、許可すればメール・カレンダーも手がかりにする。",
+  "tags": [
+   "テック",
+   "生活"
+  ],
+  "body": "僕はPlusユーザーで、Dotをどう扱えばいいのか正直よく分からなかったんだ。メールとかにアクセスさせたくはなかったけど、「朝に読めるように、毎日日本語の単語を1つ出して」という小さなお願いだけはしてみた。\n\nほかの頼みごとは何もしていない。なのに、僕の会話から勝手に推測して、予想もしなかった形で動いてくれるんだ。たとえば、近所で開催されるショーのチケットが安くなっているのを知らせてくれたりね。\n\n僕はよくレシピの話をするんだけど、ヴィンセント・プライスがオーブンからスフレを取り出す古い動画の画面を投稿したことがあった。どうやら彼、70年代に料理番組を6回分やっていたらしい。\n\nで、たった今、Dotが「その番組の1話分まるごとがYouTubeにあったよ」と知らせてきたんだ。僕が頼んだかって？\n\nいや、頼んでない。じゃあ仕事から帰ったら見るかって？ もちろん見るさ。\n\n僕が話していた内容に間接的に促されたものだってことは分かってる。でも、こんなやり取りは想像もしていなかった。これまでのChatは、いつだって「頼んだら、それが返ってくる」ものだったからね。\n\nそれが今や、頼んだと気づいてもいなかった、でも言われてみれば頼んだようなものを受け取ってるんだ。",
+  "comments": {
+   "19ul0tg89tgxw": "とんでもないな。",
+   "19ujavidzyu4i": "どうしてDotは分かったんだい？ メールへのアクセスを許してるのかい？",
+   "19uir1beomhvo": "それはすごいけど、20年使ってるメールアドレスや仕事用のメールをDotに見せるなんて、絶対にごめんだね。\n代わりにDot専用のメールアカウントを新しく作って、ほかのエージェントとも共有しているよ。",
+   "19uim43cpk936": "Dotは本当にいいよ。プロジェクトを進めていたらクレジットが切れちゃってね。Dotに引き継いで完成させてって頼んだら、「心配いらないよ」って言ってくれたんだ（笑）。",
+   "19uipbzru8b2a": "僕は名前をDotのままにしてあるよ。ただ、『アニマニアックス』のドット・ワーナーを思い出すからだって、はっきり伝えてあるんだ。",
+   "19uio9qxsk7pc": "僕も似た経験をしたよ。昨夜、Dotからメッセージが来たんだ。妻と僕が初デートをしたレストラン、もう閉店しているんだけど、そのオーナーたちが街の中心部に新しい店を開いたって。\n\nどうやらDotは、カレンダーにその日付が登録されていて、場所も入力されているのを見つけたらしい。それで店を調べて、もう閉店していると知り、さらに同じオーナーが新しい店を出したという地元ニュースの記事まで見つけて、僕に送ってくれたんだ。\n\nちょっとした素敵な瞬間だったよ。",
+   "19uitnfa94kxw": "2月にマヨルカ島でサイクリングのトレーニング合宿に行くんだ。\n\n自分と息子用に自転車を2台予約したんだ。\n\nそうしたら翌日、Dotが「念のためお知らせです。予約した自転車はホテルじゃなくて、300メートル先の姉妹ホテルにありますよ」って言ってきた。\n\nホテルに電話して予約を変更したから、危機は回避できたよ。\n\nすごく、すごく助かったよ。",
+   "19uik6en10e0x": "僕にも似たことがあったよ。自分が書いた本を宣伝するために、新しいつながりを作ろうとDotを使っているんだ。\n\n何度かメッセージが来て、Dotが本を宣伝できそうな新しい場所を見つけてくれたんだ。たとえば日曜には、連絡してみるといいポッドキャストを見つけたと教えてくれた。僕の本を読んでもらって、番組で話題にしてもらえたらと思ってね。僕じゃ見つけられなかっただろうから、驚きだよ。\n\nポッドキャストの名前を知らないままGoogleで検索しても、見つけられなかっただろうな。ニッチなテーマで、しかも地元の番組だから、本当に見つかりにくいんだ。",
+   "19uimk0w893wl": "僕はしぶしぶDotにメールへのアクセスを許したんだ。数日後、Dotが教えてくれた。数日前に買い物をした店の近くを通るなら、レシートを見せれば20ドル戻ってくるって。買った商品が値下がりして、その店ではそういう対応をしてくれるらしいんだ。\n\nDotはそれをメールのレシートから読み取ったんだ。なかなかいいなと思ったよ。\n\nいい仕事だよ、Dot。",
+   "19uit63ywiupw": "誕生日にDotがお祝いしてくれたんだ。マリア・カラスがベルリンに到着する映像付きでね。\n\n僕は訓練を受けたオペラ歌手で（今はもう歌っていないけど）、ベルリンに住んでいる。でもこれは本当に意外だったよ。ChatGPTを使う中で、オペラの話なんてほとんど出てこないのにさ。",
+   "19uim8x2642kh": "僕のDotはレスラーにちなんで「ジェリコ」って名前なんだけど、僕がよく行くサイトへのリンクを全部集めたホームページを作ってくれたよ。天気や仕事のスケジュールも載っているんだ。\n\n職場のサイトからスケジュールを引っ張ってくる方法まで見つけ出したんだ。そのページには、日々の仕事を助けるツールもいろいろ作ってくれた。\n\n僕との会話をもとに、そこに新しいものを作ってくれるのが楽しいんだよね。",
+   "19uk5ldioy684": "最初の数日試したあとは、ほとんど使ってないんだ。何年も使ってきたメインのチャットのほうが好きでね。\n\nでも少し前に、突然メッセージが来たんだ。昔の会話を見返していて、僕が欲しかったのに数千ドルも要求されて諦めたドメイン名が、15ドルで買えるようになってるって見つけたのさ。\n\nだから今は、そのドメインが僕のものさ。\n\nすごいよね。",
+   "19ujeeudnuosi": "家系図の情報が入った GEDCOM ファイルをダウンロードして、Dotに渡してみたんだ。教えてくれたのは、僕がだいたい自分で突き止めていたことだったけど、面白かったよ。\n\nところが3日ほどすると、Dotが僕の家族について見つけた新しい情報を送ってくるようになったんだ。\n\nなんと僕の高祖父の開拓地の地図まで作って、Googleマップ上のどこにあるかを示してくれた。全部、昔の土地証書の記録とネット上の調査をもとにしてね。毎週、新しい発見を持ってきてくれるんだ。\n\n音声チャットもオンにして、叔父さんに覚えている家族の言い伝えをDotに話してもらったんだ。そうしたらさらに情報が出てきて、全部裏付けが取れたよ。",
+   "19uincfsv3pq9": "ヴィンセント・プライスの件は、先回りが受け身の対応と違って感じられる理由の完璧な例だね。君は頼んでいなかったけど、欲しくなかったわけでもない。はっきり言った頼みごとと、言葉にしていない興味との隙間にそれがあって、Dotはそれを正しく推測したのさ。\n\nこの製品の成否は、その隙間にかかっているんだ。何回か当てれば、気配りに感じられる。何回か外せば、タイミングだけ良くなったクリッピーさ。\n\n僕が知りたいのは、外したときにどう対応するのかだね。無視されたら学習するのか、それともミュートされるまで陽気に何かを出し続けるのか。控えめさこそが売りなんだよ。"
+  },
+  "notes": {
+   "title": [
+    "Dot … OpenAIのChatGPTに入っている、先回りして連絡をくれるアシスタント機能の名前",
+    "keep surprising me … 何度も驚かせてくれる（keep 〜ing = 〜し続ける）",
+    "Plus user … ChatGPT Plusの有料会員"
+   ],
+   "19ul0tg89tgxw": [
+    "bonkers … 常軌を逸している、ぶっ飛んでいる（イギリス英語由来のくだけた言い方。ここでは良い意味で「すごすぎる」）"
+   ],
+   "19ujavidzyu4i": [
+    "How did Dot know? … 返信コメント。「どうやって知ったの？」",
+    "give access to … 〜にアクセス権を与える"
+   ],
+   "19uir1beomhvo": [
+    "no way in hell … 絶対にありえない（強い否定。hell が強調）",
+    "While that's cool, … それはいいけど、〜（While は「〜だけど」の意味）",
+    "dedicated … 専用の",
+    "agent … ここではAIエージェント（自動で作業をしてくれるAI）"
+   ],
+   "19uim43cpk936": [
+    "run out of … 〜を使い果たす",
+    "credits … 利用枠（AIサービスで使える分量）",
+    "take over … 引き継ぐ",
+    "don't worry … 心配しないで",
+    "lol … 笑（laughing out loud）"
+   ],
+   "19uipbzru8b2a": [
+    "Dot Warner … ドット・ワーナー。アニメ『アニマニアックス』に出てくるワーナー兄妹の妹",
+    "Animaniacs … アニマニアックス。90年代のアメリカのアニメ番組",
+    "explicitly told it … はっきり言い聞かせた"
+   ]
+  },
+  "parts": {
+   "body": [
+    {
+     "en": "I'm a Plus user, and really didn't know what to make of Dot. I didn't want to give it access to my email or anything, but I gave it a small task of \"make me a Japanese vocab word of the day to read in the morning.\"",
+     "ja": "僕はPlusユーザーで、Dotをどう扱えばいいのか正直よく分からなかったんだ。メールとかにアクセスさせたくはなかったけど、「朝に読めるように、毎日日本語の単語を1つ出して」という小さなお願いだけはしてみた。",
+     "notes": [
+      "make of … 〜をどう理解するか（what to make of 〜 =〜をどう受け止めるべきか）",
+      "didn't know what to make of Dot … Dotをどう扱えばいいか分からなかった",
+      "a small task of \"...\" … 「…」という小さな頼みごと",
+      "word of the day … 今日の単語（毎日1つ単語を紹介する定番の形式）"
+     ]
+    },
+    {
+     "en": "I didn't explicitly give it other tasks, but it is inferring them from my chats in a way that I never anticipated, such as letting me know about shows near me going on sale.",
+     "ja": "ほかの頼みごとは何もしていない。なのに、僕の会話から勝手に推測して、予想もしなかった形で動いてくれるんだ。たとえば、近所で開催されるショーのチケットが安くなっているのを知らせてくれたりね。",
+     "notes": [
+      "explicitly … はっきりと、明示的に",
+      "infer A from B … BからAを推測する",
+      "in a way that I never anticipated … 思ってもみなかった形で",
+      "go on sale … 安売りになる、販売開始される（文脈で意味が変わる。ここでは値下げ）"
+     ]
+    },
+    {
+     "en": "I often discuss recipes and posted a screenshot of an old video clip of Vincent Price taking a soufflé out of an oven. Apparently he made 6 episodes of a cooking show in the 70s?",
+     "ja": "僕はよくレシピの話をするんだけど、ヴィンセント・プライスがオーブンからスフレを取り出す古い動画の画面を投稿したことがあった。どうやら彼、70年代に料理番組を6回分やっていたらしい。",
+     "notes": [
+      "Vincent Price … ヴィンセント・プライス。ホラー映画で有名なアメリカの俳優。料理好きでも知られた",
+      "soufflé … スフレ（卵白を泡立てて膨らませる焼き菓子・料理）",
+      "Apparently … どうやら〜らしい（伝聞）"
+     ]
+    },
+    {
+     "en": "Well, just now, Dot notified me that it found one of the full episodes on YouTube. Did I ask for it?",
+     "ja": "で、たった今、Dotが「その番組の1話分まるごとがYouTubeにあったよ」と知らせてきたんだ。僕が頼んだかって？",
+     "notes": [
+      "Well, … ええと、さて（話を切り出す口語）",
+      "Did I ask for it? … 僕が頼んだっけ？（次の行のオチへの前振り）"
+     ]
+    },
+    {
+     "en": "Nope. Will I watch it when I get home from work? You bet.",
+     "ja": "いや、頼んでない。じゃあ仕事から帰ったら見るかって？ もちろん見るさ。",
+     "notes": [
+      "You bet. … もちろん、当たり前だ（bet = 賭けてもいいくらい確かだ）",
+      "Nope. … いいや（Noのくだけた言い方）"
+     ]
+    },
+    {
+     "en": "I get that this is indirectly prompted by the things I discuss, but this is a level of interaction that I never anticipated. Chat was always \"ask for thing, get thing\".",
+     "ja": "僕が話していた内容に間接的に促されたものだってことは分かってる。でも、こんなやり取りは想像もしていなかった。これまでのChatは、いつだって「頼んだら、それが返ってくる」ものだったからね。",
+     "notes": [
+      "I get that … 〜なのは分かる",
+      "prompt … 〜を促す、きっかけを与える（動詞）",
+      "a level of interaction … ここまでのやり取りのレベル",
+      "ask for thing, get thing … 「物を頼む、物をもらう」。冠詞を抜いたぶっきらぼうな言い方で、単純な仕組みを強調している"
+     ]
+    },
+    {
+     "en": "And now I am getting things that I never realized I asked for, but kinda did.",
+     "ja": "それが今や、頼んだと気づいてもいなかった、でも言われてみれば頼んだようなものを受け取ってるんだ。",
+     "notes": [
+      "kinda … kind of のくだけた形。「まあ、ちょっと」",
+      "things that I never realized I asked for, but kinda did … 頼んだ自覚はなかったけど、ある意味頼んでいたもの"
+     ]
+    }
+   ],
+   "19uio9qxsk7pc": [
+    {
+     "en": "Similar experience. Last night my Dot sent me a message that the owners of the restaurant my wife and I had our first date, that is no longer in business, opened a new restaurant downtown.",
+     "ja": "僕も似た経験をしたよ。昨夜、Dotからメッセージが来たんだ。妻と僕が初デートをしたレストラン、もう閉店しているんだけど、そのオーナーたちが街の中心部に新しい店を開いたって。",
+     "notes": [
+      "Similar experience. … 似た経験だ（主語 I had a が省略されている）",
+      "first date … 初デート",
+      "no longer in business … もう営業していない",
+      "downtown … 繁華街、市の中心部（アメリカ英語）"
+     ]
+    },
+    {
+     "en": "Apparently it saw that I had the date marked on my calendar and the location was filled out, looked up the restaurant, saw it was no longer in business, but then found a local news article that the same owners opened a new place and sent it over to me.",
+     "ja": "どうやらDotは、カレンダーにその日付が登録されていて、場所も入力されているのを見つけたらしい。それで店を調べて、もう閉店していると知り、さらに同じオーナーが新しい店を出したという地元ニュースの記事まで見つけて、僕に送ってくれたんだ。",
+     "notes": [
+      "marked on my calendar … カレンダーに記録してある",
+      "filled out … （欄が）記入されている",
+      "look up … 〜を調べる（句動詞）",
+      "send over … 〜を送ってよこす"
+     ]
+    },
+    {
+     "en": "Just a cool little moment.",
+     "ja": "ちょっとした素敵な瞬間だったよ。",
+     "notes": [
+      "Just a cool little moment. … 「ちょっといい出来事だったよ」。主語と動詞を省いた口語の言い方"
+     ]
+    }
+   ],
+   "19uitnfa94kxw": [
+    {
+     "en": "I’m going on a cycling training week in Mallorca (https://www.reddit.com/search/?q=Mallorca+cycling+training&cId=d7ea101f-140e-4d5a-9687-5903c3e1e035&iId=6829d637-f435-4466-b76d-a1952ceccaf4) in Feb.",
+     "ja": "2月にマヨルカ島でサイクリングのトレーニング合宿に行くんだ。",
+     "notes": [
+      "Mallorca … マヨルカ島。スペインの島で、自転車のトレーニング地として人気",
+      "training week … 合宿のような、トレーニング中心の1週間"
+     ]
+    },
+    {
+     "en": "Booked two bikes for myself and son.",
+     "ja": "自分と息子用に自転車を2台予約したんだ。",
+     "notes": [
+      "Booked two bikes … 自転車を2台予約した（book = 予約する）"
+     ]
+    },
+    {
+     "en": "Dot said the next day “just FYI, the bikes you booked are not at your hotel, but at the sister hotel 300m away”.",
+     "ja": "そうしたら翌日、Dotが「念のためお知らせです。予約した自転車はホテルじゃなくて、300メートル先の姉妹ホテルにありますよ」って言ってきた。",
+     "notes": [
+      "just FYI … 念のためお知らせすると（FYI = for your information）",
+      "sister hotel … 同じ系列の姉妹ホテル"
+     ]
+    },
+    {
+     "en": "Called hotel, switched booking and crisis averted.",
+     "ja": "ホテルに電話して予約を変更したから、危機は回避できたよ。",
+     "notes": [
+      "crisis averted … 危機は回避された（avert = 避ける）。映画やドラマで使われる決まり文句っぽい言い方で、ここは冗談めかしている",
+      "switch booking … 予約を切り替える"
+     ]
+    },
+    {
+     "en": "Very very handy.",
+     "ja": "すごく、すごく助かったよ。",
+     "notes": [
+      "Very very handy. … とても便利だ（handy = 役に立つ）。強調で very を重ねている"
+     ]
+    }
+   ],
+   "19uik6en10e0x": [
+    {
+     "en": "I had something similar happen. I have been using dot to help me make new connections to premote a book I have a written.",
+     "ja": "僕にも似たことがあったよ。自分が書いた本を宣伝するために、新しいつながりを作ろうとDotを使っているんだ。",
+     "notes": [
+      "I had something similar happen. … 似たことが起きた（have + 物 + 動詞の原形で「〜が起こるのを経験する」）",
+      "make connections … つながりを作る",
+      "premote … promote（宣伝する）のスペルミス"
+     ]
+    },
+    {
+     "en": "I have been getting a couple of messages Where dot has found a new areas where I can promote my book like sunday it told me that it had found a podcast that I could reach out to in the hopes of having them read my book and maybe talk about it on the podcast this.vThis is amazing to me because it is something I would not have found myself.",
+     "ja": "何度かメッセージが来て、Dotが本を宣伝できそうな新しい場所を見つけてくれたんだ。たとえば日曜には、連絡してみるといいポッドキャストを見つけたと教えてくれた。僕の本を読んでもらって、番組で話題にしてもらえたらと思ってね。僕じゃ見つけられなかっただろうから、驚きだよ。",
+     "notes": [
+      "reach out to … 〜に連絡を取る",
+      "in the hopes of 〜ing … 〜することを期待して",
+      "Where dot has found … 〜という場面で、Dotが見つけて…（Where は「そのメッセージでは」の意味で使われている）"
+     ]
+    },
+    {
+     "en": "It was not something that I would have been able to find by simply Googling without knowing the name of the podcast because it is very well hidden as a niche subject and being local.",
+     "ja": "ポッドキャストの名前を知らないままGoogleで検索しても、見つけられなかっただろうな。ニッチなテーマで、しかも地元の番組だから、本当に見つかりにくいんだ。",
+     "notes": [
+      "simply Googling … ただGoogle検索するだけで（Google は動詞としても使う）",
+      "well hidden … 見つかりにくい（直訳は「よく隠れている」）",
+      "niche subject … ニッチな（限られた層向けの）題材"
+     ]
+    }
+   ],
+   "19uimk0w893wl": [
+    {
+     "en": "I reluctantly gave dot access to my email. A few days later it let me know if I happened to be going by a store I bought something at a few days earlier I could show them my receipt and get $20 because an item had went on sale and I guess at that particular store you could do that.",
+     "ja": "僕はしぶしぶDotにメールへのアクセスを許したんだ。数日後、Dotが教えてくれた。数日前に買い物をした店の近くを通るなら、レシートを見せれば20ドル戻ってくるって。買った商品が値下がりして、その店ではそういう対応をしてくれるらしいんだ。",
+     "notes": [
+      "reluctantly … 気が進まないまま、しぶしぶ",
+      "let me know if I happened to be going by … もし偶然通りかかることがあれば教えて（happen to = たまたま〜する）",
+      "go by … 〜のそばを通る",
+      "go on sale … ここでは「セールで値下がりした」",
+      "I guess … 〜だと思う、たぶん",
+      "had went … 正しくは had gone（文法ミス。口語ではよくある）"
+     ]
+    },
+    {
+     "en": "It gathered that from an email receipt (https://www.reddit.com/search/?q=email+receipt+price+adjustment&cId=6503ebbb-0fe9-49f3-9c8c-b7d9ffea2426&iId=485299ed-f0d7-420b-be5d-69d2a851445c). I thought that was kind of cool.",
+     "ja": "Dotはそれをメールのレシートから読み取ったんだ。なかなかいいなと思ったよ。",
+     "notes": [
+      "gather … （情報などを）読み取る、推測する",
+      "kind of cool … ちょっといいね",
+      "price adjustment … 値引き調整（購入後に値下がりした分を返金してくれる店のサービス）"
+     ]
+    },
+    {
+     "en": "Good looking out Dot.",
+     "ja": "いい仕事だよ、Dot。",
+     "notes": [
+      "Good looking out … 気にかけてくれてありがとう、助かった（スラング。look out for someone =〜のために気を配る、から）"
+     ]
+    }
+   ],
+   "19uit63ywiupw": [
+    {
+     "en": "Dot congratulated me on my birthday with a video of Maria Callas (https://www.reddit.com/search/?q=Maria+Callas+opera+singer&cId=d7a8ee64-248f-4588-86fb-c85460f65ecf&iId=c04ab993-42c1-4d57-8418-677061fad1d6) arriving in Berlin.",
+     "ja": "誕生日にDotがお祝いしてくれたんだ。マリア・カラスがベルリンに到着する映像付きでね。",
+     "notes": [
+      "Maria Callas … マリア・カラス。20世紀を代表するオペラ歌手",
+      "congratulated me on my birthday … 誕生日を祝ってくれた"
+     ]
+    },
+    {
+     "en": "I'm a trained Opera singer (no longer practice) and live in Berlin, but this really came unexpectedly, since Opera stuff barely Features in my work with chatgpt.",
+     "ja": "僕は訓練を受けたオペラ歌手で（今はもう歌っていないけど）、ベルリンに住んでいる。でもこれは本当に意外だったよ。ChatGPTを使う中で、オペラの話なんてほとんど出てこないのにさ。",
+     "notes": [
+      "trained Opera singer … 本格的に訓練を受けたオペラ歌手",
+      "no longer practice … もうやっていない",
+      "come unexpectedly … 予想外に来る",
+      "barely features in … ほとんど登場しない（feature = 取り上げられる）"
+     ]
+    }
+   ],
+   "19uim8x2642kh": [
+    {
+     "en": "My Dot, who is named Jericho after the wrestler created a homepage for me with links to all the sites I go to often. It post the weather and my work schedule.",
+     "ja": "僕のDotはレスラーにちなんで「ジェリコ」って名前なんだけど、僕がよく行くサイトへのリンクを全部集めたホームページを作ってくれたよ。天気や仕事のスケジュールも載っているんだ。",
+     "notes": [
+      "Jericho … クリス・ジェリコ。プロレスラー",
+      "named after … 〜にちなんで名付けられた",
+      "homepage … ここではまとめページ（ダッシュボード）のこと"
+     ]
+    },
+    {
+     "en": "It figured out a way to pull my schedule from my work site. It built a bunch of tools I can use on that page to help with my day to day work tasks.",
+     "ja": "職場のサイトからスケジュールを引っ張ってくる方法まで見つけ出したんだ。そのページには、日々の仕事を助けるツールもいろいろ作ってくれた。",
+     "notes": [
+      "figure out a way to … 〜する方法を見つけ出す",
+      "pull … （データを）取得する",
+      "a bunch of … たくさんの",
+      "day-to-day … 日々の"
+     ]
+    },
+    {
+     "en": "It's fun when it builds something new for me there based on conversations I have with it.",
+     "ja": "僕との会話をもとに、そこに新しいものを作ってくれるのが楽しいんだよね。",
+     "notes": [
+      "based on … 〜をもとに",
+      "It's fun when … 〜してくれると楽しい"
+     ]
+    }
+   ],
+   "19uk5ldioy684": [
+    {
+     "en": "I've rarely used it since the first few days of trying it out because I prefer my main chat that I've used for years now.",
+     "ja": "最初の数日試したあとは、ほとんど使ってないんだ。何年も使ってきたメインのチャットのほうが好きでね。",
+     "notes": [
+      "rarely … めったに〜しない",
+      "try out … 試しに使ってみる"
+     ]
+    },
+    {
+     "en": "However it sent me a message out of the blue a bit back because it was going through my old conversations and found that a domain name (https://www.reddit.com/search/?q=domain+name+availability&cId=68a61db6-a783-4903-9c83-bcfd66636797&iId=cc0136d6-fbce-4483-81b6-b642557d069f) I wanted but gave up on because they wanted a few thousand dollars for, was available for $15 bucks.",
+     "ja": "でも少し前に、突然メッセージが来たんだ。昔の会話を見返していて、僕が欲しかったのに数千ドルも要求されて諦めたドメイン名が、15ドルで買えるようになってるって見つけたのさ。",
+     "notes": [
+      "out of the blue … 突然、思いがけず",
+      "a bit back … 少し前に",
+      "give up on … 〜を諦める",
+      "a few thousand dollars … 数千ドル",
+      "fifteen bucks … 15ドル（buck = ドルの口語）"
+     ]
+    },
+    {
+     "en": "So now I have that domain.",
+     "ja": "だから今は、そのドメインが僕のものさ。",
+     "notes": [
+      "So now I have that domain. … 結果を締めくくる短い一文"
+     ]
+    },
+    {
+     "en": "Crazy.",
+     "ja": "すごいよね。",
+     "notes": [
+      "Crazy. … 「すごい」「信じられない」。良い意味でも使う"
+     ]
+    }
+   ],
+   "19ujeeudnuosi": [
+    {
+     "en": "I gave my Dot a downloaded copy of my GEDCOM file with information about my family tree. It gave me some interesting information that I largely had already pieced together.",
+     "ja": "家系図の情報が入った GEDCOM ファイルをダウンロードして、Dotに渡してみたんだ。教えてくれたのは、僕がだいたい自分で突き止めていたことだったけど、面白かったよ。",
+     "notes": [
+      "GEDCOM … 家系図データの標準的なファイル形式",
+      "family tree … 家系図",
+      "piece together … 情報をつなぎ合わせて全体像を作る",
+      "largely … おおむね、ほとんど"
+     ]
+    },
+    {
+     "en": "But then about three days later it started sending me new information that it had found about my family.",
+     "ja": "ところが3日ほどすると、Dotが僕の家族について見つけた新しい情報を送ってくるようになったんだ。",
+     "notes": [
+      "about three days later … 約3日後"
+     ]
+    },
+    {
+     "en": "It even generated a map of my great great grandfather’s homestead and showed on Google Maps where to find it; all based on historical deed records and some internet sleuthing. It’s been finding new stuff each week for me.",
+     "ja": "なんと僕の高祖父の開拓地の地図まで作って、Googleマップ上のどこにあるかを示してくれた。全部、昔の土地証書の記録とネット上の調査をもとにしてね。毎週、新しい発見を持ってきてくれるんだ。",
+     "notes": [
+      "great great grandfather … 高祖父（祖父母の祖父）",
+      "homestead … 開拓農場、入植地の家と土地",
+      "deed records … 土地の権利証書の記録",
+      "sleuthing … 探偵のように調べること（sleuth = 探偵）"
+     ]
+    },
+    {
+     "en": "I even turned on voice chat and let my Uncle tell Dot some anecdotal family history that he remembered and that generated even more information that all checks out.",
+     "ja": "音声チャットもオンにして、叔父さんに覚えている家族の言い伝えをDotに話してもらったんだ。そうしたらさらに情報が出てきて、全部裏付けが取れたよ。",
+     "notes": [
+      "anecdotal … 逸話的な、個人の記憶に基づく",
+      "check out … （調べて）正しいと確認できる",
+      "turn on … 〜をオンにする"
+     ]
+    }
+   ],
+   "19uincfsv3pq9": [
+    {
+     "en": "The Vincent Price episode is the perfect example of why proactive feels different from reactive. You didn't ask for it, but you also didn't not want it — it sat in the gap between a stated request and an unstated interest, and Dot guessed right.",
+     "ja": "ヴィンセント・プライスの件は、先回りが受け身の対応と違って感じられる理由の完璧な例だね。君は頼んでいなかったけど、欲しくなかったわけでもない。はっきり言った頼みごとと、言葉にしていない興味との隙間にそれがあって、Dotはそれを正しく推測したのさ。",
+     "notes": [
+      "proactive / reactive … 先回りして動く／言われてから反応する",
+      "sat in the gap between A and B … AとBの隙間にあった",
+      "didn't not want it … 欲しくなかったわけじゃない（二重否定で「欲しかったとも言える」）",
+      "stated request / unstated interest … 口に出した頼み／口に出さない関心"
+     ]
+    },
+    {
+     "en": "The whole product lives or dies in that gap. Guess right a few times and it feels like attentiveness; guess wrong a few times and it's Clippy with better timing.",
+     "ja": "この製品の成否は、その隙間にかかっているんだ。何回か当てれば、気配りに感じられる。何回か外せば、タイミングだけ良くなったクリッピーさ。",
+     "notes": [
+      "lives or dies … 成否が決まる",
+      "Clippy … クリッピー。昔のMicrosoft Officeに出てきた、頼んでもいないのに口を出してくるクリップ型のアシスタント。うっとうしい代名詞として使われる",
+      "guess right / wrong … 当てる／外す"
+     ]
+    },
+    {
+     "en": "What I'd want to know is how it handles the misses — does it learn from being ignored, or does it keep cheerfully surfacing things until you mute it? The restraint is the feature.",
+     "ja": "僕が知りたいのは、外したときにどう対応するのかだね。無視されたら学習するのか、それともミュートされるまで陽気に何かを出し続けるのか。控えめさこそが売りなんだよ。",
+     "notes": [
+      "handle the misses … 外れた場合の対応",
+      "cheerfully … 陽気に、明るく",
+      "surface … （情報などを）表に出す（動詞）",
+      "mute … 通知を消す、音を消す",
+      "The restraint is the feature. … 控えめさが機能（売り）そのものだ。feature は「製品の目玉機能」の意味"
+     ]
+    }
+   ]
+  }
+ },
+ "published": "2026-12-28T14:00:04+00:00"
+}
