@@ -1,0 +1,708 @@
+{
+ "id": "1yv093p",
+ "subreddit": "claude",
+ "title": "Apps I stopped paying for in 2026 because Claude does it now",
+ "selftext": "Adobe Acrobat (around $240 a year)\n\nI only needed to do something with a PDF maybe twice a month. The usual process was to fill in a form, putting 3 files into one and just taking out a page. I shouldn't need a $20/mo subscription for this, but every time I tried one of those free websites it used to just let me do one thing and then asked me to pay for the next one. So frustrating that at some point I just gave up and paid for Acrobat.\n\nNowadays I drop all the files in Claude and tell it what I want. It goes and fills in the form, puts everything in the order I said and gives me one PDF back. Once I forgot to give it my phone number for a form, and it left that line empty and told me about it, which I really liked coz I would've sent it like that.\n\nIf you work with PDFs all day then Acrobat is probably still worth it. But there are some people like me that are just paying every month for something we barely use. Btw if you're on their yearly plan, look at the cancel fee first, coz they can take up to half of what's left.\n\nSteal my prompt for this:\n\nFill in the form with this: [your name, date, address and whatever it asks]. Then put all of these files into one PDF in this order: [the form, the letter, the pay slips], and take out [the blank page]. Don't change anything else. If something in the form is missing, leave it empty and tell me.\n\n2. YNAB (around $110 a year)\n\nIt's a budget app, and a good one tbh. But I had to keep putting my payments in the right place which was somewhat time consuming. I did it for two weeks and then forgot about it which came with a guilt trip loop every time I saw the app on my phone.\n\nNow I just download the list of payments from my bank once a month and give it to Claude. It puts everything in groups and shows me where the money went. The interesting part is the list of things that charge me again and again, coz it shows what each one costs me in a WHOLE year. $10 a month sounded like nothing to me until I saw $120 next to it. And when it doesn't know what a payment is, it asks me.\n\nI take out my name and account number before I give it the file ofc. And yeah, I could do the same thing in Excel if I sit down for an entire evening, which I don't.\n\nSteal my prompt for this:\n\nThis is everything I paid in the last [3 months] in the screenshot. Put each payment in a group, like rent, groceries, eating out, subscriptions and fun etc, and show me how much I spend on each one per month. I don't want to spend more than [$200] a month on [eating out], so tell me when I went over. Then list everything that charges me again and again, and how much each one costs me in a year. If you don't know what a payment is, ask me, don't guess.\n\n3. MyFitnessPal (around $50 a year)\n\nEven though the saving is not that much but considering I do this with Claude everyday, it's a relief that I did. In 2026 I started counting calories in January and was done with it by February. It's coz I had to search for every single thing I ate, and there are like 15 versions of the same egg. Scanning the barcode didn't made it much easier coz it didn't use to get all the ingredients right. Logging the meals used to take more time than I was willing to give it. And even then there was no understanding if the system got it right.\n\nNow I just take a picture of my plate and I turn the mic on and say what I ate. It tells me about how much that was and how much I have left for the day. But it does ask questions back. I told it I had eggs and toast, and it wanted to know how much butter I put on the toast. Idk man, a normal amount?? These things were never in MyFitnessPal. I even tell Claude how much oil I used and for how long I cooked (not sure if it matters lol) just for it to get things right. It's more precise and still faster.\n\nI keep it all in one chat so it remembers what I had before.\n\nYou'd need to set it up once only, so steal my prompt:\n\nYou're my food diary. I'll send you a picture of what I eat, or just tell you. I want to stay around [2,600] calories and [120 g] of protein a day. After each meal tell me only two things: about how much that was, and how much I have left for today. If you can't tell how big the portion is, ask me, don't guess.\n\nAll 3 together were around $400 a year for apps I barely needed.\n\nI don't use any connector for these, coz I'm the one giving Claude the files and the pictures. It's different when I want it to find me a price, like when I'm buying something online. Then I add a connector first, otherwise it can just make up the numbers. But here no connector is needed coz I'm feeding it the information myself.",
+ "author": "Efistoffeles",
+ "score": 600,
+ "num_comments": 436,
+ "created_utc": 1798398556,
+ "image": "",
+ "over_18": false,
+ "media": [],
+ "video": false,
+ "link": "",
+ "permalink": "https://www.reddit.com/r/claude/comments/1yv093p/",
+ "comments": [
+  {
+   "id": "19urp4nfbodic",
+   "author": "DerpMcMeep",
+   "score": 289,
+   "is_op": false,
+   "body": "you can make most if not all of this programmatic with claude by having it make an app, so you’re not just wasting tokens",
+   "replies": [
+    {
+     "id": "19urq5gcjk9r9",
+     "author": "turbospeedsc",
+     "score": 180,
+     "is_op": false,
+     "body": "This guy uses a helicopter to go to the store around the block"
+    },
+    {
+     "id": "19ursfr28hnj7",
+     "author": "HearingWhich3003",
+     "score": 18,
+     "is_op": false,
+     "body": "Hi I’m a dunce wasting tokens … can you explain what you mean by having Claude make this into an app? I’ve never made an app before"
+    }
+   ]
+  },
+  {
+   "id": "19urovbqt5lk3",
+   "author": "Simple_Error_5926",
+   "score": 39,
+   "is_op": false,
+   "body": "Nice! I went this route too. Ended up diving deeper and went the homelab route and cut out all the internet subs too.. TV, Movies, Audiobooks, Music and a private cloud. Torrents and an arr stack make all of this easy. I set up Seerr and Aurral so my family can browse shows/music/movies and queue a download all from an easy to use website. I gave my Mom access to our Plex and Seerr and she is even downloading shows and movies. All hosted locally now on my NAS. I think were up to around $300 a month were saving. Its more work and maintence on my end but I dont mind it. Check into it.. Keep going!",
+   "replies": [
+    {
+     "id": "19urpyw0xe4wz",
+     "author": "Gridlewald",
+     "score": 7,
+     "is_op": false,
+     "body": "Im having issues with opus 5.6 and it not helping me set upan arr stack due to “illegal activities\"\n\nWhat model did you use to set it up?"
+    }
+   ]
+  },
+  {
+   "id": "19urroq7wmlb5",
+   "author": "yopla",
+   "score": 39,
+   "is_op": false,
+   "body": "Wow. People were paying for acrobat. I always wondered.",
+   "replies": [
+    {
+     "id": "19urso1qs5lr9",
+     "author": "ThereFarAway",
+     "score": 5,
+     "is_op": false,
+     "body": "Not anymore 💁"
+    }
+   ]
+  },
+  {
+   "id": "19urqqs0k6b1e",
+   "author": "mavenHawk",
+   "score": 32,
+   "is_op": false,
+   "body": "Just FYI, you are way off in your calories. I mean way way off. You can't just say \"eggs on toast\" and expect it to be accurate. What brand of bread? How many grams? Did you fry the egg or boil? there are so many factors and that's just for a simple thing like egg on toast. You can't track complex meals that way. You just can't. \n\nSo you might get like a trend of your calories but the actual amounts will not be accurate unless you weigh it. Maybe you don't need that level of accuracy but for most peoppe you are just better off using an app. If you don't want to pay just use something like OpenNutriTracker.",
+   "replies": []
+  },
+  {
+   "id": "19urp7x8m0rj5",
+   "author": "Mobileman54",
+   "score": 19,
+   "is_op": false,
+   "body": "I was using a project management tool, ClickUp. I had Claude build the functionality I used and then cancelled the subscription. I suspect there are other apps I can cancel as well using the same approach.",
+   "replies": []
+  },
+  {
+   "id": "19urvk752d8bn",
+   "author": "spikejoe4",
+   "score": 13,
+   "is_op": false,
+   "body": "Now you are paying with your personal data... just a recommendation, ask Claude next time to write you a Python script to do these things for you and run it on your personal computer. It will do the job but you still own your data.",
+   "replies": []
+  },
+  {
+   "id": "19urp38zsz61u",
+   "author": "Odd_Dandelion",
+   "score": 10,
+   "is_op": false,
+   "body": "Imagine all of this can be already delegated to a local model, thus saving even on Claude sub. :)",
+   "replies": [
+    {
+     "id": "19urp4pj1ckth",
+     "author": "Efistoffeles",
+     "score": 5,
+     "is_op": true,
+     "body": "local model would be too much. coz I mostly do these from phone"
+    }
+   ]
+  },
+  {
+   "id": "19urombkv15k0",
+   "author": "usenerd",
+   "score": 9,
+   "is_op": false,
+   "body": "I do the food logging using Claude as well. I also get it to close the food log for the day and then it adds a row to Google sheet. I also track my weights through it. So if in a month my weight dips it can analyse and ask me to increase calorie targets to gain that weight back. Also connected to my Hevy app to analyse my workouts.",
+   "replies": []
+  },
+  {
+   "id": "19urv2bnhj90i",
+   "author": "lateambience",
+   "score": 6,
+   "is_op": false,
+   "body": "BentoPDF exists, is free and open source and everything is done on the client in the browser, nothing ever leaves your network. I'm not privacy-crazy but I'm drawing the line at uploading personal PDFs with all of my personal data to a Cloud AI.",
+   "replies": []
+  },
+  {
+   "id": "19urp9e9hxc9w",
+   "author": "mmatchaman",
+   "score": 5,
+   "is_op": false,
+   "body": "i can’t imagine paying for those regardless of AI anyways lol",
+   "replies": [
+    {
+     "id": "19urrbw1i7vj5",
+     "author": "Silpher9",
+     "score": 12,
+     "is_op": false,
+     "body": "I've paid for YNAB and MyFitnessPal in the past. It's not that strange, those are good apps."
+    }
+   ]
+  }
+ ],
+ "ja": {
+  "title": "2026年にClaudeがやってくれるようになったので、課金をやめたアプリ",
+  "context": "YNABは家計簿アプリ、MyFitnessPalはカロリー管理アプリで、どちらも海外で定番の有料サービス。コメントに出てくる「arr stack」は、映画やドラマを自動で集める自宅サーバー用ソフト群のこと。",
+  "tags": [
+   "テック",
+   "生活"
+  ],
+  "body": "1. Adobe Acrobat（年間およそ240ドル）\n\nPDFで何かする機会は月に2回くらいしかなかったんだ。たいていは、フォームに記入するか、3つのファイルを1つにまとめるか、1ページ抜き出すかだった。\n\nそのために月20ドルのサブスクなんて払うべきじゃないんだけどね。でも無料サイトを試すたびに、1回目の作業だけやらせてくれて、次の作業からは金を払えと言われた。あまりにイライラして、ある時点で諦めてAcrobatに金を払ったよ。\n\n今は、ファイルを全部Claudeに放り込んで、やってほしいことを伝えるだけ。フォームに記入して、俺が言った順番に全部並べて、1つのPDFにして返してくれる。\n\n一度、フォームに入れる電話番号を渡し忘れたことがあってね。そうしたらClaudeはその欄を空欄のままにして、そのことを教えてくれた。これは本当に助かったよ。俺だったらそのまま送ってただろうから。\n\n一日中PDFを扱う人なら、たぶんAcrobatはまだ払う価値があるよ。でも、俺みたいにほとんど使わないものに毎月払い続けてる人も結構いるんだ。\n\nちなみに年間プランなら、先に解約料を確認してね。残りの金額の最大半分まで取られることがあるから。\n\n俺のプロンプトをパクっていいよ：\n\nこのフォームに次の内容を記入して：［名前、日付、住所など、求められているもの］。それから、次のファイルを全部この順番で1つのPDFにまとめて：［フォーム、手紙、給与明細］。そして［白紙のページ］を取り除いて。\n\nそれ以外は何も変えないで。フォームに足りない項目があれば、空欄のままにして教えて。\n\n2. YNAB（年間およそ110ドル）\n\n家計簿アプリで、正直いいアプリなんだけどね。ただ、毎回支払いを正しい項目に入れ直さなきゃいけなくて、それがけっこう手間だった。\n\n2週間やって、そのあと忘れてしまった。そうなると、スマホでそのアプリを見るたびに罪悪感のループに入ったよ。\n\n今は月に一度、銀行から支払いの一覧をダウンロードして、Claudeに渡すだけ。全部グループ分けして、お金がどこに消えたかを見せてくれる。\n\n面白いのは、繰り返し請求されているものの一覧だ。1年間でいくらかかっているかを出してくれるんだよ。月10ドルなんて大したことないと思ってたのに、隣に120ドルと書いてあるのを見てしまった。それに、何の支払いか分からないときは、ちゃんと聞き返してくる。\n\nファイルを渡す前に、名前と口座番号は消してるよ、もちろん。それに、Excelでも同じことはできるよ。夜を丸ごと使って腰を据えてやればね。でも俺はやらない。\n\n俺のプロンプトをパクっていいよ：\n\nこれはスクリーンショットにある、過去［3か月］に払った全部だ。各支払いを、家賃、食料品、外食、サブスク、遊びなどのグループに振り分けて、それぞれ月にいくら使っているか見せて。\n\n［外食］には月［200ドル］以上使いたくないから、超えた月を教えて。それから、繰り返し請求されているものを全部リストにして、それぞれ年間でいくらかかっているかも出して。\n\n何の支払いか分からなければ、推測せずに聞いて。\n\n3. MyFitnessPal（年間およそ50ドル）\n\n節約できる額はそんなに大きくないけど、これをClaudeで毎日やってることを考えると、やめてよかったよ。2026年は1月にカロリー計算を始めて、2月にはもう終わってた。\n\n食べたものを1つ1つ検索しなきゃいけなくて、同じ卵なのに15種類くらいあるんだ。バーコードのスキャンもあまり楽にならなかった。材料を全部は正しく拾ってくれなかったからね。\n\n食事の記録には、俺が割ける時間以上に時間がかかった。しかもそこまでやっても、システムが正しく記録できてるのか分からなかった。\n\n今は、皿の写真を撮って、マイクをオンにして、食べたものを言うだけ。だいたいどのくらいの量か、今日あとどのくらい食べられるかを教えてくれる。\n\nでも、向こうから質問もしてくる。卵とトーストを食べたと言ったら、トーストにバターをどのくらい塗ったか聞かれたんだ。\n\nいや、知らないよ。普通の量だろ？？ こういうことは、MyFitnessPalには一度もなかった。\n\nちゃんと正確に出してもらうために、使った油の量や、どのくらい火を通したかまでClaudeに伝えてるよ（それが関係あるのかは分からないけど（笑））。そのほうが正確で、しかも速いんだ。\n\n全部1つのチャットにまとめてるから、前に食べたものも覚えてくれてる。\n\n設定は最初の1回だけで済むから、俺のプロンプトをパクっていいよ：\n\n君は俺の食事日記だ。食べたものの写真を送るか、口で伝えるから。\n\n1日に［2,600］キロカロリーと［120g］のタンパク質あたりを保ちたい。食事のたびに、2つだけ教えて。だいたいどのくらいの量だったかと、今日あとどのくらい残っているか。\n\n量が分からなければ、推測せずに聞いて。\n\nこの3つを合わせると、ほとんど必要じゃなかったアプリに年間およそ400ドル払ってたことになる。\n\nこれには、コネクタは使ってない。ファイルや写真を渡してるのは俺自身だから。ネットで買い物するときみたいに、Claudeに価格を探してもらう場合は話が別だけどね。\n\nその場合は先にコネクタを追加するんだ。そうしないと、数字を勝手にでっち上げることがあるから。でもここでは、情報を自分で渡してるからコネクタは要らない。",
+  "comments": {
+   "19urp4nfbodic": "そのほとんど、いや全部をプログラムにできるよ。Claudeにアプリを作らせれば、トークンを無駄遣いしなくて済むからね。",
+   "19urq5gcjk9r9": "この人、近所の店に行くのにヘリコプターを使うタイプだな。",
+   "19ursfr28hnj7": "やあ、トークンを無駄にしてる間抜けだよ…。Claudeにこれをアプリにしてもらうって、どういうことか教えてくれないか？ アプリなんて作ったことがないんだ。",
+   "19urpyw0xe4wz": "Opus 5.6だと、「違法行為」を理由にarrスタックの設定を手伝ってくれなくて困ってるんだ。\n君はどのモデルで設定したんだい？",
+   "19urroq7wmlb5": "うわ。みんなAcrobatに金払ってたのか。ずっと不思議だったんだ。",
+   "19urso1qs5lr9": "もう払ってないけどね💁",
+   "19urp7x8m0rj5": "俺はプロジェクト管理ツールのClickUpを使ってた。使ってた機能をClaudeに作らせて、サブスクを解約したよ。同じやり方で解約できるアプリがほかにもありそうだ。",
+   "19urvk752d8bn": "それは今、個人データで払ってるってことだぞ…。ひとつ勧めるなら、次はClaudeにPythonスクリプトを書かせて、自分のパソコンで動かすといい。同じ仕事をこなせるし、データも自分のものだ。",
+   "19urp38zsz61u": "こんなの全部、もうローカルモデルに任せられるんだぜ。そうすればClaudeのサブスクまで節約できる。（笑）",
+   "19urp4pj1ckth": "ローカルモデルは大げさすぎるよ。だって、ほとんどスマホからやってるんだ。",
+   "19urv2bnhj90i": "BentoPDFがあるよ。無料でオープンソースで、全部ブラウザの中で処理されて、データがネットワークの外に出ることは一切ない。俺はプライバシーに神経質なわけじゃないけど、個人情報だらけのPDFをクラウドAIにアップロードするのには一線を引いてる。",
+   "19urp9e9hxc9w": "AIがあろうとなかろうと、こんなものに金を払うなんて想像できないな（笑）",
+   "19urrbw1i7vj5": "俺は昔、YNABとMyFitnessPalに払ってたよ。変なことじゃない。どっちもいいアプリだから。",
+   "19urovbqt5lk3": "いいね！ 俺もその道に進んだよ。さらに深く掘って、ホームラボの道に進んで、ネットのサブスクも全部やめたんだ。\n\nテレビ、映画、オーディオブック、音楽、それにプライベートクラウドもだ。トレントとarrスタックを使えば、全部簡単にできるよ。\n\n家族がシリーズや音楽や映画を見て、使いやすいサイトからダウンロードを予約できるように、SeerrとAurralを設定したんだ。母にもPlexとSeerrを使えるようにしたら、母まで番組や映画をダウンロードしてるよ。\n\n今は全部、自宅のNASでホストしてる。節約できてるのは月300ドルくらいになってると思うよ。\n\n俺のほうの手間やメンテは増えるけど、気にならない。調べてみなよ。\n\nその調子で続けて！",
+   "19urqqs0k6b1e": "一応言っておくけど、カロリーが大きくズレてるよ。本当に、ものすごくだ。\n\n「トーストの卵」って言っただけで正確になるわけがない。パンはどこのブランド？\n\n何グラム？ 卵は焼いた？ ゆでた？ 要因はいくらでもあるのに、それが卵トーストみたいな単純なものでの話なんだぜ。\n\n複雑な食事をそのやり方で記録することはできない。無理なんだよ。\n\nカロリーの傾向くらいはつかめるかもしれないけど、実際の量は量らない限り正確にならないよ。そこまでの正確さは要らないのかもしれないけど、ほとんどの人はアプリを使ったほうがいい。\n\n払いたくないなら、OpenNutriTrackerみたいなものを使えばいい。",
+   "19urombkv15k0": "俺もClaudeで食事の記録をつけてるよ。1日の終わりに食事記録を閉じさせて、そうするとGoogleスプレッドシートに1行追加してくれる。\n\n体重もそれで記録してる。だから、1か月で体重が減ったら、分析して、体重を戻すためにカロリー目標を増やすよう提案してくれる。\n\nHevyアプリともつないで、ワークアウトも分析させてる。"
+  },
+  "notes": {
+   "title": [
+    "stopped paying for … 〜に金を払うのをやめた（stop + ing はそれまでの行為をやめる）",
+    "does it now … 今はそれをやってくれる（Claude が代わりにやる）"
+   ],
+   "19urp4nfbodic": [
+    "programmatic … プログラムで自動化できる",
+    "having it make an app … それにアプリを作らせる（have + 目的語 + 動詞の原形）",
+    "wasting tokens … トークンを無駄にする（トークンはAIの使用量の単位）"
+   ],
+   "19urq5gcjk9r9": [
+    "uses a helicopter to go to the store around the block … 「角を曲がってすぐの店にヘリで行く」つまり大げさな手段を使う。OP がClaudeを使うことを、割に合わない大仰な手段だとからかっている",
+    "around the block … すぐ近所の"
+   ],
+   "19ursfr28hnj7": [
+    "dunce … 間抜け、物覚えの悪い人",
+    "Hi I'm a dunce wasting tokens … 前のコメントを受けて、自分から「トークンを無駄にしてる間抜けです」と名乗った自虐"
+   ],
+   "19urpyw0xe4wz": [
+    "I'm having issues with ... … 〜で困っている",
+    "it not helping me set up … それが設定を手伝ってくれないこと",
+    "illegal activities … 違法行為（ここでは海賊版の入手を疑われて断られている）",
+    "What model did you use ...? … どのモデルを使ったの？"
+   ],
+   "19urroq7wmlb5": [
+    "Wow. … 驚きや呆れを表す",
+    "I always wondered. … ずっと気になっていた（実際に払っている人を見たことがなかった、という皮肉）"
+   ],
+   "19urso1qs5lr9": [
+    "Not anymore … もう違う、今は違う",
+    "💁 … 肩をすくめて得意げな顔をする絵文字。軽いドヤ顔のニュアンス"
+   ],
+   "19urp7x8m0rj5": [
+    "ClickUp … プロジェクト管理ツール",
+    "functionality I used … 自分が使っていた機能",
+    "I suspect ... … 〜だと思う（suspect は「うすうす感じる」）"
+   ],
+   "19urvk752d8bn": [
+    "paying with your personal data … 個人データで払っている（無料の代わりに自分の情報を渡している）",
+    "just a recommendation … ちょっとしたおすすめだけど",
+    "do the job … 役目を果たす",
+    "you still own your data … データは自分のものとして手元に残る"
+   ],
+   "19urp38zsz61u": [
+    "Imagine all of this can be already delegated … 「これが全部もう任せられるんだよ、想像してみて」という言い方",
+    "delegate … 任せる",
+    "local model … 自分のパソコン上で動かすAIモデル",
+    "saving even on Claude sub … Claudeのサブスクまで節約する",
+    ":) … 笑顔の顔文字"
+   ],
+   "19urp4pj1ckth": [
+    "would be too much … やりすぎになる、手間が大きすぎる",
+    "I mostly do these from phone … ほとんどスマホからやっている"
+   ],
+   "19urv2bnhj90i": [
+    "BentoPDF … ブラウザ上で動くPDF編集ツール",
+    "open source … ソースコードが公開されているソフト",
+    "on the client in the browser … 利用者側のブラウザの中で",
+    "nothing ever leaves your network … 何も外には出ていかない",
+    "I'm not privacy-crazy but ... … プライバシーに取り憑かれてはいないけど…",
+    "draw the line … 一線を引く"
+   ],
+   "19urp9e9hxc9w": [
+    "I can't imagine paying for those … 払うなんて考えられない",
+    "regardless of AI … AIとは関係なく",
+    "anyways … anyway のくだけた形"
+   ],
+   "19urrbw1i7vj5": [
+    "in the past … 過去に",
+    "It's not that strange … そんなに変なことじゃない",
+    "those are good apps … いいアプリだ"
+   ]
+  },
+  "parts": {
+   "body": [
+    {
+     "en": "Adobe Acrobat (around $240 a year)",
+     "ja": "1. Adobe Acrobat（年間およそ240ドル）",
+     "notes": [
+      "a year … 1年あたり（a は「〜につき」の意味）",
+      "around $240 … 約240ドル（around は「だいたい」）"
+     ]
+    },
+    {
+     "en": "I only needed to do something with a PDF maybe twice a month. The usual process was to fill in a form, putting 3 files into one and just taking out a page.",
+     "ja": "PDFで何かする機会は月に2回くらいしかなかったんだ。たいていは、フォームに記入するか、3つのファイルを1つにまとめるか、1ページ抜き出すかだった。",
+     "notes": [
+      "maybe twice a month … 月にせいぜい2回くらい（maybe で「たぶん」とぼかしている）",
+      "fill in a form … フォームに記入する（fill in 〜 は「〜に書き込む」）",
+      "putting 3 files into one … 3つのファイルを1つにまとめる",
+      "taking out a page … 1ページ取り除く（take out）"
+     ]
+    },
+    {
+     "en": "I shouldn't need a $20/mo subscription for this, but every time I tried one of those free websites it used to just let me do one thing and then asked me to pay for the next one. So frustrating that at some point I just gave up and paid for Acrobat.",
+     "ja": "そのために月20ドルのサブスクなんて払うべきじゃないんだけどね。でも無料サイトを試すたびに、1回目の作業だけやらせてくれて、次の作業からは金を払えと言われた。あまりにイライラして、ある時点で諦めてAcrobatに金を払ったよ。",
+     "notes": [
+      "I shouldn't need a $20/mo subscription … 月20ドルのサブスクなんて必要ないはずだ（mo = month、shouldn't need で「本来は要らないはず」）",
+      "every time I tried ... it used to just let me do one thing … 試すたびに1つしかやらせてくれなかった（used to は過去の習慣）",
+      "asked me to pay for the next one … 次の作業には課金を求めてきた",
+      "So frustrating that ... … あまりにイライラするので…（So + 形容詞 + that 〜 の形）",
+      "at some point … ある時点で、いつしか",
+      "gave up … 諦めた"
+     ]
+    },
+    {
+     "en": "Nowadays I drop all the files in Claude and tell it what I want. It goes and fills in the form, puts everything in the order I said and gives me one PDF back.",
+     "ja": "今は、ファイルを全部Claudeに放り込んで、やってほしいことを伝えるだけ。フォームに記入して、俺が言った順番に全部並べて、1つのPDFにして返してくれる。",
+     "notes": [
+      "Nowadays … 最近は、今どきは",
+      "drop all the files in Claude … ファイルをClaudeに放り込む",
+      "puts everything in the order I said … 言った順に全部並べる",
+      "gives me one PDF back … 1つのPDFにして返してくれる（give 〜 back は「〜を返す」）"
+     ]
+    },
+    {
+     "en": "Once I forgot to give it my phone number for a form, and it left that line empty and told me about it, which I really liked coz I would've sent it like that.",
+     "ja": "一度、フォームに入れる電話番号を渡し忘れたことがあってね。そうしたらClaudeはその欄を空欄のままにして、そのことを教えてくれた。これは本当に助かったよ。俺だったらそのまま送ってただろうから。",
+     "notes": [
+      "Once I forgot to ... … 一度〜し忘れたことがある（once は「かつて一度」）",
+      "left that line empty … その行を空欄のままにした（leave + 目的語 + 形容詞）",
+      "told me about it … それについて教えてくれた",
+      "coz … because の略した書き方（ネットのくだけた表記）",
+      "would've sent it like that … そのまま送っていただろう（would have + 過去分詞 は「〜していただろう」）"
+     ]
+    },
+    {
+     "en": "If you work with PDFs all day then Acrobat is probably still worth it. But there are some people like me that are just paying every month for something we barely use.",
+     "ja": "一日中PDFを扱う人なら、たぶんAcrobatはまだ払う価値があるよ。でも、俺みたいにほとんど使わないものに毎月払い続けてる人も結構いるんだ。",
+     "notes": [
+      "work with PDFs all day … 一日中PDFを扱う仕事をする",
+      "probably still worth it … たぶんまだ価値がある（worth it は「それだけの価値がある」）",
+      "there are some people like me that ... … 俺みたいに〜な人もいる",
+      "barely use … ほとんど使わない（barely は「かろうじて」→「ほぼ〜ない」）"
+     ]
+    },
+    {
+     "en": "Btw if you're on their yearly plan, look at the cancel fee first, coz they can take up to half of what's left.",
+     "ja": "ちなみに年間プランなら、先に解約料を確認してね。残りの金額の最大半分まで取られることがあるから。",
+     "notes": [
+      "Btw … by the way の略（ところで、ちなみに）",
+      "yearly plan … 年間プラン",
+      "cancel fee … 解約手数料",
+      "up to half of what's left … 残額の最大で半分（up to は「最大〜まで」、what's left は「残っているもの」）"
+     ]
+    },
+    {
+     "en": "Steal my prompt for this:",
+     "ja": "俺のプロンプトをパクっていいよ：",
+     "notes": [
+      "Steal my prompt … 俺のプロンプトをパクっていいよ（steal は本当に盗むのではなく「遠慮なく使って」というノリ）"
+     ]
+    },
+    {
+     "en": "Fill in the form with this: [your name, date, address and whatever it asks]. Then put all of these files into one PDF in this order: [the form, the letter, the pay slips], and take out [the blank page].",
+     "ja": "このフォームに次の内容を記入して：［名前、日付、住所など、求められているもの］。それから、次のファイルを全部この順番で1つのPDFにまとめて：［フォーム、手紙、給与明細］。そして［白紙のページ］を取り除いて。",
+     "notes": [
+      "pay slips … 給与明細（アメリカでは paystub とも言う）",
+      "take out [the blank page] … 白紙ページを取り除く"
+     ]
+    },
+    {
+     "en": "Don't change anything else. If something in the form is missing, leave it empty and tell me.",
+     "ja": "それ以外は何も変えないで。フォームに足りない項目があれば、空欄のままにして教えて。",
+     "notes": [
+      "Don't change anything else. … ほかは何も変えないで",
+      "If something in the form is missing … フォームに足りないものがあれば",
+      "leave it empty … 空欄のままにする"
+     ]
+    },
+    {
+     "en": "2. YNAB (around $110 a year)",
+     "ja": "2. YNAB（年間およそ110ドル）",
+     "notes": [
+      "YNAB … You Need A Budget の略。人気の家計簿アプリ"
+     ]
+    },
+    {
+     "en": "It's a budget app, and a good one tbh. But I had to keep putting my payments in the right place which was somewhat time consuming.",
+     "ja": "家計簿アプリで、正直いいアプリなんだけどね。ただ、毎回支払いを正しい項目に入れ直さなきゃいけなくて、それがけっこう手間だった。",
+     "notes": [
+      "tbh … to be honest の略（正直）",
+      "put my payments in the right place … 支払いを正しい項目に振り分ける",
+      "somewhat time consuming … ちょっと時間がかかる"
+     ]
+    },
+    {
+     "en": "I did it for two weeks and then forgot about it which came with a guilt trip loop every time I saw the app on my phone.",
+     "ja": "2週間やって、そのあと忘れてしまった。そうなると、スマホでそのアプリを見るたびに罪悪感のループに入ったよ。",
+     "notes": [
+      "forgot about it … そのことを忘れてしまう（forget about 〜 は「〜を気にかけなくなる」感じ）",
+      "came with a guilt trip loop … 罪悪感のループがついてきた（come with 〜 は「〜が付いてくる」）",
+      "guilt trip … 罪悪感を抱かせること、罪悪感に苛まれること"
+     ]
+    },
+    {
+     "en": "Now I just download the list of payments from my bank once a month and give it to Claude. It puts everything in groups and shows me where the money went.",
+     "ja": "今は月に一度、銀行から支払いの一覧をダウンロードして、Claudeに渡すだけ。全部グループ分けして、お金がどこに消えたかを見せてくれる。",
+     "notes": [
+      "list of payments … 支払いの一覧",
+      "puts everything in groups … 全部グループ分けする",
+      "where the money went … お金がどこに使われたか"
+     ]
+    },
+    {
+     "en": "The interesting part is the list of things that charge me again and again, coz it shows what each one costs me in a WHOLE year. $10 a month sounded like nothing to me until I saw $120 next to it. And when it doesn't know what a payment is, it asks me.",
+     "ja": "面白いのは、繰り返し請求されているものの一覧だ。1年間でいくらかかっているかを出してくれるんだよ。月10ドルなんて大したことないと思ってたのに、隣に120ドルと書いてあるのを見てしまった。それに、何の支払いか分からないときは、ちゃんと聞き返してくる。",
+     "notes": [
+      "the things that charge me again and again … 何度も請求してくるもの（サブスクのこと）",
+      "WHOLE … 強調のために全部大文字にしている（まるまる1年分）",
+      "sounded like nothing to me … 俺には大したことないように聞こえた（nothing は「取るに足らないもの」）",
+      "until I saw $120 next to it … 隣に120ドルと書かれているのを見るまでは"
+     ]
+    },
+    {
+     "en": "I take out my name and account number before I give it the file ofc. And yeah, I could do the same thing in Excel if I sit down for an entire evening, which I don't.",
+     "ja": "ファイルを渡す前に、名前と口座番号は消してるよ、もちろん。それに、Excelでも同じことはできるよ。夜を丸ごと使って腰を据えてやればね。でも俺はやらない。",
+     "notes": [
+      "I take out my name ... before I give it the file … ファイルを渡す前に名前などを削除する",
+      "ofc … of course の略",
+      "I sit down for an entire evening … 夜をまるまる使って腰を据えて作業する（sit down で「腰を据えて取りかかる」感じ）",
+      "which I don't … 「やらないけどね」（前の文全体を受ける関係代名詞）"
+     ]
+    },
+    {
+     "en": "Steal my prompt for this:",
+     "ja": "俺のプロンプトをパクっていいよ：",
+     "notes": [
+      "Steal my prompt … 俺のプロンプトをパクっていいよ（前に出てきた表現と同じ）"
+     ]
+    },
+    {
+     "en": "This is everything I paid in the last [3 months] in the screenshot. Put each payment in a group, like rent, groceries, eating out, subscriptions and fun etc, and show me how much I spend on each one per month.",
+     "ja": "これはスクリーンショットにある、過去［3か月］に払った全部だ。各支払いを、家賃、食料品、外食、サブスク、遊びなどのグループに振り分けて、それぞれ月にいくら使っているか見せて。",
+     "notes": [
+      "Put each payment in a group … 各支払いをグループに入れる",
+      "eating out … 外食",
+      "fun … 遊興費（ここでは名詞で「遊びにかけるお金」）",
+      "etc … 〜など（et cetera）"
+     ]
+    },
+    {
+     "en": "I don't want to spend more than [$200] a month on [eating out], so tell me when I went over. Then list everything that charges me again and again, and how much each one costs me in a year.",
+     "ja": "［外食］には月［200ドル］以上使いたくないから、超えた月を教えて。それから、繰り返し請求されているものを全部リストにして、それぞれ年間でいくらかかっているかも出して。",
+     "notes": [
+      "went over … 超えた（go over で「〜を超過する」）",
+      "list everything that charges me again and again … 繰り返し請求されるものを全部リストにする"
+     ]
+    },
+    {
+     "en": "If you don't know what a payment is, ask me, don't guess.",
+     "ja": "何の支払いか分からなければ、推測せずに聞いて。",
+     "notes": [
+      "ask me, don't guess … 推測せずに聞いて（命令文を2つ並べた言い方）"
+     ]
+    },
+    {
+     "en": "3. MyFitnessPal (around $50 a year)",
+     "ja": "3. MyFitnessPal（年間およそ50ドル）",
+     "notes": [
+      "MyFitnessPal … 有名なカロリー管理アプリ"
+     ]
+    },
+    {
+     "en": "Even though the saving is not that much but considering I do this with Claude everyday, it's a relief that I did. In 2026 I started counting calories in January and was done with it by February.",
+     "ja": "節約できる額はそんなに大きくないけど、これをClaudeで毎日やってることを考えると、やめてよかったよ。2026年は1月にカロリー計算を始めて、2月にはもう終わってた。",
+     "notes": [
+      "Even though ... … 〜ではあるけれど",
+      "considering I do this with Claude everyday … 毎日Claudeでこれをやっていることを考えると",
+      "it's a relief that I did … そうして安心した（relief は「ほっとすること」）",
+      "was done with it … それをやめていた、終わっていた（be done with 〜 は「〜はもう終わりにした」）"
+     ]
+    },
+    {
+     "en": "It's coz I had to search for every single thing I ate, and there are like 15 versions of the same egg. Scanning the barcode didn't made it much easier coz it didn't use to get all the ingredients right.",
+     "ja": "食べたものを1つ1つ検索しなきゃいけなくて、同じ卵なのに15種類くらいあるんだ。バーコードのスキャンもあまり楽にならなかった。材料を全部は正しく拾ってくれなかったからね。",
+     "notes": [
+      "search for every single thing I ate … 食べたものを1つ残らず検索する（every single で強調）",
+      "like 15 versions of the same egg … 同じ卵なのに15種類くらい（like は「だいたい」の意味でも使う）",
+      "didn't made it much easier … 「そんなに楽にならなかった」（原文は文法ミスで made になっている。正しくは didn't make）",
+      "get all the ingredients right … 材料を全部正しく認識する"
+     ]
+    },
+    {
+     "en": "Logging the meals used to take more time than I was willing to give it. And even then there was no understanding if the system got it right.",
+     "ja": "食事の記録には、俺が割ける時間以上に時間がかかった。しかもそこまでやっても、システムが正しく記録できてるのか分からなかった。",
+     "notes": [
+      "Logging the meals … 食事を記録すること",
+      "more time than I was willing to give it … 自分が進んで割ける時間より多くの時間",
+      "there was no understanding if ... … 〜かどうか分からなかった",
+      "got it right … 正しく理解した、正しくやった"
+     ]
+    },
+    {
+     "en": "Now I just take a picture of my plate and I turn the mic on and say what I ate. It tells me about how much that was and how much I have left for the day.",
+     "ja": "今は、皿の写真を撮って、マイクをオンにして、食べたものを言うだけ。だいたいどのくらいの量か、今日あとどのくらい食べられるかを教えてくれる。",
+     "notes": [
+      "turn the mic on … マイクをオンにする",
+      "about how much that was … だいたいどのくらいの量だったか",
+      "how much I have left for the day … 今日あとどのくらい残っているか"
+     ]
+    },
+    {
+     "en": "But it does ask questions back. I told it I had eggs and toast, and it wanted to know how much butter I put on the toast.",
+     "ja": "でも、向こうから質問もしてくる。卵とトーストを食べたと言ったら、トーストにバターをどのくらい塗ったか聞かれたんだ。",
+     "notes": [
+      "ask questions back … 聞き返してくる",
+      "it wanted to know ... … 〜を知りたがった"
+     ]
+    },
+    {
+     "en": "Idk man, a normal amount?? These things were never in MyFitnessPal.",
+     "ja": "いや、知らないよ。普通の量だろ？？ こういうことは、MyFitnessPalには一度もなかった。",
+     "notes": [
+      "Idk man … I don't know man の略（いやぁ、分からないよ）。man は呼びかけで、意味は薄い",
+      "a normal amount?? … 「普通の量じゃない？」と困って聞き返す感じ",
+      "were never in MyFitnessPal … MyFitnessPalには一度もなかった（質問をしてくる機能などが）"
+     ]
+    },
+    {
+     "en": "I even tell Claude how much oil I used and for how long I cooked (not sure if it matters lol) just for it to get things right. It's more precise and still faster.",
+     "ja": "ちゃんと正確に出してもらうために、使った油の量や、どのくらい火を通したかまでClaudeに伝えてるよ（それが関係あるのかは分からないけど（笑））。そのほうが正確で、しかも速いんだ。",
+     "notes": [
+      "for how long I cooked … どのくらいの時間調理したか",
+      "not sure if it matters … それが関係あるか分からない",
+      "lol … 笑い（日本語の（笑）くらいの軽さ）",
+      "just for it to get things right … ちゃんと合うようにするためだけに"
+     ]
+    },
+    {
+     "en": "I keep it all in one chat so it remembers what I had before.",
+     "ja": "全部1つのチャットにまとめてるから、前に食べたものも覚えてくれてる。",
+     "notes": [
+      "keep it all in one chat … 全部1つのチャットで続ける",
+      "so it remembers what I had before … 前に食べたものを覚えているように"
+     ]
+    },
+    {
+     "en": "You'd need to set it up once only, so steal my prompt:",
+     "ja": "設定は最初の1回だけで済むから、俺のプロンプトをパクっていいよ：",
+     "notes": [
+      "set it up … 設定する（set up は「準備する、セットアップする」）",
+      "once only … 1回だけ"
+     ]
+    },
+    {
+     "en": "You're my food diary. I'll send you a picture of what I eat, or just tell you.",
+     "ja": "君は俺の食事日記だ。食べたものの写真を送るか、口で伝えるから。",
+     "notes": [
+      "You're my food diary. … 君は俺の食事日記になって、という役割の与え方",
+      "tell you … 口頭で伝える"
+     ]
+    },
+    {
+     "en": "I want to stay around [2,600] calories and [120 g] of protein a day. After each meal tell me only two things: about how much that was, and how much I have left for today.",
+     "ja": "1日に［2,600］キロカロリーと［120g］のタンパク質あたりを保ちたい。食事のたびに、2つだけ教えて。だいたいどのくらいの量だったかと、今日あとどのくらい残っているか。",
+     "notes": [
+      "stay around [2,600] calories … だいたい2,600カロリー前後に収める",
+      "tell me only two things … 2つだけ教えて"
+     ]
+    },
+    {
+     "en": "If you can't tell how big the portion is, ask me, don't guess.",
+     "ja": "量が分からなければ、推測せずに聞いて。",
+     "notes": [
+      "portion … 1人前の量、分量"
+     ]
+    },
+    {
+     "en": "All 3 together were around $400 a year for apps I barely needed.",
+     "ja": "この3つを合わせると、ほとんど必要じゃなかったアプリに年間およそ400ドル払ってたことになる。",
+     "notes": [
+      "All 3 together … 3つ合わせて",
+      "apps I barely needed … ほとんど必要なかったアプリ"
+     ]
+    },
+    {
+     "en": "I don't use any connector for these, coz I'm the one giving Claude the files and the pictures. It's different when I want it to find me a price, like when I'm buying something online.",
+     "ja": "これには、コネクタは使ってない。ファイルや写真を渡してるのは俺自身だから。ネットで買い物するときみたいに、Claudeに価格を探してもらう場合は話が別だけどね。",
+     "notes": [
+      "connector … Claudeを外部のサービスにつなぐ仕組み",
+      "It's different when ... … 〜のときは話が違う",
+      "find me a price … 値段を調べてくれる（find + 人 + もの の形）"
+     ]
+    },
+    {
+     "en": "Then I add a connector first, otherwise it can just make up the numbers. But here no connector is needed coz I'm feeding it the information myself.",
+     "ja": "その場合は先にコネクタを追加するんだ。そうしないと、数字を勝手にでっち上げることがあるから。でもここでは、情報を自分で渡してるからコネクタは要らない。",
+     "notes": [
+      "make up the numbers … 数字をでっち上げる（make up は「作り話をする」）",
+      "otherwise … さもないと",
+      "feeding it the information myself … 自分で情報を与えている（feed は「食べ物を与える」から「データを与える」意味でも使う）"
+     ]
+    }
+   ],
+   "19urovbqt5lk3": [
+    {
+     "en": "Nice! I went this route too. Ended up diving deeper and went the homelab route and cut out all the internet subs too..",
+     "ja": "いいね！ 俺もその道に進んだよ。さらに深く掘って、ホームラボの道に進んで、ネットのサブスクも全部やめたんだ。",
+     "notes": [
+      "went this route … そのやり方を選んだ（route は「道筋」）",
+      "ended up diving deeper … 結局さらに深くのめり込んだ（end up 〜ing は「結局〜することになる」）",
+      "homelab … 自宅に置く個人用サーバー環境。趣味で作る人が多い",
+      "cut out … 〜をやめる、切り捨てる",
+      "subs … subscriptions（サブスク）の略"
+     ]
+    },
+    {
+     "en": "TV, Movies, Audiobooks, Music and a private cloud. Torrents and an arr stack make all of this easy.",
+     "ja": "テレビ、映画、オーディオブック、音楽、それにプライベートクラウドもだ。トレントとarrスタックを使えば、全部簡単にできるよ。",
+     "notes": [
+      "Torrents … P2Pでファイルを共有する仕組み。著作権のあるものを違法に入手する使われ方もある",
+      "arr stack … Sonarr、Radarrなど名前に「arr」が付くソフトの総称。映画やドラマを自動で集める",
+      "make all of this easy … これを全部簡単にする（make + 目的語 + 形容詞）"
+     ]
+    },
+    {
+     "en": "I set up Seerr and Aurral so my family can browse shows/music/movies and queue a download all from an easy to use website. I gave my Mom access to our Plex and Seerr and she is even downloading shows and movies.",
+     "ja": "家族がシリーズや音楽や映画を見て、使いやすいサイトからダウンロードを予約できるように、SeerrとAurralを設定したんだ。母にもPlexとSeerrを使えるようにしたら、母まで番組や映画をダウンロードしてるよ。",
+     "notes": [
+      "Seerr … 見たい作品をリクエストするためのサイト",
+      "Aurral … 音楽版のリクエストツール",
+      "Plex … 自宅のサーバーの動画や音楽を見られるようにするソフト",
+      "queue a download … ダウンロードを順番待ちに入れる"
+     ]
+    },
+    {
+     "en": "All hosted locally now on my NAS. I think were up to around $300 a month were saving.",
+     "ja": "今は全部、自宅のNASでホストしてる。節約できてるのは月300ドルくらいになってると思うよ。",
+     "notes": [
+      "hosted locally … 自分の手元（自宅）で運用している",
+      "NAS … Network Attached Storage（ネットワークにつなぐ保存装置）",
+      "we're up to around $300 a month … 月300ドルくらいまで増えた（be up to 〜 は「〜に達している」）"
+     ]
+    },
+    {
+     "en": "Its more work and maintence on my end but I dont mind it. Check into it..",
+     "ja": "俺のほうの手間やメンテは増えるけど、気にならない。調べてみなよ。",
+     "notes": [
+      "I don't mind it … 気にならない（mind は「嫌だと思う」）",
+      "Check into it … 調べてみて（check into 〜 は「〜を詳しく調べる」）"
+     ]
+    },
+    {
+     "en": "Keep going!",
+     "ja": "その調子で続けて！",
+     "notes": [
+      "Keep going! … その調子で頑張って！"
+     ]
+    }
+   ],
+   "19urqqs0k6b1e": [
+    {
+     "en": "Just FYI, you are way off in your calories. I mean way way off.",
+     "ja": "一応言っておくけど、カロリーが大きくズレてるよ。本当に、ものすごくだ。",
+     "notes": [
+      "Just FYI … 念のため言っておくと（FYI = for your information）",
+      "way off … 大きくズレている（way は「はるかに」の強調）",
+      "I mean way way off. … 「いや、本当にものすごくズレてる」と言い直して強調"
+     ]
+    },
+    {
+     "en": "You can't just say \"eggs on toast\" and expect it to be accurate. What brand of bread?",
+     "ja": "「トーストの卵」って言っただけで正確になるわけがない。パンはどこのブランド？",
+     "notes": [
+      "eggs on toast … トーストに卵をのせた料理",
+      "expect it to be accurate … それが正確だと期待する",
+      "What brand of bread? … どこのブランドのパン？（パンによってカロリーは違う）"
+     ]
+    },
+    {
+     "en": "How many grams? Did you fry the egg or boil? there are so many factors and that's just for a simple thing like egg on toast.",
+     "ja": "何グラム？ 卵は焼いた？ ゆでた？ 要因はいくらでもあるのに、それが卵トーストみたいな単純なものでの話なんだぜ。",
+     "notes": [
+      "Did you fry the egg or boil? … 卵は焼いたのか、ゆでたのか",
+      "there are so many factors … 要因が非常に多い",
+      "that's just for a simple thing … それは単純なものでさえこうだ、という意味"
+     ]
+    },
+    {
+     "en": "You can't track complex meals that way. You just can't.",
+     "ja": "複雑な食事をそのやり方で記録することはできない。無理なんだよ。",
+     "notes": [
+      "You just can't. … 「とにかく無理」と言い切る言い方"
+     ]
+    },
+    {
+     "en": "So you might get like a trend of your calories but the actual amounts will not be accurate unless you weigh it. Maybe you don't need that level of accuracy but for most peoppe you are just better off using an app.",
+     "ja": "カロリーの傾向くらいはつかめるかもしれないけど、実際の量は量らない限り正確にならないよ。そこまでの正確さは要らないのかもしれないけど、ほとんどの人はアプリを使ったほうがいい。",
+     "notes": [
+      "a trend of your calories … カロリーの大まかな傾向",
+      "unless you weigh it … 量らない限り（unless は「〜でない限り」）",
+      "you are just better off using an app … アプリを使ったほうがいい（be better off 〜ing は「〜したほうが得だ」）",
+      "peoppe … people のタイプミス"
+     ]
+    },
+    {
+     "en": "If you don't want to pay just use something like OpenNutriTracker.",
+     "ja": "払いたくないなら、OpenNutriTrackerみたいなものを使えばいい。",
+     "notes": [
+      "OpenNutriTracker … 無料のオープンソースのカロリー記録アプリ",
+      "use something like ... … 〜みたいなものを使う"
+     ]
+    }
+   ],
+   "19urombkv15k0": [
+    {
+     "en": "I do the food logging using Claude as well. I also get it to close the food log for the day and then it adds a row to Google sheet.",
+     "ja": "俺もClaudeで食事の記録をつけてるよ。1日の終わりに食事記録を閉じさせて、そうするとGoogleスプレッドシートに1行追加してくれる。",
+     "notes": [
+      "food logging … 食事の記録",
+      "close the food log for the day … その日の記録を締める",
+      "adds a row to Google sheet … スプレッドシートに1行追加する"
+     ]
+    },
+    {
+     "en": "I also track my weights through it. So if in a month my weight dips it can analyse and ask me to increase calorie targets to gain that weight back.",
+     "ja": "体重もそれで記録してる。だから、1か月で体重が減ったら、分析して、体重を戻すためにカロリー目標を増やすよう提案してくれる。",
+     "notes": [
+      "track my weights … 体重を記録する（weights と複数形にしている）",
+      "dips … 少し下がる",
+      "analyse … 分析する（イギリス式のつづり）",
+      "gain that weight back … その分の体重を取り戻す"
+     ]
+    },
+    {
+     "en": "Also connected to my Hevy app to analyse my workouts.",
+     "ja": "Hevyアプリともつないで、ワークアウトも分析させてる。",
+     "notes": [
+      "Hevy … 筋トレ記録アプリ",
+      "Also connected to ... … 〜ともつないである（主語が省略されている）"
+     ]
+    }
+   ]
+  }
+ },
+ "published": "2026-12-28T13:20:31+00:00"
+}
