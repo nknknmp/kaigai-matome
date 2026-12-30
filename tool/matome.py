@@ -832,8 +832,27 @@ def post_id_of(url):
     return (m.group(1) or m.group(2)).lower()
 
 
+def article_images(a):
+    """Raindrop のサムネイル（cover / media）に渡す画像 URL の一覧。閲覧注意のスレは出さない。"""
+    if a.get("over_18"):
+        return []
+    urls = []
+    for m in a.get("media") or []:
+        t = m.get("type")
+        u = (m.get("url") if t in ("image", "thumb")
+             else m.get("poster") if t in ("reddit_video", "embed", "gif")
+             else "") or ""
+        if u.startswith("http") and u not in urls:
+            urls.append(u)
+    if not urls and (a.get("image") or "").startswith("http"):
+        urls.append(a["image"])
+    return urls
+
+
 def save_to_raindrop(pid, cfg):
-    """記事のページを Raindrop.io に保存する。RAINDROP_TOKEN（テストトークン）が無ければ何もしない。"""
+    """記事のページを Raindrop.io に保存する。RAINDROP_TOKEN（テストトークン）が無ければ何もしない。
+    push 直後は GitHub Pages がまだ 404 で pleaseParse が失敗したりページスクショになるため、
+    cover と media を直接渡して保存する。"""
     token = os.environ.get("RAINDROP_TOKEN")
     if not token:
         log("RAINDROP_TOKEN が無いので Raindrop には保存しない")
@@ -842,15 +861,20 @@ def save_to_raindrop(pid, cfg):
     if not f:
         raise SystemExit(f"記事が見つからない: {pid}")
     a = json.loads(f.read_text(encoding="utf-8"))
+    imgs = article_images(a)
     body = {"link": cfg["site_url"].rstrip("/") + f"/posts/{pid}.html",
             "title": a["ja"]["title"], "excerpt": f"r/{a['subreddit']}",
-            "tags": ["海外まとめ"] + a["ja"].get("tags", []), "pleaseParse": {}}
+            "type": "article",
+            "tags": ["海外まとめ"] + a["ja"].get("tags", [])}
+    if imgs:
+        body["cover"] = imgs[0]
+        body["media"] = [{"link": u, "type": "image"} for u in imgs]
     req = urllib.request.Request("https://api.raindrop.io/rest/v1/raindrop",
                                  data=json.dumps(body).encode("utf-8"), method="POST",
                                  headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json",
                                           "User-Agent": UA})
     with urllib.request.urlopen(req, timeout=30) as r:
-        log(f"Raindrop に保存した: {json.load(r).get('result')} {body['link']}")
+        log(f"Raindrop に保存した: {json.load(r).get('result')} {body['link']}（画像 {len(imgs)} 件）")
 
 
 def fetch_post(pid, cfg):

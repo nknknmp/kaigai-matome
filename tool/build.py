@@ -295,14 +295,58 @@ def article_body(a, inline=False):
     return "\n".join(out)
 
 
-def page(title, body, cfg, depth=0):
+def article_images(a):
+    """記事のサムネイル・OGP に使う画像 URL の一覧（閲覧注意のスレは出さない）。"""
+    if a.get("over_18"):
+        return []
+    urls = []
+    for m in a.get("media") or []:
+        t = m.get("type")
+        u = (m.get("url") if t in ("image", "thumb")
+             else m.get("poster") if t in ("reddit_video", "embed", "gif")
+             else "") or ""
+        if u.startswith("http") and u not in urls:
+            urls.append(u)
+    if not urls and (a.get("image") or "").startswith("http"):
+        urls.append(a["image"])
+    return urls
+
+
+def article_og_meta(a, cfg):
+    """Raindrop などのブックマーク・SNS 共有で記事画像がサムネイルになるよう OGP タグを作る。"""
+    e = html.escape
+    ja = a.get("ja") or {}
+    desc_raw = ja.get("context") or ja.get("body") or f"r/{a.get('subreddit', '')}"
+    desc = re.sub(r"\s+", " ", desc_raw).strip()[:160]
+    base = (cfg.get("site_url") or "").rstrip("/")
+    url = f'{base}/posts/{a["id"]}.html' if base else ""
+    tags = [
+        '<meta property="og:type" content="article">',
+        f'<meta property="og:title" content="{e(ja.get("title") or a.get("title") or "")}">',
+        f'<meta property="og:site_name" content="{e(cfg.get("site_title") or "")}">',
+    ]
+    if url:
+        tags.append(f'<meta property="og:url" content="{e(url)}">')
+    if desc:
+        tags.append(f'<meta name="description" content="{e(desc)}">')
+        tags.append(f'<meta property="og:description" content="{e(desc)}">')
+    imgs = article_images(a)
+    if imgs:
+        for u in imgs[:4]:
+            tags.append(f'<meta property="og:image" content="{e(u)}">')
+        tags.append('<meta name="twitter:card" content="summary_large_image">')
+        tags.append(f'<meta name="twitter:image" content="{e(imgs[0])}">')
+    return "\n".join(tags) + "\n"
+
+
+def page(title, body, cfg, depth=0, extra_head=""):
     up = "../" * depth
     return f"""<!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>{html.escape(title)}</title>
-<link rel="alternate" type="application/atom+xml" title="{html.escape(cfg['site_title'])}" href="{up}feed.xml">
+{extra_head}<link rel="alternate" type="application/atom+xml" title="{html.escape(cfg['site_title'])}" href="{up}feed.xml">
 <style>{CSS}</style></head><body>
 <header class="site"><a href="{up}index.html">{html.escape(cfg['site_title'])}</a><p>{html.escape(cfg['site_description'])}</p></header>
 <main>{body}</main>{HLS_SCRIPT if 'data-hls=' in body else ''}</body></html>"""
@@ -399,7 +443,8 @@ def main():
     for a in arts:
         body = (f'<article class="card"><h1>{html.escape(a["ja"]["title"])}</h1>{meta_line(a)}'
                 f'{article_body(a)}</article><p class="pager"><a href="../index.html">← 記事一覧へ</a></p>')
-        (SITE / "posts" / f'{a["id"]}.html').write_text(page(a["ja"]["title"], body, cfg, 1), encoding="utf-8")
+        (SITE / "posts" / f'{a["id"]}.html').write_text(
+            page(a["ja"]["title"], body, cfg, 1, article_og_meta(a, cfg)), encoding="utf-8")
 
     items = "".join(
         f'<div class="card"><h2><a href="posts/{a["id"]}.html">{html.escape(a["ja"]["title"])}</a></h2>{meta_line(a)}</div>'
